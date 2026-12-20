@@ -7,7 +7,7 @@ Cập nhật: 2026-12-20. Ghép vào `docs/STATUS.md` sau khi PR của F đượ
 |---|---|---|
 | `avnrt` | draft | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow` (chỉ dựa Atlas) |
 | `cti_flutter` | draft | 1 vị trí: `site_flutter_cti` |
-| `outflow_pvc` | chưa làm | chủ dự án bổ sung phạm vi: ngoài RVOT, gồm gốc ĐM chủ (xoang vành), AMC, LV summit, bó nhánh trái |
+| `outflow_pvc` | draft (nhánh/PR riêng, luồng B2) | 7 vị trí `site_ovt_*`: RVOT, LCC, RCC, LCC–RCC, AMC, LV summit, bó nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
 
 ## Yêu cầu cho luồng khác
 - **D** (yêu cầu marker mới): `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
