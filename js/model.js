@@ -80,7 +80,9 @@ async function loadGLB() {
     if (o.isMesh && o.name) meshes[o.name] = o;
     else if (/^site_/.test(o.name)) sites[o.name] = o;
   });
-  /* chuẩn hóa: tâm về HEART_CENTER, cạnh lớn nhất của phần tim (không tính site) = MODEL_SIZE */
+  /* GLB của luồng E khai báo extras.units = "cm" và dùng đúng hệ trục bệnh nhân của tim tạm: giữ nguyên toạ độ
+     để CUTS/SITE_HINTS dùng thẳng. GLB khác: chuẩn hóa tâm về HEART_CENTER, cạnh lớn nhất của phần tim = MODEL_SIZE. */
+  if ((gltf.scene.userData || {}).units === 'cm') { group.updateMatrixWorld(true); return { group, meshes, sites, center: HEART_CENTER.clone(), source: 'glb' }; }
   const box = new THREE.Box3();
   for (const m of Object.values(meshes)) box.expandByObject(m);
   const size = box.getSize(new THREE.Vector3()), k = MODEL_SIZE / Math.max(size.x, size.y, size.z);
