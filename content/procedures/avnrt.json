@@ -150,10 +150,18 @@
       "marker": "site_avnrt_left_slow",
       "title": "Đường chậm bên trái hiếm gặp được đốt từ vùng cạnh vách của tiền đình van hai lá",
       "anatomy": "Đường chậm bên trái là đầu vào nhĩ trái lệch tâm, gặp hiếm, nằm gần mái xoang vành. Vòng van hai lá ở phía nền so với vòng van ba lá, nên thất trái nền đối diện sàn tam giác Koch.",
-      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái); có thể cần thành phần thất lớn hơn của điện đồ. Đường vào, sheath, năng lượng: [CHƯA KIỂM CHỨNG] chỉ dựa Atlas, chưa có nguồn khác.",
+      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái); có thể cần thành phần thất lớn hơn của điện đồ (Atlas, Hình 4-7). Trong loạt đơn trung tâm của Narayanan 2021, đường xuyên vách tới vòng van hai lá sau vách được dùng khi đốt bên phải thất bại. Sheath, curve catheter, năng lượng: [CHƯA KIỂM CHỨNG] chưa có nguồn.",
       "tips": [
         {
-          "text": "Vì vòng van hai lá nằm ở phía nền so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ khi đốt đường chậm bên trái.",
+          "text": "Chỉ thử bên vách trái khi đốt bên phải không thành công; vị trí đốt thường là vòng van hai lá sau vách.",
+          "source": "tài liệu",
+          "cite": [
+            "katritsis2016",
+            "kilic2005"
+          ]
+        },
+        {
+          "text": "Vì vòng van hai lá nằm ở phía nền so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ.",
           "source": "tài liệu",
           "cite": [
             "atlas-4-7"
@@ -161,6 +169,7 @@
         }
       ],
       "pitfalls": [
+        "Cần đốt bên trái hiếm: 9/587 bệnh nhân (1,5%) ở Kilic 2005 và 5/154 (3,2%) ở Narayanan 2021, đều là loạt đơn trung tâm.",
         "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation (Atlas, Hình 4-7); tác động lên chức năng nút nhĩ thất: [CHƯA KIỂM CHỨNG]."
       ],
       "atlas": [
@@ -178,6 +187,24 @@
           "id": "atlas-2-21",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-21 (tr. 54).",
           "atlas": "fig_2-21"
+        },
+        {
+          "id": "katritsis2016",
+          "citation": "Katritsis DG, Josephson ME. Classification, electrophysiological features and therapy of atrioventricular nodal reentrant tachycardia. Arrhythm Electrophysiol Rev. 2016;5(2):130-135.",
+          "pmid": "27617092",
+          "doi": "10.15420/AER.2016.18.2"
+        },
+        {
+          "id": "kilic2005",
+          "citation": "Kilic A, Amasyali B, Kose S, et al. Atrioventricular nodal reentrant tachycardia ablated from left atrial septum. Int Heart J. 2005;46(6):1023-1031.",
+          "pmid": "16394598",
+          "doi": "10.1536/ihj.46.1023"
+        },
+        {
+          "id": "narayanan2021",
+          "citation": "Narayanan K, Omer M, Arif M, et al. Left sided ablation for atrioventricular nodal re-entrant tachycardia: frequency, characteristics and outcomes. Indian Pacing Electrophysiol J. 2021;21(1):5-10.",
+          "pmid": "33129971",
+          "doi": "10.1016/j.ipej.2020.10.004"
         }
       ]
     }
