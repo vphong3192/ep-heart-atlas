@@ -26,3 +26,15 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Pacing capture | tạo nhịp / dẫn (không dùng "bắt") | theo mục 12 |
 | Posteromedial left atrial ganglionated plexus | đám rối hạch nhĩ trái sau trong | [CẦN DUYỆT] |
 | Cardioneuroablation | triệt đốt thần kinh tim (cardioneuroablation) | [CẦN DUYỆT] |
+| Right / left coronary cusp (RCC / LCC), noncoronary cusp (NCC) | xoang vành phải / trái, xoang không vành | dùng viết tắt tiếng Anh sau lần đầu (luồng B2) |
+| Interleaflet triangle | tam giác gian lá | [CẦN DUYỆT] |
+| Myocardial crescent | liềm cơ | [CẦN DUYỆT] |
+| Left ventricular (LV) summit | đỉnh thất trái (LV summit) | giữ "LV summit" trong câu; [CẦN DUYỆT] |
+| Aortomitral continuity (AMC) | vùng liên tục ĐM chủ–van hai lá (AMC) | theo mục 7; Atlas ghi đây là màn sợi, không có cơ [CẦN DUYỆT] |
+| Left ostial process | mỏm lỗ trái | [CẦN DUYỆT] |
+| Left coronary fossa | hố vành trái | [CẦN DUYỆT] |
+| Arteriovenous triangle | tam giác động–tĩnh mạch | [CẦN DUYỆT] |
+| Great cardiac vein (GCV) | tĩnh mạch tim lớn | |
+| Maximum deflection index (MDI) | chỉ số độ lệch tối đa | [CẦN DUYỆT] |
+| Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
+| Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
