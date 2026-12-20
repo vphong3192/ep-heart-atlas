@@ -68,7 +68,7 @@ export const MODEL_SIZE = 16;        /* GLB được chuẩn hóa để cạnh l
    Nội dung JSON (luồng B) luôn được ưu tiên. */
 /* Vị trí trong nhĩ phải: mở cửa thành tự do và nhìn từ bên phải bệnh nhân (rõ hơn RAO xuyên thấu).
    target/dir theo bản mẫu của luồng E (models/preview/shots/L4-lai-mo-nhi-phai.png); zoom nhân với khoảng cách vừa khung. */
-const RA_OPEN = { door: true, target: [-2.4, -0.4, -0.3], dir: [-23.6, 2.4, 3.3], zoom: 0.8 };
+const RA_OPEN = { door: true, target: [-2.4, -0.4, -0.3], dir: [-23.6, 2.4, 3.3], zoom: 0.85 };
 export const SITE_HINTS = {
   site_avnrt_slow: RA_OPEN,
   site_flutter_cti: RA_OPEN, site_flutter_cti_tv_end: RA_OPEN, site_flutter_cti_ivc_end: RA_OPEN,
