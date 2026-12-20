@@ -15,6 +15,16 @@
   --light: #E5E7EB;  /* đường kẻ mảnh */
   --pale:  #F3F5F9;  /* nền vùng phụ (khung 3D) */
 
+  /* ---- Màu giải phẫu 3D (bảng lai, chủ dự án chọn 2026-12-20) ----
+     CHỈ dùng cho chú giải HTML; nguồn sự thật cho 3D là js/theme.js (THEME.groups). Hai nơi phải trùng nhau. */
+  --c3d-ventricle:  #D98A78;
+  --c3d-atrium:     #E3A291;
+  --c3d-artery:     #9C4B3E;  /* đỏ gạch trầm, KHÁC đỏ thương hiệu --red */
+  --c3d-vein:       #6F87B5;
+  --c3d-leaflet:    #F5F1E8;
+  --c3d-conduction: #E6B42E;
+  --c3d-landmark:   #E8AE9A;
+
   /* ---- Font ---- */
   --font: Arial, Helvetica, sans-serif;
 
