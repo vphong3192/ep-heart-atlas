@@ -38,3 +38,6 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Maximum deflection index (MDI) | chỉ số độ lệch tối đa | [CẦN DUYỆT] |
 | Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
 | Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
+| Roof (ví dụ roof of the coronary sinus) | trần (trần xoang vành) | chủ dự án xác nhận 2026-12-20; không dùng "mái" |
+| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20 |
+| Vestibule (atrial vestibule, mitral vestibule) | tiền đình (tiền đình nhĩ phải, tiền đình van hai lá) | [CẦN DUYỆT] chờ chủ dự án xác nhận giữ hay đổi |

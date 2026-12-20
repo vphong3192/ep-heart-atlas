@@ -37,7 +37,7 @@
           ]
         },
         {
-          "text": "Không đốt ở hoặc cao hơn mức mái CS, vì có thể tổn thương các sợi đường nhanh của vùng nút nhĩ thất.",
+          "text": "Không đốt ở hoặc cao hơn mức trần CS, vì có thể tổn thương các sợi đường nhanh của vùng nút nhĩ thất.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-20"
@@ -46,7 +46,7 @@
       ],
       "pitfalls": [
         "Nút nhĩ thất nằm dưới và sau vách màng, và bó His xuyên qua thân sợi trung tâm (Atlas, Hình 5-5), nên cần phân biệt rõ đích đốt với vùng của nút và bó His.",
-        "Đốt ở hoặc trên mái xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20).",
+        "Đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20).",
         "Nút và động mạch nuôi nút nhĩ thất là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác Koch; vùng này là 'bánh sandwich' nhĩ thất chứ không phải vách thuần tuý (Atlas, Hình 2-29)."
       ],
       "atlas": [
@@ -102,7 +102,7 @@
     {
       "marker": "site_avnrt_left_slow",
       "title": "Đường chậm bên trái hiếm gặp được đốt từ vùng cạnh vách của tiền đình van hai lá",
-      "anatomy": "Đường chậm bên trái là đầu vào nhĩ trái lệch tâm, gặp hiếm, nằm gần mái xoang vành. Vòng van hai lá ở phía nền so với vòng van ba lá, nên thất trái nền đối diện sàn tam giác Koch.",
+      "anatomy": "Đường chậm bên trái là đầu vào nhĩ trái lệch tâm, gặp hiếm, nằm gần trần xoang vành. Vòng van hai lá ở phía sàn so với vòng van ba lá, nên phần sàn của thất trái đối diện sàn tam giác Koch.",
       "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái), đối diện sàn tam giác Koch qua mặt phẳng vòng van hai lá nằm ở phía nền (Atlas, Hình 4-7).",
       "tips": [
         {
@@ -114,7 +114,7 @@
           ]
         },
         {
-          "text": "Vì vòng van hai lá nằm ở phía nền so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ.",
+          "text": "Vì vòng van hai lá nằm ở phía sàn so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ.",
           "source": "tài liệu",
           "cite": [
             "atlas-4-7"
