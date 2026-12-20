@@ -110,8 +110,8 @@ Chưa có (luồng B chưa chạy). App đọc được bản thử `tests/fixtu
 Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/tools/validate_content.py atlas/atlas-index.json <danh-sách-mesh>` (0 lỗi trên main, 2026-12-20).
 | id | trạng thái | ghi chú |
 |---|---|---|
-| `avnrt` | draft | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 6 tip (2 tip kinh nghiệm của chủ dự án); rút gọn theo hướng giải phẫu 2026-12-20 |
-| `cti_flutter` | draft | 1 vị trí: `site_flutter_cti`; 2 tip; rút gọn theo hướng giải phẫu 2026-12-20 |
+| `avnrt` | approved (chủ dự án duyệt 2026-12-20) | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 6 tip (2 tip kinh nghiệm của chủ dự án); rút gọn theo hướng giải phẫu 2026-12-20 |
+| `cti_flutter` | approved (chủ dự án duyệt 2026-12-20) | 1 vị trí: `site_flutter_cti`; 2 tip; rút gọn theo hướng giải phẫu 2026-12-20 |
 | `outflow_pvc` | approved (luồng B2, PR #6, #9, #12; chủ dự án duyệt 2026-12-20) | 9 vị trí `site_ovt_*`, 21 tip, tập trung giải phẫu, không còn chỗ chưa kiểm chứng trong JSON (đã bỏ tip kỹ thuật đốt): RVOT, xoang Valsalva trái kề của ĐM phổi, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
 
 ## Yêu cầu cho luồng khác
