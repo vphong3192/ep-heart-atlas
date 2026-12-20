@@ -106,7 +106,7 @@
         <div id="toolbar-tools" class="tool-group" role="group" aria-label="Mặt cắt, lớp, chú giải">
           <button id="btn-cut" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-cut">Mặt cắt</button>
           <button id="btn-layers" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-layers">Lớp</button>
-          <button id="btn-legend" class="btn btn-tool only-mobile" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
+          <button id="btn-legend" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
         </div>
       </div>
 
@@ -137,7 +137,7 @@
         <label class="check"><input id="ra-door" type="checkbox" disabled><span>Mở thành tự do nhĩ phải (dạng cánh cửa)</span></label>
       </section>
 
-      <!-- Chú giải: máy tính luôn hiện; điện thoại mở bằng nút "Chú giải" -->
+      <!-- Chú giải: thu gọn sẵn trên cả máy tính và điện thoại, mở bằng nút "Chú giải" -->
       <section id="legend" class="legend" aria-label="Chú giải">
         <h3 class="legend-title">Chú giải</h3>
         <ul class="legend-list">
@@ -369,7 +369,7 @@
     else fig.appendChild(el('div', 'atlas-placeholder', f.placeholder || '[Hình Atlas giữ chỗ]'));
     var cap = el('figcaption', 'atlas-caption');
     if (f.caption) cap.appendChild(el('p', 'atlas-orig', f.caption));
-    /* Hình ngoài Atlas: giải thích của dự án (note), tách khỏi chú thích gốc; luồng F có thể tạo kiểu riêng cho .atlas-note */
+    /* Hình ngoài Atlas: giải thích của dự án (note), tách khỏi chú thích gốc; kiểu riêng: .atlas-note (css/app.css) */
     if (f.note) cap.appendChild(el('p', 'atlas-orig atlas-note', f.note));
     if (f.source || f.link) { var src = el('p', 'atlas-source', f.source || ''); cap.appendChild(src); }
     if (f.link && src) { var a = el('a', null, f.linkText || f.link); a.href = f.link; a.target = '_blank'; a.rel = 'noopener'; src.appendChild(document.createTextNode(' ')); src.appendChild(a); }
