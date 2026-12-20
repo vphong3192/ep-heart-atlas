@@ -13,13 +13,13 @@
     "his_bundle"
   ],
   "cut": "four-chamber",
-  "overview": "Atrioventricular nodal reentrant tachycardia – nhịp nhanh vòng vào nút nhĩ thất (AVNRT) là dạng nhịp nhanh trên thất hay gặp nhất, với vòng vào gồm đường nhanh và đường chậm của nút nhĩ thất. Đường chậm nằm ở eo vách của tam giác Koch, ngay trước lỗ xoang vành, còn nút nhĩ thất và bó His nằm ở phía trên và trước của tam giác. Hiểu các mốc này là nền tảng để biết vì sao triệt đốt đường chậm giữ được dẫn truyền nhĩ thất bình thường.",
+  "overview": "Atrioventricular nodal reentrant tachycardia – nhịp nhanh vòng vào nút nhĩ thất (AVNRT) là dạng nhịp nhanh trên thất hay gặp nhất (Jackman 1992), với vòng vào gồm đường nhanh và đường chậm của nút nhĩ thất. Đường chậm nằm ở eo vách của tam giác Koch, ngay trước lỗ xoang vành, còn nút nhĩ thất và bó His nằm ở phía trên và trước của tam giác. Hiểu các mốc này là nền tảng để biết vì sao triệt đốt đường chậm giữ được dẫn truyền nhĩ thất bình thường.",
   "sites": [
     {
       "marker": "site_avnrt_slow",
       "title": "Đường chậm nằm ngay trước lỗ xoang vành, trên eo vách giữa lỗ xoang vành và vòng van ba lá",
-      "anatomy": "Tam giác Koch có ba cạnh: lỗ xoang vành (coronary sinus – CS), chỗ bám của lá vách van ba lá và dây chằng Todaro (dải sợi dưới nội mạc đi từ van Eustachian tới thân sợi trung tâm). Tam giác này không phẳng mà cong, có sàn đỉnh và sàn trong. Nút nhĩ thất nằm dưới và sau vách màng; nút và động mạch nuôi nút là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác. Vùng hoạt hoá nhĩ sớm nhất khi dẫn qua đường chậm nằm trước lỗ CS, nghĩa là đầu vào nhĩ–nút dạng dải, không phải một sợi riêng lẻ. Đường nhanh có điểm hoạt hoá nhĩ sớm nhất ngay sau bó His. Trên giải phẫu bệnh, phần kéo dài sau bên phải của nút nhĩ thất gặp ở 20/21 tim, dài trung bình 4,4 mm (độ lệch chuẩn 2,0), có thể tới mức lỗ CS; các tác giả đưa ra giả thuyết phần này liên quan đường chậm.",
-      "approach": "Về giải phẫu: vùng đích nằm trong nhĩ phải, trên eo vách giữa lỗ xoang vành và vòng van ba lá, thiên về phía thất của tiền đình nhĩ phải; điện đồ ở đây có tỷ lệ A/V khoảng 1:3–4 (Atlas, Hình 2-20).",
+      "anatomy": "Tam giác Koch có ba cạnh: lỗ xoang vành (coronary sinus – CS), chỗ bám của lá vách van ba lá và dây chằng Todaro (dải sợi dưới nội mạc đi từ van Eustachian tới thân sợi trung tâm). Tam giác này không phẳng mà cong, có sàn đỉnh và sàn trong. Nút nhĩ thất nằm dưới và sau vách màng; khi bóc bỏ thành nhĩ phải ở sàn tam giác Koch thì lộ ra nút và động mạch nuôi nút, nên Atlas xem cả hai là cấu trúc thượng tâm mạc (nằm phía ngoài thành nhĩ). Động mạch nuôi nút đi trong lớp mỡ thượng tâm mạc của không gian tháp dưới, chen từ chỗ giao nhau phía dưới của tim về phía thân sợi trung tâm (Atlas, Hình 2-19). Vùng hoạt hoá nhĩ sớm nhất khi dẫn qua đường chậm nằm trước lỗ CS, nghĩa là đầu vào nhĩ–nút dạng dải, không phải một sợi riêng lẻ; đây là nối nhĩ–nút chứ chưa phải vị trí thật của đường chậm. Theo mô tả truyền thống, trong AVNRT thường gặp, điểm hoạt hoá nhĩ sớm nhất của đường nhanh (khi dẫn ngược) ở nhĩ phải, ngay sau bó His. Trên giải phẫu bệnh, phần kéo dài sau bên phải của nút nhĩ thất gặp ở 20/21 tim, dài trung bình 4,4 mm (độ lệch chuẩn 2,0), và ở 16/20 tim này phần kéo dài tới mức lỗ CS; các tác giả đưa ra giả thuyết phần này liên quan đường chậm.",
+      "approach": "Vùng đích nằm trong nhĩ phải, trên eo vách giữa lỗ xoang vành và vòng van ba lá, thiên về phía thất của tiền đình nhĩ phải.",
       "tips": [
         {
           "text": "Bước 1: dùng chính catheter đốt tìm vị trí His, ở cả RAO 30° và LAO 30°. Đánh dấu vị trí His bằng mốc trên X-quang (như lưng catheter thất) hoặc trên bản đồ 3D.",
@@ -35,19 +35,12 @@
           "cite": [
             "atlas-2-20"
           ]
-        },
-        {
-          "text": "Không đốt ở hoặc cao hơn mức trần CS, vì có thể tổn thương các sợi đường nhanh của vùng nút nhĩ thất.",
-          "source": "tài liệu",
-          "cite": [
-            "atlas-2-20"
-          ]
         }
       ],
       "pitfalls": [
         "Nút nhĩ thất nằm dưới và sau vách màng, và bó His xuyên qua thân sợi trung tâm (Atlas, Hình 5-5), nên cần phân biệt rõ đích đốt với vùng của nút và bó His.",
         "Đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20).",
-        "Nút và động mạch nuôi nút nhĩ thất là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác Koch; vùng này là 'bánh sandwich' nhĩ thất chứ không phải vách thuần tuý (Atlas, Hình 2-29)."
+        "Sàn tam giác Koch không phải vách nhĩ thất thuần tuý: giữa nhĩ phải và thất trái có lớp mỡ thượng tâm mạc của không gian tháp dưới, chứa động mạch nuôi nút. Atlas gọi vùng này là 'bánh sandwich' nhĩ thất (Hình 2-29)."
       ],
       "atlas": [
         "fig_2-20",
@@ -112,18 +105,11 @@
             "katritsis2016",
             "kilic2005"
           ]
-        },
-        {
-          "text": "Vì vòng van hai lá nằm ở phía sàn so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ.",
-          "source": "tài liệu",
-          "cite": [
-            "atlas-4-7"
-          ]
         }
       ],
       "pitfalls": [
-        "Cần đốt bên trái hiếm: 9/587 bệnh nhân (1,5%) ở Kilic 2005 và 5/154 (3,2%) ở Narayanan 2021, đều là loạt đơn trung tâm.",
-        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation (Atlas, Hình 4-7)."
+        "Đốt bên trái hiếm khi cần, chỉ sau khi đốt bên phải thất bại: 9/587 bệnh nhân (1,5%) ở Kilic 2005 (trong đó 1 ca đốt vách trái cũng thất bại) và 5/154 (3,2%) ở Narayanan 2021, đều là loạt đơn trung tâm.",
+        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation trong nhịp chậm chức năng của nút nhĩ thất (Atlas, Hình 4-7)."
       ],
       "atlas": [
         "fig_4-7",
