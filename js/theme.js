@@ -51,7 +51,7 @@ export const THEME = Object.freeze({
   }),
 
   /* Làm mờ cấu trúc không liên quan khi một thủ thuật được chọn (hạn chế chồng nhiều lớp trong suốt) */
-  dim: Object.freeze({ opacity: 0.25 }),
+  dim: Object.freeze({ opacity: 0.25, opacityCut: 0.55 }),  /* opacityCut: sàn độ mờ khi đang có mặt cắt, để đọc được mặt cắt */
 
   /* Mặt cắt tô đặc (stencil cap) */
   cap: Object.freeze({ color: 0xF2E9E7 })
@@ -76,7 +76,7 @@ const RULES = [
   [/^(av_node|his_bundle|esophagus|phrenic_nerve|rca|lad|lcx|left_main)$/, 'danger'],
   [/(^|_)(valve|annulus|cusp|leaflet)(_|$)/,                              'valve'],
   [/(^|_)(septum|fossa_ovalis)(_|$)/,                                     'septum'],
-  [/^(koch_triangle|cti|isthmus|crista_terminalis|eustachian_ridge|cs_ostium|ridge|coumadin_ridge)/, 'landmark'],
+  [/^(aortomitral_continuity|lv_summit|left_bundle_branch|koch_triangle|cti|isthmus|crista_terminalis|eustachian_ridge|cs_ostium|ridge|coumadin_ridge)/, 'landmark'],
   [/^(svc|ivc|aorta|pulmonary_artery|pa$|cs$|great_cardiac_vein|[lr][si]pv|aortic_root|sinus_of_valsalva)/, 'vessel'],
   [/^(right_atrium|left_atrium|ra_|la_|laa|raa|ra$|la$)/,                 'atrium'],
   [/^(right_ventricle|left_ventricle|rv|lv|rvot|lvot|ra_free_wall)/,      'myocardium']

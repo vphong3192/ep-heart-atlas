@@ -162,7 +162,7 @@ ES module, không phụ thuộc Three.js: `THEME`, `roleOf(tênMesh)`, `specFor(
 | `site.selected` | **đỏ** #EE2F51 | vị trí triệt đốt đang chọn (đỏ chỉ dùng ở đây) |
 | `site.other` | navy | các vị trí còn lại của thủ thuật |
 | `danger` | xám trung tính #CFC9CF + **viền ink nét đứt** + nhãn | nút nhĩ thất/His, thực quản, động mạch vành, thần kinh hoành |
-| `dim.opacity` | 0,25 | làm mờ cấu trúc không liên quan (tránh chồng nhiều lớp trong suốt) |
+| `dim.opacity` · `dim.opacityCut` | 0,25 · 0,55 | làm mờ cấu trúc không liên quan (tránh chồng nhiều lớp trong suốt); dùng `opacityCut` khi đang có mặt cắt |
 
 Màu theo tên mesh qua bảng quy tắc `RULES` trong file; mesh lạ rơi vào `other`. E/D thêm tên mesh mới bằng cách bổ sung quy tắc ở đó (ghi vào `docs/STATUS.md`), không gán màu nơi khác. Màu thương hiệu trong `theme.js` phải trùng `tokens.css` (đã đối chiếu thủ công khi viết).
 
