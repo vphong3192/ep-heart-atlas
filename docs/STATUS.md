@@ -21,7 +21,8 @@ Cập nhật lần cuối: 2026-12-20 (luồng F).
 
 ## Việc cần chủ dự án quyết định
 - Giữ phần ghi tên "Chủ dự án và người duyệt nội dung chuyên môn: BS V.Phong" trong hộp Giới thiệu không? [CẦN DUYỆT]
-- Link Cardiotext trong dữ liệu demo (`cardiotextpublishing.com`) chỉ là giữ chỗ; luồng A xác nhận link đúng cho chuỗi ghi nguồn.
+- Hộp Giới thiệu ghi "dùng với sự cho phép cho mục đích giáo dục", chưa nêu tên bên cấp phép. Chủ dự án cho biết đã xin được phép; bổ sung tên bên cấp phép nếu muốn. [CẦN DUYỆT]
+- Ghi nguồn Atlas một lần ở Giới thiệu, không ghi từng hình (theo chủ dự án 2026-12-20). Dòng nguồn từng hình là tùy chọn.
 - Mã (`id`) thủ thuật mặc định trong HTML (`avnrt`, `flutter`, `af`, `ap`, `ovt`) chỉ là đề xuất; luồng B quyết định khi đặt tên `content/procedures/<id>.json`.
 
 ## Trạng thái thủ thuật (nội dung)

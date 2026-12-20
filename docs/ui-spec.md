@@ -129,7 +129,7 @@ D đẩy dữ liệu vào giao diện qua `window.EPUI` (chỉ ghi `textContent`
 ```js
 showProcedure({ kicker, title, overview, sites: [{ id /*marker*/, name, sub }] })
 showSite({ kicker, title, anatomy, approach, tips: [], pitfalls: [], refs: [],
-           figures: [{ src, alt, caption /*chú thích gốc, nguyên văn*/, source /*chuỗi ghi nguồn*/, link, linkText }] })
+           figures: [{ src, alt, caption /*chú thích gốc, nguyên văn*/, source? /*tùy chọn: số hình, trang*/, link?, linkText? }] })
 ```
 Khối script "SHELL" ở cuối `index.html` hiện do F viết (hành vi khung, không có logic 3D). Khi D nhận bàn giao có thể chuyển nguyên khối sang `js/ui-shell.js` và ghi vào `docs/STATUS.md`.
 
@@ -143,9 +143,10 @@ Thứ tự trong `#panel-site` (bằng chứng trước, lời giải thích sau
 5. Tip & trick, Cạm bẫy: **chỉ** hai mục này được dùng gạch đầu dòng.
 6. Tài liệu: danh sách đánh số, chữ 12 px.
 
-### Hình Atlas (CC BY-NC-ND 4.0, bắt buộc)
-- `<figure class="atlas-figure">`: ảnh hiển thị nguyên vẹn (`width:100%; height:auto`), không cắt, không bo, không lớp HTML/CSS phủ lên ảnh, không nhãn/mũi tên đè lên, không ghép hình.
-- `<figcaption>`: chú thích gốc tiếng Anh nguyên văn (`.atlas-orig`) rồi **chuỗi ghi nguồn** (`.atlas-source`, 12 px xám): tác giả, tên sách, số hình, trang, "CC BY-NC-ND 4.0", liên kết Cardiotext. Chuỗi do luồng A lập trong `atlas-index.json`; giao diện chỉ hiển thị, không tự soạn.
+### Hình Atlas
+- Chủ dự án đã xin được phép dùng Atlas cho mục đích giáo dục (xác nhận trong thread luồng A, 2026-12-20): được trích hình và chú thích. **Nguồn ghi một lần trong hộp Giới thiệu**, không bắt buộc ghi nguồn đầy đủ ở từng hình. Điều chỉnh so với mục 9 của project instructions (CC BY-NC-ND 4.0 không còn là căn cứ; bên cấp phép: [CẦN DUYỆT]).
+- `<figure class="atlas-figure">`: ảnh hiển thị nguyên vẹn (`width:100%; height:auto`), không cắt, không bo, không lớp HTML/CSS phủ lên ảnh, không nhãn/mũi tên đè lên, không ghép hình (các điều này chủ dự án chưa nới).
+- `<figcaption>`: chú thích gốc tiếng Anh nguyên văn (`.atlas-orig`); dòng `.atlas-source` (12 px xám) là **tùy chọn**, nên chỉ ghi số hình và trang (ví dụ "Hình 3-6, tr. 52") để dễ đối chiếu sách. D chỉ truyền `source` khi có.
 - Chú thích của dự án đặt trên mô hình 3D hoặc trong văn bản panel, không đặt trên ảnh.
 
 ## 9. Màu 3D (`js/theme.js`)

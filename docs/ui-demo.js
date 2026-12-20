@@ -22,8 +22,7 @@
     figures: [{
       placeholder: '[Hình Atlas giữ chỗ, hiển thị nguyên vẹn, tỉ lệ gốc]',
       caption: '[Chú thích gốc tiếng Anh nguyên văn của hình]',
-      source: 'Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình [số], tr. [trang]. CC BY-NC-ND 4.0.',
-      link: 'https://www.cardiotextpublishing.com', linkText: 'cardiotextpublishing.com'
+      source: 'Hình [số], tr. [trang]'
     }],
     anatomy: '[Giữ chỗ] Một đến hai câu mô tả giải phẫu liên quan, viết ngắn, thực hành.',
     approach: '[Giữ chỗ] Đường vào, sheath, curve catheter.',
