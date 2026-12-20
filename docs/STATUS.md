@@ -40,7 +40,7 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
 | Hình ngoài Atlas `sites[].extra_figures` (`file`, `title_original`, `caption_original`, `note_vi`, `credit`): nguyên vẹn, chú thích gốc + ghi chú dự án tách riêng + dòng nguồn có liên kết | xong (D, 2026-12-20, theo yêu cầu B4) |
 | AF nhìn từ sau trên điện thoại: thực quản/thần kinh hoành mờ hẳn khi chắn tim; nhãn không chồng nhau, không che marker đỏ | xong (D, 2026-12-20, theo B3) |
-| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt (2026-12-20), xem `docs/test-report-v1.md` |
+| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt trên bản gộp thử; chạy lại trên `main` sau PR #22 (7ac2d43): **188/188 đạt** (máy tính 1440×900 + điện thoại 390×844), `tests/smoke.mjs` 50/50 (GLB) và 50/50 (`MODEL=proc`), không lỗi hay cảnh báo của app; không cần `?preview=1` vì cả 5 thủ thuật đã approved. Xem `docs/test-report-v1.md` mục "Chạy lại trên main" |
 | Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
