@@ -38,8 +38,10 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
 - Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.
 
-## Yêu cầu của E cho luồng F (chờ anh chọn bảng màu)
-- Hai phương án trong `models/preview/palette.js`: "kiểu mô hình giảng dạy" (ĐM đỏ, TM xanh, cơ tim hồng cá hồi, van trắng ngà, dẫn truyền vàng) hoặc "theo quy tắc hiện tại". Phương án thứ nhất trái quy tắc "đỏ chỉ cho vị trí triệt đốt đang chọn" (mục 6): cần anh quyết.
+## Yêu cầu của E cho luồng F (anh đã chọn bảng màu lai, 2026-12-20)
+- Anh Phong chọn phương án **lai** (`hybrid` trong `models/preview/palette.js`): ĐM đỏ gạch trầm `#9C4B3E` (ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành), TM xanh `#6F87B5` (TM chủ, ĐM phổi, xoang vành, TM tim lớn), cơ thất `#D98A78`, thành nhĩ `#E3A291`, van/vòng van `#EFE3C8`, lá van–dây chằng `#F5F1E8`, dẫn truyền `#E6B42E`, mặt cắt `#B8665A`.
+- Vị trí triệt đốt đang chọn giữ đỏ thương hiệu `#EE2F51` **kèm viền trắng**; các vị trí khác navy. Đỏ tươi thương hiệu vẫn chỉ dành cho vị trí đang chọn (đỏ gạch của ĐM là màu khác).
+- Đề nghị F đưa bảng này vào `js/theme.js` (vai trò theo nhóm tên trong `GROUPS` của `palette.js`) và ghi rõ ngoại lệ mục 6 vào `docs/ui-spec.md`. Cấu trúc liên quan thủ thuật vẫn làm nổi bằng navy.
 
 ## Yêu cầu cho luồng D (từ F)
 - Gắn renderer vào `#canvas-mount`; đọc sự kiện `ep:*` và dùng `window.EPUI` (mục 7 của `docs/ui-spec.md`).

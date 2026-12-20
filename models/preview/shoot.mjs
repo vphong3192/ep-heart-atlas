@@ -4,8 +4,13 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const [url, outDir, w = 1100, h = 900, scale = 1, only] = process.argv.slice(2);
+const CAM_RA = "const t=[-2.4,-0.4,-0.3]; preview.controls.target.set(...t); preview.camera.position.set(-26,2,3); preview.camera.lookAt(...t); preview.controls.update()";
 const SHOTS = [
-  ['01-ap', "preview.setView('ap')"],
+  ['L1-lai-ap', "preview.setPalette('hybrid'); preview.setView('ap')"],
+  ['L2-lai-lao45', "preview.setView('lao45')"],
+  ['L3-lai-bon-buong', "preview.setCut('four'); preview.lookCut(); preview.setSites(true); preview.selectSite('site_ap_left_free_wall')"],
+  ['L4-lai-mo-nhi-phai', "preview.setCut('none'); preview.setDoor(true); preview.selectSite('site_avnrt_slow'); preview.setLabel('Mở thành tự do nhĩ phải: vị trí đường chậm đang chọn'); " + CAM_RA],
+  ['01-ap', "preview.setSites(false); preview.setDoor(false); preview.controls.target.copy(preview.center); preview.setPalette('teaching'); preview.setView('ap')"],
   ['02-rao30', "preview.setView('rao30')"],
   ['03-lao45', "preview.setView('lao45')"],
   ['04-sau', "preview.setView('post')"],

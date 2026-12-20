@@ -53,7 +53,7 @@
   <label><input type="checkbox" id="door"> Mở thành tự do nhĩ phải</label>
   <h2>Hiển thị</h2>
   <label><input type="checkbox" id="neigh"> Thực quản, thần kinh hoành</label>
-  <label><input type="checkbox" id="sites"> Vị trí triệt đốt (chấm navy)</label>
+  <label><input type="checkbox" id="sites"> Vị trí triệt đốt (bấm chấm để chọn)</label>
   <label><input type="checkbox" id="spin"> Tự xoay</label>
   <h2>Bảng màu</h2>
   <div class="row" id="palettes"></div>
@@ -108,9 +108,33 @@ const door = heart.getObjectByName('ra_free_wall');
 const doorNode = door && (door.isMesh && door.parent && door.parent.name === 'ra_free_wall' ? door.parent : door);
 
 // marker mẫu
-const dotGeo = new THREE.SphereGeometry(0.2, 16, 12);
+const dotGeo = new THREE.SphereGeometry(0.2, 20, 14);
 const dotMat = new THREE.MeshBasicMaterial({ color: 0x00387B });
-for (const s of Object.values(sites)) { const d = new THREE.Mesh(dotGeo, dotMat); d.visible = false; s.add(d); }
+const selMat = new THREE.MeshBasicMaterial({ color: 0xEE2F51 });
+const haloMat = new THREE.MeshBasicMaterial({ color: 0xFFFFFF, side: THREE.BackSide });
+let showSites = false, selected = 'site_avnrt_slow';
+for (const s of Object.values(sites)) {
+  const d = new THREE.Mesh(dotGeo, dotMat); d.name = s.name + '__dot';
+  const h = new THREE.Mesh(dotGeo, haloMat); h.scale.setScalar(1.5); h.visible = false;
+  d.add(h); d.visible = false; s.add(d);
+}
+function paintSites() {
+  const P = PALETTES[palKey].site || { selected: 0xEE2F51, halo: 0xFFFFFF, other: 0x00387B };
+  dotMat.color.setHex(P.other); selMat.color.setHex(P.selected); haloMat.color.setHex(P.halo);
+  for (const s of Object.values(sites)) {
+    const d = s.children[0], sel = s.name === selected;
+    d.visible = showSites; d.material = sel ? selMat : dotMat; d.scale.setScalar(sel ? 1.35 : 1); d.children[0].visible = sel;
+  }
+}
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+renderer.domElement.addEventListener('click', (e) => {
+  if (!showSites) return;
+  const r = renderer.domElement.getBoundingClientRect();
+  ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+  ray.setFromCamera(ptr, camera);
+  const hit = ray.intersectObjects(Object.values(sites).map(s => s.children[0]), false)[0];
+  if (hit) { selected = hit.object.name.replace('__dot', ''); paintSites(); }
+});
 
 // khung nhìn: tâm theo phần tim (không tính cấu trúc lân cận)
 const box = new THREE.Box3();
@@ -157,7 +181,7 @@ function setCut(k) {
 }
 
 // bảng màu
-let palKey = 'teaching';
+let palKey = 'hybrid';
 function setPalette(k) {
   palKey = k; const P = PALETTES[k];
   scene.background = new THREE.Color(P.background);
@@ -170,17 +194,21 @@ function setPalette(k) {
     const li = document.createElement('li'), i = document.createElement('i');
     i.style.background = '#' + P.colors[g].toString(16).padStart(6, '0'); li.append(i, document.createTextNode(t)); ul.append(li);
   }
-  document.getElementById('palnote').textContent = k === 'teaching'
-    ? 'Lưu ý: phương án này dùng đỏ cho động mạch, trái quy tắc hiện tại "đỏ chỉ cho vị trí triệt đốt đang chọn".'
-    : 'Giữ quy tắc hiện tại: tông trung tính nhạt; app làm nổi cấu trúc liên quan bằng navy, đỏ chỉ cho vị trí đang chọn.';
+  document.getElementById('palnote').textContent = {
+    hybrid: 'Động mạch đỏ gạch trầm; đỏ thương hiệu kèm viền trắng chỉ dành cho vị trí triệt đốt đang chọn. Bật "Vị trí triệt đốt" rồi bấm vào chấm để chọn.',
+    teaching: 'Lưu ý: phương án này dùng đỏ tươi cho động mạch, trái quy tắc hiện tại "đỏ chỉ cho vị trí triệt đốt đang chọn".',
+    theme: 'Giữ quy tắc hiện tại: tông trung tính nhạt; app làm nổi cấu trúc liên quan bằng navy, đỏ chỉ cho vị trí đang chọn.'
+  }[k];
   document.querySelectorAll('#palettes button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pal === k)));
+  paintSites();
 }
 const pals = document.getElementById('palettes');
 for (const [k, P] of Object.entries(PALETTES)) { const b = document.createElement('button'); b.dataset.pal = k; b.textContent = P.label; b.onclick = () => setPalette(k); pals.append(b); }
 
 function setDoor(open) { if (doorNode) doorNode.rotation.y = open ? -1.75 * 0.85 : 0; }
 function setNeigh(v) { for (const n of NEIGH) if (byName[n]) byName[n].visible = v; }
-function setSites(v) { for (const s of Object.values(sites)) s.children.forEach(c => c.visible = v); }
+function setSites(v) { showSites = v; paintSites(); }
+function selectSite(n) { selected = n; paintSites(); }
 
 document.getElementById('views').onclick = e => e.target.dataset.view && setView(e.target.dataset.view);
 document.getElementById('cuts').onclick = e => e.target.dataset.cut && setCut(e.target.dataset.cut);
@@ -192,7 +220,7 @@ document.getElementById('spin').onchange = e => { controls.autoRotate = e.target
 
 function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
-setPalette('teaching'); setNeigh(false); setView('ap');
+setPalette('hybrid'); setNeigh(false); setView('ap');
 renderer.setAnimationLoop(() => { controls.update(); camLight(camera); renderer.render(scene, camera); });
 
 function lookCut() {
@@ -202,7 +230,7 @@ function lookCut() {
   setView('cut');
 }
 document.getElementById('cuts').addEventListener('click', e => { if (e.target.dataset.cut === 'four') lookCut(); });
-window.preview = { setLabel: (t) => { document.getElementById('viewlabel').textContent = t; }, lookCut, setView, setCut, setPalette, setDoor, setNeigh, setSites, camera, controls, center, byName,
+window.preview = { selectSite, setLabel: (t) => { document.getElementById('viewlabel').textContent = t; }, lookCut, setView, setCut, setPalette, setDoor, setNeigh, setSites, camera, controls, center, byName,
   orbit(az, el, dist = 1) { const d = R / Math.sin(rad(camera.fov / 2)) * 0.82 * dist; const v = new THREE.Vector3(Math.sin(rad(az)) * Math.cos(rad(el)), Math.sin(rad(el)), Math.cos(rad(az)) * Math.cos(rad(el))); camera.position.copy(center).addScaledVector(v, d); camera.lookAt(center); controls.update(); },
   hide(names, v = false) { for (const n of names) if (byName[n]) byName[n].visible = v; } };
 document.documentElement.dataset.sceneReady = 'true';
