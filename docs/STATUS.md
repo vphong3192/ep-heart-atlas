@@ -112,7 +112,7 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 |---|---|---|
 | `avnrt` | draft | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 10 tip (2 tip kinh nghiệm của chủ dự án) |
 | `cti_flutter` | draft | 1 vị trí: `site_flutter_cti` |
-| `outflow_pvc` | draft (luồng B2, PR #6) | 9 vị trí `site_ovt_*`: RVOT, xoang phổi trái kề, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
+| `outflow_pvc` | draft (luồng B2, PR #6) | 9 vị trí `site_ovt_*`, 21 tip, tập trung giải phẫu (đã bỏ tip kỹ thuật đốt): RVOT, xoang phổi trái kề, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
 
 ## Yêu cầu cho luồng khác
 - (đã xong) marker `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
