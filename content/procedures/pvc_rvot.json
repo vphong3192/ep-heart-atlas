@@ -1,0 +1,159 @@
+{
+  "id": "pvc_rvot",
+  "name": "PVC đường ra thất phải – giải phẫu RVOT và xoang Valsalva của ĐM phổi",
+  "status": "approved",
+  "camera": {
+    "view": "lao45"
+  },
+  "highlight": [
+    "rvot",
+    "pulmonary_artery",
+    "pulmonic_annulus",
+    "aortic_root",
+    "left_main",
+    "lad"
+  ],
+  "cut": "short-axis",
+  "overview": "Ngoại tâm thu thất (PVC) có trục dưới (R dương ở II, III, aVF) có thể khởi phát từ đường ra thất phải (RVOT) hoặc từ các xoang Valsalva của ĐM phổi. RVOT nằm trước và trái gốc ĐM chủ, nên hai đường ra bắt chéo nhau và ECG của PVC từ hai bên có thể giống nhau (Atlas, Hình 1-24, 3-27). Thành tự do giữa của RVOT mỏng và kề LAD; xoang Valsalva trái kề của ĐM phổi nằm sát thân chung ĐM vành trái và LAD. Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi, nên đều có thể là ổ khởi phát (Hình 3-11). Mục này tập trung vào quan hệ giải phẫu của RVOT và xoang Valsalva của ĐM phổi; ổ khởi phát ở gốc ĐM chủ, AMC, LV summit hoặc phân nhánh trái xem mục \"PVC ngoài RVOT\".",
+  "sites": [
+    {
+      "marker": "site_ovt_rvot",
+      "title": "Vùng 'vách trước' của RVOT thực chất là thành tự do mỏng kề LAD; RVOT nằm trước và trái gốc ĐM chủ",
+      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là ổ khởi phát ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
+      "approach": "Từ thân RVOT lên xoang Valsalva của ĐM phổi; phía sau–bên có thể nhìn thấy từ RCC qua lớp mô sợi mỏng (Atlas, Hình 3-15, 3-16).",
+      "tips": [
+        {
+          "text": "Dùng hướng vector để đoán ổ khởi phát: PVC từ LVOT cho sóng R cao ở V1–V2, từ RVOT cho sóng S ở V1–V2.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-27"
+          ]
+        },
+        {
+          "text": "Chuyển tiếp ở V3 có thể gặp ở cả ổ khởi phát bên phải lẫn bên trái, vì V3 nằm ngay vùng gian thất.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-26"
+          ]
+        },
+        {
+          "text": "Khi PVC liên quan RCC, thành tự do sau–bên của RVOT liền kề cũng cần được xem xét: hai thành chỉ cách nhau một lớp mô lỏng.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-15",
+            "atlas-3-16"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Thành tự do giữa của RVOT, gần chỗ bám trước của thất phải, mỏng và kề LAD: là một trong các vị trí thường gặp thủng thất phải và tổn thương LAD (Atlas, Hình 3-20).",
+        "Tại vị trí vách trước của RVOT, LAD nằm khoảng 2–3 cm dưới van phổi theo siêu âm trong buồng tim (ICE) và bản đồ 3D (Benhayon 2017, báo cáo hai ca).",
+        "Xoang Valsalva trái kề của ĐM phổi nằm sát thân chung ĐM vành trái và LAD (Atlas, Hình 3-10, 3-18)."
+      ],
+      "atlas": [
+        "fig_3-26",
+        "fig_3-27",
+        "fig_3-19",
+        "fig_3-20",
+        "fig_3-15",
+        "fig_3-16",
+        "fig_3-11",
+        "fig_3-10",
+        "fig_1-24",
+        "fig_5-24",
+        "fig_3-18",
+        "fig_3-28"
+      ],
+      "refs": [
+        {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
+          "id": "benhayon2017",
+          "citation": "Benhayon D, Nof E, Chik WW, Marchlinski F. Catheter ablation in the right ventricular outflow tract associated with occlusion of left anterior descending coronary artery. J Cardiovasc Electrophysiol. 2017;28(3):347-350.",
+          "pmid": "27885742",
+          "doi": "10.1111/jce.13130"
+        },
+        {
+          "id": "atlas-3-27",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-27 (tr. 104).",
+          "atlas": "fig_3-27"
+        },
+        {
+          "id": "atlas-3-26",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-26 (tr. 103).",
+          "atlas": "fig_3-26"
+        },
+        {
+          "id": "atlas-3-15",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-15 (tr. 92).",
+          "atlas": "fig_3-15"
+        },
+        {
+          "id": "atlas-3-16",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-16 (tr. 93).",
+          "atlas": "fig_3-16"
+        }
+      ]
+    },
+    {
+      "marker": "site_ovt_pulmonary_sinus",
+      "title": "Xoang Valsalva trái kề của ĐM phổi là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
+      "anatomy": "Xoang Valsalva trái kề của ĐM phổi là xoang nằm sau–dưới nhất trong ba xoang Valsalva của ĐM phổi, là điểm tiếp cận cho ổ khởi phát ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang Valsalva trái kề của ĐM phổi (Hình 3-17, 3-18). Các xoang Valsalva trái và phải của ĐM phổi cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang Valsalva trái kề và phải kề của ĐM phổi phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang Valsalva trái kề của ĐM phổi là thành trước của hố vành trái (Hình 4-2).",
+      "approach": "Tam giác gian lá của xoang Valsalva trái kề và phải kề của ĐM phổi nằm sát tam giác gian lá LCC–RCC của gốc ĐM chủ (Atlas, Hình 5-30).",
+      "tips": [
+        {
+          "text": "Xoang Valsalva trái kề của ĐM phổi là vị trí tiếp cận cho ổ khởi phát ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-38"
+          ]
+        },
+        {
+          "text": "Ở 20 bệnh nhân có ổ khởi phát ở ĐM phổi trên van (không riêng xoang Valsalva trái kề của ĐM phổi), ECG không phân biệt được với RVOT vách; điểm khởi phát nằm trung bình 10,8 mm trên van phổi (độ lệch chuẩn 15,1).",
+          "source": "tài liệu",
+          "cite": [
+            "zhang2016"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Thân chung ĐM vành trái và LAD ôm sát xoang Valsalva trái kề của ĐM phổi; Atlas nêu cần chụp mạch vành để xác định đường đi của chúng trước khi đốt trong xoang này (Hình 3-10, 3-18).",
+        "Ổ khởi phát trong xoang Valsalva của ĐM phổi và ổ khởi phát RVOT vách khó phân biệt bằng ECG, ổ khởi phát ở ĐM phổi trên van (Zhang 2016)."
+      ],
+      "atlas": [
+        "fig_3-10",
+        "fig_3-11",
+        "fig_3-18",
+        "fig_3-17",
+        "fig_5-38",
+        "fig_3-29",
+        "fig_5-30",
+        "fig_3-14",
+        "fig_4-2"
+      ],
+      "refs": [
+        {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
+          "id": "zhang2016",
+          "citation": "Zhang F, Yang B, Chen H, et al. Non-contact mapping-guided ablation of ventricular arrhythmias originating from the pulmonary artery. Europace. 2016;18(2):281-287.",
+          "pmid": "25957038",
+          "doi": "10.1093/europace/euv049"
+        },
+        {
+          "id": "atlas-5-38",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-38 (tr. 171).",
+          "atlas": "fig_5-38"
+        }
+      ]
+    }
+  ]
+}

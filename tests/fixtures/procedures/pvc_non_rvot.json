@@ -1,6 +1,6 @@
 {
-  "id": "outflow_pvc",
-  "name": "Ngoại tâm thu thất đường ra",
+  "id": "pvc_non_rvot",
+  "name": "PVC ngoài RVOT",
   "status": "draft",
   "camera": "ap",
   "highlight": [
@@ -15,29 +15,6 @@
   ],
   "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
   "sites": [
-    {
-      "marker": "site_ovt_rvot",
-      "name": "RVOT",
-      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] RVOT nằm ở vùng mô hình tương ứng",
-      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
-      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
-      "tips": [
-        {
-          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
-          "source": "kinh nghiệm"
-        }
-      ],
-      "pitfalls": [
-        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
-      ],
-      "atlas": [
-        "fig_3-10",
-        "fig_3-11"
-      ],
-      "refs": [
-        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
-      ]
-    },
     {
       "marker": "site_ovt_lcc",
       "name": "Xoang vành trái",

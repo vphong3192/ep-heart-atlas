@@ -9,8 +9,10 @@ export const PROCEDURES = [
   { id: 'cti_flutter', number: 2, name: 'Cuồng nhĩ phụ thuộc CTI', sub: 'Eo tĩnh mạch chủ dưới–van ba lá' },
   { id: 'af', number: 3, name: 'Rung nhĩ (AF)', sub: 'Cô lập tĩnh mạch phổi ± đường mái, eo van hai lá, thành sau' },
   { id: 'ap', number: 4, name: 'Đường phụ (AP)', sub: 'Thành tự do trái, sau vách, thành tự do phải' },
-  { id: 'outflow_pvc', number: 5, name: 'Ngoại tâm thu thất đường ra',
-    sub: 'RVOT, gốc động mạch chủ (xoang vành), AMC, LV summit, bó nhánh trái' }
+  { id: 'pvc_rvot', number: 5, name: 'PVC đường ra thất phải',
+    sub: 'RVOT, xoang Valsalva của ĐM phổi' },
+  { id: 'pvc_non_rvot', number: 6, name: 'PVC ngoài RVOT',
+    sub: 'Xoang Valsalva ĐM chủ, AMC, LV summit, bó nhánh trái' }
 ];
 
 /* Thư mục nội dung; ghi đè bằng ?content=<đường dẫn> khi thử (vd. tests/fixtures/procedures) */
@@ -51,7 +53,8 @@ export const DANGER_BY_PROC = {
   cti_flutter: ['rca'],
   af:          ['esophagus', 'phrenic_nerve'],
   ap:          ['av_node', 'his_bundle', 'lcx', 'rca'],
-  outflow_pvc: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
+  pvc_rvot:    ['left_main', 'lad'],
+  pvc_non_rvot: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
 };
 
 /* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:
