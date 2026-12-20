@@ -35,6 +35,11 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - HTML mặc định đã đổi mã thủ thuật cho khớp luồng A/B: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`.
 - Cỡ chữ/độ lớn nhãn 3D nguy hiểm: F không yêu cầu thay đổi, D giữ sprite hiện tại.
 
+## Đã xử lý yêu cầu của E: bảng màu lai (2026-12-20)
+- `js/theme.js`: màu theo nhóm giải phẫu (`THEME.groups`, `groupOf`), `cap.color` = #B8665A, `site.selected` thêm `halo` trắng, thêm `THEME.gizmo`. `specFor` trả thêm `group`; API cũ giữ nguyên.
+- `css/tokens.css`: thêm `--c3d-*` cho chú giải; chú giải HTML liệt kê các nhóm màu; `docs/ui-spec.md` mục 1 và 9 ghi ngoại lệ so với mục 6.
+- Việc cho D: dùng `siteSpec(true).halo/haloScale` để vẽ viền trắng; dùng `THEME.gizmo` thay `THEME.roles.valve.color` trong `js/clipping.js` (`tc.setColors`); xem lại màu nền khung 3D khi có GLB của E.
+
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
 - Thêm `content/procedures/manifest.json` dạng `{"procedures": ["avnrt", "cti_flutter"]}` để app chỉ nạp file có thật.
@@ -42,7 +47,7 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Chọn `highlight` gọn (cấu trúc mấu chốt, không liệt kê cả buồng tim): phần còn lại bị làm mờ.
 
 ## Yêu cầu của D cho luồng E
-- GLB đặt tên mesh/marker đúng `docs/mesh-names.md`; mesh đặc phải kín; mảnh hở `extras.capped=false`; `ra_free_wall` có gốc xoay (origin) tại bản lề đứng ở mép sau cửa sổ thành tự do. App tự chuẩn hóa kích thước/tâm. Mặt cắt dựng sẵn (`js/config.js`, `CUTS`) và các góc nhìn đang đặt theo tim tạm, sẽ chỉnh lại khi có GLB thật.
+- GLB đặt tên mesh/marker đúng `docs/mesh-names.md`; mesh đặc phải kín; mảnh hở `extras.capped=false`; `ra_free_wall` có gốc xoay (origin) tại bản lề đứng ở mép sau cửa sổ thành tự do. GLB khai báo `scenes[0].extras.units = "cm"` thì app giữ nguyên toạ độ (hệ trục bệnh nhân của tim tạm); GLB khác được chuẩn hóa tâm/kích thước.
 
 ## Yêu cầu cho luồng E
 - Tên mesh/marker theo mục 7 của project. `js/theme.js` gán màu theo tên (bảng `RULES`); mesh tên mới cần bổ sung quy tắc ở đó (báo F).

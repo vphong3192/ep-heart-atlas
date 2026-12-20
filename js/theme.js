@@ -3,8 +3,12 @@
    - ES module, không phụ thuộc Three.js: chỉ trả dữ liệu (số hex, độ mờ, vai trò).
      D tạo vật liệu: new THREE.MeshStandardMaterial({ color: spec.color, opacity: spec.opacity, ... }).
    - GLB để vật liệu trung tính; màu hiển thị do file này gán theo TÊN MESH (mục 7 project).
-   - Nguyên tắc (mục 6): tông trung tính, nhạt; cấu trúc liên quan thủ thuật nổi bằng navy;
-     ĐỎ CHỈ cho vị trí triệt đốt đang chọn; cấu trúc nguy hiểm có viền/nhãn rõ + chú giải.
+   - Bảng màu LAI (chủ dự án chọn 2026-12-20, theo mô hình giảng dạy: động mạch đỏ gạch trầm,
+     tĩnh mạch xanh, cơ tim hồng cá hồi, van trắng ngà, hệ dẫn truyền vàng). Ngoại lệ có chủ đích so với
+     mục 6 ban đầu ("3D tông trung tính").
+   - Vẫn giữ: cấu trúc liên quan thủ thuật nổi bằng navy; ĐỎ TƯƠI THƯƠNG HIỆU (#EE2F51) CHỈ cho vị trí
+     triệt đốt đang chọn (kèm viền trắng); đỏ gạch của động mạch là màu khác; cấu trúc nguy hiểm có
+     viền/nhãn rõ + chú giải.
    Cách dùng:
      import { THEME, specFor, roleOf, DANGER_LABELS } from './theme.js';
      const s = specFor('ra_free_wall', { highlighted: set.has(name) });
@@ -23,15 +27,32 @@ export const THEME = Object.freeze({
     fill:    { color: 0xFFFFFF, intensity: 0.25, position: [-3, -1, -2] }
   }),
 
-  /* Vai trò vật liệu. Màu 3D trung tính nhạt; chỉ hai màu thương hiệu (navy, đỏ) mang nghĩa nhấn. */
+  /* Màu theo NHÓM giải phẫu (bảng lai). Mã khớp --c3d-* trong css/tokens.css (dùng cho chú giải HTML). */
+  groups: Object.freeze({
+    ventricle:  0xD98A78,  /* cơ tâm thất */
+    atrium:     0xE3A291,  /* thành nhĩ, vách liên nhĩ */
+    artery:     0x9C4B3E,  /* ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành: đỏ gạch trầm */
+    vein:       0x6F87B5,  /* TM chủ, ĐM phổi, xoang vành, TM tim lớn */
+    valve:      0xEFE3C8,  /* vòng van, vùng liên tục ĐM chủ–hai lá */
+    leaflet:    0xF5F1E8,  /* lá van, xoang Valsalva */
+    conduction: 0xE6B42E,  /* nút nhĩ thất, bó His, bó nhánh trái */
+    landmark:   0xE8AE9A,  /* tam giác Koch, CTI, hố bầu dục, LV summit */
+    ridge:      0xCF7E6C,  /* gờ Eustachian, mào tận */
+    esophagus:  0xD8B89A,
+    nerve:      0xE2C866,
+    other:      0xDAD6D6
+  }),
+
+  /* Vai trò (hành vi: nguy hiểm, mở/kín...) giữ nguyên tên; màu mặc định của vai trò lấy theo nhóm đại diện.
+     Màu thực của từng mesh do specFor() lấy theo nhóm. */
   roles: Object.freeze({
-    myocardium: { color: 0xE6D3CF, opacity: 1.0, roughness: 0.85 },  /* cơ tim: hồng nhạt/xám ấm */
-    atrium:     { color: 0xE9DAD6, opacity: 1.0, roughness: 0.85 },  /* thành nhĩ: sáng hơn một chút */
-    septum:     { color: 0xDCC8C4, opacity: 1.0, roughness: 0.85 },  /* vách */
-    vessel:     { color: 0xC9D2E2, opacity: 1.0, roughness: 0.80 },  /* mạch máu: xám xanh nhạt */
-    valve:      { color: 0xA9B4C8, opacity: 1.0, roughness: 0.70 },  /* van/vòng van: xám navy */
-    landmark:   { color: 0xD4C2BE, opacity: 1.0, roughness: 0.85 },  /* mốc: tam giác Koch, hố bầu dục, gờ... */
-    danger:     { color: 0xCFC9CF, opacity: 1.0, roughness: 0.80 },  /* cấu trúc nguy hiểm: xám trung tính + viền ink */
+    myocardium: { color: 0xD98A78, opacity: 1.0, roughness: 0.85 },
+    atrium:     { color: 0xE3A291, opacity: 1.0, roughness: 0.85 },
+    septum:     { color: 0xE3A291, opacity: 1.0, roughness: 0.85 },
+    vessel:     { color: 0x6F87B5, opacity: 1.0, roughness: 0.80 },
+    valve:      { color: 0xEFE3C8, opacity: 1.0, roughness: 0.70 },
+    landmark:   { color: 0xE8AE9A, opacity: 1.0, roughness: 0.85 },
+    danger:     { color: 0xE6B42E, opacity: 1.0, roughness: 0.80 },
     other:      { color: 0xDAD6D6, opacity: 1.0, roughness: 0.90 }
   }),
 
@@ -40,8 +61,9 @@ export const THEME = Object.freeze({
 
   /* Vị trí triệt đốt: đỏ chỉ dành cho site đang chọn; các site còn lại dùng navy */
   site: Object.freeze({
-    selected: { color: BRAND.red,  radius: 0.012, emissive: BRAND.red, emissiveIntensity: 0.25 },
-    other:    { color: BRAND.navy, radius: 0.009, emissive: BRAND.navy, emissiveIntensity: 0.0 }
+    /* halo: viền trắng quanh vị trí đang chọn để luôn nổi nhất trên nền màu */
+    selected: { color: BRAND.red,  radius: 0.012, emissive: BRAND.red, emissiveIntensity: 0.25, halo: BRAND.white, haloScale: 1.45 },
+    other:    { color: BRAND.navy, radius: 0.009, emissive: BRAND.navy, emissiveIntensity: 0.0, halo: null, haloScale: 1 }
   }),
 
   /* Cấu trúc nguy hiểm: viền + nhãn rõ (viền màu ink, KHÔNG dùng đỏ), có mục trong chú giải */
@@ -54,7 +76,10 @@ export const THEME = Object.freeze({
   dim: Object.freeze({ opacity: 0.25, opacityCut: 0.55 }),  /* opacityCut: sàn độ mờ khi đang có mặt cắt, để đọc được mặt cắt */
 
   /* Mặt cắt tô đặc (stencil cap) */
-  cap: Object.freeze({ color: 0xF2E9E7 })
+  cap: Object.freeze({ color: 0xB8665A }),
+
+  /* Màu tay nắm xoay mặt cắt (TransformControls): không dùng đỏ thương hiệu */
+  gizmo: Object.freeze({ x: BRAND.navy, y: BRAND.ink, z: 0xA9B4C8, view: BRAND.navy })
 });
 
 /* Nhãn tiếng Việt của các cấu trúc nguy hiểm, dùng cho nhãn 3D và chú giải */
@@ -82,6 +107,27 @@ const RULES = [
   [/^(right_ventricle|left_ventricle|rv|lv|rvot|lvot|ra_free_wall)/,      'myocardium']
 ];
 
+/* Nhóm màu theo tên mesh. Thứ tự quan trọng: khớp đầu tiên thắng. */
+const GROUP_RULES = [
+  [/^(left_ventricle|right_ventricle|rvot|lvot|lv|rv)$/,                          'ventricle'],
+  [/^(right_atrium|ra_free_wall|left_atrium|laa|raa|interatrial_septum|ra|la)$/, 'atrium'],
+  [/^(aortic_root|aorta|[lr][si]pv|left_main|lad|lcx|rca)$/,                      'artery'],
+  [/^(svc|ivc|pulmonary_artery|pa|cs|great_cardiac_vein|cs_ostium)$/,             'vein'],
+  [/(^|_)(leaflet|cusp)(_|$)/,                                                    'leaflet'],
+  [/(^|_)annulus$|^aortomitral_continuity$/,                                      'valve'],
+  [/^(av_node|his_bundle|left_bundle_branch)$/,                                   'conduction'],
+  [/^(eustachian_ridge|crista_terminalis)$/,                                      'ridge'],
+  [/^(koch_triangle|cti|fossa_ovalis|lv_summit)$/,                                'landmark'],
+  [/^esophagus$/,                                                                 'esophagus'],
+  [/^phrenic_nerve$/,                                                             'nerve']
+];
+
+export function groupOf(meshName) {
+  const n = String(meshName || '').toLowerCase();
+  for (const [re, g] of GROUP_RULES) if (re.test(n)) return g;
+  return 'other';
+}
+
 export function roleOf(meshName) {
   const n = String(meshName || '').toLowerCase();
   for (const [re, role] of RULES) if (re.test(n)) return role;
@@ -94,19 +140,21 @@ export function isDanger(meshName) { return roleOf(meshName) === 'danger'; }
  * Thông số vật liệu cho một mesh.
  * @param {string} meshName  tên mesh trong GLB
  * @param {{highlighted?:boolean, dimmed?:boolean}} [state]
- * @returns {{role:string,color:number,opacity:number,roughness:number,outline:(object|null)}}
+ * @returns {{role:string,group:string,color:number,opacity:number,roughness:number,outline:(object|null)}}
  */
 export function specFor(meshName, state = {}) {
   const role = roleOf(meshName);
   const base = THEME.roles[role];
+  const group = groupOf(meshName);
   const out = {
     role,
-    color: base.color,
+    group,
+    color: THEME.groups[group],
     opacity: base.opacity,
     roughness: base.roughness,
     outline: role === 'danger' ? THEME.danger.outline : null
   };
-  if (state.highlighted && role !== 'danger') {         /* cấu trúc nguy hiểm giữ tông trung tính + viền, không chuyển navy */
+  if (state.highlighted && role !== 'danger') {         /* cấu trúc nguy hiểm giữ màu nhóm + viền, không chuyển navy */
     out.color = THEME.highlight.color;
     out.roughness = THEME.highlight.roughness;
   }
