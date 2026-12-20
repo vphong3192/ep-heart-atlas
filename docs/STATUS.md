@@ -1,6 +1,6 @@
 # Trạng thái dự án và yêu cầu giữa các luồng
 
-Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
+Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F; luồng E thêm mục E, chủ dự án duyệt mô hình mẫu). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
 
 ## Luồng A – Atlas
 - **Chỉ mục**: `atlas/atlas-index.json` hoàn tất bản nháp (155/155 hình, 14 spotlight khớp mục lục sách). 
@@ -43,6 +43,26 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
 
 Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `site_<…>` (xem `docs/mesh-names.md`).
+
+## Luồng E – mô hình 3D (bản mẫu, chờ duyệt)
+| Hạng mục | Trạng thái |
+|---|---|
+| `models/heart.glb` dựng bằng SDF (`models/src/build_heart.py`): bề mặt liền khối, van + dây chằng, bè cơ, hệ dẫn truyền, mạch vành trong rãnh; 46 mesh (44 tên cũ + `mitral_leaflet`, `tricuspid_leaflet`), 25 marker; 206k tam giác, 3,7 MB | **chủ dự án duyệt hình 2026-12-20**; `USE_GLB = true` (PR #5) |
+| Trang xem thử `models/preview/` (hai bảng màu đề xuất `models/preview/palette.js`), ảnh `models/preview/shots/` | xong |
+| Nạp vào app (mặc định) | `node tests/smoke.mjs`: 41/43 đạt; 2 mục hỏng chỉ do thiếu ảnh Atlas trên nhánh này (`atlas/` chưa merge từ PR #1), không liên quan mô hình |
+
+## Yêu cầu của E cho luồng D (anh đã duyệt mẫu 2026-12-20, D làm tiếp)
+- GLB dùng cm, hệ trục bệnh nhân như tim tạm (`scenes[0].extras.units = "cm"`); loader đã giữ nguyên toạ độ (D, PR #4). Chỉnh `CUTS`/`SITE_HINTS`/`HEART_CENTER` theo `models/src/build-meta.json` (mốc `TV_C`, `MV_C`, `AV`, `CS_OS`, `AVN`, trục mỏm `apex_dir`).
+- Mặt cắt bốn buồng gợi ý: mặt phẳng qua `TV_C`, `MV_C` và mỏm (xem `models/preview/index.html`, hàm `setCut('four')`).
+- Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
+- Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.
+- Marker mới `site_avnrt_left_slow` (đường chậm trái, theo yêu cầu luồng B): đặt ở phía nhĩ trái của vòng van hai lá vùng sau vách, cạnh lỗ xoang vành. E đã thêm vào GLB và một dòng trong `docs/mesh-names.md`; D thêm tên vào `SITE_NAMES` trong `js/heart-proc.js` để script sinh danh sách không làm mất dòng này.
+- Marker mới (anh P đồng ý 2026-12-20, câu hỏi của B2): `site_ovt_pulmonary_sinus` (xoang phổi trái kề, ngay trên vòng van ĐM phổi, phía sau–trái) và `site_ovt_ncc` (xoang không vành, cùng cách đặt như LCC/RCC). E đã thêm vào GLB và chạy lại `tests/gen-mesh-names.mjs`; D cần thêm hai tên vào `SITE_NAMES` của `js/heart-proc.js` (cột tim tạm hiện ghi "không").
+
+## Yêu cầu của E cho luồng F (anh đã chọn bảng màu lai, 2026-12-20)
+- Anh Phong chọn phương án **lai** (`hybrid` trong `models/preview/palette.js`): ĐM đỏ gạch trầm `#9C4B3E` (ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành), TM xanh `#6F87B5` (TM chủ, ĐM phổi, xoang vành, TM tim lớn), cơ thất `#D98A78`, thành nhĩ `#E3A291`, van/vòng van `#EFE3C8`, lá van–dây chằng `#F5F1E8`, dẫn truyền `#E6B42E`, mặt cắt `#B8665A`.
+- Vị trí triệt đốt đang chọn giữ đỏ thương hiệu `#EE2F51` **kèm viền trắng**; các vị trí khác navy. Đỏ tươi thương hiệu vẫn chỉ dành cho vị trí đang chọn (đỏ gạch của ĐM là màu khác).
+- Đề nghị F đưa bảng này vào `js/theme.js` (vai trò theo nhóm tên trong `GROUPS` của `palette.js`) và ghi rõ ngoại lệ mục 6 vào `docs/ui-spec.md`. Cấu trúc liên quan thủ thuật vẫn làm nổi bằng navy.
 
 ## Yêu cầu cho luồng D (từ F)
 - Gắn renderer vào `#canvas-mount`; đọc sự kiện `ep:*` và dùng `window.EPUI` (mục 7 của `docs/ui-spec.md`).
