@@ -30,7 +30,8 @@ for f in fig:
         if q not in ids: errs.append(f"{f['id']}: pair_with unknown {q}")
 if sum(1 for f in fig if f['spotlight']) != 14: errs.append('spotlight count != 14 (TOC lists 14)')
 # index must not carry long legends
-if any(len(f['caption_title']) > 140 for f in fig): errs.append('caption_title too long; legend leaked?')
+if any(not f['image']['extracted'] for f in fig): errs.append('image not extracted')
+if any(not f.get('caption_full') for f in fig): errs.append('missing caption_full')
 print('figures:', len(fig), '| errors:', len(errs))
 for e in errs: print(' -', e)
 sys.exit(1 if errs else 0)

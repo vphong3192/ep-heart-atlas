@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Build atlas/atlas-index.json from the raw parse (parse_atlas.py) and the tag table (atlas_tags.txt).
 
-Usage: build_atlas_index.py <raw.json> <atlas_tags.txt> <atlas-index.json> <legends-full.json>
+Usage: build_atlas_index.py <raw.json> <atlas_tags.txt> <atlas-index.json> <legends-full.json> [images_dir]
 
-- <atlas-index.json>  : committed to the repo (titles verbatim, no full legends).
-- <legends-full.json> : full original legends, written OUTSIDE the repo (rights: see meta.license).
+- <atlas-index.json>  : committed; caption_title + caption_full (original English, verbatim).
+- <legends-full.json> : per-figure legend pieces (work file).
 """
-import json, re, sys
+import json, os, re, sys
 
 raw_p, tags_p, out_p, leg_p = sys.argv[1:5]
+IMGDIR = sys.argv[5] if len(sys.argv) > 5 else 'atlas/images'
 raw = json.load(open(raw_p, encoding='utf8'))
 
 PROC = {
@@ -63,7 +64,8 @@ for f in raw:
         'pair_with': ['fig_' + x for x in f['pair_with']],
         'pages': {'pdf': f['pdf_page'], 'printed': f['printed_page']},
         'view': view_of(f['title']),
-        'image': {'file': f'atlas/images/{fid}.jpg', 'extracted': False,
+        'caption_full': ' '.join(f['legend']),
+        'image': {'file': f'atlas/images/{fid}.jpg', 'extracted': os.path.exists(f'{IMGDIR}/{fid}.jpg'),
                   'source_pdf_page': f['pdf_page'], 'source_px': f.get('src_px')},
         'scope': 'v1' if g['procedures'] else 'outside_v1',
         'procedures': g['procedures'],
@@ -75,7 +77,9 @@ for f in raw:
                    f"Figure {f['fig']}, p. {f['printed_page']}. {URL}"),
     }
     if f.get('extra_pages'):
-        rec['extra_pages'] = [{'pdf_page': e['pdf_page'], 'printed_page': e['printed_page']} for e in f['extra_pages']]
+        rec['extra_pages'] = [{'pdf_page': e['pdf_page'], 'printed_page': e['printed_page'],
+                               'file': f"atlas/images/{fid}_p{e['printed_page']}.jpg",
+                               'extracted': os.path.exists(f"{IMGDIR}/{fid}_p{e['printed_page']}.jpg")} for e in f['extra_pages']]
     figs.append(rec)
     legends[fid] = f['legend']
 
@@ -94,14 +98,18 @@ meta = {
         'printed_page_offset': 20,
     },
     'license': {
-        'claimed_in_project_instructions': 'CC BY-NC-ND 4.0',
-        'status': 'UNVERIFIED',
-        'note': ('Trang bản quyền của chính PDF ghi "All rights reserved", không nêu giấy phép Creative Commons; '
-                 'trang Cardiotext cũng không nêu giấy phép. Chưa được hiển thị chuỗi giấy phép trong app khi chưa được '
-                 'chủ dự án xác nhận. Xem docs/STATUS.md.'),
+        'status': 'OWNER_STATEMENT',
+        'statement': ('Chủ dự án (BS V.Phong) xác nhận ngày 2026-12-20 đã xin được phép dùng Atlas cho mục đích giáo dục, '
+                      'được trích ảnh và chú thích. Chưa có văn bản cấp phép trong repo: nên lưu bản thư/email cấp phép ngoài repo. '
+                      'PDF ghi "All rights reserved"; KHÔNG dùng chuỗi CC BY-NC-ND 4.0 trừ khi văn bản cấp phép nêu như vậy.'),
+        'attribution_policy': ('Ghi nguồn một lần trong phần thông tin/Giới thiệu của app (theo chủ dự án), không cần trên từng hình. '
+                               'Hình vẫn giữ nguyên vẹn, không cắt/chú thích đè/ghép. Trường credit từng hình là dữ liệu dự phòng.'),
+        'app_credit': ('Hình và chú thích giải phẫu: Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology '
+                       '(Anatomical Basis of Cardiac Interventions, Vol 2). Cardiotext Publishing; 2024. Dùng với sự cho phép của tác giả/nhà xuất bản cho mục đích giáo dục. '
+                       + URL),
     },
-    'caption_policy': ('caption_title là tiêu đề hình nguyên văn tiếng Anh. Phần chú giải dài của sách KHÔNG nằm trong file này '
-                       'cho tới khi giấy phép được xác nhận.'),
+    'caption_policy': ('caption_title: tiêu đề hình; caption_full: toàn bộ chú giải tiếng Anh nguyên văn từ text layer PDF '
+                       '(giữ nguyên dấu gạch nối cuối dòng như "cor- onary" và số chú thích dính sau câu). Không dịch lại và trình bày như chú thích gốc.'),
     'procedures': {
         'avnrt': 'AVNRT – nhịp nhanh vòng vào nút nhĩ thất: triệt đốt đường chậm',
         'cti_flutter': 'Cuồng nhĩ phụ thuộc eo tĩnh mạch chủ dưới–van ba lá (CTI)',
@@ -117,8 +125,8 @@ meta = {
     'structure_names_note': ('Tên cấu trúc: snake_case tiếng Anh theo quy ước mục 7; TẠM THỜI cho tới khi luồng E chốt danh sách mesh. '
                               'Luồng D/B cần đối chiếu với tên mesh thật.'),
     'view_values': ['AP', 'RAO', 'LAO', 'posterior', 'left_lateral', 'right_lateral', 'cranial'],
-    'image_note': ('Ảnh nhúng trong PDF thường rộng khoảng 725 px (≈100 ppi); một số trang có bản 1456×1556. '
-                   'Luồng trích ảnh cần cân nhắc độ phân giải.'),
+    'image_note': ('Ảnh trích nguyên bản (JPEG nhúng trong PDF, không xử lý lại; 1 ảnh đổi định dạng sang JPEG q95), thường rộng ~725 px (~100 ppi). '
+                   'Nhãn trên ảnh là một phần ảnh gốc. Các trang tiếp nối 3-6 (p80–83) là hai cặp nửa-trái/nửa-phải của ảnh trải rộng hai trang.'),
     'counts': {},
 }
 meta['counts'] = {
