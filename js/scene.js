@@ -75,7 +75,7 @@ export function createStage(mount) {
     const vf = THREE.MathUtils.degToRad(camera.fov), hh = 1 / Math.tan(vf / 2) / 2;
     const h = Math.max(1, mount.clientHeight), free = Math.max(0.3, (h - inset - insetTop) / h);
     const dh = height * hh / free, dw = width * hh / camera.aspect;
-    return Math.max(dh, dw) * 1.05;
+    return Math.max(dh, dw) * 1.22;   /* chừa lề để thấy trọn mỏm tim và quai ĐM chủ */
   }
 
   /* Bay camera: đích gồm target (Vector3), dir (hướng từ target tới camera), dist */
@@ -122,9 +122,20 @@ export function createStage(mount) {
     kl.target.position.copy(t); kl.position.copy(camera.position).add(keyOff);
     rl.target.position.copy(t); rl.position.copy(t).multiplyScalar(2).sub(camera.position); rl.position.y += look.rimLift;
   }
+  /* Camera dừng hẳn (hết bay, hết quán tính) ~150 ms thì gọi các hàm onSettle (vd. tính lại cấu trúc che khuất) */
+  const settleHooks = [], lastPos = new THREE.Vector3(), lastQ = new THREE.Quaternion();
+  let movedAt = 0, settled = true;
+  function trackSettle(now) {
+    if (!camera.position.equals(lastPos) || !camera.quaternion.equals(lastQ)) {
+      lastPos.copy(camera.position); lastQ.copy(camera.quaternion); movedAt = now; settled = false;
+    } else if (!settled && !tween && now - movedAt > 150) {
+      settled = true; for (const f of settleHooks) f();
+    }
+  }
   function loop(now) {
     stepTween(now);
     if (controls.update()) dirty = true;
+    trackSettle(now);
     for (const f of frameHooks) if (f(now)) dirty = true;
     if (dirty) { dirty = false; placeLights(); renderer.render(scene, camera); }
     requestAnimationFrame(loop);
@@ -146,7 +157,7 @@ export function createStage(mount) {
 
   return {
     renderer, scene, camera, controls, requestRender, resize, setInsets, fitDistance,
-    flyTo, setPose, current, onPick, onFrame: (f) => frameHooks.push(f),
+    flyTo, setPose, current, onPick, onFrame: (f) => frameHooks.push(f), onSettle: (f) => settleHooks.push(f),
     get domElement() { return renderer.domElement; }
   };
 }

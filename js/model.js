@@ -117,7 +117,7 @@ function createModel(stage, built) {
   const names = Object.keys(meshes);
   const state = {};               /* name -> {highlighted, dimmed, visible, opacity} */
   let hasFocus = false, clipActive = false, dangerFocus = new Set();
-  const outlines = {}, labels = [];
+  const outlines = {}, labels = [], depthPass = {}, changeHooks = [];
 
   for (const n of names) {
     const m = meshes[n];
@@ -128,7 +128,7 @@ function createModel(stage, built) {
       const d = m.userData.door || {}, a = d.axis || { x: 0, y: 1, z: 0 };
       m.userData.door = { axis: new THREE.Vector3(a.x, a.y, a.z).normalize(), max: d.max != null ? d.max : -1.75 };
     }
-    state[n] = { highlighted: false, dimmed: false, visible: !NEIGHBOURS.includes(n), opacity: 1 };
+    state[n] = { highlighted: false, dimmed: false, occluding: false, visible: !NEIGHBOURS.includes(n), opacity: 1 };
     m.material = new THREE.MeshPhysicalMaterial({
       color: 0xffffff, roughness: look.roughness, metalness: 0,
       clearcoat: look.clearcoat, clearcoatRoughness: look.clearcoatRoughness,
@@ -136,6 +136,13 @@ function createModel(stage, built) {
       polygonOffset: !capped, polygonOffsetFactor: -1, polygonOffsetUnits: -1
     });
     m.castShadow = m.receiveShadow = false;
+    /* Lượt vẽ chỉ ghi chiều sâu cho mesh đang trong suốt: vẽ trước mọi vật trong suốt, nên mỗi điểm ảnh chỉ còn
+       một lớp mờ (lớp gần nhất), không lộ chồng chéo các lớp phía sau */
+    const dp = new THREE.Mesh(m.geometry, new THREE.MeshBasicMaterial({
+      colorWrite: false, depthWrite: true, transparent: true, side: m.material.side,
+      polygonOffset: m.material.polygonOffset, polygonOffsetFactor: -1, polygonOffsetUnits: -1 }));
+    dp.name = n + '__depth'; dp.renderOrder = -1000; dp.visible = false; dp.raycast = () => {};
+    m.add(dp); depthPass[n] = dp;
     if (role === 'danger' || dangerable.has(n)) {
       const o = new THREE.Mesh(m.geometry, outlineMaterial()); o.name = n + '__outline'; o.raycast = () => {};
       m.add(o); outlines[n] = o;
@@ -199,11 +206,12 @@ function createModel(stage, built) {
   }
 
   /* Khi có mặt cắt, cấu trúc bị làm mờ vẫn phải đủ rõ để đọc mặt cắt: sàn độ mờ THEME.dim.opacityCut */
+  /* Có thủ thuật đang chọn: cấu trúc không liên quan vẫn ĐẶC, trừ cấu trúc nằm giữa camera và cấu trúc được làm nổi /
+     vị trí triệt đốt (occluding, tính lại khi camera dừng): mờ ở mức ≥ THEME.dim.opacityCut. */
   const opacityOf = (name) => {
-    const s = state[name], spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
-    /* Cấu trúc nguy hiểm không liên quan thủ thuật đang chọn được làm mờ như cấu trúc thường (vd. RCA khi xem AVNRT) */
-    const base = s.dimmed && spec.role === 'danger' && !dangerFocus.has(name) ? THEME.dim.opacity : spec.opacity;
-    return (clipActive && s.dimmed ? Math.max(base, THEME.dim.opacityCut) : base) * s.opacity;
+    const s = state[name], plain = specOf(name, {}).opacity;
+    const base = s.dimmed && s.occluding ? Math.max(THEME.dim.opacity, THEME.dim.opacityCut) : plain;
+    return base * s.opacity;
   };
   function paint(name) {
     const m = meshes[name], s = state[name];
@@ -212,12 +220,13 @@ function createModel(stage, built) {
     mat.color.setHex(spec.color); mat.roughness = s.highlighted ? spec.roughness : look.roughness;
     mat.opacity = op; mat.transparent = op < 1 || clipActive; mat.depthWrite = op >= 0.5;
     m.visible = s.visible;
+    depthPass[name].visible = s.visible && op < 1 && !clipActive;
     if (outlines[name]) outlines[name].visible = s.visible && dangerFocus.has(name);
   }
   function paintAll() {
     names.forEach(paint);
     const vis = (n) => state[n] && state[n].visible;
-    labels.forEach((l) => { l.visible = vis(l.userData.mesh) && dangerFocus.has(l.userData.mesh); });
+    labels.forEach((l) => { l.userData.want = vis(l.userData.mesh) && dangerFocus.has(l.userData.mesh); l.visible = l.userData.want; });
     stage.requestRender();
   }
   paintAll();
@@ -237,6 +246,9 @@ function createModel(stage, built) {
       paintAll();
     },
     get dangerFocus() { return [...dangerFocus]; },
+    /** Tính lại cấu trúc che khuất từ vị trí camera hiện tại (gọi khi camera dừng, cửa nhĩ phải mở/đóng xong) */
+    updateOcclusion,
+    onChange(f) { changeHooks.push(f); },
     /** Làm nổi (navy) danh sách cấu trúc; phần còn lại làm mờ. null: bỏ nhấn mạnh. */
     setHighlight(list) {
       const set = new Set(list || []);
@@ -245,7 +257,7 @@ function createModel(stage, built) {
         state[n].highlighted = set.has(n);
         state[n].dimmed = hasFocus && !set.has(n);
       }
-      paintAll();
+      sampleCache = null; updateOcclusion(); paintAll();
     },
     setVisible(n, v) { if (state[n]) { state[n].visible = !!v; paintAll(); } },
     setOpacity(n, v) { if (state[n]) { state[n].opacity = v; paintAll(); } },
@@ -254,9 +266,9 @@ function createModel(stage, built) {
     setSites(list, selected = null) {
       activeSites = new Set((list || []).filter((n) => sites[n]));
       selectedSite = selected && sites[selected] ? selected : null;
-      paintMarkers();
+      paintMarkers(); updateOcclusion();
     },
-    selectSite(n) { selectedSite = n && sites[n] ? n : null; paintMarkers(); },
+    selectSite(n) { selectedSite = n && sites[n] ? n : null; paintMarkers(); updateOcclusion(); },
     sitePosition(n) { const o = sites[n]; if (!o) return null; o.updateWorldMatrix(true, false); return new THREE.Vector3().setFromMatrixPosition(o.matrixWorld); },
     hasSite: (n) => !!sites[n],
     opacityOf,
@@ -277,6 +289,35 @@ function createModel(stage, built) {
     }
   };
 
+  /* ---------- Cấu trúc che khuất: tia từ camera tới các điểm mẫu của cấu trúc được làm nổi và vị trí triệt đốt ---------- */
+  const rc = new THREE.Raycaster(), tmp = new THREE.Vector3();
+  const samplesOf = (n) => {
+    const m = meshes[n], pos = m.geometry.attributes.position, out = [centre(n)];
+    m.updateWorldMatrix(true, false);
+    for (let k = 1; k <= 4; k++) out.push(new THREE.Vector3().fromBufferAttribute(pos, Math.floor(pos.count * k / 5)).applyMatrix4(m.matrixWorld));
+    return out;
+  };
+  let sampleCache = null;
+  function updateOcclusion() {
+    const before = names.map((n) => state[n].occluding).join();
+    names.forEach((n) => { state[n].occluding = false; });
+    if (hasFocus) {
+      if (!sampleCache) sampleCache = names.filter((n) => state[n].highlighted && state[n].visible).flatMap(samplesOf);
+      const pts = sampleCache.slice();
+      const siteList = selectedSite ? [selectedSite] : [...activeSites];
+      for (const n of siteList) pts.push(api.sitePosition(n));
+      const cand = names.filter((n) => state[n].dimmed && state[n].visible).map((n) => meshes[n]);
+      const eye = stage.camera.position;
+      for (const p of pts) {
+        const d = tmp.copy(p).sub(eye).length();
+        rc.set(eye, tmp.normalize()); rc.far = d - 0.15;
+        for (const h of rc.intersectObjects(cand.filter((m) => !state[m.name].occluding), false)) state[h.object.name].occluding = true;
+      }
+    }
+    if (names.map((n) => state[n].occluding).join() !== before) { paintAll(); changeHooks.forEach((f) => f()); }
+  }
+  stage.onSettle(updateOcclusion);
+
   /* Nhãn giữ cỡ chữ ổn định trên màn hình (~LABEL_PX px chiều cao khung nhãn) ở mọi mức zoom, máy tính và điện thoại */
   const LABEL_PX = 24, cam = stage.camera, ctl = stage.controls;
   let lastK = 0;
@@ -284,10 +325,22 @@ function createModel(stage, built) {
     if (!labels.length) return false;
     const hpx = stage.renderer.domElement.clientHeight || 1;
     const k = cam.position.distanceTo(ctl.target) * 2 * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2) / hpx * LABEL_PX;
-    if (Math.abs(k - lastK) < 1e-3) return false;
-    lastK = k;
-    for (const l of labels) l.scale.set(k * l.userData.aspect, k, 1);
-    return true;
+    let changed = false;
+    if (Math.abs(k - lastK) >= 1e-3) { lastK = k; changed = true; for (const l of labels) l.scale.set(k * l.userData.aspect, k, 1); }
+    /* Nhãn không được che vị trí đang chọn: nhãn nào có khung chồng lên marker đỏ (trên màn hình) thì tạm ẩn */
+    const sp = selectedSite ? api.sitePosition(selectedSite).project(cam) : null;
+    const wpx = stage.renderer.domElement.clientWidth || 1;
+    for (const l of labels) {
+      let hide = false;
+      if (sp && l.userData.want) {
+        const q = l.position.clone().applyMatrix4(group.matrixWorld).project(cam);
+        const dx = Math.abs(q.x - sp.x) * wpx / 2, dy = Math.abs(q.y - sp.y) * hpx / 2;
+        hide = dx < LABEL_PX * l.userData.aspect / 2 + 18 && dy < LABEL_PX / 2 + 18;
+      }
+      const v = !!l.userData.want && !hide;
+      if (l.visible !== v) { l.visible = v; changed = true; }
+    }
+    return changed;
   });
 
   /* Hoạt họa mở cửa (mượt, nhẹ) */
@@ -295,7 +348,7 @@ function createModel(stage, built) {
     const d = meshes.ra_free_wall;
     if (!d || !d.userData.door || Math.abs(api._door - api._doorTarget) < 1e-3) return false;
     api._door += (api._doorTarget - api._door) * 0.16;
-    if (Math.abs(api._door - api._doorTarget) < 2e-3) api._door = api._doorTarget;
+    if (Math.abs(api._door - api._doorTarget) < 2e-3) { api._door = api._doorTarget; setTimeout(updateOcclusion, 0); }
     d.quaternion.setFromAxisAngle(d.userData.door.axis, d.userData.door.max * api._door);
     return true;
   });
