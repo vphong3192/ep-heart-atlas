@@ -9,6 +9,10 @@
   <link rel="icon" href="assets/brand/logo_khoa.png" type="image/png">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/app.css">
+  <!-- Luồng D: Three.js đóng gói sẵn trong js/vendor (không bước build, chạy offline) -->
+  <script type="importmap">
+  { "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
+  </script>
 </head>
 <body>
 
@@ -440,5 +444,7 @@
   if (demo) { var s = document.createElement('script'); s.src = 'docs/ui-demo.js'; document.body.appendChild(s); }
 })();
 </script>
+<!-- Luồng D: scene 3D, camera, mặt cắt, đọc nội dung (js/app.js) -->
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

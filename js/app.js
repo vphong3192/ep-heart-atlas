@@ -1,0 +1,227 @@
+/* ==========================================================================
+   EP HEART ATLAS 3D – gắn scene vào khung giao diện của luồng F (luồng D)
+   Lắng nghe sự kiện "ep:*" (docs/ui-spec.md mục 7) và đẩy dữ liệu qua window.EPUI.
+   Không đặt màu/font/bố cục: giao diện do css/ và khung index.html của F.
+   ========================================================================== */
+import * as THREE from 'three';
+import { createStage } from './scene.js';
+import { loadModel } from './model.js';
+import { createClipper } from './clipping.js';
+import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR } from './config.js';
+import { loadProcedures, figuresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
+import { labelOf } from './labels-vi.js';
+
+const $ = (s, r) => (r || document).querySelector(s);
+const params = new URLSearchParams(location.search);
+const PREVIEW = params.get('preview') === '1';
+const DIR = params.get('content') || CONTENT_DIR;
+const DEG = Math.PI / 180;
+
+const state = { procId: null, siteId: null, view: null, content: new Map(), door: false };
+let stage, model, clipper, lastFly = null;
+
+/* Mọi lệnh bay camera đi qua đây để có thể bay lại khi bảng nội dung đổi nấc (khung nhìn khả dụng thay đổi) */
+function flyCam(optsFn, instant = false) { lastFly = optsFn; stage.flyTo(optsFn(), instant); }
+
+function fail(msg) {
+  const p = $('#viewport-placeholder');
+  if (p) { p.hidden = false; p.textContent = msg; }
+  console.error('[EP]', msg);
+}
+
+async function boot() {
+  const mount = $('#canvas-mount');
+  try { stage = createStage(mount); }
+  catch (e) { fail('Trình duyệt này không bật được WebGL nên chưa hiện được mô hình 3D.'); return; }
+
+  EPUI.renderProcedureList(PROCEDURES.map((p) => ({ id: p.id, name: p.name, sub: p.sub, number: p.number })), null);
+  model = await loadModel(stage, { forceProc: params.get('model') === 'proc' });
+  clipper = createClipper(stage, model);
+  window.EP = { stage, model, clipper, state, THREE };   /* tay nắm gỡ lỗi/kiểm thử */
+
+  EPUI.renderLayers(model.layers());
+  EPUI.setReady(true);
+  placeDefault(true);
+  wire();
+  updateInset();
+  stage.controls.addEventListener('start', () => { state.view = null; EPUI.setActiveView(null); });
+
+  state.content = await loadProcedures(DIR, PREVIEW);
+  /* Danh sách thủ thuật: chỉ gắn nhãn "Bản nháp" ở chế độ xem trước */
+  EPUI.renderProcedureList(PROCEDURES.map((p) => {
+    const c = state.content.get(p.id);
+    return { id: p.id, name: p.name, sub: p.sub, number: p.number, draft: !!(PREVIEW && c && c.data && c.draft) };
+  }), state.procId);
+  const first = params.get('procedure');
+  if (first) selectProcedure(first, params.get('site'));
+  document.documentElement.dataset.sceneReady = 'true';
+}
+
+/* ---------- Camera ---------- */
+function viewDir(view, az, el) {
+  let d = VIEWS[view] ? VIEWS[view].dir.clone() : VIEWS.ap.dir.clone();
+  if (az != null || el != null) {
+    const a = (az || 0) * DEG, e = (el || 0) * DEG;
+    d = new THREE.Vector3(Math.sin(a) * Math.cos(e), Math.sin(e), Math.cos(a) * Math.cos(e));
+  }
+  return d;
+}
+function goView(view, { instant = false, target, dist, zoom = 1, az, el } = {}) {
+  flyCam(() => ({ target: target || model.center, dir: viewDir(view, az, el), dist: (dist || stage.fitDistance()) * zoom }), instant);
+}
+function placeDefault(instant) {
+  state.view = 'ap'; EPUI.setActiveView('ap');
+  goView('ap', { instant });
+}
+function applyCamera(spec, { instant = false } = {}) {
+  const c = cameraSpec(spec);
+  if (!c) { placeDefault(instant); return; }
+  const v = c.view && VIEWS[c.view] ? c.view : (c.azimuth != null ? null : 'ap');
+  state.view = v; EPUI.setActiveView(v);
+  goView(v || 'ap', {
+    instant, az: c.azimuth, el: c.elevation,
+    target: c.target ? new THREE.Vector3(...c.target) : null, dist: c.dist
+  });
+}
+
+/* ---------- Mặt cắt ---------- */
+function syncCutUI(preset, offset = 0.5) {
+  const r = document.querySelector(`input[name="cut"][value="${preset || 'none'}"]`);
+  if (r) r.checked = true;
+  const s = $('#cut-slider');
+  s.value = String(Math.round(offset * 100));
+  s.disabled = !preset || preset === 'none';
+  const f = $('#cut-free'); f.checked = false;
+}
+function applyCut(preset, offset = 0.5, { fly = true } = {}) {
+  if (!preset || preset === 'none' || !CUTS[preset]) { clipper.clear(); syncCutUI('none'); return; }
+  clipper.setPreset(preset); clipper.setOffset(offset); syncCutUI(preset, offset);
+  if (fly) {
+    const c = CUTS[preset], p = clipper.pose();
+    state.view = null; EPUI.setActiveView(null);
+    flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.95 }));
+  }
+}
+function setDoor(open) {
+  state.door = !!open; model.setDoor(open); $('#ra-door').checked = !!open;
+}
+
+/* ---------- Thủ thuật / vị trí ---------- */
+function resetScene() {
+  model.setHighlight(null); model.setSites([], null); setDoor(false); applyCut('none', 0.5, { fly: false });
+}
+function selectProcedure(id, siteId) {
+  const meta = PROCEDURES.find((p) => p.id === id); if (!meta) return;
+  state.procId = id; state.siteId = null;
+  EPUI.selectProcedureItem(id);
+  resetScene();
+  const c = state.content.get(id);
+  if (!c || !c.visible || !c.data) {
+    EPUI.showProcedure({
+      kicker: `Thủ thuật ${meta.number}`, title: meta.name,
+      overview: c && c.data ? 'Nội dung thủ thuật này đang chờ chủ dự án duyệt nên chưa hiển thị.' : 'Nội dung thủ thuật này đang được soạn.',
+      sites: []
+    });
+    placeDefault(false);
+    return;
+  }
+  const d = c.data;
+  const hl = (d.highlight || []).filter((n) => { if (!model.meshes[n]) { console.warn('[EP] highlight: không có mesh', n); return false; } return true; });
+  model.setHighlight(hl.length ? hl : null);
+  const sites = (d.sites || []).filter((s) => { if (!model.hasSite(s.marker)) { console.warn('[EP] marker không có trong mô hình:', s.marker); return false; } return true; });
+  model.setSites(sites.map((s) => s.marker), null);
+  EPUI.showProcedure({
+    kicker: `Thủ thuật ${meta.number}${c.draft ? ' · bản nháp' : ''}`,
+    title: d.title || d.name || meta.name, overview: asText(d.overview),
+    sites: sites.map((s, i) => ({ id: s.marker, number: i + 1, name: s.name || s.label || asText(s.title), sub: s.sub || '' }))
+  });
+  applyCamera(d.camera);
+  const cs = cutSpec(d.cut); if (cs) applyCut(cs.preset, cs.offset);
+  if (siteId) selectSite(siteId);
+}
+async function selectSite(markerId) {
+  const c = state.content.get(state.procId);
+  const d = c && c.data; if (!d) return;
+  const s = (d.sites || []).find((x) => x.marker === markerId); if (!s) return;
+  state.siteId = markerId;
+  model.selectSite(markerId);
+  const proc = PROCEDURES.find((p) => p.id === state.procId);
+  const figures = await figuresFor(s.atlas);
+  if (state.siteId !== markerId) return;                 /* người dùng đã chọn vị trí khác */
+  EPUI.showSite({
+    kicker: `${proc.name} · ${s.name || labelOf(markerId.replace(/^site_/, ''))}`,
+    title: asText(s.title), figures,
+    anatomy: asText(s.anatomy), approach: asText(s.approach),
+    tips: (s.tips || []).map(tipLine), pitfalls: (s.pitfalls || []).map(tipLine),
+    refs: (s.refs || []).map(asText)
+  });
+  /* camera: JSON > gợi ý mặc định > giữ hướng nhìn, tiến gần */
+  const pos = model.sitePosition(markerId), hint = SITE_HINTS[markerId] || {};
+  const hasCam = !!s.camera, cs = cutSpec(s.cut);
+  if (cs) applyCut(cs.preset, cs.offset, { fly: !hasCam });
+  if (s.door != null) setDoor(!!s.door); else if (!cs && hint.door) setDoor(true);
+  if (hasCam) { applyCamera(s.camera); return; }
+  if (cs) return;
+  const cur = stage.current();
+  const v = hint.view && VIEWS[hint.view];
+  flyCam(() => ({
+    target: pos.clone().lerp(model.center, 0.35), dir: v ? v.dir : cur.dir,
+    dist: stage.fitDistance() * (hint.zoom || 0.85)
+  }));
+  if (v) { state.view = hint.view; EPUI.setActiveView(hint.view); }
+}
+function backToProcedure() {
+  state.siteId = null; model.selectSite(null);
+  const c = state.content.get(state.procId);
+  if (c && c.data) { applyCamera(c.data.camera); const cs = cutSpec(c.data.cut); if (cs) applyCut(cs.preset, cs.offset, { fly: false }); else applyCut('none', 0.5, { fly: false }); setDoor(false); }
+}
+
+/* ---------- Bảng nội dung che đáy khung 3D (điện thoại) ---------- */
+function updateInset(refly = false) {
+  const panel = $('#panel'), vp = $('#viewport'), tb = $('#toolbar');
+  let bottom = 0, top = 0;
+  if (panel && vp && !window.matchMedia('(min-width: 900px)').matches) {
+    const pr = panel.getBoundingClientRect(), vr = vp.getBoundingClientRect(), tr = tb.getBoundingClientRect();
+    bottom = panel.dataset.sheet === 'full' ? 0 : Math.max(0, vr.bottom - Math.max(pr.top, vr.top));
+    top = Math.max(0, tr.bottom - vr.top);
+  }
+  const changed = stage.setInsets(bottom, top);
+  if (refly && changed && lastFly) stage.flyTo(lastFly(), false);
+}
+
+/* ---------- Gắn sự kiện ---------- */
+function wire() {
+  const on = (n, f) => document.addEventListener('ep:' + n, (e) => f(e.detail));
+  on('select-procedure', ({ id }) => selectProcedure(id));
+  on('select-site', ({ id }) => selectSite(id));
+  on('back-to-procedure', backToProcedure);
+  on('view', ({ view }) => { state.view = view; goView(view); });
+  on('autorotate', ({ on: v }) => { stage.controls.autoRotate = v; stage.requestRender(); });
+  on('reset-view', () => {
+    const c = state.content.get(state.procId);
+    if (c && c.data && c.data.camera) applyCamera(c.data.camera); else placeDefault(false);
+  });
+  on('cut', ({ preset }) => applyCut(preset));
+  on('cut-offset', ({ value }) => clipper.setOffset(value));
+  on('cut-free', ({ on: v }) => clipper.setFree(v));
+  on('layer', ({ id, visible, opacity }) => {
+    if (visible != null) model.setVisible(id, visible);
+    if (opacity != null) model.setOpacity(id, opacity);
+    clipper.refresh();
+  });
+  on('door', ({ open }) => { state.door = open; model.setDoor(open); });
+  on('sheet', () => { updateInset(); setTimeout(() => updateInset(true), 380); });
+  on('start', () => setTimeout(() => updateInset(true), 60));
+  window.addEventListener('resize', () => setTimeout(() => updateInset(true), 80));
+  window.matchMedia('(min-width: 900px)').addEventListener('change', () => updateInset(true));
+  stage.onPick((ndc) => {
+    const n = model.pickSite(ndc);
+    if (n && state.procId) {
+      const li = document.querySelector(`#site-list [data-site="${n}"]`);
+      if (li) li.click(); else selectSite(n);
+    }
+  }, (ndc) => { stage.domElement.style.cursor = model.pickSite(ndc) ? 'pointer' : ''; });
+}
+
+if (!window.EPUI) console.error('[EP] Thiếu window.EPUI: khối SHELL của index.html chưa chạy.');
+boot().catch((e) => { fail('Không khởi tạo được cảnh 3D: ' + e.message); });
