@@ -14,6 +14,7 @@ if len(sys.argv) > 2:
     meshes = {l.strip() for l in open(sys.argv[2]) if l.strip()}
 err = []
 for p in sorted(glob.glob(os.path.join(root, '*.json'))):
+    if os.path.basename(p) == 'manifest.json': continue
     n = os.path.basename(p)
     d = json.load(open(p, encoding='utf-8'))
     for k in ('id','name','status','camera','highlight','overview','sites'):
