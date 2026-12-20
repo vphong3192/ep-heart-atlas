@@ -77,7 +77,9 @@ function placeDefault(instant) {
 function applyCamera(spec, { instant = false } = {}) {
   const c = cameraSpec(spec);
   if (!c) { placeDefault(instant); return; }
-  const v = c.view && VIEWS[c.view] ? c.view : (c.azimuth != null ? null : 'ap');
+  /* azimuth/elevation riêng → hướng nhìn không phải góc chuẩn: không sáng nút nào, nhãn góc chiếu ghi "—" */
+  const custom = c.azimuth != null || c.elevation != null;
+  const v = custom ? null : (c.view && VIEWS[c.view] ? c.view : 'ap');
   state.view = v; EPUI.setActiveView(v);
   goView(v || 'ap', {
     instant, az: c.azimuth, el: c.elevation,
