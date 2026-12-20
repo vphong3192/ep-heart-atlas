@@ -1,0 +1,510 @@
+{
+  "id": "ap",
+  "name": "Đường phụ (AP) – giải phẫu thành tự do trái, vùng sau vách, thành tự do phải và vùng cạnh His (giữa vách, trước vách)",
+  "status": "draft",
+  "camera": {
+    "view": "lao45"
+  },
+  "highlight": [
+    "mitral_annulus",
+    "tricuspid_annulus",
+    "cs",
+    "cs_ostium",
+    "av_node",
+    "his_bundle"
+  ],
+  "cut": "four-chamber",
+  "overview": "Đường phụ (accessory pathway – AP) là đường dẫn nhĩ thất nằm ngoài hệ nút nhĩ thất–His, đi qua rãnh nhĩ thất nên được gọi tên theo vị trí quanh vòng van. Trong loạt 804 bệnh nhân được đốt tại hai trung tâm ở Israel, đường phụ nằm ở thành tự do trái (57,8%), sau vách (22,8%), thành tự do phải (9,3%), trước vách phải (7%) và vị trí khác (3,1%) (Birati 2012). Hai vòng van nằm lệch nhau: vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá, do vậy vùng cạnh vách có phần nhĩ phải và thất trái đối diện nhau qua lớp mỡ thượng tâm mạc; hiểu độ lệch này và các cấu trúc nằm trong rãnh nhĩ thất (xoang vành, động mạch vành phải – right coronary artery, RCA, động mạch mũ – LCx, nút nhĩ thất, bó His) là nền tảng để hiểu giải phẫu đường phụ.",
+  "sites": [
+    {
+      "marker": "site_ap_left_free_wall",
+      "name": "Thành tự do trái",
+      "title": "Đường phụ thành tự do trái bám quanh vòng van hai lá, nơi catheter xoang vành chạy trong rãnh nhĩ thất trái làm mốc",
+      "anatomy": "Vòng van hai lá là ranh giới nhĩ–thất của thành tự do bên trái, và vòng này nằm về phía đáy tim hơn so với vòng van ba lá (Atlas, Hình 1-11). Catheter xoang vành (coronary sinus – CS) nằm trong rãnh nhĩ thất trái, ôm quanh chỗ nối nhĩ thất trái nên cho biết mặt phẳng của vòng van: các điện cực gần nằm ở phía nhĩ trái, các điện cực xa nằm gần phía thất hơn nên ghi tỷ lệ A/V thấp hơn (Hình 1-11, 1-20). Lỗ tiểu nhĩ trái nằm ở khoảng 10–11 giờ trên vòng van hai lá; van hai lá mở theo hướng xiên, mép van phía trên–ngoài nằm gần lỗ tiểu nhĩ (Hình 4-4). Động mạch mũ (LCx) đi ngay dưới tiểu nhĩ trái (Hình 1-21).",
+      "approach": "Có hai đường tới vòng van hai lá. Đường xuyên vách đi qua hố bầu dục vào nhĩ trái và tới vòng van từ phía nhĩ (trên van). Đường ngược dòng đi qua ĐM chủ, van ĐM chủ rồi vào thất trái và tới vòng van từ phía thất (dưới van). Catheter đi xuyên vách cũng có thể quay chữ U xuống dưới van (Atlas, Hình 5-12, 5-37). Hai đường bổ sung cho nhau: trong một loạt 106 bệnh nhân, phối hợp cả hai đường cho tỷ lệ thành công 96,2% (Lesh 1993).",
+      "tips": [
+        {
+          "text": "Dùng catheter CS để xác định mặt phẳng vòng van hai lá: điện cực xa nằm gần phía thất hơn nên ghi A/V thấp hơn điện cực gần.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-1-11"
+          ]
+        },
+        {
+          "text": "Khi chọc vách, đặt catheter pigtail ở xoang Valsalva lá không vành (NCC) làm mốc, vì hố bầu dục nằm sát xoang này; cách làm giúp tránh chọc nhầm vào ĐM chủ.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-1-12"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Đường ngược dòng qua ĐM chủ có biến chứng riêng: trong loạt 106 bệnh nhân của Lesh 1993, biến chứng nặng nhất là bóc tách ĐM vành trái gây nhồi máu cơ tim, xảy ra ở một ca đi ngược dòng. Tỷ lệ biến chứng chung tương đương giữa hai đường (6,7% so với 6,1%)."
+      ],
+      "atlas": [
+        "fig_1-11",
+        "fig_1-20",
+        "fig_4-4",
+        "fig_1-12",
+        "fig_5-12",
+        "fig_5-37",
+        "fig_1-21"
+      ],
+      "refs": [
+        {
+          "id": "atlas-1-11",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-11 (tr. 14).",
+          "atlas": "fig_1-11"
+        },
+        {
+          "id": "atlas-1-20",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-20 (tr. 25).",
+          "atlas": "fig_1-20"
+        },
+        {
+          "id": "atlas-4-4",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-4 (tr. 113).",
+          "atlas": "fig_4-4"
+        },
+        {
+          "id": "atlas-1-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-12 (tr. 15).",
+          "atlas": "fig_1-12"
+        },
+        {
+          "id": "atlas-5-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-12 (tr. 145).",
+          "atlas": "fig_5-12"
+        },
+        {
+          "id": "atlas-5-37",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-37 (tr. 170).",
+          "atlas": "fig_5-37"
+        },
+        {
+          "id": "atlas-1-21",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-21 (tr. 26).",
+          "atlas": "fig_1-21"
+        },
+        {
+          "id": "lesh1993",
+          "citation": "Lesh MD, Van Hare GF, Scheinman MM, Ports TA, Epstein LA. Comparison of the retrograde and transseptal methods for ablation of left free wall accessory pathways. J Am Coll Cardiol. 1993;22(2):542-549.",
+          "pmid": "8335827",
+          "doi": "10.1016/0735-1097(93)90062-6"
+        }
+      ]
+    },
+    {
+      "marker": "site_ap_left_posteroseptal",
+      "name": "Sau vách trái",
+      "title": "Vùng sau vách trái nằm ở tiền đình van hai lá cạnh lỗ xoang vành, nên đốt ở trần xoang vành có nguy cơ cho đường nhanh",
+      "anatomy": "Vùng cạnh vách phía dưới của nhĩ trái (thường gọi là sau vách), nằm ở tiền đình van hai lá cạnh lỗ xoang vành, là đích quan trọng của đường phụ. Đây cũng là vùng đốt đường chậm bên trái và trùng với đám rối hạch nhĩ trái sau trong (Atlas, Hình 4-6, 4-7). Vòng van hai lá nằm về phía đáy tim hơn so với vòng van ba lá, nên phần đáy thất trái ở vùng này đối diện sàn tam giác Koch (Hình 4-7). Một số đường phụ sau vách và sau trái không bám vào vòng van mà nối giữa lớp áo cơ của xoang vành (kéo dài dọc tĩnh mạch tim giữa hoặc tĩnh mạch sau) với cơ thất: trong 480 bệnh nhân được đốt đường phụ sau vách hoặc sau trái, 171 ca (khoảng 36%) thuộc dạng này (Sun 2002).",
+      "approach": "Có hai cách tới vùng này: từ trong xoang vành, hoặc đi xuyên vách rồi đặt catheter cuộn chặt ở phía nhĩ của vòng van (trên van) (Atlas, Hình 4-6).",
+      "tips": [
+        {
+          "text": "Điện thế đường phụ hoặc hoạt hoá sớm nhất ở tĩnh mạch tim giữa hay tĩnh mạch sau gợi ý đường phụ đi qua lớp áo cơ xoang vành.",
+          "source": "tài liệu",
+          "cite": [
+            "sun2002"
+          ]
+        },
+        {
+          "text": "Chụp xoang vành cho hình ảnh bình thường ở 120/171 ca (70%) thuộc loại đường phụ này; túi thừa xoang vành chỉ gặp ở 36 ca (21%), nên hình ảnh bình thường không loại trừ được.",
+          "source": "tài liệu",
+          "cite": [
+            "sun2002"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Đốt ở trần xoang vành làm tăng nguy cơ tổn thương đường nhanh. Khi đốt từ trong xoang vành, nhánh sau–bên của RCA nằm sát vị trí đốt (Atlas, Hình 4-6).",
+        "Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt (mọi loại thủ thuật), đốt đường phụ sau vách chiếm 35,6%, cao nhất trong các thủ thuật, và RCA là vị trí tổn thương ở hơn hai phần ba trong 61 ca (Pothineni 2019). Đây là số ca được báo cáo, không phải tỷ lệ biến chứng."
+      ],
+      "atlas": [
+        "fig_4-6",
+        "fig_4-7",
+        "fig_4-8",
+        "fig_2-34",
+        "fig_2-33",
+        "fig_1-20"
+      ],
+      "refs": [
+        {
+          "id": "atlas-4-6",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-6 (tr. 115).",
+          "atlas": "fig_4-6"
+        },
+        {
+          "id": "atlas-4-7",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-7 (tr. 116).",
+          "atlas": "fig_4-7"
+        },
+        {
+          "id": "atlas-4-8",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-8 (tr. 117).",
+          "atlas": "fig_4-8"
+        },
+        {
+          "id": "atlas-2-34",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-34 (tr. 67).",
+          "atlas": "fig_2-34"
+        },
+        {
+          "id": "atlas-2-33",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-33 (tr. 66).",
+          "atlas": "fig_2-33"
+        },
+        {
+          "id": "atlas-1-20",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-20 (tr. 25).",
+          "atlas": "fig_1-20"
+        },
+        {
+          "id": "sun2002",
+          "citation": "Sun Y, Arruda M, Otomo K, et al. Coronary sinus-ventricular accessory connections producing posteroseptal and left posterior accessory pathways: incidence and electrophysiological identification. Circulation. 2002;106(11):1362-1367.",
+          "pmid": "12221053",
+          "doi": "10.1161/01.cir.0000028464.12047.a6"
+        },
+        {
+          "id": "pothineni2019",
+          "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.",
+          "pmid": "30288838",
+          "doi": "10.1111/jce.13764"
+        }
+      ]
+    },
+    {
+      "marker": "site_ap_right_posteroseptal",
+      "name": "Sau vách phải",
+      "title": "Vùng sau vách phải đối diện đáy thất trái qua lớp mỡ thượng tâm mạc, nên không phải vách nhĩ thất thực sự",
+      "anatomy": "Vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá. Do vậy, phần đáy của vách dưới thất trái (mỏm vách dưới – inferoseptal process) đối diện với phần trong, phía mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của khoang tháp dưới (inferior pyramidal space), tức vùng mỡ ở phía dưới, nơi các buồng tim giao nhau, chứa động mạch nuôi nút nhĩ thất và chêm sâu về phía thân sợi trung tâm. Atlas gọi vùng này là \"bánh sandwich\" nhĩ thất (Atlas, Hình 2-29, 2-30). Trên sơ đồ bốn buồng nhìn từ mặt hoành (mặt dưới) của tim, nhiều hình vẽ đơn giản ngầm cho thấy bốn buồng gặp nhau ở một điểm duy nhất như chữ thập (crux). Thực tế không có điểm giao như vậy: thất trái và vòng van hai lá nằm ở những mặt phẳng khác nhau, nên có một vùng thất trái tiếp giáp thành trong của nhĩ phải (Atlas, Hình 2-33; Shivkumar 2025). Vùng dùng chung giữa nhĩ phải và thất trái này là mấu chốt để hiểu tam giác Koch, đường chậm và đường phụ sau vách dưới (Hình 2-33, 2-34), và là điểm quan sát (vantage point) cho rối loạn nhịp xuất phát từ mỏm vách dưới (Hình 2-29, 2-34). Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Hình 2-4).",
+      "approach": "Từ nhĩ phải, vùng đích nằm ở sàn phía mỏm của tam giác Koch, gần lỗ xoang vành (khoảng 4–5 giờ trên vòng van ba lá) (Atlas, Hình 2-4, 2-29).",
+      "tips": [
+        {
+          "text": "Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (nhìn LAO), dùng làm mốc để mô tả vị trí đường phụ sau vách phải.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-4"
+          ]
+        },
+        {
+          "text": "Trên mặt cắt bốn buồng thấy rõ độ lệch của hai vòng van: vòng van ba lá nằm về phía mỏm, vòng van hai lá nằm về phía đáy tim, nên đáy thất trái đối diện nhĩ phải.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-29"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Lớp mỡ của khoang tháp dưới chứa động mạch nuôi nút, và sàn tam giác Koch nằm gần nút nhĩ thất, nên cần phân biệt rõ đích đốt với vùng của nút (Atlas, Hình 2-29, 2-30).",
+        "Đốt đường phụ sau vách chiếm 35,6% trong 61 ca tổn thương mạch vành do triệt đốt được báo cáo (Pothineni 2019); đây là số ca, không phải tỷ lệ biến chứng."
+      ],
+      "atlas": [
+        "fig_2-29",
+        "fig_2-30",
+        "fig_2-34",
+        "fig_2-33",
+        "fig_2-4",
+        "fig_2-19"
+      ],
+      "refs": [
+        {
+          "id": "atlas-2-29",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-29 (tr. 62).",
+          "atlas": "fig_2-29"
+        },
+        {
+          "id": "atlas-2-30",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-30 (tr. 63).",
+          "atlas": "fig_2-30"
+        },
+        {
+          "id": "atlas-2-34",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-34 (tr. 67).",
+          "atlas": "fig_2-34"
+        },
+        {
+          "id": "atlas-2-33",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-33 (tr. 66).",
+          "atlas": "fig_2-33"
+        },
+        {
+          "id": "atlas-2-4",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-4 (tr. 37).",
+          "atlas": "fig_2-4"
+        },
+        {
+          "id": "atlas-2-19",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-19 (tr. 52).",
+          "atlas": "fig_2-19"
+        },
+        {
+          "id": "pothineni2019",
+          "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.",
+          "pmid": "30288838",
+          "doi": "10.1111/jce.13764"
+        },
+        {
+          "id": "shivkumar2025",
+          "citation": "Shivkumar K. Amara Yad Image: Understanding of the 'Crux' of the Heart. J Am Coll Cardiol. 2025;86(13):1012-1014.",
+          "doi": "10.1016/j.jacc.2025.08.044"
+        }
+      ],
+      "extra_figures": [
+        {
+          "id": "crux_amara_yad",
+          "file": "content/figures/ap_crux_shivkumar2025.jpg",
+          "title_original": "Figure 1. Schematic Illustrations of the Heart and its ‘Crux’ (Heart Viewed From the Inferior Aspect)",
+          "caption_original": "These images show the schematic interrelationships between the 4 chambers of the heart viewed from the diaphragmatic surface. A common misconception of the ‘crux’ tends to occur, partly due to quick cartoons of 4-chambered hearts that tend to imply that the 4 chambers have a specific point of overlap, which is not true. In reality (as we have seen in previous images), the left ventricle and the mitral annulus are in different planes, and this explains why there is a region of the left ventricle that abuts the medial wall of the right atrium. This concept is important for proper interpretation of imaging studies and also explains why ventricular arrhythmias from the basal inferomedial left ventricle can be ablated from the right atrium. LA = left atrium; LV = left ventricle; RA = right atrium; RV = right ventricle. (From The Amara Yad Project-McAlpine Collection.)",
+          "note_vi": "Giải thích của dự án (không phải chú thích gốc): hình so sánh crux \"ngầm hiểu\" (Implied) với crux thực (Actual), tim nhìn từ mặt hoành. Thất trái và vòng van hai lá nằm ở các mặt phẳng khác nhau nên có vùng thất trái tiếp giáp thành trong nhĩ phải.",
+          "credit": "Shivkumar K. Amara Yad Image: Understanding of the 'Crux' of the Heart. J Am Coll Cardiol. 2025;86(13):1012-1014, Hình 1. Hình: The Amara Yad Project – McAlpine Collection. https://doi.org/10.1016/j.jacc.2025.08.044. Dùng với mục đích đào tạo (bài truy cập mở theo chủ dự án).",
+          "ref": "shivkumar2025"
+        }
+      ]
+    },
+    {
+      "marker": "site_ap_right_free_wall",
+      "name": "Thành tự do phải",
+      "title": "Thành tự do phải nằm ở khoảng 8–10 giờ trên mặt đồng hồ vòng van ba lá, sát RCA trong rãnh nhĩ thất phải",
+      "anatomy": "Trên LAO, vòng van ba lá được mô tả như mặt đồng hồ: bó His ở khoảng 1–2 giờ, xoang vành ở 4–5 giờ, eo tĩnh mạch chủ dưới–van ba lá (CTI) ở 6 giờ, và thành tự do ở khoảng 8–10 giờ (Atlas, Hình 2-3, 2-4). Chỗ nối nhĩ thất phải được đánh dấu bằng lớp mỡ thượng tâm mạc dày của rãnh nhĩ thất phải bao quanh RCA, hiện trên X-quang như một dải sáng (Hình 1-10). Mặt phẳng vòng van ba lá, được RCA đánh dấu, nằm về phía mỏm hơn so với vòng van hai lá (Hình 1-11). Trong loạt 804 bệnh nhân ở hai trung tâm, thành tự do phải chiếm 9,3% số đường phụ, gặp nhiều hơn ở nữ (13% so với 7,2% ở nam) (Birati 2012).",
+      "approach": "Từ nhĩ phải, quanh vòng van ba lá ở khoảng 8–10 giờ trên LAO (Atlas, Hình 2-4).",
+      "tips": [
+        {
+          "text": "Dải sáng do mỡ rãnh nhĩ thất phải quanh RCA trên X-quang giúp ước lượng vị trí vòng van ba lá.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-1-10"
+          ]
+        },
+        {
+          "text": "Đọc vị trí theo mặt đồng hồ trên LAO: His 1–2 giờ, xoang vành 4–5 giờ, eo CTI 6 giờ, thành tự do phải 8–10 giờ.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-4"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "RCA nằm trong rãnh nhĩ thất phải, sát vòng van ba lá. Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, RCA là vị trí tổn thương ở hơn hai phần ba số ca (Pothineni 2019); đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
+        "Thành tự do phải, nhất là ở 8–10 giờ, là vùng khó nhất vì phải xoay catheter ngược chiều kim đồng hồ và giữ cho ổn định, thường cần catheter có dáng chữ C ngược (Atlas, Hình 2-4)."
+      ],
+      "atlas": [
+        "fig_2-4",
+        "fig_2-3",
+        "fig_1-10",
+        "fig_1-11",
+        "fig_3-6"
+      ],
+      "refs": [
+        {
+          "id": "atlas-2-4",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-4 (tr. 37).",
+          "atlas": "fig_2-4"
+        },
+        {
+          "id": "atlas-2-3",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-3 (tr. 36).",
+          "atlas": "fig_2-3"
+        },
+        {
+          "id": "atlas-1-10",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-10 (tr. 13).",
+          "atlas": "fig_1-10"
+        },
+        {
+          "id": "atlas-1-11",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-11 (tr. 14).",
+          "atlas": "fig_1-11"
+        },
+        {
+          "id": "atlas-3-6",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-6 (tr. 79).",
+          "atlas": "fig_3-6"
+        },
+        {
+          "id": "birati2012",
+          "citation": "Birati EY, Eldar M, Belhassen B. Gender differences in accessory connections location: an Israeli study. J Interv Card Electrophysiol. 2012;34(3):227-229.",
+          "pmid": "22580632",
+          "doi": "10.1007/s10840-012-9683-4"
+        },
+        {
+          "id": "pothineni2019",
+          "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.",
+          "pmid": "30288838",
+          "doi": "10.1111/jce.13764"
+        }
+      ]
+    },
+    {
+      "marker": "site_ap_midseptal",
+      "name": "Giữa vách (cạnh His)",
+      "title": "Vùng cạnh His ở giữa vách chia thành sáu đoạn quanh điện thế His; đoạn sau–dưới His chứa nút nhĩ thất nên nguy hiểm nhất",
+      "anatomy": "Bó His xuyên qua thân sợi trung tâm, nên rối loạn nhịp xuất phát từ phía sau His được xem là của nhĩ, còn từ phía trước His là của thất (Atlas, Hình 2-24). Vùng cạnh His (para-Hisian) được chia thành sáu đoạn quanh điện thế His cận trường (near field): đoạn 2 là chính vị trí His, đoạn 4 nằm dưới và sau His, nơi có nút nhĩ thất, còn đoạn 5 và 6 nằm dưới bó nhĩ thất (Hình 2-25, 2-26). Bó His thường nằm ở khoảng 1–2 giờ trên vòng van ba lá (Hình 2-3). Xoang Valsalva lá không vành (NCC) được xem là cấu trúc của nhĩ, tiếp giáp với thành trước–trong của cả hai nhĩ, nên là điểm quan sát cho vùng trước vách, gồm cả vùng cạnh His phía trên vách màng (Hình 4-18, 4-19).",
+      "approach": "Từ nhĩ phải, quanh vòng van ba lá ở gần His. Khi đốt từ nhĩ phải có nguy cơ cho nút nhĩ thất hoặc bó His, NCC là điểm quan sát thay thế (Atlas, Hình 2-26, 4-18).",
+      "tips": [
+        {
+          "text": "Lấy điện thế His cận trường làm mốc để chia sáu đoạn; đoạn 5 và 6, nằm dưới bó nhĩ thất, là vùng an toàn hơn để đốt.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-25"
+          ]
+        },
+        {
+          "text": "Vị trí so với His giúp xác định nguồn gốc: rối loạn nhịp xuất phát từ sau His thuộc nhĩ, từ trước His thuộc thất.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-24"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Đoạn 4, nằm dưới và sau His, chứa nút nhĩ thất nên là đoạn nguy hiểm nhất; đốt ở đoạn 3 có nguy cơ block nhánh phải (Atlas, Hình 2-25).",
+        "Đoạn 1 khá an toàn nhưng vẫn có thể gây tổn thương nút nhĩ thất nếu catheter tì sâu vào xoang Valsalva của ĐM chủ; đường qua NCC là lựa chọn thay thế an toàn hơn (Atlas, Hình 2-26)."
+      ],
+      "atlas": [
+        "fig_2-25",
+        "fig_2-26",
+        "fig_2-23",
+        "fig_2-24",
+        "fig_4-18",
+        "fig_4-19",
+        "fig_2-3"
+      ],
+      "refs": [
+        {
+          "id": "atlas-2-25",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-25 (tr. 58).",
+          "atlas": "fig_2-25"
+        },
+        {
+          "id": "atlas-2-26",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-26 (tr. 59).",
+          "atlas": "fig_2-26"
+        },
+        {
+          "id": "atlas-2-23",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-23 (tr. 56).",
+          "atlas": "fig_2-23"
+        },
+        {
+          "id": "atlas-2-24",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-24 (tr. 57).",
+          "atlas": "fig_2-24"
+        },
+        {
+          "id": "atlas-4-18",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-18 (tr. 127).",
+          "atlas": "fig_4-18"
+        },
+        {
+          "id": "atlas-4-19",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-19 (tr. 128).",
+          "atlas": "fig_4-19"
+        },
+        {
+          "id": "atlas-2-3",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-3 (tr. 36).",
+          "atlas": "fig_2-3"
+        }
+      ]
+    },
+    {
+      "marker": "site_ap_anteroseptal",
+      "name": "Trước vách phải",
+      "title": "Vùng trước vách phải là vùng cạnh vách phía trên bó His, ngay dưới xoang Valsalva lá vành phải và lá không vành",
+      "anatomy": "Atlas phân loại đường phụ theo vùng trên (thường gọi là \"trước vách\"), giữa và dưới (thường gọi là \"sau vách\") của vách (Atlas, Hình 2-21). Ở bên phải, vùng cạnh vách phía trên là vùng cạnh His nằm trên vách màng (Hình 2-23, 4-18). Bó His xuyên qua thân sợi trung tâm, nằm sau chỗ bám vách của lá vách van ba lá, rồi chạy dọc bờ dưới vách màng, ngay dưới xoang Valsalva lá vành phải và lá không vành (Hình 2-28). Lá vách van ba lá có thể phủ phần liên thất của vách màng (Hình 2-27). Xoang Valsalva lá không vành (NCC) tiếp giáp thành trước–trong của cả hai nhĩ nên là điểm quan sát cho vùng trước vách của nhĩ phải lẫn nhĩ trái (Hình 4-18, 4-19). Trong loạt 804 bệnh nhân ở hai trung tâm, đường phụ trước vách phải chiếm 7%, gặp nhiều hơn ở nam (8,4% so với 4,4% ở nữ) (Birati 2012).",
+      "approach": "Từ nhĩ phải, quanh vòng van ba lá ở gần bó His (khoảng 1–2 giờ trên LAO) (Atlas, Hình 2-3). NCC là điểm quan sát thay thế cho vùng này (Hình 4-18, 4-19).",
+      "tips": [
+        {
+          "text": "Bó His nằm ở khoảng 1–2 giờ trên vòng van ba lá (nhìn LAO), dùng làm mốc để định vị vùng trước vách.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-3"
+          ]
+        },
+        {
+          "text": "NCC tiếp giáp thành trước–trong của cả hai nhĩ, nên là điểm quan sát cho vùng trước vách của nhĩ phải lẫn nhĩ trái.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-18",
+            "atlas-4-19"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Vùng này sát bó His: bó His chạy dọc bờ dưới vách màng, ngay dưới xoang Valsalva lá vành phải và lá không vành (Atlas, Hình 2-28).",
+        "Nút nhĩ thất nằm trên thân sợi trung tâm phía nhĩ phải, ở dưới và về phía đáy của vách màng (Atlas, Hình 1-13, 5-5), nên cần phân biệt rõ đích đốt với vùng của nút."
+      ],
+      "atlas": [
+        "fig_2-21",
+        "fig_2-23",
+        "fig_2-24",
+        "fig_2-28",
+        "fig_2-27",
+        "fig_4-18",
+        "fig_4-19",
+        "fig_2-3",
+        "fig_1-13",
+        "fig_5-5"
+      ],
+      "refs": [
+        {
+          "id": "atlas-2-21",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-21 (tr. 54).",
+          "atlas": "fig_2-21"
+        },
+        {
+          "id": "atlas-2-23",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-23 (tr. 56).",
+          "atlas": "fig_2-23"
+        },
+        {
+          "id": "atlas-2-24",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-24 (tr. 57).",
+          "atlas": "fig_2-24"
+        },
+        {
+          "id": "atlas-2-28",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-28 (tr. 61).",
+          "atlas": "fig_2-28"
+        },
+        {
+          "id": "atlas-2-27",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-27 (tr. 60).",
+          "atlas": "fig_2-27"
+        },
+        {
+          "id": "atlas-4-18",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-18 (tr. 127).",
+          "atlas": "fig_4-18"
+        },
+        {
+          "id": "atlas-4-19",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-19 (tr. 128).",
+          "atlas": "fig_4-19"
+        },
+        {
+          "id": "atlas-2-3",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-3 (tr. 36).",
+          "atlas": "fig_2-3"
+        },
+        {
+          "id": "atlas-1-13",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-13 (tr. 16).",
+          "atlas": "fig_1-13"
+        },
+        {
+          "id": "atlas-5-5",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-5 (tr. 138).",
+          "atlas": "fig_5-5"
+        },
+        {
+          "id": "birati2012",
+          "citation": "Birati EY, Eldar M, Belhassen B. Gender differences in accessory connections location: an Israeli study. J Interv Card Electrophysiol. 2012;34(3):227-229.",
+          "pmid": "22580632",
+          "doi": "10.1007/s10840-012-9683-4"
+        }
+      ]
+    }
+  ]
+}
