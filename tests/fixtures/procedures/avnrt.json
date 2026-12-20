@@ -1,0 +1,39 @@
+{
+  "id": "avnrt",
+  "name": "AVNRT",
+  "status": "draft",
+  "camera": "rao30",
+  "highlight": [
+    "koch_triangle",
+    "cs_ostium",
+    "tricuspid_annulus",
+    "av_node",
+    "his_bundle"
+  ],
+  "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
+  "sites": [
+    {
+      "marker": "site_avnrt_slow",
+      "name": "Vị trí thử nghiệm: vùng sau–dưới tam giác Koch",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Vị trí thử nghiệm: vùng sau–dưới tam giác Koch nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [
+        "fig_2-19",
+        "fig_2-20"
+      ],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    }
+  ]
+}

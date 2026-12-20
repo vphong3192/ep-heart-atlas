@@ -1,0 +1,123 @@
+# key | procedures | structures | note (VN, 1 câu: cơ sở gắn thẻ)
+# procedures: A=avnrt C=cti_flutter F=af P=ap O=outflow_pvc ; mức 1=primary 2=related 3=background ; "-" = không thuộc 5 thủ thuật v1
+# key = số hình đầu của cặp; hình thứ hai trong cặp thừa hưởng thẻ. Thẻ "general" thêm bằng cờ G ở cột 5.
+1-1|-|heart_in_situ,aortic_root,right_ventricle|Định hướng giải phẫu: hình thế trước–sau của tim trong lồng ngực|G
+1-3|A3,C3,P3|right_atrium,right_ventricle,left_ventricle,laa,coronary_sinus,his_bundle|Huỳnh quang AP: vị trí catheter His và xoang vành so với bóng tim|G
+1-5|-|left_ventricle|Ảnh hưởng của xoay tim lên ECG; ngoài phạm vi 5 thủ thuật v1|G
+1-6|O3|right_ventricle_outflow_tract,ra_appendage,left_ventricle|V1/V2 nằm trên RVOT: cơ sở đọc ECG ngoại tâm thu đường ra|G
+1-7|O3|rvot,pulmonary_root,aortic_root,lad,his_bundle,coronary_sinus|Góc RAO: quan hệ RVOT, gốc động mạch phổi, gốc động mạch chủ, đường catheter|G
+1-9|A3,C3,P3|his_bundle,coronary_sinus,right_atrium,ra_appendage,rvot,aortic_root|Huỳnh quang RAO: catheter His và xoang vành; ranh giới nhĩ–thất|G
+1-11|P2,A3|coronary_sinus,mitral_annulus,tricuspid_annulus,rca|RAO: catheter xoang vành nằm trên rãnh nhĩ thất; mặt phẳng van ba lá thấp hơn van hai lá (định vị đường phụ)|
+1-12|A3,F3|aortic_cusp_noncoronary,aortic_cusp_right,his_bundle,fossa_ovalis,interleaflet_triangle|Chụp gốc ĐMC RAO: xoang không vành, His, fossa ovalis (chọc xuyên vách)|
+1-13|A2,P3|membranous_septum,his_bundle,av_node,interleaflet_triangle|Vách màng và ghi điện đồ His: AVN nằm dưới và sau vách màng|
+1-14|A2|his_bundle,av_node,membranous_septum,moderator_band,interleaflet_triangle|Hệ dẫn truyền góc RAO: vị trí AVN so với bó His|
+1-15|O3|left_ventricle,right_ventricle,aortic_root,pulmonary_veins,lad,svc|Góc LAO: ĐMC kéo dài tối đa (tiếp cận ngược dòng), tĩnh mạch phổi bị rút ngắn|G
+1-16|O3,A3|aortic_cusp_left,aortic_cusp_right,aortic_cusp_noncoronary,left_main,his_bundle,coronary_sinus,great_cardiac_vein|Chụp gốc ĐMC LAO: tách rõ xoang vành phải/trái|
+1-17|A3,C3,P3|his_bundle,coronary_sinus,laa,ra_appendage|Huỳnh quang LAO: catheter His rút ngắn, xoang vành kéo dài|G
+1-19|O3|right_ventricle,membranous_septum,aortic_root,lad|LAO bỏ thành tự do RV: hướng cấu trúc trong RV, vị trí bám RV cạnh LAD|
+1-20|A3,P3,C3|coronary_sinus,his_bundle,cs_ostium,mitral_annulus|LAO: xoang vành kéo dài ôm rãnh nhĩ thất trái; catheter His cạnh bờ dưới vách màng|G
+1-21|O3,P3|left_atrial_appendage,lcx,lad,pulmonary_sinus_left_adjacent,mitral_valve,rvot|Lát cắt LAO ≈ trục ngắn thất trái: LCx dưới LAA, LAD cạnh xoang phổi kề trái|
+1-23|O2|rv,rvot,left_ventricle|Chụp RV góc RAO: ranh giới RV/LV (an toàn khi lập bản đồ RV)|
+1-24|O2|rvot,pulmonary_root,pulmonary_trunk,aortic_root,lvot|Chụp RV góc LAO: quan hệ bắt chéo RVOT–LVOT và gốc phổi–gốc ĐMC|
+1-25|O2,P3|lad,left_main,rca,lcx,pulmonary_root,rvot|Mạch vành RAO: LM/LAD vòng quanh gốc ĐMP và RVOT (cấu trúc nguy hiểm khi triệt đốt)|
+1-26|O2|rca,lcx,lad,left_main,pulmonary_root,rvot|Mạch vành LAO: khoảng cách gốc ĐMC tới chỗ gập LAD chỉ vị trí gốc ĐMP và RVOT xa|
+2-1|-|sinus_node,crista_terminalis,svc,ra_appendage|Nút xoang; ngoài phạm vi 5 thủ thuật v1 (điều trị nút xoang)|G
+2-3|C3,A3,P3|tricuspid_annulus,his_bundle,cs_ostium,coronary_sinus,cti|Mặt đồng hồ vòng van ba lá + bản đồ điện giải phẫu: quy ước định vị AT/đường phụ/PVC|
+2-5|-|crista_terminalis,ra_appendage|Mặt ngoài mào tận cùng và tiểu nhĩ phải|G
+2-6|C3|crista_terminalis,ra_appendage,cti,pectinate_muscles|Mặt trong mào tận cùng; cơ lược kéo tới CTI|
+2-7|F2|ivc,svc,fossa_ovalis,interatrial_septum|Quan hệ hai tĩnh mạch chủ: ảnh hưởng chọc xuyên vách (hướng kim)|
+2-8|C3,A3,F3|right_atrium,crista_terminalis,eustachian_valve,fossa_ovalis,ivc,coronary_sinus|Thành tự do nhĩ phải mở dọc mào tận cùng; van Eustachian là vật cản khi vào xoang vành|
+2-9|F1|fossa_ovalis,interatrial_septum,svc,ivc|Fossa ovalis nghiêng: chọc xuyên vách từ IVC dễ hơn từ SVC (đường vào nhĩ trái cho PVI)|
+2-10|F1|fossa_ovalis,superior_limbus,ivc|Kỹ thuật chọc xuyên vách liên nhĩ: cảm giác "nhảy" qua gờ trên|
+2-11|C3,F3|right_atrium,tricuspid_annulus,aortic_root|"Home view" siêu âm trong tim (ICE): mốc ban đầu|
+2-12|A3,C3|cs_ostium,coronary_sinus,eustachian_valve,his_bundle|ICE hướng dẫn luồn xoang vành từ đường đùi|
+2-13|F2|svc,ivc,rspv,interatrial_groove,ganglionated_plexus|Nhìn sau: rãnh Waterston, RSPV sát SVC (PVI: thần kinh hoành, điện thế xa)|
+2-15|C1|cti,coronary_sinus,tricuspid_annulus,halo_catheter|Spotlight cuồng nhĩ điển hình ngược chiều kim đồng hồ: chẩn đoán chiều quay, block eo|
+2-16|C1|cti,eustachian_valve,cs_ostium,tricuspid_annulus|Địa hình CTI thay đổi: túi (phía trong) và gờ (phía ngoài); ICE chọn profile catheter|
+2-17|C1|cti,eustachian_valve,tricuspid_annulus,rca|Catheter prolapse khi van Eustachian nổi rõ; động mạch vành phải kề CTI (nguy cơ tổn thương/nhồi máu)|
+2-19|A1|koch_triangle,cs_ostium,septal_tricuspid_leaflet,tendon_of_todaro,av_node,av_nodal_artery,inferior_pyramidal_space|Tam giác Koch: ranh giới và vị trí AVN|
+2-20|A1,C3|koch_triangle,cs_ostium,tricuspid_annulus,av_node,membranous_septum,his_bundle|Spotlight AVNRT: vị trí đường chậm, tỷ lệ A/V, nguy cơ block AV|
+2-21|A1,P3|koch_triangle,his_bundle,cs_ostium,coronary_sinus|Vị trí đường nhanh/chậm bằng bản đồ độ phân giải cao; phân vùng vách (trên/giữa/dưới)|
+2-23|P1,A2,O3|his_bundle,membranous_septum,av_node,tricuspid_annulus,aortic_cusp_noncoronary,aortic_cusp_right|Spotlight vùng cạnh His: thuật ngữ cạnh vách; liên quan đường phụ giữa vách và cấu trúc nguy hiểm|
+2-25|P1,A2|his_bundle,av_node,tricuspid_annulus,koch_triangle,membranous_septum|Sáu vùng quanh His (vùng 4 nguy hiểm nhất); phân vùng nguy cơ block AV/RBBB|
+2-27|A2,P3|septal_tricuspid_leaflet,membranous_septum,av_node,his_bundle,koch_triangle|Lá vách van ba lá và vách màng; vị trí AVN|
+2-29|A2,P2|tricuspid_annulus,mitral_annulus,inferoseptal_process,inferior_pyramidal_space,koch_triangle,av_nodal_artery|"Sandwich" nhĩ–thất: vòng ba lá thấp hơn vòng hai lá; sàn Koch đối diện thất trái nền|
+2-31|A2|av_node,central_fibrous_body,cs_ostium,inferior_pyramidal_space,aortic_cusp_noncoronary|Vị trí AVN trên mặt cắt bốn buồng|
+2-32|A2|koch_triangle,inferior_pyramidal_space,inferoseptal_process,left_ventricle|Ca đường vào thất trái qua nhĩ phải: thủng qua sàn tam giác Koch (cạm bẫy)|
+2-33|A2,P2|crux,inferior_pyramidal_space,central_fibrous_body,cs_ostium,tricuspid_annulus,mitral_annulus|Crux dưới của tim: giao điểm bốn buồng, mô mỡ kèm động mạch nút AV|
+2-35|A2|central_fibrous_body,av_node,aortic_root,right_ventricle|ICE bốn buồng ngang trung tâm sợi: vùng AVN không được chạm|
+2-36|C2|eustachian_valve,ivc,right_atrium,chiari_network|Biến thể van Eustachian: cản trở catheter (liên quan CTI)|
+2-37|F2|plsvc,coronary_sinus|Tĩnh mạch chủ trên trái tồn tại: ổ khởi phát AF cần cô lập|
+3-1|-|right_ventricle,rca,lad|Hình thái RV (khung nhìn trước)|G
+3-3|-|moderator_band,papillary_muscles,rv_trabeculations,tricuspid_valve|Bè cơ và cơ nhú RV|G
+3-5|-|moderator_band,right_ventricle|Spotlight loạn nhịp thất từ moderator band; ngoài phạm vi 5 thủ thuật v1|
+3-6|P3|tricuspid_annulus,tricuspid_valve,papillary_muscles|Vòng van ba lá nhìn từ nhĩ; có 4 trang ảnh tiếp nối không chú thích (xem extra_pages)|
+3-7|O2|aortic_cusp_noncoronary,aortic_cusp_right,his_bundle,right_ventricle|VT cạnh His triệt đốt từ xoang không vành/xoang vành phải; liên quan cusp ĐMC|
+3-9|O2|right_ventricle,aortic_root,lad,membranous_septum,aortic_cusp_right|Năm chỗ bám của RV vào đơn vị ĐMC–thất trái; liên quan RVOT|
+3-10|O1|pulmonary_sinus_left_adjacent,lv_summit,left_main,lad|Xoang phổi kề trái: vị trí tiếp cận bờ vách của LV summit; chụp mạch vành trước khi triệt đốt|
+3-11|O1|pulmonary_root,pulmonary_sinus_left_adjacent,rvot,myocardial_crescent|Ba liềm cơ nâng đỡ gốc ĐMP: ổ PVC/VT từ RVOT xa|
+3-12|O1|pulmonary_root,pulmonary_sinus_left_adjacent,rvot,myocardial_crescent|Spotlight catheter prolapse "candy cane" lập bản đồ xoang phổi|
+3-13|O2|pulmonary_root,rvot,aortic_root|Bóc tách dần gốc ĐMP ở mức nối thất–động mạch|
+3-15|O1|rvot,aortic_cusp_right,rv_free_wall|Thành tự do sau-bên RVOT kề mặt trước xoang vành phải|
+3-17|O1|pulmonary_root,left_main,laa,lad|Gốc ĐMP và ĐMV trái: LM nằm sau gốc ĐMP, trước lỗ LAA (nguy hiểm)|
+3-19|O1|rvot,lad,rv_free_wall|Thành tự do giữa RVOT ("vách trước") thực chất là thành tự do sát LAD|
+3-21|O2|septal_perforators,ventricular_septum|Nhánh xuyên vách: mốc cho ổ trong vách (ethanol)|
+3-23|O3|rv_free_wall,left_ventricle|RV thành mỏng khi chiếu sáng xuyên thấu (nguy cơ thủng)|
+3-24|O3|tricuspid_valve,membranous_septum,his_bundle,moderator_band|Nội soi RV: vị trí catheter His, moderator band|
+3-25|O2|rvot,lvot,lad|Vị trí V2 trước RVOT, V3 vùng liên thất: chuyển tiếp V3 có thể từ RVOT hoặc LVOT|
+3-27|O1|rvot,lvot,aortic_root,pulmonary_root|Điện–giải phẫu hai đường ra: vector trước (LVOT) và sau (RVOT)|
+3-29|O1|aortic_root,rvot,aortic_cusp_left,aortic_cusp_right,interleaflet_triangle|Gốc ĐMC và RVOT: catheter ở RVOT trước-giữa và xoang vành trái; có 1 trang ảnh tiếp nối không chú thích|
+4-1|F1|rspv,svc,right_phrenic_nerve,pulmonary_veins|Nhìn từ trên: RSPV sát SVC, thần kinh hoành phải; điện thế xa khi cô lập PV|
+4-2|O2,F3|laa,lv_summit,left_main,left_coronary_fossa,pulmonary_sinus_left_adjacent|LAA, LV summit và ĐMV trái; hố vành trái|
+4-3|O2,F3|laa,lv_summit,left_coronary_fossa|Giải phẫu vùng LAA trên lát cắt hai buồng và TEE; lớp mỡ giữa LAA và LV summit|
+4-4|F1|laa,lspv,left_atrial_ridge,mitral_annulus,mitral_isthmus,mitral_valve|Nội soi nhĩ trái: lỗ LAA, gờ trái, vùng eo hai lá|
+4-5|F2|septopulmonary_bundle,bachmann_bundle,left_atrial_ridge,laa|Bó sợi thượng tâm mạc nhĩ trái: vùng dày làm tổn thương nội mạc không xuyên thành|
+4-6|P1,A3|cs_ostium,coronary_sinus,mitral_annulus,inferior_paraseptal_la|Spotlight đường phụ cạnh vách dưới bên trái: tiếp cận qua xoang vành hoặc xuyên vách|
+4-7|A1,P2|left_sided_slow_pathway,mitral_annulus,coronary_sinus,koch_triangle|Đường chậm bên trái: triệt đốt từ vùng cạnh vách dưới (mặt hai lá)|
+4-9|F1|left_atrial_ridge,laa,lspv,lipv,vein_of_marshall,mitral_isthmus|Gờ nhĩ trái (warfarin ridge): ổn định catheter kém khi cô lập PV; đường eo hai lá dưới|
+4-11|F2|left_atrial_ridge,vein_of_marshall,mitral_isthmus,la_roof,lspv|Cuồng nhĩ hai lá với cầu nối thượng tâm mạc qua gờ (tĩnh mạch Marshall)|
+4-13|F2|bachmann_bundle,laa,left_atrial_ridge,la_anterior_wall|Thành trước nhĩ trái: cấu trúc sợi nhiều lớp, bó Bachmann|
+4-15|F2|bachmann_bundle,mitral_annulus,la_anterior_wall|Cuồng hai nhĩ qua cầu Bachmann khi đường hai lá trước không xuyên thành|
+4-16|F2|sinus_node_artery,bachmann_bundle,laa,lcx|Động mạch nút xoang trái/sau: đánh giá trước khi làm đường hai lá trước|
+4-17|F1|septopulmonary_bundle,la_posterior_wall,la_roof|Cầu nối thượng tâm mạc qua bó septopulmonary cản cô lập thành sau (box lesion)|
+4-18|P2,A3,O3|aortic_cusp_noncoronary,his_bundle,membranous_septum,left_atrium,right_atrium|Xoang không vành: điểm quan sát vùng trước vách hai nhĩ và vùng cạnh His|
+4-19|P2|aortic_cusp_noncoronary,his_bundle,right_atrium,left_atrium|Spotlight AT triệt đốt từ xoang không vành; vùng cạnh His hai bên|
+4-20|P3|aortic_cusp_noncoronary,his_bundle,la_anterior_wall|Lập bản đồ ba buồng AT vách: nguy cơ block AV khi triệt đốt phía nhĩ phải|
+4-21|-|aortic_cusp_noncoronary,la_anterior_wall|AT từ nhĩ trái trước kề xoang không vành; AT ngoài phạm vi 5 thủ thuật v1; có 1 trang ảnh tiếp nối không chú thích|
+5-1|O2|left_ventricle,lad,lv_summit,laa,pulmonary_trunk|Nhìn bên thất trái: ranh giới vách trước, thân ĐMP nghiêng ra sau|
+5-2|O2|lv_summit,aortic_cusp_left,membranous_septum,lvot|Lát cắt đứng ngang thất trái: LV summit dưới ĐMV trái, cơ hình mỏ chim|
+5-3|-|papillary_muscles,left_ventricle,ventricular_septum|Mặt vách và mặt bên thất trái; cơ nhú; ngoài phạm vi 5 thủ thuật v1|G
+5-5|A2|his_bundle,av_node,central_fibrous_body,membranous_septum|Bó nhĩ thất (Tawara): AVN trên thân sợi trung tâm, bó His xuyên qua|
+5-6|A2|his_bundle,membranous_septum,septal_tricuspid_leaflet,aortic_cusp_noncoronary|Vị trí bó His trên vách màng|
+5-7|A3|his_bundle,left_bundle_branch,conduction_system|Hệ dẫn truyền nhĩ thất nhìn từ trái-sau; chủ yếu cho tạo nhịp sinh lý|
+5-8|-|conduction_system,left_bundle_branch|Hoạt hoá His–Purkinje sinh lý; ngoài phạm vi 5 thủ thuật v1|
+5-9|-|conduction_system,his_bundle,left_bundle_branch|Vùng đích tạo nhịp hệ dẫn; ngoài phạm vi 5 thủ thuật v1|
+5-11|P2,O3|crux,cs_ostium,inferoseptal_process,posteromedial_la_ganglionated_plexus|Loạn nhịp thất từ crux (thượng tâm mạc): liên quan vùng sau vách và xoang vành|
+5-12|P3|mitral_annulus,mitral_isthmus,left_ventricle|VA vòng hai lá: tiếp cận ngược dòng/xuyên vách dưới van (tham khảo đường phụ thành tự do trái)|
+5-13|-|papillary_muscles,left_ventricle|Cơ nhú thất trái và loạn nhịp; ngoài phạm vi 5 thủ thuật v1|
+5-15|-|papillary_muscles,left_ventricle|Lập bản đồ cơ nhú; ngoài phạm vi 5 thủ thuật v1|
+5-16|-|papillary_muscles,chordae_tendineae|Kẹt catheter trong thất trái; ngoài phạm vi 5 thủ thuật v1 (cạm bẫy chung)|
+5-17|-|papillary_muscles|Cơ nhú trên-bên trên ICE; ngoài phạm vi 5 thủ thuật v1|
+5-18|-|central_fibrous_body,ventricular_septum|ICE bốn buồng đánh giá nền vách; ngoài phạm vi 5 thủ thuật v1|
+5-19|-|ventricular_septum|Sẹo giữa cơ tim vách; ngoài phạm vi 5 thủ thuật v1|
+5-20|-|ventricular_septum|Lập bản đồ hai thất nền vách; ngoài phạm vi 5 thủ thuật v1|
+5-21|O1|lv_ostium,aortic_root,mitral_valve,lv_summit|Lỗ thất trái (ostium): nền giải phẫu của LV summit|
+5-22|O1|lv_summit,aortic_cusp_left,interleaflet_triangle,left_main,great_cardiac_vein|LV summit và bốn bờ (vách, ĐMC, hai lá và bờ còn lại)|
+5-23|O2|pulmonary_root,rvot,lv_summit|Bóc tách gốc ĐMP ở mức phễu dưới van phổi|
+5-25|O1|arteriovenous_triangle,lad,lcx,anterior_interventricular_vein,lv_summit|Tam giác động–tĩnh mạch: vùng "không với tới" của LV summit|
+5-26|O1|left_coronary_fossa,laa,lv_summit,great_cardiac_vein,left_main|Hố vành trái: mỡ dày giữa LAA và LV summit|
+5-27|O1|aortic_cusp_left,aortic_cusp_right,interleaflet_triangle,lv_ostium,myocardial_crescent|Nối thất–động mạch: liềm cơ đỡ xoang vành phải và nửa trước xoang vành trái|
+5-28|O1|interleaflet_triangle,aortic_cusp_left,aortic_cusp_right,lv_summit|Tam giác liên lá: bờ ĐMC của LV summit; cần tiếp cận dưới van|
+5-29|O1|lv_ostium,left_main,aortic_cusp_left,great_cardiac_vein,anterior_interventricular_vein|Lập bản đồ lỗ thất trái và LM: xoang vành trái, thượng tâm mạc, xoang vành tĩnh mạch|
+5-30|O1|interleaflet_triangle,pulmonary_root,aortic_cusp_left,aortic_cusp_right|Lập bản đồ quanh tam giác liên lá: hai tam giác liên lá (ĐMC, ĐMP) kề nhau|
+5-31|O1|interleaflet_triangle,anterior_interventricular_vein,lv_summit|Ổ trong thành: hoạt hoá sớm xa trường, chuyển tiếp V3 đột ngột|
+5-32|O1|interleaflet_triangle,aortic_cusp_left,lv_summit|Spotlight VA từ tam giác liên lá: tiếp cận ngược dòng hoặc xuyên vách dưới van|
+5-33|O1|lv_summit,aortic_cusp_left,great_cardiac_vein,myocardial_crescent|Bốn hướng tiếp cận LV summit: xoang vành trái, hockey stick, prolapse, tĩnh mạch vành|
+5-35|O1|lv_summit,aortic_cusp_left,interleaflet_triangle|ICE hướng dẫn triệt đốt LV summit; tiếp cận prolapse song song cơ tim|
+5-36|O1|lv_summit,aortic_cusp_left|Mô hình sáu đoạn vùng LV summit; vị trí triệt đốt theo đoạn|
+5-37|O1|lv_summit,mitral_annulus,lcx,great_cardiac_vein|Bờ hai lá của LV summit: lập bản đồ điện thế xa trên van; chụp mạch vành LCx trước triệt đốt|
+5-38|O1|lv_summit,pulmonary_sinus_left_adjacent,rv,rvot|Bờ vách của LV summit: các điểm tiếp cận từ RV/xoang phổi kề trái|
+5-39|O2|lv_summit,left_fibrous_trigone,mitral_valve|Mỏm ostial trái và trigone sợi trái (không phải "aortomitral continuity" thuần sợi)|
+5-40|O2|lv_summit,great_cardiac_vein,anterior_interventricular_vein,laa|Nội soi robot LV summit: thượng tâm mạc (tham khảo)|
+5-41|O1|aortic_cusp_right,rvot,membranous_septum,myocardial_crescent|Spotlight triệt đốt từ xoang vành phải: liềm cơ chung với RVOT vách; LBBB chuyển tiếp V3|
+5-42|O1|lv_summit,aortic_cusp_left|LV summit và chuyển đạo trước tim: dạng QRS theo vị trí ổ|

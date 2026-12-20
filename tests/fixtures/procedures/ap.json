@@ -1,0 +1,97 @@
+{
+  "id": "ap",
+  "name": "Đường phụ (AP)",
+  "status": "draft",
+  "camera": "lao45",
+  "highlight": [
+    "mitral_annulus",
+    "tricuspid_annulus",
+    "cs"
+  ],
+  "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
+  "sites": [
+    {
+      "marker": "site_ap_left_free_wall",
+      "name": "Thành tự do trái",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Thành tự do trái nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [
+        "fig_2-23",
+        "fig_2-24"
+      ],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_ap_left_posteroseptal",
+      "name": "Sau vách trái",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Sau vách trái nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_ap_right_free_wall",
+      "name": "Thành tự do phải",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Thành tự do phải nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_ap_midseptal",
+      "name": "Giữa vách",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Giữa vách nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    }
+  ]
+}
