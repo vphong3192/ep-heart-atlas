@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tim mẫu – xem thử (luồng E)</title>
+<link rel="stylesheet" href="../../css/tokens.css">
+<style>
+  html, body { margin: 0; height: 100%; font-family: var(--font, Arial, Helvetica, sans-serif); color: var(--ink, #1F2937); background: var(--white, #fff); }
+  body { display: grid; grid-template-columns: 300px 1fr; grid-template-rows: auto 1fr; }
+  header { grid-column: 1 / -1; padding: 12px 20px; border-bottom: 3px solid var(--navy, #00387B); box-shadow: 0 2px 0 var(--red, #EE2F51); }
+  header h1 { margin: 0; font-size: 18px; color: var(--navy, #00387B); }
+  header p { margin: 2px 0 0; font-size: 13px; color: var(--gray, #6B7280); }
+  aside { padding: 16px 20px; overflow: auto; border-right: 1px solid var(--light, #E5E7EB); font-size: 15px; }
+  aside h2 { font-size: 13px; letter-spacing: .04em; text-transform: uppercase; color: var(--gray, #6B7280); margin: 18px 0 8px; font-weight: 700; }
+  aside h2:first-child { margin-top: 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; }
+  button { font: inherit; font-size: 14px; font-weight: 700; color: var(--navy, #00387B); background: #fff; border: 1px solid var(--light, #E5E7EB); border-radius: 4px; min-height: 40px; padding: 0 12px; cursor: pointer; }
+  button[aria-pressed="true"] { background: var(--navy, #00387B); color: #fff; border-color: var(--navy, #00387B); }
+  label { display: flex; align-items: center; gap: 8px; min-height: 36px; cursor: pointer; }
+  input[type=range] { width: 100%; }
+  .legend { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+  .legend li { display: flex; gap: 8px; align-items: center; margin: 4px 0; }
+  .legend i { width: 14px; height: 14px; border-radius: 2px; flex: none; border: 1px solid rgba(0,0,0,.12); }
+  .note { font-size: 13px; color: var(--gray, #6B7280); line-height: 1.45; }
+  #stage { position: relative; background: var(--pale, #F3F5F9); }
+  #stage canvas { display: block; width: 100%; height: 100%; }
+  #viewlabel { position: absolute; left: 14px; top: 10px; font-size: 13px; color: var(--gray, #6B7280); }
+  @media (max-width: 700px) { body { grid-template-columns: 1fr; grid-template-rows: auto 55vh auto; } aside { order: 3; border: 0; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "../../js/vendor/three/three.module.js", "three/addons/": "../../js/vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<header>
+  <h1>Tim mẫu 3D – bản xem thử để duyệt</h1>
+  <p>Mô hình minh họa giản lược (luồng E). Tên mesh giữ theo docs/mesh-names.md.</p>
+</header>
+<aside>
+  <h2>Góc chiếu</h2>
+  <div class="row" id="views">
+    <button data-view="rao30">RAO 30°</button><button data-view="lao45">LAO 45°</button><button data-view="ap" aria-pressed="true">AP</button>
+    <button data-view="post">Sau</button>
+  </div>
+  <h2>Mở tim</h2>
+  <div class="row" id="cuts">
+    <button data-cut="none" aria-pressed="true">Không cắt</button>
+    <button data-cut="frontal">Cắt đứng ngang</button>
+    <button data-cut="four">Bốn buồng</button>
+  </div>
+  <label style="margin-top:6px">Vị trí mặt cắt <input type="range" id="cutpos" min="-3" max="3" step="0.05" value="0"></label>
+  <label><input type="checkbox" id="door"> Mở thành tự do nhĩ phải</label>
+  <h2>Hiển thị</h2>
+  <label><input type="checkbox" id="neigh"> Thực quản, thần kinh hoành</label>
+  <label><input type="checkbox" id="sites"> Vị trí triệt đốt (chấm navy)</label>
+  <label><input type="checkbox" id="spin"> Tự xoay</label>
+  <h2>Bảng màu</h2>
+  <div class="row" id="palettes"></div>
+  <ul class="legend" id="legend"></ul>
+  <p class="note" id="palnote"></p>
+</aside>
+<main id="stage"><div id="viewlabel"></div></main>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { PALETTES, groupOf } from './palette.js';
+
+const stage = document.getElementById('stage');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.localClippingEnabled = true;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(28, 1, 0.5, 400);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0xd9cfc9, 1.35));
+const key = new THREE.DirectionalLight(0xffffff, 1.6); scene.add(key);
+const rim = new THREE.DirectionalLight(0xffffff, 0.55); scene.add(rim);
+const camLight = (cam) => { key.position.copy(cam.position).add(new THREE.Vector3(6, 10, 4)); rim.position.copy(cam.position).multiplyScalar(-1).add(new THREE.Vector3(0, 8, 0)); };
+
+const meta = await fetch('../src/build-meta.json').then(r => r.json());
+const gltf = await new GLTFLoader().loadAsync('../heart.glb');
+const heart = gltf.scene; scene.add(heart);
+const meshes = {}, sites = {}, caps = [];
+heart.traverse(o => { if (!o.isMesh && /^site_/.test(o.name)) sites[o.name] = o; });
+const byName = {};
+heart.traverse(o => { if (o.isMesh) byName[o.name] = o; });
+
+const clipPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);
+let clipping = [];
+const NEIGH = new Set(['esophagus', 'phrenic_nerve']);
+for (const [n, m] of Object.entries(byName)) {
+  const capped = (m.userData && m.userData.capped !== undefined) ? m.userData.capped : (m.parent.userData.capped);
+  m.userData.capped = capped !== false;
+  m.material = new THREE.MeshPhysicalMaterial({ roughness: 0.55, metalness: 0, clearcoat: 0.25, clearcoatRoughness: 0.45,
+    side: m.userData.capped ? THREE.FrontSide : THREE.DoubleSide, clippingPlanes: clipping });
+  if (m.userData.capped) {
+    const cap = new THREE.Mesh(m.geometry, new THREE.MeshBasicMaterial({ side: THREE.BackSide, clippingPlanes: clipping }));
+    cap.raycast = () => {}; cap.name = n + '__cap'; m.add(cap); caps.push(cap);
+  }
+}
+const door = heart.getObjectByName('ra_free_wall');
+const doorNode = door && (door.isMesh && door.parent && door.parent.name === 'ra_free_wall' ? door.parent : door);
+
+// marker mẫu
+const dotGeo = new THREE.SphereGeometry(0.2, 16, 12);
+const dotMat = new THREE.MeshBasicMaterial({ color: 0x00387B });
+for (const s of Object.values(sites)) { const d = new THREE.Mesh(dotGeo, dotMat); d.visible = false; s.add(d); }
+
+// khung nhìn: tâm theo phần tim (không tính cấu trúc lân cận)
+const box = new THREE.Box3();
+for (const [n, m] of Object.entries(byName)) if (!NEIGH.has(n)) box.expandByObject(m);
+const center = box.getCenter(new THREE.Vector3()).add(new THREE.Vector3(0, -0.6, 0));
+const R = box.getSize(new THREE.Vector3()).length() * 0.5;
+controls.target.copy(center);
+
+const rad = d => d * Math.PI / 180;
+const VIEWS = {
+  rao30: ['RAO 30°', new THREE.Vector3(-Math.sin(rad(30)), 0, Math.cos(rad(30)))],
+  lao45: ['LAO 45°', new THREE.Vector3(Math.sin(rad(45)), 0, Math.cos(rad(45)))],
+  ap: ['AP', new THREE.Vector3(0, 0, 1)],
+  post: ['Nhìn từ sau', new THREE.Vector3(0, 0, -1)]
+};
+let viewKey = 'ap';
+function setView(k, dist = 1.0) {
+  viewKey = k;
+  const [label, dir] = VIEWS[k];
+  const d = R / Math.sin(rad(camera.fov / 2)) * 0.82 * dist;
+  camera.position.copy(center).addScaledVector(dir, d);
+  camera.up.set(0, 1, 0); camera.lookAt(center); controls.update();
+  document.getElementById('viewlabel').textContent = 'Góc nhìn: ' + label;
+  document.querySelectorAll('#views button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === k)));
+  camera.up.set(0, 1, 0);
+}
+
+// mặt cắt
+const A = meta.anchors, V3 = a => new THREE.Vector3(...a);
+const apex = center.clone().add(V3(A.apex_dir).multiplyScalar(6));
+const fourN = new THREE.Vector3().crossVectors(V3(A.MV_C).sub(V3(A.TV_C)), apex.clone().sub(V3(A.TV_C))).normalize();
+if (fourN.z > 0) fourN.negate();                // giữ nửa sau–dưới, nhìn từ trước
+const fourP = V3(A.TV_C).add(V3(A.MV_C)).multiplyScalar(0.5);
+let cutKey = 'none';
+function setCut(k) {
+  cutKey = k;
+  const pos = +document.getElementById('cutpos').value;
+  clipping.length = 0;
+  if (k === 'frontal') { clipPlane.normal.set(0, 0, -1); clipPlane.constant = center.z + 0.6 + pos; clipping.push(clipPlane); }
+  if (k === 'four') { clipPlane.setFromNormalAndCoplanarPoint(fourN, fourP.clone().addScaledVector(fourN, -pos)); clipping.push(clipPlane); }
+  for (const m of Object.values(byName)) { m.material.needsUpdate = true; }
+  for (const c of caps) c.material.needsUpdate = true;
+  document.querySelectorAll('#cuts button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cut === k)));
+}
+
+// bảng màu
+let palKey = 'teaching';
+function setPalette(k) {
+  palKey = k; const P = PALETTES[k];
+  scene.background = new THREE.Color(P.background);
+  for (const [n, m] of Object.entries(byName)) {
+    m.material.color.setHex(P.colors[groupOf(n)] ?? P.colors.ventricle);
+  }
+  for (const c of caps) c.material.color.setHex(P.cap);
+  const ul = document.getElementById('legend'); ul.textContent = '';
+  for (const [g, t] of P.legend) {
+    const li = document.createElement('li'), i = document.createElement('i');
+    i.style.background = '#' + P.colors[g].toString(16).padStart(6, '0'); li.append(i, document.createTextNode(t)); ul.append(li);
+  }
+  document.getElementById('palnote').textContent = k === 'teaching'
+    ? 'Lưu ý: phương án này dùng đỏ cho động mạch, trái quy tắc hiện tại "đỏ chỉ cho vị trí triệt đốt đang chọn".'
+    : 'Giữ quy tắc hiện tại: tông trung tính nhạt; app làm nổi cấu trúc liên quan bằng navy, đỏ chỉ cho vị trí đang chọn.';
+  document.querySelectorAll('#palettes button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pal === k)));
+}
+const pals = document.getElementById('palettes');
+for (const [k, P] of Object.entries(PALETTES)) { const b = document.createElement('button'); b.dataset.pal = k; b.textContent = P.label; b.onclick = () => setPalette(k); pals.append(b); }
+
+function setDoor(open) { if (doorNode) doorNode.rotation.y = open ? -1.75 * 0.85 : 0; }
+function setNeigh(v) { for (const n of NEIGH) if (byName[n]) byName[n].visible = v; }
+function setSites(v) { for (const s of Object.values(sites)) s.children.forEach(c => c.visible = v); }
+
+document.getElementById('views').onclick = e => e.target.dataset.view && setView(e.target.dataset.view);
+document.getElementById('cuts').onclick = e => e.target.dataset.cut && setCut(e.target.dataset.cut);
+document.getElementById('cutpos').oninput = () => setCut(cutKey);
+document.getElementById('door').onchange = e => setDoor(e.target.checked);
+document.getElementById('neigh').onchange = e => setNeigh(e.target.checked);
+document.getElementById('sites').onchange = e => setSites(e.target.checked);
+document.getElementById('spin').onchange = e => { controls.autoRotate = e.target.checked; };
+
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+setPalette('teaching'); setNeigh(false); setView('ap');
+renderer.setAnimationLoop(() => { controls.update(); camLight(camera); renderer.render(scene, camera); });
+
+function lookCut() {
+  if (!clipping.length) return;
+  const dir = clipPlane.normal.clone().negate();
+  VIEWS.cut = ['Nhìn thẳng mặt cắt', dir];
+  setView('cut');
+}
+document.getElementById('cuts').addEventListener('click', e => { if (e.target.dataset.cut === 'four') lookCut(); });
+window.preview = { setLabel: (t) => { document.getElementById('viewlabel').textContent = t; }, lookCut, setView, setCut, setPalette, setDoor, setNeigh, setSites, camera, controls, center, byName,
+  orbit(az, el, dist = 1) { const d = R / Math.sin(rad(camera.fov / 2)) * 0.82 * dist; const v = new THREE.Vector3(Math.sin(rad(az)) * Math.cos(rad(el)), Math.sin(rad(el)), Math.cos(rad(az)) * Math.cos(rad(el))); camera.position.copy(center).addScaledVector(v, d); camera.lookAt(center); controls.update(); },
+  hide(names, v = false) { for (const n of names) if (byName[n]) byName[n].visible = v; } };
+document.documentElement.dataset.sceneReady = 'true';
+</script>
+</body>
+</html>

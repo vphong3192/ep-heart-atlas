@@ -1,6 +1,6 @@
 # Trạng thái dự án và yêu cầu giữa các luồng
 
-Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
+Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F; luồng E thêm mục E). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
 
 ## Luồng F – giao diện
 | Hạng mục | Trạng thái |
@@ -24,6 +24,22 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Tự kiểm tra: `node tests/smoke.mjs` | 43/43 đạt (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `site_<…>` (xem `docs/mesh-names.md`).
+
+## Luồng E – mô hình 3D (bản mẫu, chờ duyệt)
+| Hạng mục | Trạng thái |
+|---|---|
+| `models/heart.glb` dựng bằng SDF (`models/src/build_heart.py`): bề mặt liền khối, van + dây chằng, bè cơ, hệ dẫn truyền, mạch vành trong rãnh; 46 mesh (44 tên cũ + `mitral_leaflet`, `tricuspid_leaflet`), 25 marker; 206k tam giác, 3,7 MB | bản mẫu 2026-12-20, chờ chủ dự án duyệt hình |
+| Trang xem thử `models/preview/` (hai bảng màu đề xuất `models/preview/palette.js`), ảnh `models/preview/shots/` | xong |
+| Thử nạp vào app (`?model=glb`) | nạp được, đủ tên mesh/marker; `USE_GLB` vẫn `false` |
+
+## Yêu cầu của E cho luồng D (sau khi anh duyệt mẫu)
+- GLB dùng cm, hệ trục bệnh nhân như tim tạm (`scenes[0].extras.units = "cm"`). Loader đang co giãn về cạnh 16 và dời tâm về `HEART_CENTER`: nên bỏ chuẩn hóa khi có `units: "cm"` để `CUTS`/`SITE_HINTS` dùng thẳng toạ độ trong `models/src/build-meta.json` (mốc `TV_C`, `MV_C`, `AV`, `CS_OS`, `AVN`, trục mỏm `apex_dir`).
+- Mặt cắt bốn buồng gợi ý: mặt phẳng qua `TV_C`, `MV_C` và mỏm (xem `models/preview/index.html`, hàm `setCut('four')`).
+- Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
+- Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.
+
+## Yêu cầu của E cho luồng F (chờ anh chọn bảng màu)
+- Hai phương án trong `models/preview/palette.js`: "kiểu mô hình giảng dạy" (ĐM đỏ, TM xanh, cơ tim hồng cá hồi, van trắng ngà, dẫn truyền vàng) hoặc "theo quy tắc hiện tại". Phương án thứ nhất trái quy tắc "đỏ chỉ cho vị trí triệt đốt đang chọn" (mục 6): cần anh quyết.
 
 ## Yêu cầu cho luồng D (từ F)
 - Gắn renderer vào `#canvas-mount`; đọc sự kiện `ep:*` và dùng `window.EPUI` (mục 7 của `docs/ui-spec.md`).
