@@ -47,3 +47,12 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Pouch (của eo CTI) | túi thừa | chủ dự án chỉnh 2026-12-20 |
 | Trabeculation / ridge | bè cơ / gờ | |
 | "Injury has been reported" | y văn vẫn ghi nhận ... (viết tự nhiên, không dịch từng chữ "đã được báo cáo") | chủ dự án chỉnh 2026-12-20 |
+| Accessory pathway (AP) | đường phụ | theo mục 4 |
+| Left free wall / posteroseptal / right free wall (AP) | thành tự do trái / sau vách / thành tự do phải | |
+| Paraseptal / para-Hisian region | cạnh vách / vùng cạnh His | [CẦN DUYỆT] |
+| Retrograde aortic / transseptal approach | đường ngược dòng qua ĐM chủ / đường xuyên vách | |
+| Supravalvular / subvalvular | trên van / dưới van | [CẦN DUYỆT] |
+| Inferoseptal process | mỏm vách dưới (thất trái) | [CẦN DUYỆT] |
+| Crux of the heart | điểm gặp nhau của bốn buồng (crux) | [CẦN DUYỆT] |
+| Inferior pyramidal space | không gian tháp dưới | đã có ở trên |
+| Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | [CẦN DUYỆT] |
