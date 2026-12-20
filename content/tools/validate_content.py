@@ -20,7 +20,7 @@ for p in sorted(glob.glob(os.path.join(root, '*.json'))):
         if k not in d: err.append(f'{n}: thiếu {k}')
     if d.get('status') not in ('draft','approved'): err.append(f'{n}: status sai')
     if d.get('id') != n[:-5]: err.append(f'{n}: id không khớp tên file')
-    if d.get('camera',{}).get('view') not in ('RAO30','LAO45','AP'): err.append(f'{n}: camera.view sai')
+    if d.get('camera',{}).get('view') not in ('rao30','lao45','ap'): err.append(f'{n}: camera.view sai')
     for h in d.get('highlight',[]):
         if meshes is not None and h not in meshes: err.append(f'{n}: highlight {h} không có trong danh sách mesh')
     for s in d.get('sites',[]):

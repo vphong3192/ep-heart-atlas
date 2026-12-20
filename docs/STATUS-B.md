@@ -10,7 +10,7 @@ Cập nhật: 2026-12-20. Ghép vào `docs/STATUS.md` sau khi PR của F đượ
 | `outflow_pvc` | chưa làm | chủ dự án bổ sung phạm vi: ngoài RVOT, gồm gốc ĐM chủ (xoang vành), AMC, LV summit, bó nhánh trái |
 
 ## Yêu cầu cho luồng khác
-- **E/D**: marker `site_avnrt_slow`, `site_avnrt_left_slow`, `site_flutter_cti`; mesh dùng trong `highlight`: xem `content/README.md`. `site_avnrt_left_slow`, `tendon_of_todaro`, `eustachian_valve`, `cti` có thể chưa có trong tim tạm.
+- **D** (yêu cầu marker mới): `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
 - **D**: đọc `camera.view`, `cut`, `tips[].cite` → `refs[]` như mô tả trong `content/README.md`.
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
 - **C**: kiểm chứng các mục `[CHƯA KIỂM CHỨNG]` trong JSON (sheath, curve, năng lượng, đường vào, tiêu chuẩn block hai chiều, chỉ định đường chậm trái, mức khuyến cáo guideline) và các số liệu lấy từ abstract PubMed (Jackman 1992, Jentzer 1994, CYRANO 2010, Pothineni 2019).

@@ -2,8 +2,8 @@
   "id": "avnrt",
   "name": "AVNRT – nhịp nhanh vòng vào nút nhĩ thất: triệt đốt đường chậm",
   "status": "draft",
-  "camera": { "view": "RAO30" },
-  "highlight": ["koch_triangle", "cs_ostium", "tricuspid_annulus", "tendon_of_todaro", "av_node", "his_bundle"],
+  "camera": { "view": "rao30" },
+  "highlight": ["koch_triangle", "cs_ostium", "tricuspid_annulus", "av_node", "his_bundle"],
   "cut": "four-chamber",
   "overview": "Atrioventricular nodal reentrant tachycardia – nhịp nhanh vòng vào nút nhĩ thất (AVNRT) là dạng nhịp nhanh trên thất hay gặp nhất, với vòng vào gồm đường nhanh và đường chậm của nút nhĩ thất. Triệt đốt đường chậm loại bỏ AVNRT mà vẫn giữ dẫn truyền nhĩ thất bình thường, nên tránh được nguy cơ block nhĩ thất của triệt đốt đường nhanh. Đích giải phẫu là eo vách của tam giác Koch, ngay trước ostium xoang vành.",
   "sites": [

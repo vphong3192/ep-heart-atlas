@@ -2,8 +2,8 @@
   "id": "cti_flutter",
   "name": "Cuồng nhĩ phụ thuộc CTI – triệt đốt eo tĩnh mạch chủ dưới–van ba lá",
   "status": "draft",
-  "camera": { "view": "LAO45" },
-  "highlight": ["cti", "tricuspid_annulus", "eustachian_valve", "ivc", "cs_ostium"],
+  "camera": { "view": "lao45" },
+  "highlight": ["cti", "tricuspid_annulus", "eustachian_ridge", "ivc", "cs_ostium"],
   "cut": "cti",
   "overview": "Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, bị giới hạn bởi vòng van ba lá, mào tận và miệng các tĩnh mạch chủ. Eo tĩnh mạch chủ dưới–van ba lá (cavotricuspid isthmus – CTI) là đoạn bắt buộc của vòng vào, nên tạo block dẫn truyền qua eo làm chấm dứt cuồng nhĩ; hiệu quả lâu dài và tiêu chuẩn block hai chiều: [CHƯA KIỂM CHỨNG] cần trích guideline. Eo CTI có hình thái rất thay đổi và nằm gần động mạch vành phải.",
   "sites": [
