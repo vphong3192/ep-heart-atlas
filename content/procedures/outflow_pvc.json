@@ -7,6 +7,7 @@
   },
   "highlight": [
     "rvot",
+    "pulmonary_artery",
     "pulmonic_annulus",
     "aortic_root",
     "aortic_cusp_left",
@@ -19,7 +20,7 @@
     "lad"
   ],
   "cut": "short-axis",
-  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng nguồn nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi, ba xoang vành ĐM chủ, tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều điểm đốt nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ: chụp mạch vành là bước cần làm trước khi đốt ở các vị trí này. Đồng thuận 2019 (Cronin 2019) khuyến cáo triệt đốt PVC RVOT có triệu chứng (COR I), nguồn nội mạc LVOT và nguồn thượng tâm mạc/LV summit khi thuốc thất bại (COR IIa), và PVC nghi gây bệnh cơ tim do PVC (COR I); không khuyến cáo triệt đốt thường quy PVC không triệu chứng khi chức năng thất trái bình thường. Thông số năng lượng và kỹ thuật: [CHƯA KIỂM CHỨNG].",
+  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng nguồn nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi trái kề, ba xoang vành ĐM chủ, tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều điểm đốt nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ: chụp mạch vành là bước cần làm trước khi đốt ở các vị trí này. Đồng thuận 2019 (Cronin 2019) khuyến cáo triệt đốt PVC RVOT có triệu chứng (COR I), nguồn nội mạc LVOT và nguồn thượng tâm mạc/LV summit khi thuốc thất bại (COR IIa), và PVC nghi gây bệnh cơ tim do PVC (COR I); không khuyến cáo triệt đốt thường quy PVC không triệu chứng khi chức năng thất trái bình thường. Thông số năng lượng và kỹ thuật: [CHƯA KIỂM CHỨNG].",
   "sites": [
     {
       "marker": "site_ovt_rvot",
@@ -170,6 +171,88 @@
           "id": "atlas-3-18",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-18 (tr. 95).",
           "atlas": "fig_3-18"
+        }
+      ]
+    },
+    {
+      "marker": "site_ovt_pulmonary_sinus",
+      "title": "Xoang phổi trái kề là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
+      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho nguồn ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi và có thể là ổ phát PVC đốt được từ gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
+      "approach": "Catheter gập ngược chữ U ('candy cane') để tiếp xúc tốt với liềm cơ ở gốc ĐM phổi; có thể đốt lưỡng cực giữa đáy xoang phổi trái kề và đáy tam giác gian lá bằng catheter ngược dòng chữ U qua ĐM chủ (Atlas, Hình 3-12). Một catheter hình chữ S đặt xuôi dòng ở gốc ĐM phổi cùng catheter ngược dòng ở gốc ĐM chủ xác nhận hai tam giác gian lá sát nhau (Hình 5-30). Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ, thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas, các abstract và các mục 4.1, 4.3, 4.6 của đồng thuận 2019 (Cronin 2019); phần kỹ thuật thủ thuật của đồng thuận chưa đọc được, cần bản PDF.",
+      "tips": [
+        {
+          "text": "Chụp ĐM vành trái trước khi đốt trong xoang phổi trái kề, vì thân chung và đoạn gần LAD nằm sát xoang.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-18"
+          ]
+        },
+        {
+          "text": "Dùng xoang phổi trái kề làm điểm tiếp cận cho nguồn ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-38"
+          ]
+        },
+        {
+          "text": "Dùng catheter gập chữ U để tiếp xúc liềm cơ giữa đường bám lá van và chỗ nối thất–động mạch; có thể cần đốt lưỡng cực với đáy tam giác gian lá.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-12"
+          ]
+        },
+        {
+          "text": "VT nguồn từ ĐM phổi có ECG không phân biệt được với RVOT vách, và tạo nhịp dò ở đó thường không dẫn được; đốt tại điểm hoạt hoá sớm nhất trên van phổi thành công khoảng 90% sau một thủ thuật.",
+          "source": "tài liệu",
+          "cite": [
+            "zhang2016"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Thân chung ĐM vành trái và LAD ôm sát xoang phổi trái kề: nguy cơ tổn thương ĐM vành, cần chụp mạch vành trước khi phát năng lượng (Atlas, Hình 3-10, 3-18).",
+        "Ngưỡng khoảng cách an toàn tới ĐM vành, công suất và thời gian khi đốt trong xoang phổi: [CHƯA KIỂM CHỨNG] cần tra thêm.",
+        "Tạo nhịp dò trong ĐM phổi khó vì thường không dẫn được (Zhang 2016, chỉ đọc abstract)."
+      ],
+      "atlas": [
+        "fig_3-10",
+        "fig_3-11",
+        "fig_3-12",
+        "fig_3-18",
+        "fig_3-17",
+        "fig_5-38",
+        "fig_3-29",
+        "fig_5-30",
+        "fig_3-14",
+        "fig_4-2"
+      ],
+      "refs": [
+        {
+          "id": "cronin2019",
+          "citation": "Cronin EM, Bogun FM, Maury P, et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Heart Rhythm. 2020;17(1):e2-e154.",
+          "pmid": "31085023",
+          "doi": "10.1016/j.hrthm.2019.03.002"
+        },
+        {
+          "id": "zhang2016",
+          "citation": "Zhang F, Yang B, Chen H, et al. Non-contact mapping-guided ablation of ventricular arrhythmias originating from the pulmonary artery. Europace. 2016;18(2):281-287.",
+          "pmid": "25957038",
+          "doi": "10.1093/europace/euv049"
+        },
+        {
+          "id": "atlas-3-18",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-18 (tr. 95).",
+          "atlas": "fig_3-18"
+        },
+        {
+          "id": "atlas-5-38",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-38 (tr. 171).",
+          "atlas": "fig_5-38"
+        },
+        {
+          "id": "atlas-3-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-12 (tr. 89).",
+          "atlas": "fig_3-12"
         }
       ]
     },
@@ -338,6 +421,85 @@
           "id": "atlas-3-8",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-8 (tr. 85).",
           "atlas": "fig_3-8"
+        }
+      ]
+    },
+    {
+      "marker": "site_ovt_ncc",
+      "title": "NCC kề hai nhĩ và vùng cạnh His nên hiếm là nguồn PVC thất, nhưng là đường vào dự phòng cho nguồn cạnh His",
+      "anatomy": "NCC được xem là cấu trúc kề nhĩ vì tiếp xúc thành trước–giữa của cả nhĩ phải và nhĩ trái; đây là điểm tiếp cận cho vùng cạnh His ở phía trên vách màng (Atlas, Hình 4-18). Ngoại lệ hiếm là phần đáy cơ của chỗ bám sau–bên của thất phải, kề đỉnh vách màng, có thể kéo dài nâng đỡ NCC; quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi giữa người (Hình 3-8, 3-9). Trong loạt 265 bệnh nhân PVC/VT vô căn, nguồn ở NCC chỉ 1 trong 44 ca đốt trong xoang vành (2,3%) (Yamada 2008). Tỷ số R ở II/III nhỏ nhất ở NCC và tỷ số biên độ nhĩ/thất của điện đồ lớn nhất ở NCC (Yamada 2008).",
+      "approach": "Tiếp cận ngược dòng vào NCC khi PVC nghi nguồn cạnh His; chụp ĐM chủ cho thấy NCC so với catheter His (Atlas, Hình 4-18). Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ, thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas, các abstract và các mục 4.1, 4.3, 4.6 của đồng thuận 2019 (Cronin 2019); phần kỹ thuật thủ thuật của đồng thuận chưa đọc được, cần bản PDF.",
+      "tips": [
+        {
+          "text": "PVC có điện thế thất bất thường trên điện đồ His và chuyển đạo II/III không cùng chiều gợi ý nguồn cạnh His, kể cả nguồn ở NCC.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-3-7"
+          ]
+        },
+        {
+          "text": "Với nguồn cạnh His, mapping trong NCC hoặc RCC là phương án thay thế vì gốc ĐM chủ sát vùng này.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-24"
+          ]
+        },
+        {
+          "text": "Đường vào từ NCC hiệu quả và an toàn hơn khi đốt từ phía thất phải có nguy cơ làm tổn thương nút nhĩ thất, như khi bị đẩy sâu vào gốc ĐM chủ.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-2-26"
+          ]
+        },
+        {
+          "text": "Chỉ số R II/III nhỏ nhất và tỷ số biên độ nhĩ/thất lớn nhất gợi ý NCC hơn các xoang khác.",
+          "source": "tài liệu",
+          "cite": [
+            "yamada2008"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Vùng cạnh His có nút nhĩ thất ở phía sau–dưới bó His (khu vực nguy hiểm nhất) và nguy cơ block nhánh phải khi đốt ở khu vực kề bó His (Atlas, Hình 2-25).",
+        "NCC hiếm khi là nguồn PVC thất: trước khi kết luận NCC, cần loại trừ RCC và nguồn nhĩ kề (Atlas, Hình 3-7, 3-8).",
+        "Ngưỡng công suất và dấu hiệu dừng đốt khi gần nút nhĩ thất từ NCC: [CHƯA KIỂM CHỨNG] cần tra thêm."
+      ],
+      "atlas": [
+        "fig_4-18",
+        "fig_3-7",
+        "fig_3-8",
+        "fig_2-24",
+        "fig_2-25",
+        "fig_2-26",
+        "fig_3-9"
+      ],
+      "refs": [
+        {
+          "id": "yamada2008",
+          "citation": "Yamada T, McElderry HT, Doppalapudi H, et al. Idiopathic ventricular arrhythmias originating from the aortic root: prevalence, electrocardiographic and electrophysiologic characteristics, and results of radiofrequency catheter ablation. J Am Coll Cardiol. 2008;52(2):139-147.",
+          "pmid": "18598894",
+          "doi": "10.1016/j.jacc.2008.03.040"
+        },
+        {
+          "id": "cronin2019",
+          "citation": "Cronin EM, Bogun FM, Maury P, et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Heart Rhythm. 2020;17(1):e2-e154.",
+          "pmid": "31085023",
+          "doi": "10.1016/j.hrthm.2019.03.002"
+        },
+        {
+          "id": "atlas-3-7",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 3-7 (tr. 84).",
+          "atlas": "fig_3-7"
+        },
+        {
+          "id": "atlas-2-24",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-24 (tr. 57).",
+          "atlas": "fig_2-24"
+        },
+        {
+          "id": "atlas-2-26",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-26 (tr. 59).",
+          "atlas": "fig_2-26"
         }
       ]
     },
@@ -596,7 +758,7 @@
     {
       "marker": "site_ovt_left_bundle",
       "title": "PVC phân nhánh trái xuất phát từ mạng Purkinje ở vách thất trái và dễ nhầm với PVC cơ nhú",
-      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Vùng đích rộng vì các phân nhánh dạng cây (Hình 5-9). Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do, nên có thể đi từ thất phải sang thất trái qua vách (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng và sát gốc ĐM chủ (Hình 1-14, 5-6). Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có nguồn ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú; QRS rộng và dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
+      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Vùng đích rộng vì các phân nhánh dạng cây (Hình 5-9). Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do, nên có thể đi từ thất phải sang thất trái qua vách (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng và sát gốc ĐM chủ (Hình 1-14, 5-6); marker 3D đặt ở gốc bó nhánh trái ở vách nền, đại diện cho cả hệ phân nhánh nằm xa hơn trong vách. Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có nguồn ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú; QRS rộng và dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
       "approach": "Đích đốt là điện thế phân nhánh (fascicular potential) sớm nhất, ghi trước QRS (Zhang 2019). Atlas không mô tả cách đốt PVC phân nhánh, chỉ mô tả giải phẫu và cách tiếp cận cơ nhú: đường ngược dòng qua van ĐM chủ hướng về gốc cơ nhú dưới–giữa, đường xuyên vách chạy dọc cơ nhú trên–bên; thao tác phức tạp trong thất trái có nguy cơ vướng catheter (Hình 5-15). [CHƯA KIỂM CHỨNG] Đường vào chọn cho PVC phân nhánh, dấu hiệu dừng phát năng lượng, nguy cơ block nhánh: cần đọc toàn văn. Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ, thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas, các abstract và các mục 4.1, 4.3, 4.6 của đồng thuận 2019 (Cronin 2019); phần kỹ thuật thủ thuật của đồng thuận chưa đọc được, cần bản PDF.",
       "tips": [
         {
