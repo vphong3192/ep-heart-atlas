@@ -1,0 +1,104 @@
+{
+  "id": "af",
+  "name": "Rung nhĩ (AF)",
+  "status": "draft",
+  "camera": {
+    "view": "ap",
+    "azimuth": 180,
+    "elevation": 10
+  },
+  "highlight": [
+    "left_atrium",
+    "lspv",
+    "lipv",
+    "rspv",
+    "ripv",
+    "esophagus"
+  ],
+  "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
+  "sites": [
+    {
+      "marker": "site_af_lspv_antrum",
+      "name": "Vùng tiền đình TM phổi trái trên",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Vùng tiền đình TM phổi trái trên nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [
+        "fig_2-9",
+        "fig_2-10"
+      ],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_af_rspv_antrum",
+      "name": "Vùng tiền đình TM phổi phải trên",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Vùng tiền đình TM phổi phải trên nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_af_roof",
+      "name": "Đường mái nhĩ trái",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Đường mái nhĩ trái nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_af_mitral_isthmus",
+      "name": "Eo van hai lá",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Eo van hai lá nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    }
+  ]
+}

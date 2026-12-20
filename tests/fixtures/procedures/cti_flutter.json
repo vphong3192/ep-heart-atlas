@@ -1,0 +1,79 @@
+{
+  "id": "cti_flutter",
+  "name": "Cuồng nhĩ phụ thuộc CTI",
+  "status": "draft",
+  "camera": "rao30",
+  "highlight": [
+    "cti",
+    "eustachian_ridge",
+    "tricuspid_annulus",
+    "ivc"
+  ],
+  "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
+  "sites": [
+    {
+      "marker": "site_flutter_cti",
+      "name": "Vị trí thử nghiệm: giữa eo CTI",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Vị trí thử nghiệm: giữa eo CTI nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [
+        "fig_2-15",
+        "fig_2-16"
+      ],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_flutter_cti_tv_end",
+      "name": "Đầu van ba lá của eo CTI",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Đầu van ba lá của eo CTI nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    },
+    {
+      "marker": "site_flutter_cti_ivc_end",
+      "name": "Đầu IVC của eo CTI",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Đầu IVC của eo CTI nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    }
+  ],
+  "cut": "cti"
+}
