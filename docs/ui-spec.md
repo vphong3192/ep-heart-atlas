@@ -40,7 +40,7 @@ Xem nhanh giao diện với dữ liệu giữ chỗ: chạy server tĩnh rồi m
 │ 1 AVNRT     │                                              │ khẳng định     │
 │ 2 Cuồng nhĩ │          khung 3D  (#viewport)               │ Hình Atlas +   │
 │ 3 Rung nhĩ  │                                              │ nguồn          │
-│ 4 Đường phụ │ [Mặt cắt][Lớp]                  chú giải     │ Giải phẫu…     │
+│ 4 Đường phụ │ [Mặt cắt][Lớp][Chú giải]                     │ Giải phẫu…     │
 │ 5 PVC       │                                              │ Tip & trick…   │
 │ #procedure-nav            #stage                   #panel (400 px)         │
 └───────────────────────────────────────────────────────────────┘
@@ -49,7 +49,7 @@ Thanh trái 288 px dạng mục lục sách (số thứ tự, tên đậm, mô t
 
 ### Điện thoại (390 × 844)
 - Khung 3D phủ toàn màn hình. Đầu trang: tên app (trái) + nút **Thủ thuật** (phải, ≥ 44 px) mở danh sách thả xuống (cùng `#procedure-nav`).
-- Thanh công cụ nổi, 2 hàng, nút ≥ 44 px: hàng 1 góc chiếu (RAO 30° · LAO 45° · AP); hàng 2 Tự xoay · Đặt lại · Mặt cắt · Lớp · Chú giải. Mặt cắt, Lớp, Chú giải mở bảng nhỏ dưới thanh công cụ.
+- Thanh công cụ nổi, 2 hàng, nút ≥ 44 px: hàng 1 góc chiếu (RAO 30° · LAO 45° · AP); hàng 2 Tự xoay · Đặt lại · Mặt cắt · Lớp · Chú giải. Mặt cắt, Lớp, Chú giải mở bảng nhỏ dưới thanh công cụ. Trên máy tính ba nút này nằm góc dưới trái khung 3D và bảng mở lên phía trên.
 - Panel nội dung là bảng trượt từ dưới lên, **3 nấc**: `collapsed` (96 px, chỉ hiện tiêu đề 2 dòng), `half` (52 % chiều cao), `full` (đến dưới đầu trang). Bấm hoặc kéo tay nắm `#panel-handle` để đổi nấc. Khi chọn thủ thuật, panel tự lên `half`.
 - Kéo xoay mặt cắt tự do **không** có trên điện thoại (`.only-desktop`).
 
@@ -85,7 +85,7 @@ Mục `draft` không hiện khi không bật `?preview=1` (D lọc trước khi 
 | `#toolbar`; `#toolbar-views` (`button[data-view]`), `#toolbar-actions` (`#btn-autorotate`, `#btn-reset-view`), `#toolbar-tools` (`#btn-cut`, `#btn-layers`, `#btn-legend`) | thanh công cụ |
 | `#popover-cut`: `input[name="cut"]` (`none` `four-chamber` `short-axis` `transseptal` `cti`), `#cut-slider`, `#cut-free` (`.only-desktop`) | mặt cắt |
 | `#popover-layers`: `#layer-list`, `#ra-door` | lớp, mở thành tự do nhĩ phải |
-| `#legend` | chú giải (luôn hiện trên máy tính, bảng nhỏ trên điện thoại) |
+| `#legend` | chú giải, **thu gọn sẵn** trên cả máy tính và điện thoại; mở bằng `#btn-legend` (bảng nhỏ nền trắng, viền mảnh) để không che mô hình |
 | `#panel` (`data-sheet="collapsed|half|full"`), `#panel-handle`, `#panel-body` | panel nội dung |
 | `#panel-empty`, `#panel-procedure`, `#panel-site` | ba trạng thái panel |
 | `#proc-kicker` `#proc-title` `#proc-overview` `#site-list` | thủ thuật; mỗi vị trí `button[data-site="<marker>"]` |
@@ -147,7 +147,7 @@ Thứ tự trong `#panel-site` (bằng chứng trước, lời giải thích sau
 ### Hình Atlas
 - Chủ dự án đã xin được phép dùng Atlas cho mục đích giáo dục (xác nhận trong thread luồng A, 2026-12-20): được trích hình và chú thích. **Nguồn ghi một lần trong hộp Giới thiệu**, không bắt buộc ghi nguồn đầy đủ ở từng hình. Điều chỉnh so với mục 9 của project instructions (CC BY-NC-ND 4.0 không còn là căn cứ; bên cấp phép: [CẦN DUYỆT]).
 - `<figure class="atlas-figure">`: ảnh hiển thị nguyên vẹn (`width:100%; height:auto`), không cắt, không bo, không lớp HTML/CSS phủ lên ảnh, không nhãn/mũi tên đè lên, không ghép hình (các điều này chủ dự án chưa nới).
-- `<figcaption>`: chú thích gốc tiếng Anh nguyên văn (`.atlas-orig`); dòng `.atlas-source` (12 px xám) là **tùy chọn**, nên chỉ ghi số hình và trang (ví dụ "Hình 3-6, tr. 52") để dễ đối chiếu sách. D chỉ truyền `source` khi có.
+- `<figcaption>`: chú thích gốc tiếng Anh nguyên văn (`.atlas-orig`); với hình ngoài Atlas, ghi chú tiếng Việt của dự án (`note`) là `.atlas-note`: vạch trái navy 2 px, chữ ink 14 px, nằm dưới chú thích gốc để không lẫn với nó; dòng `.atlas-source` (12 px xám) là **tùy chọn**, nên chỉ ghi số hình và trang (ví dụ "Hình 3-6, tr. 52") để dễ đối chiếu sách. D chỉ truyền `source` khi có.
 - Chú thích của dự án đặt trên mô hình 3D hoặc trong văn bản panel, không đặt trên ảnh.
 
 ## 9. Màu 3D (`js/theme.js`)

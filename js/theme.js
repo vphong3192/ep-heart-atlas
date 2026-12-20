@@ -22,11 +22,15 @@ export const THEME = Object.freeze({
 
   scene: Object.freeze({
     background: BRAND.pale,       /* trùng nền khung 3D (--pale) */
-    ambient: { color: 0xFFFFFF, intensity: 0.85 },
-    key:     { color: 0xFFFFFF, intensity: 0.75, position: [2, 3, 4] },
-    fill:    { color: 0xFFFFFF, intensity: 0.25, position: [-3, -1, -2] }
+    ambient: { color: 0xFFFFFF }, /* màu đèn bán cầu (cường độ: look.hemi) */
+    key:     { color: 0xFFFFFF }, /* màu đèn chính và đèn viền (cường độ: look.key, look.rim) */
+    ground:  0xD9CFC9,            /* màu "đất" của đèn bán cầu, theo bản mẫu đã duyệt */
+    /* Đèn và độ bóng khớp bản mẫu chủ dự án đã duyệt (chuyển từ LOOK của config.js theo yêu cầu của D) */
+    look: Object.freeze({
+      hemi: 1.35, key: 1.6, rim: 0.55, keyOffset: [6, 10, 4], rimLift: 8,
+      roughness: 0.55, clearcoat: 0.25, clearcoatRoughness: 0.45
+    })
   }),
-
   /* Màu theo NHÓM giải phẫu (bảng lai). Mã khớp --c3d-* trong css/tokens.css (dùng cho chú giải HTML). */
   groups: Object.freeze({
     ventricle:  0xD98A78,  /* cơ tâm thất */

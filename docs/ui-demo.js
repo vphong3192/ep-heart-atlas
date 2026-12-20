@@ -22,6 +22,7 @@
     figures: [{
       placeholder: '[Hình Atlas giữ chỗ, hiển thị nguyên vẹn, tỉ lệ gốc]',
       caption: '[Chú thích gốc tiếng Anh nguyên văn của hình]',
+      note: '[Giữ chỗ] Ghi chú tiếng Việt của dự án, tách khỏi chú thích gốc.',
       source: 'Hình [số], tr. [trang]'
     }],
     anatomy: '[Giữ chỗ] Một đến hai câu mô tả giải phẫu liên quan, viết ngắn, thực hành.',

@@ -82,12 +82,10 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - `css/tokens.css`: thêm `--c3d-*` cho chú giải; chú giải HTML liệt kê các nhóm màu; `docs/ui-spec.md` mục 1 và 9 ghi ngoại lệ so với mục 6.
 - Việc cho D: dùng `siteSpec(true).halo/haloScale` để vẽ viền trắng; dùng `THEME.gizmo` thay `THEME.roles.valve.color` trong `js/clipping.js` (`tc.setColors`); xem lại màu nền khung 3D khi có GLB của E. **D đã làm (2026-12-20)**; nền khung 3D `--pale` giữ nguyên, hợp với GLB.
 
-## Yêu cầu của D cho luồng F (2026-12-20)
-- Đèn và độ bóng của GLB đang lấy cường độ từ `LOOK` trong `js/config.js` (bán cầu 1,35; đèn chính 1,6 bám camera; đèn viền 0,55; độ nhám 0,55; clearcoat 0,25/0,45) để khớp bản mẫu chủ dự án đã duyệt. Đề nghị F chuyển vào `THEME.scene.look = { hemi, key, rim, keyOffset, rimLift, roughness, clearcoat, clearcoatRoughness }`, kèm `THEME.scene.ground` (màu đất của đèn bán cầu, bản mẫu dùng #D9CFC9; hiện D lấy `THEME.groups.other`). Khi có, D tự dùng giá trị của F, không cần sửa code.
-- Chú giải 3D đang mở sẵn và che góc dưới phải của tim ở khung nhìn mặc định (máy tính). Đề nghị F thu gọn chú giải mặc định (bấm để mở) hoặc đặt ở vị trí không chồng lên tim. D đã lùi camera ~16 % để thấy trọn mỏm tim.
-- `THEME.scene.ambient/key/fill` cũ: D chỉ còn dùng màu `ambient.color`, `key.color`; cường độ cũ không còn tác dụng.
-
-- Hình ngoài Atlas: ghi chú của dự án (`note_vi`) đang hiển thị bằng `<p class="atlas-orig atlas-note">` (D thêm một dòng vào `atlasFigure` trong khối SHELL của `index.html`). Đề nghị F tạo kiểu riêng cho `.atlas-note` để phân biệt với chú thích gốc (vd. màu `--gray`, nghiêng, hoặc vạch trái mảnh).
+## Yêu cầu của D cho luồng F (2026-12-20): đã xử lý
+- `js/theme.js`: thêm `THEME.scene.look` (hemi, key, rim, keyOffset, rimLift, roughness, clearcoat, clearcoatRoughness) và `THEME.scene.ground` (#D9CFC9); bỏ cường độ và `fill` cũ của `scene.ambient/key`. D đã đọc sẵn các khóa này nên không cần sửa code; có thể xóa `LOOK` trong `js/config.js` khi tiện.
+- Chú giải 3D thu gọn sẵn (bấm nút "Chú giải" ở góc dưới trái để mở), không còn che góc dưới phải của tim.
+- `.atlas-note` có kiểu riêng (vạch trái navy 2 px) để tách khỏi chú thích gốc.
 
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
