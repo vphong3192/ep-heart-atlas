@@ -33,6 +33,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Aortomitral continuity (AMC) | vùng liên tục ĐM chủ–van hai lá (AMC) | theo mục 7; Atlas ghi đây là màn sợi, không có cơ [CẦN DUYỆT] |
 | Left ostial process | mỏm lỗ trái | [CẦN DUYỆT] |
 | Left coronary fossa | hố vành trái | [CẦN DUYỆT] |
+| Pulmonary sinus (of Valsalva); left adjacent pulmonary sinus | xoang Valsalva của ĐM phổi; xoang Valsalva trái kề của ĐM phổi | chủ dự án chốt 2026-12-20: dùng đầy đủ, không rút gọn thành "xoang phổi" |
 | Arteriovenous triangle | tam giác động–tĩnh mạch | [CẦN DUYỆT] |
 | Great cardiac vein (GCV) | tĩnh mạch tim lớn | |
 | Maximum deflection index (MDI) | chỉ số độ lệch tối đa | [CẦN DUYỆT] |

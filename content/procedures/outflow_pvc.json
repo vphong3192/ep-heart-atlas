@@ -20,13 +20,13 @@
     "lad"
   ],
   "cut": "short-axis",
-  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng ổ khởi phát có thể nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi trái kề, ba xoang Valsalva ĐM chủ (lá vành trái – LCC, lá vành phải – RCC, lá không vành – NCC), tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều vị trí nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ, và một số nằm sát bó His. Nội dung tập trung vào quan hệ giải phẫu giữa các cấu trúc này.",
+  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng ổ khởi phát có thể nằm ở nhiều cấu trúc sát nhau: RVOT, xoang Valsalva trái kề của ĐM phổi, ba xoang Valsalva ĐM chủ (lá vành trái – LCC, lá vành phải – RCC, lá không vành – NCC), tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều vị trí nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ, và một số nằm sát bó His. Nội dung tập trung vào quan hệ giải phẫu giữa các cấu trúc này.",
   "sites": [
     {
       "marker": "site_ovt_rvot",
       "title": "Vùng 'vách trước' của RVOT thực chất là thành tự do mỏng kề LAD; RVOT nằm trước và trái gốc ĐM chủ",
-      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là ổ khởi phát ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
-      "approach": "Từ thân RVOT lên xoang phổi; phía sau–bên có thể nhìn thấy từ RCC qua lớp mô sợi mỏng (Atlas, Hình 3-15, 3-16).",
+      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là ổ khởi phát ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
+      "approach": "Từ thân RVOT lên xoang Valsalva của ĐM phổi; phía sau–bên có thể nhìn thấy từ RCC qua lớp mô sợi mỏng (Atlas, Hình 3-15, 3-16).",
       "tips": [
         {
           "text": "Dùng hướng vector để đoán ổ khởi phát: PVC từ LVOT cho sóng R cao ở V1–V2, từ RVOT cho sóng S ở V1–V2.",
@@ -54,7 +54,7 @@
       "pitfalls": [
         "Thành tự do giữa của RVOT, gần chỗ bám trước của thất phải, mỏng và kề LAD: là một trong các vị trí thường gặp thủng thất phải và tổn thương LAD (Atlas, Hình 3-20).",
         "Tại vị trí vách trước của RVOT, LAD nằm khoảng 2–3 cm dưới van phổi theo siêu âm trong buồng tim (ICE) và bản đồ 3D (Benhayon 2017, báo cáo hai ca).",
-        "Xoang phổi trái kề nằm sát thân chung ĐM vành trái và LAD (Atlas, Hình 3-10, 3-18)."
+        "Xoang Valsalva trái kề của ĐM phổi nằm sát thân chung ĐM vành trái và LAD (Atlas, Hình 3-10, 3-18)."
       ],
       "atlas": [
         "fig_3-26",
@@ -107,19 +107,19 @@
     },
     {
       "marker": "site_ovt_pulmonary_sinus",
-      "title": "Xoang phổi trái kề là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
-      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho ổ khởi phát ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Các xoang phổi trái và phải cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
-      "approach": "Tam giác gian lá của xoang phổi trái kề và phải kề nằm sát tam giác gian lá LCC–RCC của gốc ĐM chủ (Atlas, Hình 5-30).",
+      "title": "Xoang Valsalva trái kề của ĐM phổi là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
+      "anatomy": "Xoang Valsalva trái kề của ĐM phổi là xoang nằm sau–dưới nhất trong ba xoang Valsalva của ĐM phổi, là điểm tiếp cận cho ổ khởi phát ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang Valsalva trái kề của ĐM phổi (Hình 3-17, 3-18). Các xoang Valsalva trái và phải của ĐM phổi cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang Valsalva trái kề và phải kề của ĐM phổi phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang Valsalva trái kề của ĐM phổi là thành trước của hố vành trái (Hình 4-2).",
+      "approach": "Tam giác gian lá của xoang Valsalva trái kề và phải kề của ĐM phổi nằm sát tam giác gian lá LCC–RCC của gốc ĐM chủ (Atlas, Hình 5-30).",
       "tips": [
         {
-          "text": "Xoang phổi trái kề là vị trí tiếp cận cho ổ khởi phát ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
+          "text": "Xoang Valsalva trái kề của ĐM phổi là vị trí tiếp cận cho ổ khởi phát ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
           "source": "tài liệu",
           "cite": [
             "atlas-5-38"
           ]
         },
         {
-          "text": "Ở 20 bệnh nhân có ổ khởi phát ở ĐM phổi trên van (không riêng xoang phổi trái kề), ECG không phân biệt được với RVOT vách; điểm khởi phát nằm trung bình 10,8 mm trên van phổi (độ lệch chuẩn 15,1).",
+          "text": "Ở 20 bệnh nhân có ổ khởi phát ở ĐM phổi trên van (không riêng xoang Valsalva trái kề của ĐM phổi), ECG không phân biệt được với RVOT vách; điểm khởi phát nằm trung bình 10,8 mm trên van phổi (độ lệch chuẩn 15,1).",
           "source": "tài liệu",
           "cite": [
             "zhang2016"
@@ -127,8 +127,8 @@
         }
       ],
       "pitfalls": [
-        "Thân chung ĐM vành trái và LAD ôm sát xoang phổi trái kề; Atlas nêu cần chụp mạch vành để xác định đường đi của chúng trước khi đốt trong xoang này (Hình 3-10, 3-18).",
-        "Ổ khởi phát trong xoang phổi và ổ khởi phát RVOT vách khó phân biệt bằng ECG, ổ khởi phát ở ĐM phổi trên van (Zhang 2016)."
+        "Thân chung ĐM vành trái và LAD ôm sát xoang Valsalva trái kề của ĐM phổi; Atlas nêu cần chụp mạch vành để xác định đường đi của chúng trước khi đốt trong xoang này (Hình 3-10, 3-18).",
+        "Ổ khởi phát trong xoang Valsalva của ĐM phổi và ổ khởi phát RVOT vách khó phân biệt bằng ECG, ổ khởi phát ở ĐM phổi trên van (Zhang 2016)."
       ],
       "atlas": [
         "fig_3-10",
@@ -344,7 +344,7 @@
     {
       "marker": "site_ovt_lcc_rcc_commissure",
       "title": "Tam giác gian lá LCC–RCC là cấu trúc dưới lá van, chỉ phần sàn có cơ nâng nên VA vùng này cần tiếp cận từ dưới lá van",
-      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ sàn có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang Valsalva (11,4%) trong loạt của Yamada 2008. Theo Cheung 2019, VA ở chỗ nối LCC–RCC nhiều khả năng xuất phát từ mô ở mức chỗ nối thất–động mạch, ngay dưới sàn tam giác gian lá; việc gọi tên ổ khởi phát theo xoang có thể tuỳ ý, phụ thuộc vào cách lập bản đồ từ trên hay từ dưới lá van.",
+      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ sàn có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang Valsalva trái kề và phải kề của ĐM phổi phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang Valsalva (11,4%) trong loạt của Yamada 2008. Theo Cheung 2019, VA ở chỗ nối LCC–RCC nhiều khả năng xuất phát từ mô ở mức chỗ nối thất–động mạch, ngay dưới sàn tam giác gian lá; việc gọi tên ổ khởi phát theo xoang có thể tuỳ ý, phụ thuộc vào cách lập bản đồ từ trên hay từ dưới lá van.",
       "approach": "Từ dưới lá van, ở sàn tam giác gian lá (Atlas, Hình 5-32); phía trên là tam giác gian lá của gốc ĐM phổi (Hình 5-30).",
       "tips": [
         {
@@ -365,7 +365,7 @@
       ],
       "pitfalls": [
         "Ổ khởi phát trong thành: hoạt hoá rộng, hoạt hoá sớm nhất dưới 30 ms và thời điểm bằng nhau giữa nội mạc với thượng tâm mạc; điện đồ là điện đồ xa (Atlas, Hình 5-31).",
-        "Tam giác gian lá nằm sát thân chung ĐM vành trái và xoang phổi trái kề (Atlas, Hình 3-10, 5-29)."
+        "Tam giác gian lá nằm sát thân chung ĐM vành trái và xoang Valsalva trái kề của ĐM phổi (Atlas, Hình 3-10, 5-29)."
       ],
       "atlas": [
         "fig_5-28",
@@ -464,7 +464,7 @@
       "marker": "site_ovt_lv_summit",
       "title": "LV summit nằm ngay dưới thân chung ĐM vành trái; chỉ phần dưới tĩnh mạch tim lớn tiếp cận được dễ",
       "anatomy": "LV summit là điểm cao nhất của thất trái dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2). Về mặt thượng tâm mạc, LV summit là vùng hình tam giác: đỉnh tại chỗ chia LAD và ĐM mũ, đáy là cung từ nhánh vách đầu tiên của LAD tới ĐM mũ (Cheung 2019). Tĩnh mạch tim lớn chia đôi vùng này thành phần nền (phía trong), gần thân chung ĐM vành trái và có mỡ thượng tâm mạc, và phần đỉnh (phía ngoài); mối quan hệ giữa tĩnh mạch tim lớn và ĐM vành thay đổi nhiều (Cheung 2019). Các nhánh thông của tĩnh mạch tim lớn đi trên thượng tâm mạc vùng này, còn các tĩnh mạch xuyên vách dẫn lưu cơ trong thành phía dưới LV summit (Cheung 2019). PVC từ đây phát sinh ngay dưới thân chung (Hình 5-29). Có bốn rìa: rìa vách là chỗ bám trên của thất phải, đối diện thành tự do sau của phễu; rìa ĐM chủ đối diện LCC và tam giác gian lá LCC–RCC; rìa van hai lá đối diện vòng van; rìa bên không có cấu trúc đối ứng (Hình 5-22). Hố vành trái, chứa mỡ thượng tâm mạc dày, nằm giữa tiểu nhĩ trái và LV summit, và chứa ĐM vành trái, tĩnh mạch tim lớn và tĩnh mạch liên thất trước (Hình 5-26, 4-2). Tam giác động–tĩnh mạch, tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước, là vùng 'không tiếp cận' chỉ đến được bằng phẫu thuật hoặc thượng tâm mạc (Hình 5-25). Mô hình sáu đoạn: đoạn 5–6 là LV summit thật, đoạn 1–2 ngay dưới LCC, đoạn 3–4 nằm trong thành (Hình 5-36). Tĩnh mạch tim lớn chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
-      "approach": "Bốn vị trí tiếp cận: (1) từ LCC, thấy liềm cơ; (2) dưới lá van; (3) nội mạc, phía dưới lá van; (4) thượng tâm mạc qua hệ tĩnh mạch vành (Atlas, Hình 5-33, 5-34). Rìa vách nhìn từ chỗ bám trên của thất phải, thành tự do sau thất phải và xoang phổi trái kề (Hình 5-38).",
+      "approach": "Bốn vị trí tiếp cận: (1) từ LCC, thấy liềm cơ; (2) dưới lá van; (3) nội mạc, phía dưới lá van; (4) thượng tâm mạc qua hệ tĩnh mạch vành (Atlas, Hình 5-33, 5-34). Rìa vách nhìn từ chỗ bám trên của thất phải, thành tự do sau thất phải và xoang Valsalva trái kề của ĐM phổi (Hình 5-38).",
       "tips": [
         {
           "text": "Phía vách của LV summit, gần V1–V2, có thể cho dạng LBBB với chuyển tiếp V3 đột ngột; theo Atlas, phía van hai lá thường cho R đồng pha và QRS rộng hơn.",
