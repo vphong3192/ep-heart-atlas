@@ -55,3 +55,4 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Inferoseptal process | mỏm vách dưới (thất trái) | [CẦN DUYỆT] |
 | Crux of the heart | vùng gặp nhau của bốn buồng tim (crux); không phải một điểm giao duy nhất | [CẦN DUYỆT]; theo Shivkumar 2025 |
 | Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | [CẦN DUYỆT] |
+| Anteroseptal (AP) | trước vách (Atlas gọi là vùng cạnh vách phía trên, superior paraseptal) | |
