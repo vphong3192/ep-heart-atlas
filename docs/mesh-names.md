@@ -4,7 +4,7 @@ Sinh tự động bằng `node tests/gen-mesh-names.mjs` từ `js/heart-proc.js`
 
 - **Đặc/kín** (`capped`): tham gia tô đặc mặt cắt; mesh phải kín (watertight). Mảnh hở (mốc, vòng van, lá van, vách) không tô đặc: trong GLB đặt `extras: {"capped": false}`.
 - **Cửa**: `ra_free_wall` có `userData.door`; trong GLB cần gốc xoay (origin) tại bản lề đứng ở mép sau của cửa sổ thành tự do.
-- Vai trò màu lấy từ `js/theme.js` theo tên (cột "Vai trò"); tên chưa có quy tắc đang được D ánh xạ tạm (xem `docs/STATUS.md`).
+- Vai trò màu lấy từ `js/theme.js` theo tên (cột "Vai trò").
 
 Tổng 44 mesh, 75356 tam giác (tim tạm).
 

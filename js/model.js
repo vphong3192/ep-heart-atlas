@@ -9,10 +9,7 @@ import { buildHeart, HEART_CENTER } from './heart-proc.js';
 import { MODEL_URL, MARKER_SCALE, MODEL_SIZE } from './config.js';
 import { labelOf } from './labels-vi.js';
 
-/* Tên mesh chưa có quy tắc trong js/theme.js (luồng F): ánh xạ tạm sang vai trò có sẵn của theme.
-   Yêu cầu F thêm quy tắc rồi xóa bảng này (ghi tại docs/STATUS.md). */
-const EXTRA_ROLE = { aortomitral_continuity: 'landmark', lv_summit: 'landmark', left_bundle_branch: 'landmark' };
-const roleFor = (n) => EXTRA_ROLE[n] || roleOf(n);
+const roleFor = roleOf;
 
 /* Mesh đặc, kín: tham gia tô đặc mặt cắt. Mảnh hở (mốc, vòng van, lá van, vách) thì không. */
 const OPEN_ROLES = new Set(['landmark', 'valve', 'septum']);
@@ -20,16 +17,7 @@ const OPEN_ROLES = new Set(['landmark', 'valve', 'septum']);
 /* Nhãn 3D cho cấu trúc nguy hiểm: [mesh, vị trí neo (hoặc hàm), nhãn] */
 const LABEL_TEXT = (n) => DANGER_LABELS[n] || labelOf(n);
 
-function specOf(name, state) {
-  const role = roleFor(name);
-  if (EXTRA_ROLE[name]) {
-    const base = THEME.roles[role], s = { role, color: base.color, opacity: base.opacity, roughness: base.roughness, outline: null };
-    if (state.highlighted) { s.color = THEME.highlight.color; s.roughness = THEME.highlight.roughness; }
-    if (state.dimmed && !state.highlighted) s.opacity = THEME.dim.opacity;
-    return s;
-  }
-  return specFor(name, state);
-}
+const specOf = (name, state) => specFor(name, state);
 
 /* ---------- Viền đứt nét cho cấu trúc nguy hiểm: vỏ lật mặt, bỏ từng sọc theo tọa độ màn hình ---------- */
 function outlineMaterial() {
@@ -193,11 +181,10 @@ function createModel(stage, built) {
     stage.requestRender();
   }
 
-  /* Khi có mặt cắt, cấu trúc bị làm mờ vẫn phải đủ rõ để đọc mặt cắt: sàn độ mờ DIM_CUT (yêu cầu F đưa vào theme, xem STATUS.md) */
-  const DIM_CUT = 0.55;
+  /* Khi có mặt cắt, cấu trúc bị làm mờ vẫn phải đủ rõ để đọc mặt cắt: sàn độ mờ THEME.dim.opacityCut */
   const opacityOf = (name) => {
     const s = state[name], spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
-    return (clipActive && s.dimmed ? Math.max(spec.opacity, DIM_CUT) : spec.opacity) * s.opacity;
+    return (clipActive && s.dimmed ? Math.max(spec.opacity, THEME.dim.opacityCut) : spec.opacity) * s.opacity;
   };
   function paint(name) {
     const m = meshes[name], s = state[name];

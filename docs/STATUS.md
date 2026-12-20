@@ -30,11 +30,10 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Khối script "SHELL" cuối `index.html` hiện do F viết; D chưa chuyển, chỉ thêm importmap và `<script type="module" src="js/app.js">`.
 - Màu 3D lấy từ `js/theme.js` (`specFor`, `siteSpec`); không đặt màu trong code scene.
 
-## Yêu cầu của D cho luồng F
-- `js/theme.js` thiếu quy tắc cho 3 tên mesh mới: `aortomitral_continuity`, `lv_summit` → `landmark`; `left_bundle_branch` → `landmark` (hoặc vai trò riêng nếu F muốn). D đang ánh xạ tạm trong `js/model.js` (`EXTRA_ROLE`); khi F thêm quy tắc thì D xóa bảng tạm.
-- Khi có mặt cắt, cấu trúc bị làm mờ ở 0,25 khó đọc mặt cắt; D tạm dùng sàn độ mờ 0,55 (`DIM_CUT` trong `js/model.js`). Đề nghị F thêm `THEME.dim.opacityCut`.
-- Nhãn 3D (nguy hiểm) hiện là sprite dựng từ `THEME.danger.label`; nếu F muốn cỡ chữ/độ lớn khác, ghi vào đây.
-- `docs/ui-spec.md` ghi id mặc định `flutter`, `ovt` trong HTML; D thay danh sách bằng `EPUI.renderProcedureList` với mã `cti_flutter`, `outflow_pvc` (khớp luồng A/B). Nên cập nhật HTML mặc định cho khớp.
+## Đã xử lý yêu cầu của D (2026-12-20)
+- `theme.js`: thêm quy tắc `landmark` cho `aortomitral_continuity`, `lv_summit`, `left_bundle_branch`; thêm `THEME.dim.opacityCut` = 0,55. D đã xóa bảng `EXTRA_ROLE` và `DIM_CUT` tạm trong `js/model.js` (dùng `specFor` và `THEME.dim.opacityCut`).
+- HTML mặc định đã đổi mã thủ thuật cho khớp luồng A/B: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`.
+- Cỡ chữ/độ lớn nhãn 3D nguy hiểm: F không yêu cầu thay đổi, D giữ sprite hiện tại.
 
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
@@ -52,7 +51,6 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Giữ phần ghi tên "Chủ dự án và người duyệt nội dung chuyên môn: BS V.Phong" trong hộp Giới thiệu không? [CẦN DUYỆT]
 - Hộp Giới thiệu ghi "dùng với sự cho phép cho mục đích giáo dục", chưa nêu tên bên cấp phép. Chủ dự án cho biết đã xin được phép; bổ sung tên bên cấp phép nếu muốn. [CẦN DUYỆT]
 - Ghi nguồn Atlas một lần ở Giới thiệu, không ghi từng hình (theo chủ dự án 2026-12-20). Dòng nguồn từng hình là tùy chọn.
-- Mã (`id`) thủ thuật mặc định trong HTML (`avnrt`, `flutter`, `af`, `ap`, `ovt`) chỉ là đề xuất; luồng B quyết định khi đặt tên `content/procedures/<id>.json`.
 
 ## Trạng thái thủ thuật (nội dung)
 Chưa có (luồng B chưa chạy). App đọc được bản thử `tests/fixtures/procedures/` (nội dung giữ chỗ, không phải chuyên môn).
