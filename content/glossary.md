@@ -47,3 +47,19 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Pouch (của eo CTI) | túi thừa | chủ dự án chỉnh 2026-12-20 |
 | Trabeculation / ridge | bè cơ / gờ | |
 | "Injury has been reported" | y văn vẫn ghi nhận ... (viết tự nhiên, không dịch từng chữ "đã được báo cáo") | chủ dự án chỉnh 2026-12-20 |
+| Myocardial sleeve (của tĩnh mạch phổi) | bao cơ (myocardial sleeve) | [CẦN DUYỆT] |
+| Left atrial ridge / warfarin (Coumadin) ridge | gờ nhĩ trái / gờ warfarin | [CẦN DUYỆT]; Atlas dùng cả hai tên |
+| Septopulmonary bundle / septoatrial bundle | bó vách–phổi / bó vách–nhĩ | [CẦN DUYỆT] |
+| Intercaval bundle | bó liên tĩnh mạch chủ | [CẦN DUYỆT] |
+| Carina (giữa hai TM phổi cùng bên) | carina (chỗ chia giữa hai TM phổi cùng bên) | [CẦN DUYỆT]; giữ nguyên từ gốc |
+| Antrum (của TM phổi) | antrum TM phổi | [CẦN DUYỆT]; giữ nguyên từ gốc |
+| Posterior interatrial groove (Waterston's groove) | rãnh liên nhĩ sau (rãnh Waterston) | [CẦN DUYỆT] |
+| Ganglionated plexus (GP) | đám rối hạch | [CẦN DUYỆT] |
+| Vein / ligament / bundle of Marshall | tĩnh mạch Marshall / dây chằng Marshall / bó Marshall | [CẦN DUYỆT] |
+| Pericardial fat pad (quanh tĩnh mạch phổi) | đệm mỡ quanh tĩnh mạch phổi | [CẦN DUYỆT] |
+| Atrioesophageal fistula (AEF) | dò nhĩ–thực quản | [CẦN DUYỆT] |
+| Left atrial roof / dome; posterior wall; floor | trần nhĩ trái; thành sau nhĩ trái; sàn nhĩ trái | [CẦN DUYỆT]; "trần"/"sàn" theo quy ước đã chốt, không dùng "mái"/"đáy" |
+| Mitral isthmus | eo van hai lá | theo mục 3 của project; nằm ở tiền đình nhĩ trái |
+| Posterior wall box (isolation) | hộp thành sau (cô lập thành sau) | [CẦN DUYỆT] |
+| Differential pacing | tạo nhịp phân biệt | [CẦN DUYỆT] |
+| Far-field (signal) | điện thế xa | [CẦN DUYỆT] |
