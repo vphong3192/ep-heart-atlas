@@ -8,8 +8,8 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Cavotricuspid isthmus (CTI) | eo tĩnh mạch chủ dưới–van ba lá | theo mục 4 |
 | Slow pathway / fast pathway | đường chậm / đường nhanh | |
 | Triangle of Koch | tam giác Koch | |
-| Tendon of Todaro | gân Todaro | [CẦN DUYỆT] |
-| Coronary sinus (CS) ostium | ostium xoang vành | giữ "ostium" [CẦN DUYỆT] |
+| Tendon of Todaro | dây chằng Todaro | chủ dự án xác nhận 2026-12-20 |
+| Coronary sinus (CS) ostium | lỗ xoang vành | chủ dự án xác nhận 2026-12-20; mesh `cs_ostium` |
 | Membranous septum | vách màng | |
 | Central fibrous body | thân sợi trung tâm | [CẦN DUYỆT] |
 | Inferior pyramidal space | không gian tháp dưới | [CẦN DUYỆT] |
