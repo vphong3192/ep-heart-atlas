@@ -2,7 +2,7 @@
 
 Luồng C, 2026-12-20 (đợt 4). Rà soát bản `af.json` trên nhánh PR #16 (`claude/project-thread-woxrz0`), trạng thái `draft`, kèm ghi chú nguồn `docs/af-ghi-chu-nguon.md`. Không sửa file nội dung; đề xuất sửa nằm ở cột cuối để luồng B3 áp dụng sau khi anh duyệt. Bản hiện tại giữ nguyên cách anh đã sửa; chỉ nêu chỗ sai, thiếu nguồn hoặc dễ đọc nhầm.
 
-**Kết luận ngắn:** không có nhận định sai. Số liệu trong 8 vị trí khớp nguồn. Có 7 mục **CẦN SỬA**, đều là diễn đạt mạnh hơn nguồn hoặc thiếu nhất quán, không phải sai số liệu: F3 (hai khoảng độ dày khác phương pháp), F6 ("dày hơn" so với "nổi rõ hơn"), F10 ("kém ổn định nhất"), F27 ("bóng áp lạnh" so với "thiết bị dạng bóng"), F32 (thiếu `fig_2-14` trong `atlas[]`), F54 (tiêu đề sàn) và F57 (tiêu đề eo van hai lá). Có 1 tip kinh nghiệm không kiểm chứng được (F21). Hai con số của Tzeis 2024 là số dẫn lại từ bài khác nên ghi như vậy (F35, F48).
+**Kết luận ngắn:** không có nhận định sai. Số liệu trong 8 vị trí khớp nguồn. Có 7 mục **CẦN SỬA**, đều là diễn đạt mạnh hơn nguồn hoặc thiếu nhất quán, không phải sai số liệu: F3 (hai khoảng độ dày khác phương pháp), F6 ("dày hơn" so với "nổi rõ hơn"), F10 ("kém ổn định nhất"), F27 ("bóng áp lạnh" so với "thiết bị dạng bóng"), F32 (thiếu `fig_2-14` trong `atlas[]`), F54 (tiêu đề sàn) và F57 (tiêu đề eo van hai lá). Có 1 tip kinh nghiệm của anh (F21), giữ nguyên. Hai con số của Tzeis 2024 là số dẫn lại từ bài khác nên ghi như vậy (F35, F48).
 
 **Cách làm:**
 1. Chú thích nguyên văn Atlas cho các hình được dẫn (2-9, 2-10, 2-13, 2-14, 4-1, 4-4, 4-5, 4-9, 4-10, 4-11, 4-12, 4-16, 4-17).
@@ -13,7 +13,7 @@ Nhãn: **ĐÚNG**, **CẦN SỬA**, **[CHƯA KIỂM CHỨNG]**.
 
 ## Việc anh cần quyết
 1. **Hai con số về độ dày thành nhĩ trái (F3, F37).** Tiêu đề LSPV và tổng quan nói gờ dày tới 8 mm (giải phẫu, Tzeis 3.1), còn mục trần dẫn Beinart 2011 (CT, chỉ tính cơ, bệnh nhân AF dai dẳng) với khoảng 0,5–3,5 mm. Hai khoảng này khác phương pháp chứ không mâu thuẫn. Đề xuất: ghi rõ phương pháp ngay trong câu để fellow không thấy lệch. Anh muốn B3 sửa như vậy không?
-2. **Tip kinh nghiệm ở LIPV (F21).** "Gờ trước LIPV thường khó cố định catheter, nhiều trường hợp phải đốt đường sâu vào trong." Tôi không kiểm chứng được. Tip này mang tính kỹ thuật đốt hơn là giải phẫu. Giữ (nhãn "kinh nghiệm") hay bỏ theo định hướng "hiểu giải phẫu"?
+2. **Tip kinh nghiệm ở LIPV (F21) – đã chốt: giữ** (anh cung cấp, nhãn "kinh nghiệm"). Câu hỏi gốc: "Gờ trước LIPV thường khó cố định catheter, nhiều trường hợp phải đốt đường sâu vào trong." Tôi không kiểm chứng được. Tip này mang tính kỹ thuật đốt hơn là giải phẫu. Giữ (nhãn "kinh nghiệm") hay bỏ theo định hướng "hiểu giải phẫu"?
 3. **Tiêu đề eo van hai lá (F57).** "ĐM mũ nằm sát mặt ngoài" nghe như luôn luôn, trong khi nguồn (Randhawa 2016) chỉ thấy ĐM mũ nằm thẳng trên mặt ngoài eo ở 12% và chen giữa xoang vành với eo ở 20%. Đề xuất "có thể nằm sát".
 4. Các thuật ngữ [CẦN DUYỆT] trong `docs/af-ghi-chu-nguon.md` (bao cơ, gờ nhĩ trái, bó vách–phổi, đệm mỡ, carina, antrum) vẫn chờ anh chốt.
 
@@ -50,7 +50,7 @@ Nhãn: **ĐÚNG**, **CẦN SỬA**, **[CHƯA KIỂM CHỨNG]**.
 | F18 | CT 50 bệnh nhân AF: thực quản cách lỗ TM phổi trái 10 ± 6 mm ở 56% | ĐÚNG | Lemola 2004 (PMID 15569839) | Không. |
 | F19 | Hai TM phổi trái có thể đổ chung thân; 8% khi thân dài từ 1,5 cm trở lên (428 CT) | ĐÚNG, kèm lưu ý | Kaseno 2008 (PMID 18489943). Bài này có đính chính đã đăng (Am J Cardiol 2008;102(4):508); tôi chưa xem nội dung đính chính. Một nghiên cứu khác (PMID 38890232) cho tỷ lệ 44% theo định nghĩa khác, B3 đã ghi ở ghi chú nguồn | Giữ câu "tỷ lệ này phụ thuộc định nghĩa". Nên kiểm tra đính chính trước khi chuyển `approved`. |
 | F20 | Tip: tĩnh mạch Marshall chạy từ nếp gấp giữa LAA và TM phổi trái xuống xoang vành, gần eo van hai lá | ĐÚNG | Atlas 4-12; Tzeis 2024, mục 3.5 | Không. |
-| F21 | **[kinh nghiệm]** Gờ trước LIPV thường khó cố định catheter, nhiều ca phải đốt đường sâu vào trong | **[CHƯA KIỂM CHỨNG]** | Không có nguồn để đối chiếu; nhãn "kinh nghiệm" đúng quy ước | Xem quyết định số 2. |
+| F21 | **[kinh nghiệm]** Gờ trước LIPV thường khó cố định catheter, nhiều ca phải đốt đường sâu vào trong | Kinh nghiệm của chủ dự án | Không có nguồn để đối chiếu; nhãn "kinh nghiệm" đúng quy ước | Giữ (anh đã chốt). |
 | F22 | Bẫy: phần lớn TM phổi dưới không có đệm mỡ quanh tĩnh mạch che giữa nhĩ trái và thực quản | ĐÚNG | Tzeis 2024, mục 3.10 | Không. |
 | F23 | Bẫy: đám rối hạch có thể bị tác động ngoài ý muốn khi PVI | ĐÚNG | Tzeis 2024, mục 3.7 | Không. |
 
