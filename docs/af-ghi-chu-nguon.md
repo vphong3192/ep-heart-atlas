@@ -22,5 +22,5 @@ Luồng B3, 2026-12-20. Nội dung ở `content/procedures/af.json` (status `dra
 - Không thêm ĐM mũ vào danh sách cấu trúc nguy hiểm của AF (giữ mặc định: thực quản, thần kinh hoành).
 - Góc nhìn mặc định từ phía sau (azimuth 180°) cho AF, và góc mặc định của AP: đồng ý.
 
-## Còn chờ chủ dự án
-- Các thuật ngữ mới trong `content/glossary.md` (bao cơ, gờ nhĩ trái, bó vách–phổi, đệm mỡ, carina, antrum…) đang [CẦN DUYỆT]; anh sẽ duyệt sau khi đọc bản nháp.
+## Đã duyệt (2026-12-20)
+- Chủ dự án đã duyệt nội dung af và các thuật ngữ mới trong `content/glossary.md`; af chuyển sang `approved`.
