@@ -16,17 +16,17 @@
     "laa",
     "mitral_annulus"
   ],
-  "overview": "Rung nhĩ (atrial fibrillation – AF) thường khởi phát từ ngoại tâm thu của tĩnh mạch phổi (TM phổi), nên cô lập TM phổi (pulmonary vein isolation – PVI) là phần bắt buộc trong mọi thủ thuật triệt đốt AF (Tzeis 2024, mục 3.1 và 8.1.1). Ba đích còn lại gồm đường trần, thành sau nhĩ trái và eo van hai lá đều là đích bổ sung, và với AF thì giá trị bổ sung của các đường tuyến tính hoặc cô lập thành sau chưa được chứng minh chắc chắn (Tzeis 2024, mục 8.2.2 và 8.2.5). Phần lớn vùng đích nằm ở mặt sau nhĩ trái, nên mô hình mặc định nhìn từ phía sau; đường vào nhĩ trái đi qua hố bầu dục, phần mỏng nhất của vách liên nhĩ (Tzeis 2024, mục 3.3). Bề dày thành nhĩ trái thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ giữa TM phổi trái trên và tiểu nhĩ trái, và thực quản cùng thần kinh hoành nằm sát vùng đích, nên nội dung tập trung vào các quan hệ giải phẫu này (Tzeis 2024, mục 3.1, 3.9, 3.10).",
+  "overview": "Rung nhĩ (atrial fibrillation – AF) thường được khởi kích từ các ổ ngoại vị bên trong tĩnh mạch phổi (TM phổi), nên cô lập TM phổi (pulmonary vein isolation – PVI) là phần bắt buộc trong mọi thủ thuật triệt đốt AF (Tzeis 2024, mục 3.1 và 8.1.1). Đường trần, thành sau nhĩ trái và eo van hai lá là các đường bổ sung, giá trị trong triệt đốt AF chưa được chứng minh chắc chắn (Tzeis 2024, mục 8.2.2 và 8.2.5). Phần lớn vùng đích nằm ở mặt sau nhĩ trái, nên mô hình mặc định nhìn từ phía sau; đường vào nhĩ trái đi qua hố bầu dục, phần mỏng nhất của vách liên nhĩ (Tzeis 2024, mục 3.3). Bề dày thành nhĩ trái thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ giữa TM phổi trên trái và tiểu nhĩ trái, và thực quản cùng thần kinh hoành nằm sát các đường đốt, nên nội dung tập trung vào các quan hệ giải phẫu này (Tzeis 2024, mục 3.1, 3.9, 3.10).",
   "sites": [
     {
       "marker": "site_af_lspv_antrum",
-      "name": "TM phổi trái trên (LSPV)",
-      "title": "Gờ giữa tiểu nhĩ trái và TM phổi trái trên dày tới 8 mm, dày hơn nhiều so với thành sau",
-      "anatomy": "TM phổi trái trên (LSPV) đổ vào phần trên–sau nhĩ trái, ngay sau lỗ tiểu nhĩ trái (LAA); lỗ LAA nằm ở vị trí 10–11 giờ của vòng van hai lá (Atlas, Hình 4-4). Giữa LAA và các TM phổi trái là một nếp gấp gọi là gờ nhĩ trái (left atrial ridge, còn gọi là gờ warfarin), dày hơn ở phần trên so với phần dưới (Atlas, Hình 4-4, 4-9). Bề dày thành nhĩ quanh các TM phổi thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ này (Tzeis 2024, mục 3.1). Bao cơ (myocardial sleeve) kéo dài vào TM phổi khoảng 2–3 cm kể từ chỗ nối với nhĩ trái, dài nhất ở các TM phổi trái trên (Tzeis 2024, mục 3.1; Ho 1999). Nhìn từ mặt ngoài, gờ là một nếp gấp sâu; tĩnh mạch Marshall chạy trong nếp gấp này từ xoang vành lên tới ngang LSPV và có bó cơ Marshall cùng sợi thần kinh đi kèm (Atlas, Hình 4-9, 4-12). Hơn một nửa số nối thượng tâm mạc của TM phổi nằm ở các TM phổi trái và đi qua dây chằng Marshall (Tzeis 2024, mục 3.2).",
+      "name": "TM phổi trên trái (LSPV)",
+      "title": "Gờ giữa tiểu nhĩ trái và TM phổi trên trái dày tới 8 mm, dày hơn nhiều so với thành sau",
+      "anatomy": "TM phổi trên trái (LSPV) đổ vào phần trên–sau nhĩ trái, ngay sau lỗ tiểu nhĩ trái (LAA); lỗ LAA nằm ở vị trí 10–11 giờ của vòng van hai lá (Atlas, Hình 4-4). Giữa LAA và các TM phổi bên trái là một nếp gấp gọi là gờ nhĩ trái (left atrial ridge, còn gọi là gờ warfarin), dày hơn ở phần trên so với phần dưới (Atlas, Hình 4-4, 4-9). Bề dày thành nhĩ quanh các TM phổi thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ này (Tzeis 2024, mục 3.1). Bao cơ (myocardial sleeve) kéo dài vào TM phổi khoảng 2–3 cm kể từ chỗ nối với nhĩ trái, dài nhất ở các TM phổi trên trái (Tzeis 2024, mục 3.1; Ho 1999). Nhìn từ mặt ngoài, gờ là một nếp gấp sâu; tĩnh mạch Marshall chạy trong nếp gấp này từ xoang vành lên tới ngang LSPV và có bó cơ Marshall cùng sợi thần kinh đi kèm (Atlas, Hình 4-9, 4-12). Hơn một nửa số nối thượng tâm mạc của TM phổi nằm ở các TM phổi bên trái và đi qua dây chằng Marshall (Tzeis 2024, mục 3.2).",
       "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; các TM phổi trên đổ vào phần trên–sau nhĩ trái (Tzeis 2024, mục 3.1).",
       "tips": [
         {
-          "text": "Gờ nhĩ trái là vùng giữ catheter kém ổn định nhất quanh các TM phổi trái. Bề dày thay đổi từ 2 đến 8 mm quanh các TM phổi là một trong những khó khăn để cô lập TM phổi bền.",
+          "text": "Gờ nhĩ trái là vùng giữ catheter kém ổn định nhất quanh các TM phổi bên trái. Bề dày thay đổi từ 2 đến 8 mm quanh các TM phổi là một trong những khó khăn để cô lập TM phổi bền vững.",
           "source": "tài liệu",
           "cite": [
             "atlas-4-9",
@@ -42,10 +42,10 @@
         }
       ],
       "pitfalls": [
-        "Cầu nối thượng tâm mạc qua gờ, gồm bó Marshall, có thể dẫn xung vào TM phổi trái dù nội mạc đã bị tổn thương, làm block không hoàn toàn (Atlas, Hình 4-12).",
+        "Cầu nối thượng tâm mạc qua gờ, gồm bó Marshall, có thể dẫn xung vào TM phổi bên trái dù nội mạc đã bị tổn thương, làm block không hoàn toàn (Atlas, Hình 4-12).",
         "Động mạch nút xoang sau chạy trong nếp gấp tương ứng với gờ nhĩ trái (Atlas, Hình 4-16).",
         "Thần kinh hoành trái chạy ở mặt ngoài màng ngoài tim cạnh LAA. Khoảng cách từ nội mạc gần các TM phổi tới thần kinh thường trên 7–10 mm, nên tổn thương hiếm gặp khi tạo tổn thương từ nội mạc (Tzeis 2024, mục 3.9).",
-        "Thực quản thường nằm gần các TM phổi trái hơn bên phải, nhưng đường đi thay đổi (Tzeis 2024, mục 3.10)."
+        "Thực quản thường nằm gần các TM phổi bên trái hơn bên phải, nhưng đường đi thay đổi (Tzeis 2024, mục 3.10)."
       ],
       "atlas": [
         "fig_4-4",
@@ -101,23 +101,27 @@
     },
     {
       "marker": "site_af_lipv_antrum",
-      "name": "TM phổi trái dưới (LIPV)",
-      "title": "TM phổi trái dưới là điểm khởi đầu của eo van hai lá và nằm sát đường đi của thực quản",
-      "anatomy": "TM phổi trái dưới (LIPV) đổ vào nhĩ trái ở phía sau–dưới so với LSPV (Tzeis 2024, mục 3.1). Từ lỗ LIPV, eo van hai lá chạy tới vòng van hai lá; đây là đường 'inferior mitral line' kinh điển (Atlas, Hình 4-10). Dây chằng Marshall nối vào thành tự do nhĩ trái ngang mức LIPV (Tzeis 2024, mục 3.2), và một đám rối hạch nằm ở thành bên–sau gần LIPV (Tzeis 2024, mục 3.7). Thực quản thường đi song song và gần các TM phổi trái: trên CT của 50 bệnh nhân AF, thực quản cách lỗ TM phổi trái 10 ± 6 mm ở 56% bệnh nhân (Lemola 2004). Hai TM phổi trái có thể đổ chung một thân; tỷ lệ này phụ thuộc định nghĩa thân chung, và gặp ở 8% bệnh nhân AF khi thân dài từ 1,5 cm trở lên trong một loạt 428 bệnh nhân chụp CT (Kaseno 2008).",
+      "name": "TM phổi dưới trái (LIPV)",
+      "title": "TM phổi dưới trái là điểm khởi đầu của eo van hai lá và nằm sát đường đi của thực quản",
+      "anatomy": "TM phổi dưới trái (LIPV) đổ vào nhĩ trái ở phía sau–dưới so với LSPV (Tzeis 2024, mục 3.1). Từ lỗ LIPV, eo van hai lá chạy tới vòng van hai lá; đây là đường 'inferior mitral line' kinh điển (Atlas, Hình 4-10). Dây chằng Marshall nối vào thành tự do nhĩ trái ngang mức LIPV (Tzeis 2024, mục 3.2), và một đám rối hạch nằm ở thành bên–sau gần LIPV (Tzeis 2024, mục 3.7). Thực quản thường đi song song và gần các TM phổi bên trái: trên CT của 50 bệnh nhân AF, thực quản cách lỗ TM phổi bên trái 10 ± 6 mm ở 56% bệnh nhân (Lemola 2004). Hai TM phổi bên trái có thể đổ chung một thân; tỷ lệ này phụ thuộc định nghĩa thân chung, và gặp ở 8% bệnh nhân AF khi thân dài từ 1,5 cm trở lên trong một loạt 428 bệnh nhân chụp CT (Kaseno 2008).",
       "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; LIPV đổ vào thấp hơn và ra sau so với LSPV (Tzeis 2024, mục 3.1).",
       "tips": [
         {
-          "text": "Tĩnh mạch Marshall chạy từ nếp gấp giữa LAA và các TM phổi trái xuống xoang vành, và có quan hệ giải phẫu gần với eo van hai lá.",
+          "text": "Tĩnh mạch Marshall chạy từ nếp gấp giữa LAA và các TM phổi bên trái xuống xoang vành, và có quan hệ giải phẫu gần với eo van hai lá.",
           "source": "tài liệu",
           "cite": [
             "atlas-4-12",
             "tzeis2024"
           ]
+        },
+        {
+          "text": "Gờ trước LIPV thường khó cố định catheter, nhiều trường hợp phải đốt đường sâu vào trong.",
+          "source": "kinh nghiệm"
         }
       ],
       "pitfalls": [
         "Phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che giữa nhĩ trái và thực quản (Tzeis 2024, mục 3.10).",
-        "Thực quản nằm sát các TM phổi trái trong 56% bệnh nhân của nghiên cứu CT (Lemola 2004); vị trí này còn thay đổi trong thủ thuật (xem thành sau nhĩ trái).",
+        "Thực quản nằm sát các TM phổi bên trái trong 56% bệnh nhân của nghiên cứu CT (Lemola 2004); vị trí này còn thay đổi trong thủ thuật (xem thành sau nhĩ trái).",
         "Do nằm sát các TM phổi, đám rối hạch có thể bị tác động ngoài ý muốn khi PVI (Tzeis 2024, mục 3.7)."
       ],
       "atlas": [
@@ -162,9 +166,9 @@
     },
     {
       "marker": "site_af_rspv_antrum",
-      "name": "TM phổi phải trên (RSPV)",
-      "title": "TM phổi phải trên áp sát TM chủ trên, và thần kinh hoành phải đi ngay phía trước nó",
-      "anatomy": "Phần trước của TM phổi phải trên (RSPV) áp vào mặt sau–trong của TM chủ trên (SVC) ở rãnh liên nhĩ sau (Atlas, Hình 4-1, 2-14). Thần kinh hoành phải đi xuống từ mặt bên SVC, qua giữa hai nhĩ dọc phần trước–vách của RSPV, rồi vòng ra sau nhĩ phải và thường bắt chéo mào tận (Tzeis 2024, mục 3.9). Trên 19 xác, thần kinh cách SVC tối thiểu 0,3 ± 0,5 mm và cách RSPV tối thiểu 2,1 ± 0,4 mm; thành trước RSPV cách thần kinh dưới 2 mm ở 32% mẫu (Sánchez-Quintana 2005). Các bó liên tĩnh mạch chủ (intercaval bundle) là đường nối giữa hai nhĩ, có thể làm khó cô lập các TM phổi bên phải nếu không tác động vào carina, tức chỗ chia giữa hai TM phổi cùng bên (Atlas, Hình 2-14).",
+      "name": "TM phổi trên phải (RSPV)",
+      "title": "TM phổi trên phải áp sát TM chủ trên, và thần kinh hoành phải đi ngay phía trước nó",
+      "anatomy": "Phần trước của TM phổi trên phải (RSPV) áp vào mặt sau–trong của TM chủ trên (SVC) ở rãnh liên nhĩ sau (Atlas, Hình 4-1, 2-14). Thần kinh hoành phải đi xuống từ mặt bên SVC, qua giữa hai nhĩ dọc phần trước–vách của RSPV, rồi vòng ra sau nhĩ phải và thường bắt chéo mào tận (Tzeis 2024, mục 3.9). Trên 19 xác, thần kinh cách SVC tối thiểu 0,3 ± 0,5 mm và cách RSPV tối thiểu 2,1 ± 0,4 mm; thành trước RSPV cách thần kinh dưới 2 mm ở 32% mẫu (Sánchez-Quintana 2005). Các bó liên tĩnh mạch chủ (intercaval bundle) là đường nối giữa hai nhĩ, có thể làm khó cô lập các TM phổi bên phải nếu không tác động vào carina, tức chỗ chia giữa hai TM phổi cùng bên (Atlas, Hình 2-14).",
       "approach": "Từ nhĩ phải qua hố bầu dục; gờ trên (superior limbus) là bờ nằm giữa SVC và hố bầu dục (Atlas, Hình 2-9, 2-10; Tzeis 2024, mục 3.3).",
       "tips": [
         {
@@ -183,9 +187,9 @@
         }
       ],
       "pitfalls": [
-        "Thần kinh hoành phải nằm sát RSPV và SVC. Tổn thương thần kinh gặp nhiều nhất khi cô lập RSPV, đặc biệt với bóng (Tzeis 2024, mục 3.9).",
-        "TM phổi phải có đường kính lớn và góc phẳng giữa TM phổi phải với thân nhĩ trái được báo cáo là yếu tố dự báo tổn thương thần kinh hoành; nhĩ trái giãn có thể có tác dụng bảo vệ (Tzeis 2024, mục 3.9).",
-        "Vùng vách phía trên hố bầu dục là nếp gấp thành nhĩ giữa SVC và các TM phổi phải, chứa mỡ ngoài tim; chọc nhầm vùng này có thể gây bóc tách vách, tụ máu thành nhĩ hoặc tràn máu màng tim (Tzeis 2024, mục 3.3)."
+        "Thần kinh hoành phải nằm sát RSPV và SVC. Tổn thương thần kinh gặp nhiều nhất khi cô lập RSPV, đặc biệt với bóng áp lạnh (Tzeis 2024, mục 3.9).",
+        "TM phổi bên phải có đường kính lớn và góc phẳng giữa TM phổi bên phải với thân nhĩ trái được báo cáo là yếu tố dự báo tổn thương thần kinh hoành; nhĩ trái giãn có thể có tác dụng bảo vệ (Tzeis 2024, mục 3.9).",
+        "Vùng vách phía trên hố bầu dục là nếp gấp thành nhĩ giữa SVC và các TM phổi bên phải, chứa mỡ ngoài tim; chọc nhầm vùng này có thể gây bóc tách vách, tụ máu thành nhĩ hoặc tràn máu màng tim (Tzeis 2024, mục 3.3)."
       ],
       "atlas": [
         "fig_4-1",
@@ -235,9 +239,9 @@
     },
     {
       "marker": "site_af_ripv_antrum",
-      "name": "TM phổi phải dưới (RIPV)",
-      "title": "TM phổi phải dưới nằm thấp và ra sau, sát rãnh Waterston và có thể sát đường chéo của thực quản",
-      "anatomy": "TM phổi phải dưới (RIPV) đổ vào nhĩ trái ở phía sau–dưới so với RSPV (Tzeis 2024, mục 3.1). Ở mặt sau, ranh giới giữa hai nhĩ là rãnh liên nhĩ sau (rãnh Waterston), và đám rối hạch nhĩ phải sau nằm trong lớp mỡ thượng tâm mạc của rãnh này (Atlas, Hình 2-13). Đám rối hạch của vùng nhĩ phải–nhĩ trái phía sau–dưới tập trung cạnh rãnh liên nhĩ (Tzeis 2024, mục 3.7). Thực quản có thể đi chéo từ LSPV tới RIPV, gặp ở 36% bệnh nhân trong nghiên cứu CT của Lemola (Lemola 2004). Phía bên phải còn có thể có một TM phổi giữa, gặp ở 13% bệnh nhân AF trong loạt 428 CT (Kaseno 2008). Các bao cơ của TM phổi phải có thể nối với nhĩ phải hoặc với thành sau nhĩ trái qua nối thượng tâm mạc (Tzeis 2024, mục 3.2).",
+      "name": "TM phổi dưới phải (RIPV)",
+      "title": "TM phổi dưới phải nằm thấp và ra sau, sát rãnh Waterston và có thể sát đường chéo của thực quản",
+      "anatomy": "TM phổi dưới phải (RIPV) đổ vào nhĩ trái ở phía sau–dưới so với RSPV (Tzeis 2024, mục 3.1). Ở mặt sau, ranh giới giữa hai nhĩ là rãnh liên nhĩ sau (rãnh Waterston), và đám rối hạch nhĩ phải sau nằm trong lớp mỡ thượng tâm mạc của rãnh này (Atlas, Hình 2-13). Đám rối hạch của vùng nhĩ phải–nhĩ trái phía sau–dưới tập trung cạnh rãnh liên nhĩ (Tzeis 2024, mục 3.7). Thực quản có thể đi chéo từ LSPV tới RIPV, gặp ở 36% bệnh nhân trong nghiên cứu CT của Lemola (Lemola 2004). Phía bên phải còn có thể có một TM phổi giữa, gặp ở 13% bệnh nhân AF trong loạt 428 CT (Kaseno 2008). Các bao cơ của TM phổi bên phải có thể nối với nhĩ phải hoặc với thành sau nhĩ trái qua nối thượng tâm mạc (Tzeis 2024, mục 3.2).",
       "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; RIPV đổ vào thấp hơn và ra sau so với RSPV (Tzeis 2024, mục 3.1).",
       "tips": [
         {
@@ -250,7 +254,7 @@
       ],
       "pitfalls": [
         "Phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che giữa nhĩ trái và thực quản (Tzeis 2024, mục 3.10).",
-        "Cạnh rãnh liên nhĩ sau, nối thượng tâm mạc giữa TM phổi phải và nhĩ phải hoặc thành sau nhĩ trái có thể làm cô lập TM phổi phải không hoàn toàn (Tzeis 2024, mục 3.2; Atlas, Hình 2-14)."
+        "Cạnh rãnh liên nhĩ sau, nối thượng tâm mạc giữa TM phổi bên phải và nhĩ phải hoặc thành sau nhĩ trái có thể làm cô lập TM phổi bên phải không hoàn toàn (Tzeis 2024, mục 3.2; Atlas, Hình 2-14)."
       ],
       "atlas": [
         "fig_2-13"
@@ -369,8 +373,8 @@
         }
       ],
       "pitfalls": [
-        "Dò nhĩ–thực quản hiếm nhưng thường tử vong: 0,025% trong đăng ký POTTER-AF (553 729 thủ thuật), khác nhau rất nhiều giữa các trung tâm (Tzeis 2024, mục 11.3.1).",
-        "Khi thành sau bị đẩy 'lều' về phía thực quản đang bị cột sống hoặc động mạch chủ xuống kẹp lại, toàn bộ tác động dồn lên thành thực quản. Tổn thương mạch nuôi thực quản làm loét khó lành, có thể tiến tới thủng và dò vào màng ngoài tim hoặc nhĩ trái (Tzeis 2024, mục 3.10).",
+        "Dò nhĩ–thực quản hiếm gặp nhưng tỷ lệ tử vong cao. Biến chứng này gặp ở 0,025% bệnh nhân của sổ bộ POTTER-AF (553 729 thủ thuật), khác nhau rất nhiều giữa các trung tâm (Tzeis 2024, mục 11.3.1).",
+        "Khi thành sau bị đẩy lồi (tenting) về phía thực quản đang bị cột sống hoặc động mạch chủ xuống kẹp lại, toàn bộ tác động dồn lên thành thực quản. Tổn thương mạch nuôi thực quản làm loét khó lành, có thể tiến tới thủng và dò vào màng ngoài tim hoặc nhĩ trái (Tzeis 2024, mục 3.10).",
         "Cầu nối thượng tâm mạc qua bó vách–phổi có thể làm cô lập thành sau không đạt dù đã tạo hộp nội mạc (Atlas, Hình 4-17)."
       ],
       "atlas": [
@@ -423,11 +427,11 @@
       "marker": "site_af_floor",
       "name": "Sàn nhĩ trái",
       "title": "Sàn nhĩ trái nối hai TM phổi dưới, mỏng hơn trần và thiếu đệm mỡ che thực quản",
-      "anatomy": "Sàn nhĩ trái là đoạn nối phần dưới của hai vòng TM phổi; cùng với đường trần, nó khép kín hộp thành sau (Tzeis 2024, mục 8.2.5). Trên CT của bệnh nhân AF dai dẳng, sàn mỏng hơn trần, eo van hai lá và gờ giữa TM phổi trái với LAA (Beinart 2011). Các TM phổi dưới đổ vào nhĩ trái ở phía sau–dưới (Tzeis 2024, mục 3.1), nên sàn nằm ở phần thấp nhất của mặt sau, nơi phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che chắn (Tzeis 2024, mục 3.10). Ở phía sau–dưới, nơi nhĩ trái và nhĩ phải gặp nhau cạnh rãnh liên nhĩ, có đám rối hạch (Tzeis 2024, mục 3.7; Atlas, Hình 2-14). Từ thành sau, các lưỡi cơ nhĩ trái kéo xuống thành xoang vành (Ho 1999), dù xoang vành có lớp cơ riêng cách nhĩ trái bằng mỡ và chỉ nối thưa qua các dải cơ (Tzeis 2024, mục 3.5).",
+      "anatomy": "Sàn nhĩ trái là đoạn nối phần dưới của hai vòng TM phổi; cùng với đường trần, nó khép kín hộp thành sau (Tzeis 2024, mục 8.2.5). Trên CT của bệnh nhân AF dai dẳng, sàn mỏng hơn trần, eo van hai lá và gờ giữa TM phổi bên trái với LAA (Beinart 2011). Các TM phổi dưới đổ vào nhĩ trái ở phía sau–dưới (Tzeis 2024, mục 3.1), nên sàn nằm ở phần thấp nhất của mặt sau, nơi phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che chắn (Tzeis 2024, mục 3.10). Ở phía sau–dưới, nơi nhĩ trái và nhĩ phải gặp nhau cạnh rãnh liên nhĩ, có đám rối hạch (Tzeis 2024, mục 3.7; Atlas, Hình 2-14). Từ thành sau, các lưỡi cơ nhĩ trái kéo xuống thành xoang vành (Ho 1999), dù xoang vành có lớp cơ riêng cách nhĩ trái bằng mỡ và chỉ nối thưa qua các dải cơ (Tzeis 2024, mục 3.5).",
       "approach": "Đường sàn nối bờ dưới hai vòng TM phổi dưới, ở phần thấp của mặt sau nhĩ trái (Tzeis 2024, mục 8.2.5).",
       "tips": [
         {
-          "text": "Trần, eo van hai lá và gờ giữa TM phổi trái với LAA dày hơn thành sau và sàn ở đa số bệnh nhân.",
+          "text": "Trần, eo van hai lá và gờ giữa TM phổi bên trái với LAA dày hơn thành sau và sàn ở đa số bệnh nhân.",
           "source": "tài liệu",
           "cite": [
             "beinart2011"
