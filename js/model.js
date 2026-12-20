@@ -160,7 +160,11 @@ function createModel(stage, built) {
   const topOf = (n, up = 0.9) => { const b = new THREE.Box3().setFromObject(meshes[n]); return new THREE.Vector3((b.min.x + b.max.x) / 2, b.max.y + up, (b.min.z + b.max.z) / 2); };
   if (meshes.av_node) addLabel('av_node', LABEL_TEXT('av_node'), centre('av_node').add(new THREE.Vector3(-0.9, 1.5, 1.4)));
   if (meshes.his_bundle) addLabel('his_bundle', LABEL_TEXT('his_bundle'), centre('his_bundle').add(new THREE.Vector3(1.6, -1.5, 1.5)));
-  if (meshes.esophagus) addLabel('esophagus', LABEL_TEXT('esophagus'), centre('esophagus').add(new THREE.Vector3(0, 1.2, -1.4)));
+  /* Nhãn thực quản đặt ngang trên nhĩ trái (không đè lên nhĩ trái khi nhìn từ phía sau) */
+  if (meshes.esophagus) {
+    const e = centre('esophagus'), laTop = meshes.left_atrium ? new THREE.Box3().setFromObject(meshes.left_atrium).max.y : e.y;
+    addLabel('esophagus', LABEL_TEXT('esophagus'), new THREE.Vector3(e.x, laTop + 1.6, e.z - 0.6));
+  }
   if (meshes.phrenic_nerve) {
     const b = new THREE.Box3().setFromObject(meshes.phrenic_nerve), cz = (b.min.z + b.max.z) / 2, yy = b.min.y + (b.max.y - b.min.y) * 0.8;
     addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (P)', new THREE.Vector3(b.min.x - 1.0, yy, cz));
@@ -212,7 +216,8 @@ function createModel(stage, built) {
      vị trí triệt đốt (occluding, tính lại khi camera dừng): mờ ở mức ≥ THEME.dim.opacityCut. */
   const opacityOf = (name) => {
     const s = state[name], plain = specOf(name, {}).opacity;
-    const base = (s.dimmed || NEIGHBOURS.includes(name)) && s.occluding ? Math.max(THEME.dim.opacity, THEME.dim.opacityCut) : plain;
+    /* Thực quản, thần kinh hoành nằm ngoài tim, một lớp mỏng: khi chắn thì mờ hẳn (THEME.dim.opacity) để thấy nhĩ trái phía sau */
+    const base = !s.occluding ? plain : NEIGHBOURS.includes(name) ? THEME.dim.opacity : Math.max(THEME.dim.opacity, THEME.dim.opacityCut);
     return base * s.opacity;
   };
   function paint(name) {
@@ -318,6 +323,13 @@ function createModel(stage, built) {
         rc.set(eye, tmp.normalize()); rc.far = d - 0.15;
         for (const h of rc.intersectObjects(cand.filter((m) => !state[m.name].occluding), false)) state[h.object.name].occluding = true;
       }
+      /* Vị trí đang chọn phải luôn thấy được: cấu trúc được làm nổi che nó (vd. thành nhĩ trái khi marker nằm mặt trong) cũng mờ đi */
+      if (selectedSite) {
+        const p = api.sitePosition(selectedSite), d = tmp.copy(p).sub(eye).length();
+        rc.set(eye, tmp.normalize()); rc.far = d - 0.15;
+        const all = names.filter((n) => state[n].visible && !state[n].occluding).map((n) => meshes[n]);
+        for (const h of rc.intersectObjects(all, false)) state[h.object.name].occluding = true;
+      }
     }
     if (names.map((n) => state[n].occluding).join() !== before) { paintAll(); changeHooks.forEach((f) => f()); }
   }
@@ -333,17 +345,20 @@ function createModel(stage, built) {
     let changed = false;
     if (Math.abs(k - lastK) >= 1e-3) { lastK = k; changed = true; for (const l of labels) l.scale.set(k * l.userData.aspect, k, 1); }
     /* Nhãn không được che vị trí đang chọn: nhãn nào có khung chồng lên marker đỏ (trên màn hình) thì tạm ẩn */
+    /* Nhãn không che vị trí đang chọn và không chồng lên nhau: xét lần lượt (thứ tự tạo = ưu tiên), nhãn nào có khung
+       chồng lên marker đỏ hoặc lên nhãn đã đặt (trên màn hình) thì tạm ẩn. */
     const sp = selectedSite ? api.sitePosition(selectedSite).project(cam) : null;
-    const wpx = stage.renderer.domElement.clientWidth || 1;
+    const wpx = stage.renderer.domElement.clientWidth || 1, placed = [], PAD = 4;
+    if (sp) placed.push({ x: sp.x * wpx / 2, y: sp.y * hpx / 2, w: 36, h: 36 });
     for (const l of labels) {
-      let hide = false;
-      if (sp && l.userData.want) {
+      let show = !!l.userData.want;
+      if (show) {
         const q = l.position.clone().applyMatrix4(group.matrixWorld).project(cam);
-        const dx = Math.abs(q.x - sp.x) * wpx / 2, dy = Math.abs(q.y - sp.y) * hpx / 2;
-        hide = dx < LABEL_PX * l.userData.aspect / 2 + 18 && dy < LABEL_PX / 2 + 18;
+        const r = { x: q.x * wpx / 2, y: q.y * hpx / 2, w: LABEL_PX * l.userData.aspect, h: LABEL_PX };
+        show = q.z < 1 && !placed.some((o) => Math.abs(o.x - r.x) * 2 < o.w + r.w + PAD && Math.abs(o.y - r.y) * 2 < o.h + r.h + PAD);
+        if (show) placed.push(r);
       }
-      const v = !!l.userData.want && !hide;
-      if (l.visible !== v) { l.visible = v; changed = true; }
+      if (l.visible !== show) { l.visible = show; changed = true; }
     }
     return changed;
   });

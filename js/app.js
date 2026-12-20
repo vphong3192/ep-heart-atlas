@@ -8,7 +8,7 @@ import { createStage } from './scene.js';
 import { loadModel } from './model.js';
 import { createClipper } from './clipping.js';
 import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC } from './config.js';
-import { loadProcedures, figuresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
+import { loadProcedures, figuresFor, extraFiguresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
 import { labelOf } from './labels-vi.js';
 
 const $ = (s, r) => (r || document).querySelector(s);
@@ -156,7 +156,7 @@ async function selectSite(markerId) {
   state.siteId = markerId;
   model.selectSite(markerId);
   const proc = PROCEDURES.find((p) => p.id === state.procId);
-  const figures = await figuresFor(s.atlas);
+  const figures = [...await figuresFor(s.atlas), ...extraFiguresFor(s.extra_figures)];
   if (state.siteId !== markerId) return;                 /* người dùng đã chọn vị trí khác */
   EPUI.showSite({
     kicker: `${proc.name} · ${s.name || labelOf(markerId.replace(/^site_/, ''))}`,

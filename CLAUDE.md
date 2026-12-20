@@ -5,7 +5,7 @@ Web app tĩnh (HTML + ES module + Three.js), chạy trên GitHub Pages, **không
 ## Chạy và kiểm thử
 - Server tĩnh: `python3 -m http.server 8765` rồi mở `http://localhost:8765/index.html`.
 - Tham số URL: `?splash=0` (bỏ màn hình mở đầu), `?preview=1` (hiện nội dung `draft`), `?content=<thư mục>` (đọc nội dung từ thư mục khác, vd. `tests/fixtures/procedures`), `?model=proc` (ép dùng tim tạm), `?procedure=<id>&site=<marker>` (mở thẳng), `?ui-demo=<trạng thái>` (giao diện với dữ liệu giữ chỗ, luồng F).
-- Chụp ảnh/kiểm thử bằng Playwright có sẵn: `node tests/shot.mjs <ra.png> 1440 900 "<url>"`; `node tests/smoke.mjs http://localhost:8765` (kiểm tra tự động, in kết quả); `node tests/gallery.mjs ...` (nhiều tư thế camera).
+- Chụp ảnh/kiểm thử bằng Playwright có sẵn: `node tests/shot.mjs <ra.png> 1440 900 "<url>"`; `node tests/smoke.mjs http://localhost:8765` (kiểm tra tự động, in kết quả); `node tests/gallery.mjs ...` (nhiều tư thế camera); `node tests/e2e-all.mjs http://localhost:8765 <thư-mục-ảnh> <báo-cáo.md>` (kiểm thử tổng thể mọi thủ thuật trong `manifest.json`, mọi vị trí, máy tính + điện thoại; cần `?preview=1` cho nội dung draft – script tự thêm).
 - Console phải sạch (không lỗi, không cảnh báo của app). Riêng `404` của `content/procedures/<id>.json` chưa viết là bình thường; luồng B thêm `content/procedures/manifest.json` (`{"procedures": ["avnrt", ...]}`) thì app chỉ nạp các mã có trong đó và hết 404.
 - Mô hình: `js/config.js` có cờ `USE_GLB = true` → nạp `models/heart.glb` (luồng E); thiếu file thì tự dùng tim tạm. `?model=proc` ép tim tạm, `?model=glb` ép GLB. Kiểm thử: `node tests/smoke.mjs` (GLB, cần file cục bộ) và `MODEL=proc node tests/smoke.mjs`.
 

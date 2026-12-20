@@ -56,6 +56,28 @@ export async function figuresFor(ids) {
   return figs;
 }
 
+/**
+ * Hình ngoài Atlas (trường `sites[].extra_figures` của luồng B): [{id, file, title_original, caption_original, note_vi, credit}].
+ * Hiển thị nguyên vẹn như hình Atlas; dòng `credit` ngay dưới hình (bắt buộc ghi nguồn). Chỉ nhận đường dẫn tương đối
+ * trong repo (vd. content/figures/x.jpg); đường link https trong credit được tách ra thành liên kết.
+ */
+export function extraFiguresFor(list) {
+  const out = [];
+  for (const f of Array.isArray(list) ? list : []) {
+    const file = typeof f.file === 'string' ? f.file.trim() : '';
+    if (!/^[\w][\w./-]*\.(jpe?g|png|webp|gif|svg)$/i.test(file) || file.includes('..')) { console.warn('[EP] extra_figures: đường dẫn không hợp lệ', f.file); continue; }
+    if (!f.credit) { console.warn('[EP] extra_figures: thiếu credit (nguồn), bỏ qua hình', file); continue; }
+    let credit = asText(f.credit), link = null;
+    const m = credit.match(/https:\/\/\S+?(?=[\s)]|[.,;](?:\s|$)|$)/);
+    if (m) { link = m[0]; credit = (credit.slice(0, m.index) + credit.slice(m.index + m[0].length)).replace(/\s+([.,;])/g, '$1').replace(/\s{2,}/g, ' ').replace(/[.,;]\s*[.,;]/g, '.').trim(); }
+    /* Chú thích gốc (nguyên văn của nguồn) hiển thị như chú thích Atlas; note_vi là giải thích của dự án, tách riêng */
+    const orig = [asText(f.title_original || ''), asText(f.caption_original || f.caption || '')].filter(Boolean).join(' ');
+    out.push({ src: file, alt: asText(f.alt || f.title_original || String(f.caption || f.id || '').split(':')[0]), caption: orig,
+      note: asText(f.note_vi || ''), source: credit, link, linkText: link });
+  }
+  return out;
+}
+
 /* ---------- Chuẩn hóa các dạng có thể gặp trong JSON của luồng B ---------- */
 export const asText = (x) => {
   if (x == null) return '';

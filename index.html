@@ -369,6 +369,8 @@
     else fig.appendChild(el('div', 'atlas-placeholder', f.placeholder || '[Hình Atlas giữ chỗ]'));
     var cap = el('figcaption', 'atlas-caption');
     if (f.caption) cap.appendChild(el('p', 'atlas-orig', f.caption));
+    /* Hình ngoài Atlas: giải thích của dự án (note), tách khỏi chú thích gốc; luồng F có thể tạo kiểu riêng cho .atlas-note */
+    if (f.note) cap.appendChild(el('p', 'atlas-orig atlas-note', f.note));
     if (f.source || f.link) { var src = el('p', 'atlas-source', f.source || ''); cap.appendChild(src); }
     if (f.link && src) { var a = el('a', null, f.linkText || f.link); a.href = f.link; a.target = '_blank'; a.rel = 'noopener'; src.appendChild(document.createTextNode(' ')); src.appendChild(a); }
     fig.appendChild(cap); return fig;

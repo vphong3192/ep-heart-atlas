@@ -38,6 +38,9 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Ánh sáng/độ bóng như bản mẫu đã duyệt: đèn bán cầu + đèn chính bám camera + đèn viền; vật liệu MeshPhysical (độ nhám 0,55, clearcoat 0,25) | xong; cường độ ở `LOOK` trong `js/config.js` (xem yêu cầu cho F) |
 | Đọc `content/procedures/<id>.json` (draft ẩn trừ `?preview=1`), hình Atlas từ `atlas/atlas-index.json` | xong, thử bằng `tests/fixtures/procedures` |
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
+| Hình ngoài Atlas `sites[].extra_figures` (`file`, `title_original`, `caption_original`, `note_vi`, `credit`): nguyên vẹn, chú thích gốc + ghi chú dự án tách riêng + dòng nguồn có liên kết | xong (D, 2026-12-20, theo yêu cầu B4) |
+| AF nhìn từ sau trên điện thoại: thực quản/thần kinh hoành mờ hẳn khi chắn tim; nhãn không chồng nhau, không che marker đỏ | xong (D, 2026-12-20, theo B3) |
+| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt (2026-12-20), xem `docs/test-report-v1.md` |
 | Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
@@ -83,6 +86,8 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Đèn và độ bóng của GLB đang lấy cường độ từ `LOOK` trong `js/config.js` (bán cầu 1,35; đèn chính 1,6 bám camera; đèn viền 0,55; độ nhám 0,55; clearcoat 0,25/0,45) để khớp bản mẫu chủ dự án đã duyệt. Đề nghị F chuyển vào `THEME.scene.look = { hemi, key, rim, keyOffset, rimLift, roughness, clearcoat, clearcoatRoughness }`, kèm `THEME.scene.ground` (màu đất của đèn bán cầu, bản mẫu dùng #D9CFC9; hiện D lấy `THEME.groups.other`). Khi có, D tự dùng giá trị của F, không cần sửa code.
 - Chú giải 3D đang mở sẵn và che góc dưới phải của tim ở khung nhìn mặc định (máy tính). Đề nghị F thu gọn chú giải mặc định (bấm để mở) hoặc đặt ở vị trí không chồng lên tim. D đã lùi camera ~16 % để thấy trọn mỏm tim.
 - `THEME.scene.ambient/key/fill` cũ: D chỉ còn dùng màu `ambient.color`, `key.color`; cường độ cũ không còn tác dụng.
+
+- Hình ngoài Atlas: ghi chú của dự án (`note_vi`) đang hiển thị bằng `<p class="atlas-orig atlas-note">` (D thêm một dòng vào `atlasFigure` trong khối SHELL của `index.html`). Đề nghị F tạo kiểu riêng cho `.atlas-note` để phân biệt với chú thích gốc (vd. màu `--gray`, nghiêng, hoặc vạch trái mảnh).
 
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
