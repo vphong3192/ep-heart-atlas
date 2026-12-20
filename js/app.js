@@ -37,6 +37,7 @@ async function boot() {
   EPUI.renderProcedureList(PROCEDURES.map((p) => ({ id: p.id, name: p.name, sub: p.sub, number: p.number })), null);
   model = await loadModel(stage, { tryGlb: params.get('model') === 'glb' || (USE_GLB && params.get('model') !== 'proc') });
   clipper = createClipper(stage, model);
+  model.onChange(() => { if (clipper.active) clipper.refresh(); });
   window.EP = { stage, model, clipper, state, THREE };   /* tay nắm gỡ lỗi/kiểm thử */
 
   EPUI.renderLayers(model.layers());
@@ -99,7 +100,7 @@ function applyCut(preset, offset = 0.5, { fly = true } = {}) {
   if (fly) {
     const p = clipper.pose();
     state.view = null; EPUI.setActiveView(null);
-    flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.95 }));
+    flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.82 }));
   }
 }
 function setDoor(open) {
@@ -171,11 +172,10 @@ async function selectSite(markerId) {
   if (cs) return;
   const cur = stage.current();
   const v = hint.view && VIEWS[hint.view];
-  flyCam(() => ({
-    target: pos.clone().lerp(model.center, 0.35), dir: v ? v.dir : cur.dir,
-    dist: stage.fitDistance() * (hint.zoom || 0.85)
-  }));
-  if (v) { state.view = hint.view; EPUI.setActiveView(hint.view); }
+  const dir = hint.dir ? new THREE.Vector3(...hint.dir).normalize() : (v ? v.dir : cur.dir);
+  const target = hint.target ? new THREE.Vector3(...hint.target) : pos.clone().lerp(model.center, 0.35);
+  flyCam(() => ({ target, dir, dist: stage.fitDistance() * (hint.zoom || 0.73) }));
+  if (v || hint.dir) { state.view = v ? hint.view : null; EPUI.setActiveView(state.view); }
 }
 function backToProcedure() {
   state.siteId = null; model.selectSite(null);

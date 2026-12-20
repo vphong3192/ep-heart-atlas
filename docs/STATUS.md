@@ -21,12 +21,14 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Mặt cắt dựng sẵn (bốn buồng, trục ngắn, qua vách liên nhĩ, dọc qua CTI) + thanh trượt + tô đặc stencil; xoay tự do chỉ máy tính | xong; với GLB, `js/anchors.js` tính mặt phẳng từ mốc của mô hình (vòng van ba lá/hai lá, mỏm thất trái, tâm hai nhĩ, hố bầu dục, CTI, IVC); tâm khung nhìn = hộp bao phần tim (bỏ thực quản, thần kinh hoành) hạ 0,6 cm |
 | Ẩn/hiện, trong suốt từng cấu trúc; mở thành tự do nhĩ phải dạng cánh cửa | xong |
 | Vẽ đặc mặc định: chưa chọn thủ thuật thì không viền, không nhãn; thực quản và thần kinh hoành ẩn (bật ở Lớp) | xong |
-| Viền đứt nét + nhãn chỉ cho cấu trúc nguy hiểm của thủ thuật đang chọn (`DANGER_BY_PROC` trong `js/config.js`, hoặc trường `danger` trong JSON); cấu trúc nguy hiểm khác bị làm mờ như cấu trúc thường; nhãn giữ cỡ ~24 px trên màn hình ở mọi mức zoom | xong |
+| Viền đứt nét + nhãn chỉ cho cấu trúc nguy hiểm của thủ thuật đang chọn (`DANGER_BY_PROC` trong `js/config.js`, hoặc trường `danger` trong JSON); nhãn giữ cỡ ~24 px trên màn hình ở mọi mức zoom, tự ẩn khi chồng lên vị trí đang chọn | xong |
+| Chọn thủ thuật: chỉ làm mờ cấu trúc nằm giữa camera và cấu trúc được làm nổi/vị trí triệt đốt (tính lại khi camera dừng, độ mờ ≥ `THEME.dim.opacityCut`); còn lại vẽ đặc; lượt vẽ chiều sâu cho mesh trong suốt để mỗi điểm ảnh chỉ một lớp mờ (theo góp ý E 2026-12-20) | xong |
+| Vị trí trong nhĩ phải (AVNRT, CTI, AP vách): mở cửa nhĩ phải, nhìn từ bên phải (`SITE_HINTS` theo bản mẫu E) | xong |
 | Vị trí đang chọn: đỏ + viền trắng (`siteSpec(true).halo`); gizmo mặt cắt dùng `THEME.gizmo` | xong |
 | Ánh sáng/độ bóng như bản mẫu đã duyệt: đèn bán cầu + đèn chính bám camera + đèn viền; vật liệu MeshPhysical (độ nhám 0,55, clearcoat 0,25) | xong; cường độ ở `LOOK` trong `js/config.js` (xem yêu cầu cho F) |
 | Đọc `content/procedures/<id>.json` (draft ẩn trừ `?preview=1`), hình Atlas từ `atlas/atlas-index.json` | xong, thử bằng `tests/fixtures/procedures` |
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
-| Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 49/49 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
+| Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
 
@@ -68,6 +70,7 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 
 ## Yêu cầu của D cho luồng F (2026-12-20)
 - Đèn và độ bóng của GLB đang lấy cường độ từ `LOOK` trong `js/config.js` (bán cầu 1,35; đèn chính 1,6 bám camera; đèn viền 0,55; độ nhám 0,55; clearcoat 0,25/0,45) để khớp bản mẫu chủ dự án đã duyệt. Đề nghị F chuyển vào `THEME.scene.look = { hemi, key, rim, keyOffset, rimLift, roughness, clearcoat, clearcoatRoughness }`, kèm `THEME.scene.ground` (màu đất của đèn bán cầu, bản mẫu dùng #D9CFC9; hiện D lấy `THEME.groups.other`). Khi có, D tự dùng giá trị của F, không cần sửa code.
+- Chú giải 3D đang mở sẵn và che góc dưới phải của tim ở khung nhìn mặc định (máy tính). Đề nghị F thu gọn chú giải mặc định (bấm để mở) hoặc đặt ở vị trí không chồng lên tim. D đã lùi camera ~16 % để thấy trọn mỏm tim.
 - `THEME.scene.ambient/key/fill` cũ: D chỉ còn dùng màu `ambient.color`, `key.color`; cường độ cũ không còn tác dụng.
 
 ## Yêu cầu của D cho luồng B

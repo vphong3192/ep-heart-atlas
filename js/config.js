@@ -66,12 +66,11 @@ export const MODEL_SIZE = 16;        /* GLB được chuẩn hóa để cạnh l
 
 /* Gợi ý hiển thị khi nội dung không nêu camera/mặt cắt cho vị trí (marker nằm trong buồng tim cần mở cửa nhĩ phải).
    Nội dung JSON (luồng B) luôn được ưu tiên. */
+/* Vị trí trong nhĩ phải: mở cửa thành tự do và nhìn từ bên phải bệnh nhân (rõ hơn RAO xuyên thấu).
+   target/dir theo bản mẫu của luồng E (models/preview/shots/L4-lai-mo-nhi-phai.png); zoom nhân với khoảng cách vừa khung. */
+const RA_OPEN = { door: true, target: [-2.4, -0.4, -0.3], dir: [-23.6, 2.4, 3.3], zoom: 0.8 };
 export const SITE_HINTS = {
-  site_avnrt_slow:          { door: true, view: 'rao30', zoom: 0.95 },
-  site_flutter_cti:         { door: true, view: 'rao30', zoom: 0.95 },
-  site_flutter_cti_tv_end:  { door: true, view: 'rao30', zoom: 0.95 },
-  site_flutter_cti_ivc_end: { door: true, view: 'rao30', zoom: 0.95 },
-  site_ap_right_posteroseptal: { door: true, view: 'rao30', zoom: 0.95 },
-  site_ap_midseptal:        { door: true, view: 'rao30', zoom: 0.95 },
-  site_ap_anteroseptal:     { door: true, view: 'rao30', zoom: 0.95 }
+  site_avnrt_slow: RA_OPEN,
+  site_flutter_cti: RA_OPEN, site_flutter_cti_tv_end: RA_OPEN, site_flutter_cti_ivc_end: RA_OPEN,
+  site_ap_right_posteroseptal: RA_OPEN, site_ap_midseptal: RA_OPEN, site_ap_anteroseptal: RA_OPEN
 };

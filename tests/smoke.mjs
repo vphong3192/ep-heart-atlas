@@ -68,6 +68,9 @@ const nonBlank = async (page) => {
   }
   /* Vị trí triệt đốt: bấm mục trong danh sách */
   await page.click('#procedure-list [data-procedure="avnrt"]'); await settle(page);
+  const occ = await page.evaluate(() => { const M = window.EP.model, dim = M.names.filter((n) => M.state[n].dimmed && M.state[n].visible);
+    const op = dim.map((n) => M.opacityOf(n)); return { n: dim.length, solid: op.filter((o) => o === 1).length, min: Math.min(...op), occ: M.names.filter((n) => M.state[n].occluding) }; });
+  ok('PC: chỉ làm mờ cấu trúc che khuất (≥ 0,5), còn lại vẽ đặc', occ.min >= 0.5 && occ.solid > 0 && occ.occ.length > 0, `${occ.occ.length} che khuất / ${occ.n} không liên quan: ${occ.occ.join(',')}`);
   await page.click('#site-list [data-site="site_avnrt_slow"]'); await settle(page, 2500);
   ok('PC: chọn vị trí → panel hình + tiêu đề', (await page.locator('#panel-site').isVisible()) && (await page.textContent('#site-title')).length > 0);
   const figs = await page.locator('#site-figures img').count();
