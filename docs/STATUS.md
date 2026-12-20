@@ -38,6 +38,9 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Ánh sáng/độ bóng như bản mẫu đã duyệt: đèn bán cầu + đèn chính bám camera + đèn viền; vật liệu MeshPhysical (độ nhám 0,55, clearcoat 0,25) | xong; cường độ ở `LOOK` trong `js/config.js` (xem yêu cầu cho F) |
 | Đọc `content/procedures/<id>.json` (draft ẩn trừ `?preview=1`), hình Atlas từ `atlas/atlas-index.json` | xong, thử bằng `tests/fixtures/procedures` |
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
+| Hình ngoài Atlas `sites[].extra_figures` (`file`, `title_original`, `caption_original`, `note_vi`, `credit`): nguyên vẹn, chú thích gốc + ghi chú dự án tách riêng + dòng nguồn có liên kết | xong (D, 2026-12-20, theo yêu cầu B4) |
+| AF nhìn từ sau trên điện thoại: thực quản/thần kinh hoành mờ hẳn khi chắn tim; nhãn không chồng nhau, không che marker đỏ | xong (D, 2026-12-20, theo B3) |
+| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt (2026-12-20), xem `docs/test-report-v1.md` |
 | Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
@@ -84,6 +87,8 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Chú giải 3D đang mở sẵn và che góc dưới phải của tim ở khung nhìn mặc định (máy tính). Đề nghị F thu gọn chú giải mặc định (bấm để mở) hoặc đặt ở vị trí không chồng lên tim. D đã lùi camera ~16 % để thấy trọn mỏm tim.
 - `THEME.scene.ambient/key/fill` cũ: D chỉ còn dùng màu `ambient.color`, `key.color`; cường độ cũ không còn tác dụng.
 
+- Hình ngoài Atlas: ghi chú của dự án (`note_vi`) đang hiển thị bằng `<p class="atlas-orig atlas-note">` (D thêm một dòng vào `atlasFigure` trong khối SHELL của `index.html`). Đề nghị F tạo kiểu riêng cho `.atlas-note` để phân biệt với chú thích gốc (vd. màu `--gray`, nghiêng, hoặc vạch trái mảnh).
+
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
 - Thêm `content/procedures/manifest.json` dạng `{"procedures": ["avnrt", "cti_flutter"]}` để app chỉ nạp file có thật.
@@ -106,19 +111,21 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 ## Trạng thái thủ thuật (nội dung)
 Chưa có (luồng B chưa chạy). App đọc được bản thử `tests/fixtures/procedures/` (nội dung giữ chỗ, không phải chuyên môn).
 
-## Luồng B – nội dung (AVNRT, cuồng nhĩ CTI)
+## Luồng B – nội dung (AVNRT, cuồng nhĩ CTI, PVC đường ra, rung nhĩ)
 Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/tools/validate_content.py atlas/atlas-index.json <danh-sách-mesh>` (0 lỗi trên main, 2026-12-20).
 | id | trạng thái | ghi chú |
 |---|---|---|
 | `avnrt` | approved (chủ dự án duyệt 2026-12-20) | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 6 tip (2 tip kinh nghiệm của chủ dự án); rút gọn theo hướng giải phẫu 2026-12-20 |
 | `cti_flutter` | approved (chủ dự án duyệt 2026-12-20) | 1 vị trí: `site_flutter_cti`; 2 tip; rút gọn theo hướng giải phẫu 2026-12-20 |
 | `outflow_pvc` | approved (luồng B2, PR #6, #9, #12; chủ dự án duyệt 2026-12-20) | 9 vị trí `site_ovt_*`, 21 tip, tập trung giải phẫu, không còn chỗ chưa kiểm chứng trong JSON (đã bỏ tip kỹ thuật đốt): RVOT, xoang Valsalva trái kề của ĐM phổi, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
+| `af` | draft (luồng B3, chờ chủ dự án duyệt; chỉ hiện với `?preview=1`) | 8 vị trí `site_af_*` có sẵn trong GLB: 4 antrum TM phổi, trần, thành sau, sàn, eo van hai lá; 14 tip (1 tip kinh nghiệm của chủ dự án), tập trung giải phẫu (không có thông số năng lượng, sheath, curve). Nguồn chính: đồng thuận EHRA/HRS/APHRS/LAHRS 2024 (đọc toàn văn, mục 3 "Anatomical considerations") và chú thích Atlas; các bài giải phẫu/CT còn lại mới đối chiếu abstract PubMed. Ghi chú nguồn và chỗ chưa đọc toàn văn: `docs/af-ghi-chu-nguon.md` |
 | `ap` | draft (luồng B4, chờ chủ dự án duyệt; chưa qua luồng C) | 6 vị trí `site_ap_*`: thành tự do trái (xuyên vách / ngược dòng ĐM chủ), sau vách trái, sau vách phải, thành tự do phải, giữa vách cạnh His, trước vách phải (chủ dự án yêu cầu bổ sung 2026-12-20; marker `site_ap_anteroseptal` đã có sẵn); 12 tip (đều `tài liệu`), tập trung giải phẫu. Atlas gần như không có hình riêng về đường phụ thành tự do nên dùng hình mốc liên quan (Hình 1-11, 1-20, 2-4, 4-6…). Thêm trường `name` cho từng vị trí. Đã sửa theo góp ý của chủ dự án 2026-12-20 (lời văn tự nhiên; "về phía đáy tim hơn"; bỏ tip LAO ngược dòng và tip chụp mạch vành LCx; giữ vị trí cạnh His). Không còn [CHƯA KIỂM CHỨNG]; số liệu lấy từ abstract PubMed (Birati 2012, Lesh 1993, Sun 2002, Pothineni 2019), chưa đối chiếu toàn văn. |
 
 ## Yêu cầu cho luồng khác
 - (đã xong) marker `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
 - **D**: đọc `camera.view`, `cut`, `tips[].cite` → `refs[]` như mô tả trong `content/README.md`.
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
+- **D (từ B3, `af`)**: `af.json` dùng `camera` có `azimuth`/`elevation` (nhìn từ phía sau nhĩ trái; mặc định 180°/12°, chủ dự án đã đồng ý 2026-12-20) cho thủ thuật và từng vị trí; cấu trúc nguy hiểm dùng mặc định `DANGER_BY_PROC.af` (thực quản, thần kinh hoành; chủ dự án quyết không thêm ĐM mũ). Khi xem từ phía sau, thực quản (viền đứt nét) che gần hết giữa nhĩ trái; nếu D thấy khó đọc, có thể làm thực quản trong hơn ở thủ thuật AF. Nhãn "Thần kinh hoành (T)/(P)", "Động mạch mũ", "Thực quản" chồng nhau ở khung điện thoại 390×844.
 - **C**: AVNRT và CTI không còn mục `[CHƯA KIỂM CHỨNG]` (định hướng "hiểu giải phẫu" của chủ dự án: bỏ sheath/curve/năng lượng/đường vào). Số liệu còn lại lấy từ abstract PubMed: Kilic 2005, Narayanan 2021, Caldwell 2010, Pothineni 2019, Cosio 1993, Inoue 1998; cần đối chiếu toàn văn nếu C muốn.
 
 - **D/F (từ B4, `ap`)**: cần cơ chế hiển thị hình **ngoài Atlas** trong panel vị trí. Đề xuất: trường tùy chọn `sites[].extra_figures: [{ "id", "file", "title_original", "caption_original" (tiếng Anh nguyên văn của nguồn, hiển thị như chú thích hình Atlas), "note_vi" (giải thích của dự án, tách riêng, ghi rõ không phải chú thích gốc), "credit" }]` (file đặt ở `content/figures/`, hình nguyên vẹn, không phủ lớp), hiển thị như hình Atlas và ghi `credit` ngay dưới hình. Hình đầu tiên (chủ dự án đồng ý dùng, ghi nguồn, 2026-12-20): `content/figures/ap_crux_shivkumar2025.jpg`, sơ đồ "Relative Orientation of the Cardiac Chambers" (Shivkumar 2025, JACC 86(13):1012–1014, Hình 1, The Amara Yad Project – McAlpine Collection), khai báo ở `sites[2].extra_figures` của `ap.json` (`site_ap_right_posteroseptal`). Hiện app chưa đọc trường này; hình giữ nguyên vẹn, hiển thị `credit` dưới hình.
@@ -134,3 +141,10 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 - Đã rà soát `avnrt`, `cti_flutter`, `outflow_pvc` (trạng thái `draft`) trên `main`: `docs/reviews/avnrt-review.md`, `docs/reviews/cti_flutter-review.md`, `docs/reviews/outflow_pvc-review.md`. Mỗi file có bảng nhận định | kết luận | nguồn | đề xuất sửa, kèm mục "Việc anh cần quyết".
 - Kết quả: không có nhận định sai; số liệu khớp Atlas, PubMed và toàn văn Cheung 2019. Có chỗ cần sửa diễn đạt (AVNRT 3, CTI 1, PVC 13); chủ dự án đã chốt: "xoang Valsalva lá vành…" cho xoang ĐM chủ, viết lại câu nút nhĩ thất, giữ tip kinh nghiệm AVNRT và các tiêu chí ECG kèm "theo Atlas" và hai tiêu chí ECG còn **[CHƯA KIỂM CHỨNG]** (PVC phân nhánh vs cơ nhú; R đồng pha ở rìa hai lá của LV summit).
 - Luồng C không sửa file nội dung. Luồng B/B2 áp dụng đề xuất sau khi chủ dự án duyệt; chuyển `approved` chỉ khi chủ dự án xác nhận.
+
+## Luồng C – rà soát đợt 4 (2026-12-20)
+- Đã rà soát `af` (PR #16) và `ap` (PR #15), trạng thái `draft`: `docs/reviews/af-review.md`, `docs/reviews/ap-review.md`. Không sửa file nội dung.
+- AF: không có nhận định sai; 7 mục cần sửa diễn đạt/nhất quán (F3, F6, F10, F27, F32, F54, F57); 1 tip kinh nghiệm (LIPV) không kiểm chứng được. Cần B3 thêm `fig_2-14` vào `atlas[]` của `site_af_ripv_antrum`.
+- AP: số liệu khớp nguồn; 3 mục cần sửa diễn đạt (P16, P22, P24). bài Shivkumar 2025 (hình crux): chủ dự án xác nhận truy cập mở, dùng kèm ghi nguồn; C không tìm thấy trên PubMed, B4 đối chiếu PDF gốc; chú thích gốc của hình cần là nguyên văn tiếng Anh, tách khỏi phần giải thích.
+- **D**: xác nhận app đọc `extra_figures`, `name` và `camera` theo vị trí (trường ngoài schema mục 8).
+- Chuyển `approved` chỉ khi chủ dự án xác nhận.
