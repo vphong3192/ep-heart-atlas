@@ -26,20 +26,21 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Pacing capture | tạo nhịp / dẫn (không dùng "bắt") | theo mục 12 |
 | Posteromedial left atrial ganglionated plexus | đám rối hạch nhĩ trái sau trong | [CẦN DUYỆT] |
 | Cardioneuroablation | triệt đốt thần kinh tim (cardioneuroablation) | [CẦN DUYỆT] |
-| Right / left coronary cusp (RCC / LCC), noncoronary cusp (NCC) | xoang vành phải / trái, xoang không vành | dùng viết tắt tiếng Anh sau lần đầu (luồng B2) |
+| Left / right coronary cusp (LCC / RCC), noncoronary cusp (NCC) | xoang Valsalva lá vành trái / lá vành phải / lá không vành | chủ dự án chốt 2026-12-20; "xoang vành" chỉ dành cho coronary sinus; dùng viết tắt tiếng Anh sau lần đầu |
 | Interleaflet triangle | tam giác gian lá | [CẦN DUYỆT] |
 | Myocardial crescent | liềm cơ | [CẦN DUYỆT] |
 | Left ventricular (LV) summit | đỉnh thất trái (LV summit) | giữ "LV summit" trong câu; [CẦN DUYỆT] |
 | Aortomitral continuity (AMC) | vùng liên tục ĐM chủ–van hai lá (AMC) | theo mục 7; Atlas ghi đây là màn sợi, không có cơ [CẦN DUYỆT] |
 | Left ostial process | mỏm lỗ trái | [CẦN DUYỆT] |
 | Left coronary fossa | hố vành trái | [CẦN DUYỆT] |
+| Pulmonary sinus (of Valsalva); left adjacent pulmonary sinus | xoang Valsalva của ĐM phổi; xoang Valsalva trái kề của ĐM phổi | chủ dự án chốt 2026-12-20: dùng đầy đủ, không rút gọn thành "xoang phổi" |
 | Arteriovenous triangle | tam giác động–tĩnh mạch | [CẦN DUYỆT] |
 | Great cardiac vein (GCV) | tĩnh mạch tim lớn | |
 | Maximum deflection index (MDI) | chỉ số độ lệch tối đa | [CẦN DUYỆT] |
 | Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
 | Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
 | Roof (ví dụ roof of the coronary sinus) | trần (trần xoang vành) | chủ dự án xác nhận 2026-12-20; không dùng "mái" |
-| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20 |
+| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20; ngoại lệ: nội dung PVC đường ra giữ "nền" cho basal (vd vách nền) theo chủ dự án |
 | Vestibule (atrial vestibule, mitral vestibule) | tiền đình (tiền đình nhĩ phải, tiền đình van hai lá) | chủ dự án xác nhận giữ 2026-12-20 |
 | Orifice of the venae cavae | lỗ đổ vào của các tĩnh mạch chủ (không dùng "miệng") | chủ dự án chỉnh 2026-12-20 |
 | Prominent Eustachian valve | van Eustachian dày (không dùng "nổi rõ") | chủ dự án chỉnh 2026-12-20 |
