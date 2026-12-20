@@ -37,6 +37,7 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Mặt cắt bốn buồng gợi ý: mặt phẳng qua `TV_C`, `MV_C` và mỏm (xem `models/preview/index.html`, hàm `setCut('four')`).
 - Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
 - Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.
+- Marker mới `site_avnrt_left_slow` (đường chậm trái, theo yêu cầu luồng B): đặt ở phía nhĩ trái của vòng van hai lá vùng sau vách, cạnh lỗ xoang vành. E đã thêm vào GLB và một dòng trong `docs/mesh-names.md`; D thêm tên vào `SITE_NAMES` trong `js/heart-proc.js` để script sinh danh sách không làm mất dòng này.
 
 ## Yêu cầu của E cho luồng F (anh đã chọn bảng màu lai, 2026-12-20)
 - Anh Phong chọn phương án **lai** (`hybrid` trong `models/preview/palette.js`): ĐM đỏ gạch trầm `#9C4B3E` (ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành), TM xanh `#6F87B5` (TM chủ, ĐM phổi, xoang vành, TM tim lớn), cơ thất `#D98A78`, thành nhĩ `#E3A291`, van/vòng van `#EFE3C8`, lá van–dây chằng `#F5F1E8`, dẫn truyền `#E6B42E`, mặt cắt `#B8665A`.

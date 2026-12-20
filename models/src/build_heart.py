@@ -523,6 +523,8 @@ def on_inner(p, off=-0.05, field=None):
     g = nrm(grad(field, G, q[None])[0])
     return q + g * off            # off<0: vào lòng buồng
 SITES['site_avnrt_slow'] = on_inner(CS_OS * 0.4 + TV_POSTSEPT * 0.6 - TV_N * 0.2, field=RAcav)
+# đường chậm trái (phần mở rộng sau–trái của nút nhĩ thất): phía nhĩ trái của vòng van hai lá, vùng sau vách, gần lỗ xoang vành
+SITES['site_avnrt_left_slow'] = on_inner(ring_pt(MV_C, MV_N, MV_R, CS_OS) - MV_N * 0.35, field=cav['left_atrium'])
 SITES['site_flutter_cti'] = on_inner(TV_INF * 0.5 + IVC_RIM * 0.5, field=RAcav)
 SITES['site_flutter_cti_tv_end'] = on_inner(TV_INF * 0.85 + IVC_RIM * 0.15, field=RAcav)
 SITES['site_flutter_cti_ivc_end'] = on_inner(TV_INF * 0.15 + IVC_RIM * 0.85, field=RAcav)

@@ -64,6 +64,7 @@ Tên dạng `site_<thủ-thuật>_<tên>`. Luồng B chỉ dùng các tên dư�
 | Marker | Thủ thuật (mã) |
 |---|---|
 | `site_avnrt_slow` | avnrt |
+| `site_avnrt_left_slow` | avnrt (đường chậm trái; chỉ có trong `models/heart.glb`, luồng E thêm 2026-12-20) |
 | `site_flutter_cti` | cti_flutter |
 | `site_flutter_cti_tv_end` | cti_flutter |
 | `site_flutter_cti_ivc_end` | cti_flutter |
