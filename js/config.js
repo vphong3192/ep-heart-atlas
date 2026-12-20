@@ -17,9 +17,9 @@ export const PROCEDURES = [
 export const CONTENT_DIR = 'content/procedures';
 export const ATLAS_INDEX = 'atlas/atlas-index.json';
 export const MODEL_URL = 'models/heart.glb';
-/* Luồng E: đặt true khi models/heart.glb đã được commit. false → dùng tim tạm (không gửi yêu cầu tới file chưa có,
-   tránh lỗi 404 trong console). Có thể thử bằng ?model=glb. */
-export const USE_GLB = false;
+/* true: nạp models/heart.glb (mô hình của luồng E, chủ dự án đã duyệt 2026-12-20); thiếu file thì tự dùng tim tạm.
+   ?model=proc ép dùng tim tạm, ?model=glb ép thử GLB. */
+export const USE_GLB = true;
 
 /* Góc chiếu huỳnh quang: hướng từ tâm tim tới camera (hệ bệnh nhân: x+ trái, y+ trên, z+ trước).
    RAO: ống phát ở phía sau-trái, camera nhìn từ trước-phải bệnh nhân. */
@@ -31,7 +31,8 @@ export const VIEWS = {
 };
 export const DEFAULT_VIEW = 'lao45';
 
-/* Mặt cắt dựng sẵn. n: pháp tuyến hướng về PHẦN GIỮ LẠI (camera nhìn từ phía bị cắt bỏ);
+/* Mặt cắt dựng sẵn. Với GLB, js/anchors.js tính lại n, p từ mốc giải phẫu của mô hình (vòng van, mỏm, nhĩ);
+   giá trị dưới đây chỉnh tay cho tim tạm và là giá trị dự phòng khi thiếu mốc. n: pháp tuyến hướng về PHẦN GIỮ LẠI (camera nhìn từ phía bị cắt bỏ);
    p: điểm trên mặt phẳng; range: biên độ thanh trượt (cm). */
 export const CUTS = {
   'four-chamber': { n: new THREE.Vector3(-0.16, -0.78, -0.57).normalize(), p: new THREE.Vector3(-0.55, -0.6, -0.2), range: 7, label: 'Bốn buồng' },
@@ -40,17 +41,37 @@ export const CUTS = {
   'cti':          { n: new THREE.Vector3(1, 0, 0), p: new THREE.Vector3(-3.1, 0, 0), range: 6, label: 'Dọc qua CTI' }
 };
 
+/* Cấu trúc lân cận ngoài tim: ẩn mặc định, chỉ hiện khi thủ thuật đang chọn cần cảnh báo (hoặc người dùng bật ở Lớp) */
+export const NEIGHBOURS = ['esophagus', 'phrenic_nerve'];
+
+/* Cấu trúc nguy hiểm được viền đứt nét + gắn nhãn theo thủ thuật đang chọn. Không chọn thủ thuật: không viền, không nhãn.
+   Nội dung JSON có trường "danger": [...] thì dùng danh sách đó. [CẦN DUYỆT] chủ dự án. */
+export const DANGER_BY_PROC = {
+  avnrt:       ['av_node', 'his_bundle'],
+  cti_flutter: ['rca'],
+  af:          ['esophagus', 'phrenic_nerve'],
+  ap:          ['av_node', 'his_bundle', 'lcx', 'rca'],
+  outflow_pvc: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
+};
+
+/* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:
+   màu đèn lấy từ THEME.scene. Nếu luồng F bổ sung THEME.scene.look thì giá trị của F được ưu tiên. */
+export const LOOK = {
+  hemi: 1.35, key: 1.6, rim: 0.55, keyOffset: [6, 10, 4], rimLift: 8,
+  roughness: 0.55, clearcoat: 0.25, clearcoatRoughness: 0.45
+};
+
 export const MARKER_SCALE = 36;      /* bán kính marker = theme.site.radius × MARKER_SCALE (cm) */
 export const MODEL_SIZE = 16;        /* GLB được chuẩn hóa để cạnh lớn nhất của phần tim ≈ 16 đơn vị */
 
 /* Gợi ý hiển thị khi nội dung không nêu camera/mặt cắt cho vị trí (marker nằm trong buồng tim cần mở cửa nhĩ phải).
    Nội dung JSON (luồng B) luôn được ưu tiên. */
 export const SITE_HINTS = {
-  site_avnrt_slow:          { door: true, view: 'rao30', zoom: 0.8 },
-  site_flutter_cti:         { door: true, view: 'rao30', zoom: 0.8 },
-  site_flutter_cti_tv_end:  { door: true, view: 'rao30', zoom: 0.8 },
-  site_flutter_cti_ivc_end: { door: true, view: 'rao30', zoom: 0.8 },
-  site_ap_right_posteroseptal: { door: true, view: 'rao30', zoom: 0.8 },
-  site_ap_midseptal:        { door: true, view: 'rao30', zoom: 0.8 },
-  site_ap_anteroseptal:     { door: true, view: 'rao30', zoom: 0.8 }
+  site_avnrt_slow:          { door: true, view: 'rao30', zoom: 0.95 },
+  site_flutter_cti:         { door: true, view: 'rao30', zoom: 0.95 },
+  site_flutter_cti_tv_end:  { door: true, view: 'rao30', zoom: 0.95 },
+  site_flutter_cti_ivc_end: { door: true, view: 'rao30', zoom: 0.95 },
+  site_ap_right_posteroseptal: { door: true, view: 'rao30', zoom: 0.95 },
+  site_ap_midseptal:        { door: true, view: 'rao30', zoom: 0.95 },
+  site_ap_anteroseptal:     { door: true, view: 'rao30', zoom: 0.95 }
 };

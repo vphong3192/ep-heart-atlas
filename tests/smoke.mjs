@@ -1,4 +1,5 @@
 /* Kiểm tra tự động luồng D: node tests/smoke.mjs [http://localhost:8765] [thư-mục-ảnh]
+   MODEL=proc node tests/smoke.mjs ... để thử tim tạm (mặc định: models/heart.glb của luồng E, cần có file cục bộ).
    Chạy trên khung nhìn máy tính (1440×900) và điện thoại (390×844, cảm ứng). In bảng kết quả; thoát mã 1 nếu có mục hỏng. */
 import { createRequire } from 'module';
 import fs from 'fs';
@@ -7,7 +8,8 @@ const { chromium } = require('playwright');
 const base = process.argv[2] || 'http://localhost:8765';
 const shots = process.argv[3] || 'docs/screenshots';
 fs.mkdirSync(shots, { recursive: true });
-const q = '?splash=0&preview=1&content=tests/fixtures/procedures&model=proc';
+const MODEL = process.env.MODEL || 'glb';
+const q = `?splash=0&preview=1&content=tests/fixtures/procedures&model=${MODEL}`;
 const results = [];
 const ok = (name, pass, note = '') => { results.push({ name, pass: !!pass, note }); };
 const args = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
@@ -39,7 +41,10 @@ const nonBlank = async (page) => {
   ok('PC: mô hình nạp (data-ready, ẩn chữ giữ chỗ)', await page.locator('#viewport').getAttribute('data-ready') === 'true' && await page.locator('#viewport-placeholder').isHidden());
   const info = await page.evaluate(() => ({ n: window.EP.model.names.length, s: Object.keys(window.EP.model.sites).length, src: window.EP.model.source,
     tris: window.EP.model.names.reduce((a, n) => { const g = window.EP.model.meshes[n].geometry; return a + (g.index ? g.index.count : g.attributes.position.count) / 3; }, 0) }));
-  ok('PC: tim tạm có mesh/marker, < 300k tam giác', info.n > 40 && info.s >= 25 && info.tris < 300000, `${info.n} mesh, ${info.s} marker, ${Math.round(info.tris)} tam giác`);
+  ok(`PC: mô hình (${MODEL}) có mesh/marker, < 300k tam giác`, info.src === (MODEL === 'glb' ? 'glb' : 'procedural') && info.n > 40 && info.s >= 25 && info.tris < 300000, `${info.src}: ${info.n} mesh, ${info.s} marker, ${Math.round(info.tris)} tam giác`);
+  const d0 = await page.evaluate(() => ({ out: Object.values(window.EP.model.meshes).some((m) => m.children.some((c) => /__outline$/.test(c.name) && c.visible)),
+    lab: window.EP.model.labels.some((l) => l.visible), eso: window.EP.model.meshes.esophagus.visible }));
+  ok('PC: vẽ đặc mặc định: chưa chọn thủ thuật thì không viền, không nhãn, ẩn thực quản', !d0.out && !d0.lab && !d0.eso, JSON.stringify(d0));
   ok('PC: canvas có hình', await nonBlank(page));
 
   /* Chọn từng thủ thuật */
@@ -52,6 +57,14 @@ const nonBlank = async (page) => {
     const nsites = await page.locator('#site-list [data-site]').count();
     const shown = await page.evaluate(() => Object.values(window.EP.model.markers).filter((m) => m.root.visible).length);
     ok(`PC: chọn ${id} → panel, camera, marker`, title && nsites > 0 && shown === nsites, `${nsites} vị trí, ${shown} marker hiện, camera dời ${dist3(before.p, after.p).toFixed(1)} cm`);
+    const dz = await page.evaluate(async (pid) => {
+      const { DANGER_BY_PROC } = await import('/js/config.js');
+      const want = DANGER_BY_PROC[pid].slice().sort(), M = window.EP.model;
+      const outl = Object.keys(M.meshes).filter((n) => M.meshes[n].children.some((c) => /__outline$/.test(c.name) && c.visible)).sort();
+      const labs = [...new Set(M.labels.filter((l) => l.visible).map((l) => l.userData.mesh))].sort();
+      return { want, outl, labs, eso: M.meshes.esophagus.visible };
+    }, id);
+    ok(`PC: ${id} → viền + nhãn chỉ cho cấu trúc nguy hiểm liên quan`, JSON.stringify(dz.outl) === JSON.stringify(dz.want) && dz.labs.every((n) => dz.want.includes(n)) && dz.labs.length > 0 && dz.eso === dz.want.includes('esophagus'), `${dz.outl.join(',')} | nhãn ${dz.labs.join(',')}`);
   }
   /* Vị trí triệt đốt: bấm mục trong danh sách */
   await page.click('#procedure-list [data-procedure="avnrt"]'); await settle(page);
@@ -60,8 +73,8 @@ const nonBlank = async (page) => {
   const figs = await page.locator('#site-figures img').count();
   const imgOk = figs ? await page.evaluate(() => { const i = document.querySelector('#site-figures img'); return i.complete && i.naturalWidth > 0; }) : null;
   ok('PC: hình Atlas hiển thị nguyên vẹn (nếu có atlas/)', figs === 0 ? true : imgOk, figs ? `${figs} hình` : 'chưa có thư mục atlas/ cục bộ, bỏ qua');
-  ok('PC: marker đang chọn là đỏ, cửa nhĩ phải tự mở cho vị trí trong buồng tim', await page.evaluate(() => {
-    const m = window.EP.model.markers.site_avnrt_slow; return m.mat.color.getHex() === 0xEE2F51 && window.EP.model._doorTarget === 1; }));
+  ok('PC: marker đang chọn đỏ có viền trắng, cửa nhĩ phải tự mở cho vị trí trong buồng tim', await page.evaluate(() => {
+    const m = window.EP.model.markers.site_avnrt_slow; return m.mat.color.getHex() === 0xEE2F51 && m.halo.visible && window.EP.model._doorTarget === 1; }));
   await page.screenshot({ path: `${shots}/d-pc-1-avnrt-vitri.png` });
   /* Chọn marker bằng cách bấm trên canvas */
   await page.click('#btn-back'); await settle(page, 600);

@@ -7,6 +7,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { THEME } from './theme.js';
+import { LOOK } from './config.js';
 
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
@@ -21,10 +22,15 @@ export function createStage(mount) {
   mount.appendChild(renderer.domElement);
 
   const scene = new THREE.Scene();
-  const { ambient, key, fill } = THEME.scene;
-  scene.add(new THREE.AmbientLight(ambient.color, ambient.intensity));
-  const kl = new THREE.DirectionalLight(key.color, key.intensity); kl.position.set(...key.position); scene.add(kl);
-  const fl = new THREE.DirectionalLight(fill.color, fill.intensity); fl.position.set(...fill.position); scene.add(fl);
+  /* Đèn như bản mẫu đã duyệt: bán cầu + đèn chính bám theo camera (luôn sáng mặt đang nhìn) + đèn viền phía sau.
+     Màu đèn từ THEME.scene; cường độ từ THEME.scene.look (nếu F đã thêm) hoặc config.LOOK. */
+  const look = { ...LOOK, ...(THEME.scene.look || {}) };
+  const { ambient, key } = THEME.scene;
+  const ground = THEME.scene.ground != null ? THEME.scene.ground : THEME.groups.other;
+  scene.add(new THREE.HemisphereLight(ambient.color, ground, look.hemi));
+  const kl = new THREE.DirectionalLight(key.color, look.key); scene.add(kl, kl.target);
+  const rl = new THREE.DirectionalLight(key.color, look.rim); scene.add(rl, rl.target);
+  const keyOff = new THREE.Vector3(...look.keyOffset);
 
   const camera = new THREE.PerspectiveCamera(30, 1, 1, 400);
   const controls = new OrbitControls(camera, renderer.domElement);
@@ -111,11 +117,16 @@ export function createStage(mount) {
     dirty = true;
   }
 
+  function placeLights() {
+    const t = controls.target;
+    kl.target.position.copy(t); kl.position.copy(camera.position).add(keyOff);
+    rl.target.position.copy(t); rl.position.copy(t).multiplyScalar(2).sub(camera.position); rl.position.y += look.rimLift;
+  }
   function loop(now) {
     stepTween(now);
     if (controls.update()) dirty = true;
     for (const f of frameHooks) if (f(now)) dirty = true;
-    if (dirty) { dirty = false; renderer.render(scene, camera); }
+    if (dirty) { dirty = false; placeLights(); renderer.render(scene, camera); }
     requestAnimationFrame(loop);
   }
   requestAnimationFrame(loop);

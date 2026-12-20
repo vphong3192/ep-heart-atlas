@@ -15,13 +15,20 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Hạng mục | Trạng thái |
 |---|---|
 | Three.js r187 đóng gói tại `js/vendor/three/` (importmap, không build) | xong |
-| Tim tạm dựng bằng code (44 mesh, 25 marker, ~75k tam giác), tên theo mục 7; có thêm cấu trúc PVC ngoài RVOT: `aortic_root`, `aortic_cusp_*`, `aortomitral_continuity`, `lv_summit`, `left_bundle_branch` | xong, danh sách ở `docs/mesh-names.md` |
+| Mô hình mặc định: `models/heart.glb` của luồng E (46 mesh, 26 marker, ~206k tam giác, chủ dự án duyệt 2026-12-20); `USE_GLB = true` | xong (D, 2026-12-20); thiếu file thì tự dùng tim tạm |
+| Tim tạm dựng bằng code (44 mesh, 26 marker, ~75k tam giác), tên theo mục 7; có thêm cấu trúc PVC ngoài RVOT: `aortic_root`, `aortic_cusp_*`, `aortomitral_continuity`, `lv_summit`, `left_bundle_branch` | xong, danh sách ở `docs/mesh-names.md` |
 | Camera: kéo/cuộn/chụm/dịch, RAO 30° / LAO 45° / AP, tự xoay, bay mượt, góc mặc định theo thủ thuật | xong |
-| Mặt cắt dựng sẵn (bốn buồng, trục ngắn, qua vách liên nhĩ, dọc qua CTI) + thanh trượt + tô đặc stencil; xoay tự do chỉ máy tính | xong |
-| Ẩn/hiện, trong suốt từng cấu trúc; mở thành tự do nhĩ phải dạng cánh cửa; viền đứt nét + nhãn cho cấu trúc nguy hiểm | xong |
+| Mặt cắt dựng sẵn (bốn buồng, trục ngắn, qua vách liên nhĩ, dọc qua CTI) + thanh trượt + tô đặc stencil; xoay tự do chỉ máy tính | xong; với GLB, `js/anchors.js` tính mặt phẳng từ mốc của mô hình (vòng van ba lá/hai lá, mỏm thất trái, tâm hai nhĩ, hố bầu dục, CTI, IVC); tâm khung nhìn = hộp bao phần tim (bỏ thực quản, thần kinh hoành) hạ 0,6 cm |
+| Ẩn/hiện, trong suốt từng cấu trúc; mở thành tự do nhĩ phải dạng cánh cửa | xong |
+| Vẽ đặc mặc định: chưa chọn thủ thuật thì không viền, không nhãn; thực quản và thần kinh hoành ẩn (bật ở Lớp) | xong |
+| Viền đứt nét + nhãn chỉ cho cấu trúc nguy hiểm của thủ thuật đang chọn (`DANGER_BY_PROC` trong `js/config.js`, hoặc trường `danger` trong JSON); cấu trúc nguy hiểm khác bị làm mờ như cấu trúc thường; nhãn giữ cỡ ~24 px trên màn hình ở mọi mức zoom | xong |
+| Vị trí đang chọn: đỏ + viền trắng (`siteSpec(true).halo`); gizmo mặt cắt dùng `THEME.gizmo` | xong |
+| Ánh sáng/độ bóng như bản mẫu đã duyệt: đèn bán cầu + đèn chính bám camera + đèn viền; vật liệu MeshPhysical (độ nhám 0,55, clearcoat 0,25) | xong; cường độ ở `LOOK` trong `js/config.js` (xem yêu cầu cho F) |
 | Đọc `content/procedures/<id>.json` (draft ẩn trừ `?preview=1`), hình Atlas từ `atlas/atlas-index.json` | xong, thử bằng `tests/fixtures/procedures` |
-| Nạp `models/heart.glb` (Draco/meshopt) | viết xong, đã thử vòng xuất–nạp bằng GLB sinh từ tim tạm (đổi cm→m); bật bằng `USE_GLB` trong `js/config.js` |
-| Tự kiểm tra: `node tests/smoke.mjs` | 43/43 đạt (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
+| Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
+| Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 49/49 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
+
+Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
 
 Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `site_<…>` (xem `docs/mesh-names.md`).
 
@@ -38,12 +45,17 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 ## Đã xử lý yêu cầu của E: bảng màu lai (2026-12-20)
 - `js/theme.js`: màu theo nhóm giải phẫu (`THEME.groups`, `groupOf`), `cap.color` = #B8665A, `site.selected` thêm `halo` trắng, thêm `THEME.gizmo`. `specFor` trả thêm `group`; API cũ giữ nguyên.
 - `css/tokens.css`: thêm `--c3d-*` cho chú giải; chú giải HTML liệt kê các nhóm màu; `docs/ui-spec.md` mục 1 và 9 ghi ngoại lệ so với mục 6.
-- Việc cho D: dùng `siteSpec(true).halo/haloScale` để vẽ viền trắng; dùng `THEME.gizmo` thay `THEME.roles.valve.color` trong `js/clipping.js` (`tc.setColors`); xem lại màu nền khung 3D khi có GLB của E.
+- Việc cho D: dùng `siteSpec(true).halo/haloScale` để vẽ viền trắng; dùng `THEME.gizmo` thay `THEME.roles.valve.color` trong `js/clipping.js` (`tc.setColors`); xem lại màu nền khung 3D khi có GLB của E. **D đã làm (2026-12-20)**; nền khung 3D `--pale` giữ nguyên, hợp với GLB.
+
+## Yêu cầu của D cho luồng F (2026-12-20)
+- Đèn và độ bóng của GLB đang lấy cường độ từ `LOOK` trong `js/config.js` (bán cầu 1,35; đèn chính 1,6 bám camera; đèn viền 0,55; độ nhám 0,55; clearcoat 0,25/0,45) để khớp bản mẫu chủ dự án đã duyệt. Đề nghị F chuyển vào `THEME.scene.look = { hemi, key, rim, keyOffset, rimLift, roughness, clearcoat, clearcoatRoughness }`, kèm `THEME.scene.ground` (màu đất của đèn bán cầu, bản mẫu dùng #D9CFC9; hiện D lấy `THEME.groups.other`). Khi có, D tự dùng giá trị của F, không cần sửa code.
+- `THEME.scene.ambient/key/fill` cũ: D chỉ còn dùng màu `ambient.color`, `key.color`; cường độ cũ không còn tác dụng.
 
 ## Yêu cầu của D cho luồng B
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
 - Thêm `content/procedures/manifest.json` dạng `{"procedures": ["avnrt", "cti_flutter"]}` để app chỉ nạp file có thật.
 - Dạng dữ liệu app chấp nhận: `camera` = `"rao30"|"lao45"|"ap"` hoặc `{view, azimuth, elevation, dist, target}`; `cut` = `"four-chamber"|"short-axis"|"transseptal"|"cti"` hoặc `{preset, offset}`; `tips[]`/`pitfalls[]`/`refs[]` = chuỗi hoặc `{text, source, cite}`; `sites[].atlas` = mã hình (vd. `fig_2-19`); trường tùy chọn của vị trí: `name` (tên ngắn trong danh sách), `camera`, `cut`, `door` (true: mở cửa nhĩ phải).
+- Trường tùy chọn của thủ thuật: `danger` = danh sách mesh nguy hiểm được viền + gắn nhãn (ghi đè `DANGER_BY_PROC` trong `js/config.js`).
 - Chọn `highlight` gọn (cấu trúc mấu chốt, không liệt kê cả buồng tim): phần còn lại bị làm mờ.
 
 ## Yêu cầu của D cho luồng E
@@ -53,6 +65,7 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Tên mesh/marker theo mục 7 của project. `js/theme.js` gán màu theo tên (bảng `RULES`); mesh tên mới cần bổ sung quy tắc ở đó (báo F).
 
 ## Việc cần chủ dự án quyết định
+- Cấu trúc nguy hiểm được viền + gắn nhãn theo thủ thuật (`DANGER_BY_PROC`, D đề xuất) [CẦN DUYỆT]: AVNRT → nút nhĩ thất, bó His; cuồng nhĩ CTI → RCA; AF → thực quản, thần kinh hoành; đường phụ → nút nhĩ thất, bó His, LCx, RCA; PVC đường ra → thân chung ĐM vành trái, LAD, LCx, RCA, bó His.
 - Giữ phần ghi tên "Chủ dự án và người duyệt nội dung chuyên môn: BS V.Phong" trong hộp Giới thiệu không? [CẦN DUYỆT]
 - Hộp Giới thiệu ghi "dùng với sự cho phép cho mục đích giáo dục", chưa nêu tên bên cấp phép. Chủ dự án cho biết đã xin được phép; bổ sung tên bên cấp phép nếu muốn. [CẦN DUYỆT]
 - Ghi nguồn Atlas một lần ở Giới thiệu, không ghi từng hình (theo chủ dự án 2026-12-20). Dòng nguồn từng hình là tùy chọn.

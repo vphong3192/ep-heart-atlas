@@ -1,6 +1,6 @@
 /* ==========================================================================
    EP HEART ATLAS 3D – mặt cắt (clipping plane) tô đặc bằng stencil (luồng D)
-   - Mặt cắt dựng sẵn (config.CUTS) + thanh trượt dịch mặt phẳng dọc pháp tuyến.
+   - Mặt cắt dựng sẵn (model.cuts: tính từ mốc của GLB, hoặc config.CUTS với tim tạm) + thanh trượt dịch mặt phẳng dọc pháp tuyến.
    - Tô đặc: mỗi mesh đặc (userData.capped) có cặp mesh stencil (mặt sau +1, mặt trước −1) và một tấm
      bít riêng đặt tại mặt phẳng; stencil được xóa sau mỗi tấm nên mỗi cấu trúc tô đúng màu/độ mờ của nó.
    - Kéo xoay mặt cắt tự do chỉ trên máy tính (TransformControls, chế độ xoay).
@@ -12,6 +12,7 @@ import { THEME } from './theme.js';
 import { CUTS } from './config.js';
 
 export function createClipper(stage, model) {
+  const cuts = model.cuts || CUTS;
   const plane = new THREE.Plane(new THREE.Vector3(0, 1, 0), 0);
   const capped = model.names.filter((n) => model.meshes[n].userData.capped);
   const base = { preset: 'none', offset: 0.5 };
@@ -46,7 +47,7 @@ export function createClipper(stage, model) {
   });
 
   function currentNormalPoint() {
-    const def = CUTS[base.preset]; if (!def) return null;
+    const def = cuts[base.preset]; if (!def) return null;
     const n = def.n.clone().applyQuaternion(delta).normalize();
     const p = def.p.clone().addScaledVector(def.n, (base.offset - 0.5) * 2 * def.range);
     return { n, p, def };
@@ -86,7 +87,7 @@ export function createClipper(stage, model) {
     gizmo = new THREE.Object3D(); stage.scene.add(gizmo);
     tc = new TransformControls(stage.camera, stage.domElement);
     tc.setMode('rotate'); tc.setSize(0.8); tc.setSpace('world');
-    tc.setColors(THEME.brand.navy, THEME.brand.ink, THEME.roles.valve.color, THEME.brand.navy);   /* không dùng đỏ: đỏ chỉ cho vị trí triệt đốt */
+    tc.setColors(THEME.gizmo.x, THEME.gizmo.y, THEME.gizmo.z, THEME.gizmo.view);   /* không dùng đỏ: đỏ chỉ cho vị trí triệt đốt */
     tc.attach(gizmo);
     const helper = tc.getHelper(); helper.visible = false; stage.scene.add(helper);
     tc.addEventListener('dragging-changed', (e) => { stage.controls.enabled = !e.value; });
@@ -102,7 +103,7 @@ export function createClipper(stage, model) {
     /** Trả về { n, p } của mặt cắt hiện tại để camera nhìn từ phía bị cắt bỏ */
     pose() { const np = currentNormalPoint(); return np ? { n: np.n.clone(), p: np.p.clone() } : null; },
     setPreset(name) {
-      if (!CUTS[name]) { api.clear(); return; }
+      if (!cuts[name]) { api.clear(); return; }
       base.preset = name; delta.identity();
       if (gizmo) { gizmo.quaternion.identity(); }
       active = true; model.setClipActive(true); setPlanesOnMaterials(true); update();
