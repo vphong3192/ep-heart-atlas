@@ -110,15 +110,15 @@ Chưa có (luồng B chưa chạy). App đọc được bản thử `tests/fixtu
 Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/tools/validate_content.py atlas/atlas-index.json <danh-sách-mesh>` (0 lỗi trên main, 2026-12-20).
 | id | trạng thái | ghi chú |
 |---|---|---|
-| `avnrt` | draft | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 10 tip (2 tip kinh nghiệm của chủ dự án) |
-| `cti_flutter` | draft | 1 vị trí: `site_flutter_cti` |
+| `avnrt` | draft | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 6 tip (2 tip kinh nghiệm của chủ dự án); rút gọn theo hướng giải phẫu 2026-12-20 |
+| `cti_flutter` | draft | 1 vị trí: `site_flutter_cti`; 2 tip; rút gọn theo hướng giải phẫu 2026-12-20 |
 | `outflow_pvc` | draft (luồng B2, PR #6) | 9 vị trí `site_ovt_*`: RVOT, xoang phổi trái kề, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
 
 ## Yêu cầu cho luồng khác
 - (đã xong) marker `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
 - **D**: đọc `camera.view`, `cut`, `tips[].cite` → `refs[]` như mô tả trong `content/README.md`.
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
-- **C**: kiểm chứng các mục `[CHƯA KIỂM CHỨNG]` trong JSON (sheath, curve, năng lượng, đường vào, tiêu chuẩn block hai chiều, chỉ định đường chậm trái, mức khuyến cáo guideline) và các số liệu lấy từ abstract PubMed (Jackman 1992, Jentzer 1994, CYRANO 2010, Pothineni 2019).
+- **C**: AVNRT và CTI không còn mục `[CHƯA KIỂM CHỨNG]` (định hướng "hiểu giải phẫu" của chủ dự án: bỏ sheath/curve/năng lượng/đường vào). Số liệu còn lại lấy từ abstract PubMed: Kilic 2005, Narayanan 2021, Caldwell 2010, Pothineni 2019, Cosio 1993, Inoue 1998; cần đối chiếu toàn văn nếu C muốn.
 
 ## Đã chốt với chủ dự án (2026-12-20)
 - Góc chiếu mặc định (AVNRT RAO 30°, CTI LAO 45°) OK. Giữ đường chậm trái nhưng chỉ nói sơ lược.

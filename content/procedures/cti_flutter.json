@@ -2,62 +2,97 @@
   "id": "cti_flutter",
   "name": "Cuồng nhĩ phụ thuộc CTI – triệt đốt eo tĩnh mạch chủ dưới–van ba lá",
   "status": "draft",
-  "camera": { "view": "lao45" },
-  "highlight": ["cti", "tricuspid_annulus", "eustachian_ridge", "ivc", "cs_ostium"],
+  "camera": {
+    "view": "lao45"
+  },
+  "highlight": [
+    "cti",
+    "tricuspid_annulus",
+    "eustachian_ridge",
+    "ivc",
+    "cs_ostium"
+  ],
   "cut": "cti",
-  "overview": "Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, bị giới hạn bởi vòng van ba lá, mào tận và miệng các tĩnh mạch chủ. Eo tĩnh mạch chủ dưới–van ba lá (cavotricuspid isthmus – CTI) là đoạn bắt buộc của vòng vào, nên tạo block dẫn truyền qua eo làm chấm dứt cuồng nhĩ; hiệu quả lâu dài và tiêu chuẩn block hai chiều: [CHƯA KIỂM CHỨNG] cần trích guideline. Eo CTI có hình thái rất thay đổi và nằm gần động mạch vành phải.",
+  "overview": "Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, bị giới hạn bởi vòng van ba lá, mào tận và miệng các tĩnh mạch chủ. Eo tĩnh mạch chủ dưới–van ba lá (cavotricuspid isthmus – CTI) là đoạn bắt buộc của vòng vào, nên tạo block dẫn truyền qua eo làm chấm dứt cuồng nhĩ. Eo CTI có hình thái rất thay đổi và nằm sát động mạch vành phải.",
   "sites": [
     {
       "marker": "site_flutter_cti",
       "title": "Eo CTI là vùng thấp của nhĩ phải giữa vòng van ba lá và tĩnh mạch chủ dưới, có hình thái rất thay đổi",
       "anatomy": "Eo CTI nằm giữa vòng van ba lá và tĩnh mạch chủ dưới, là một đoạn bắt buộc của vòng vào cuồng nhĩ điển hình. Hình thái eo thay đổi rất nhiều: có nơi tương đối phẳng, có nơi có túi và bè cơ nổi rõ. Phần trong (gần lỗ xoang vành) thường có nhiều túi hơn, phần ngoài thường có nhiều gờ và bè hơn. Van Eustachian cao tạo điểm tựa làm giảm tiếp xúc mô khi kéo catheter lùi từ vòng van ba lá. Động mạch vành phải (right coronary artery – RCA) nằm sát eo; mỡ thượng tâm mạc và dòng máu trong động mạch là những rào cản giúp bảo vệ động mạch, nhưng tổn thương và nhồi máu đã được báo cáo.",
-      "approach": "Đường đốt đi qua eo CTI, từ vòng van ba lá về phía tĩnh mạch chủ dưới. Khi van Eustachian nổi rõ, kiểu kéo catheter lùi từ vòng van bị hạn chế tiếp xúc; thay bằng gập vòng catheter (prolapse) với vòng lớn, dùng sheath lái cong xuống dưới, và để catheter không bẻ cong khi áp mô. Catheter đa cực dạng vòng (halo) đặt ở nhĩ phải để xác định chiều cuồng nhĩ; siêu âm trong tim (intracardiac echocardiography – ICE) hỗ trợ chọn kiểu catheter. Đường vào mạch máu, loại và kích thước catheter, loại sheath, năng lượng, tư thế chiếu RAO/LAO khi đốt: [CHƯA KIỂM CHỨNG] cần tra thêm sách giáo khoa EP hoặc đồng thuận chuyên gia.",
+      "approach": "Đường đốt đi qua eo CTI, từ vòng van ba lá về phía tĩnh mạch chủ dưới. Van Eustachian cao và các túi, bè cơ của eo quyết định mức tiếp xúc mô; siêu âm trong tim (intracardiac echocardiography – ICE) cho thấy rõ các đặc điểm này (Atlas, Hình 2-16 đến 2-18).",
       "tips": [
-        {
-          "text": "Đặt halo ở nhĩ phải để chẩn đoán nhanh chiều cuồng nhĩ. Trong cuồng nhĩ điển hình ngược chiều kim đồng hồ, hoạt hoá xoang vành đi từ gần ra xa.",
-          "source": "tài liệu",
-          "cite": ["atlas-2-15"]
-        },
         {
           "text": "Cuồng nhĩ thường chấm dứt khi tạo block eo, giữa hoạt hoá thành bên thấp nhĩ phải và xoang vành gần. Điện thế tách đôi trên catheter đốt xuất hiện trước khi cuồng nhĩ chấm dứt.",
           "source": "tài liệu",
-          "cite": ["atlas-2-15"]
+          "cite": [
+            "atlas-2-15"
+          ]
         },
         {
-          "text": "Nếu van Eustachian nổi rõ, tiếp xúc bị giới hạn ở đỉnh điểm tựa khi kéo catheter lùi từ vòng van. Chuyển sang gập vòng catheter với vòng lớn, sheath lái cong xuống dưới và catheter không bẻ cong khi áp mô.",
+          "text": "Dùng ICE để thấy độ cao van Eustachian và độ gồ ghề của nội mạc, vì tia X khó đánh giá các đặc điểm này.",
           "source": "tài liệu",
-          "cite": ["atlas-2-17"]
-        },
-        {
-          "text": "Dùng ICE để chọn kiểu catheter, vì độ gồ ghề của bề mặt nội mạc và độ cao van Eustachian khó đánh giá chỉ bằng tia X.",
-          "source": "tài liệu",
-          "cite": ["atlas-2-16"]
-        },
-        {
-          "text": "Kiểm tra block hai chiều bằng bản đồ hoạt hoá khi tạo nhịp từ xoang vành gần và từ nhĩ phải trước–dưới. Điện thế đôi tại chỗ dọc đường đốt có thể mơ hồ, nên phối hợp cả hai phương pháp.",
-          "source": "tài liệu",
-          "cite": ["anselme2001"]
+          "cite": [
+            "atlas-2-16"
+          ]
         }
       ],
       "pitfalls": [
         "Tổn thương RCA: eo CTI nằm sát RCA; tổn thương và nhồi máu đã được báo cáo (Atlas, Hình 2-18). Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, cuồng nhĩ phụ thuộc CTI chiếm 19,3% số ca và RCA là vị trí tổn thương ở hơn hai phần ba số ca. Đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
         "Dấu hiệu sớm gợi ý có liên quan RCA: chậm dẫn nhĩ thất khi tạo nhịp xoang vành, được mô tả trong một ca lâm sàng (các ca trước đó đều phát hiện sau đốt qua ST chênh lên thành dưới). Cần thêm dữ liệu để khẳng định giá trị.",
-        "Van Eustachian nổi rõ có thể làm vướng hoặc quấn catheter. Mạng Chiari (van Eustachian có lỗ) di động, có thể giống huyết khối di động trên ICE; theo dõi ngược về chỗ nối tĩnh mạch chủ dưới–nhĩ phải để phân biệt (Atlas, Hình 2-36).",
-        "Hình thái eo có túi và bè cơ không đồng đều; chỉ dựa vào tia X dễ bỏ sót vùng tiếp xúc kém."
+        "Van Eustachian nổi rõ có thể làm vướng hoặc quấn catheter. Mạng Chiari (van Eustachian có lỗ) di động, có thể giống huyết khối di động trên ICE; theo dõi ngược về chỗ nối tĩnh mạch chủ dưới–nhĩ phải để phân biệt (Atlas, Hình 2-36)."
       ],
-      "atlas": ["fig_2-15", "fig_2-16", "fig_2-17", "fig_2-18", "fig_2-36"],
+      "atlas": [
+        "fig_2-15",
+        "fig_2-16",
+        "fig_2-17",
+        "fig_2-18",
+        "fig_2-36"
+      ],
       "refs": [
-        { "id": "atlas-2-15", "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-15 (tr. 48).", "atlas": "fig_2-15" },
-        { "id": "atlas-2-16", "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-16 (tr. 49).", "atlas": "fig_2-16" },
-        { "id": "atlas-2-17", "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-17 và 2-18 (tr. 50–51).", "atlas": "fig_2-17" },
-        { "id": "atlas-2-36", "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-36 (tr. 69).", "atlas": "fig_2-36" },
-        { "id": "saoudi2001", "citation": "Saoudi N, Cosio F, Waldo A, et al. Classification of atrial flutter and regular atrial tachycardia according to electrophysiologic mechanism and anatomic bases. J Cardiovasc Electrophysiol. 2001;12(7):852-866.", "pmid": "11469446", "doi": "10.1046/j.1540-8167.2001.00852.x" },
-        { "id": "cosio1993", "citation": "Cosio FG, López-Gil M, Goicolea A, Arribas F, Barroso JL. Radiofrequency ablation of the inferior vena cava-tricuspid valve isthmus in common atrial flutter. Am J Cardiol. 1993;71(8):705-709.", "pmid": "8447269", "doi": "10.1016/0002-9149(93)91014-9" },
-        { "id": "anselme2001", "citation": "Anselme F, Savouré A, Cribier A, Saoudi N. Catheter ablation of typical atrial flutter: a randomized comparison of 2 methods for determining complete bidirectional isthmus block. Circulation. 2001;103(10):1434-1439.", "pmid": "11245649", "doi": "10.1161/01.cir.103.10.1434" },
-        { "id": "caldwell2010", "citation": "Caldwell JC, Fath-Odoubadi F, Garratt CJ. Right coronary artery damage during cavotricuspid isthmus ablation. Pacing Clin Electrophysiol. 2010;33(12):e110-e113.", "pmid": "20345628", "doi": "10.1111/j.1540-8159.2010.02731.x" },
-        { "id": "pothineni2019", "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.", "pmid": "30288838", "doi": "10.1111/jce.13764" },
-        { "id": "page2015", "citation": "Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia. Circulation. 2016;133(14):e506-e574.", "pmid": "26399663", "doi": "10.1161/CIR.0000000000000311" },
-        { "id": "brugada2019", "citation": "Brugada J, Katritsis DG, Arbelo E, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J. 2020;41(5):655-720.", "pmid": "31504425", "doi": "10.1093/eurheartj/ehz467" }
+        {
+          "id": "atlas-2-15",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-15 (tr. 48).",
+          "atlas": "fig_2-15"
+        },
+        {
+          "id": "atlas-2-16",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-16 (tr. 49).",
+          "atlas": "fig_2-16"
+        },
+        {
+          "id": "atlas-2-17",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-17 và 2-18 (tr. 50–51).",
+          "atlas": "fig_2-17"
+        },
+        {
+          "id": "atlas-2-36",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-36 (tr. 69).",
+          "atlas": "fig_2-36"
+        },
+        {
+          "id": "saoudi2001",
+          "citation": "Saoudi N, Cosio F, Waldo A, et al. Classification of atrial flutter and regular atrial tachycardia according to electrophysiologic mechanism and anatomic bases. J Cardiovasc Electrophysiol. 2001;12(7):852-866.",
+          "pmid": "11469446",
+          "doi": "10.1046/j.1540-8167.2001.00852.x"
+        },
+        {
+          "id": "cosio1993",
+          "citation": "Cosio FG, López-Gil M, Goicolea A, Arribas F, Barroso JL. Radiofrequency ablation of the inferior vena cava-tricuspid valve isthmus in common atrial flutter. Am J Cardiol. 1993;71(8):705-709.",
+          "pmid": "8447269",
+          "doi": "10.1016/0002-9149(93)91014-9"
+        },
+        {
+          "id": "caldwell2010",
+          "citation": "Caldwell JC, Fath-Odoubadi F, Garratt CJ. Right coronary artery damage during cavotricuspid isthmus ablation. Pacing Clin Electrophysiol. 2010;33(12):e110-e113.",
+          "pmid": "20345628",
+          "doi": "10.1111/j.1540-8159.2010.02731.x"
+        },
+        {
+          "id": "pothineni2019",
+          "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.",
+          "pmid": "30288838",
+          "doi": "10.1111/jce.13764"
+        }
       ]
     }
   ]

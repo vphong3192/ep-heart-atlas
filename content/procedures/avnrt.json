@@ -13,13 +13,13 @@
     "his_bundle"
   ],
   "cut": "four-chamber",
-  "overview": "Atrioventricular nodal reentrant tachycardia – nhịp nhanh vòng vào nút nhĩ thất (AVNRT) là dạng nhịp nhanh trên thất hay gặp nhất, với vòng vào gồm đường nhanh và đường chậm của nút nhĩ thất. Triệt đốt đường chậm loại bỏ AVNRT mà vẫn giữ dẫn truyền nhĩ thất bình thường, nên tránh được nguy cơ block nhĩ thất của triệt đốt đường nhanh. Đích giải phẫu là eo vách của tam giác Koch, ngay trước lỗ xoang vành.",
+  "overview": "Atrioventricular nodal reentrant tachycardia – nhịp nhanh vòng vào nút nhĩ thất (AVNRT) là dạng nhịp nhanh trên thất hay gặp nhất, với vòng vào gồm đường nhanh và đường chậm của nút nhĩ thất. Đường chậm nằm ở eo vách của tam giác Koch, ngay trước lỗ xoang vành, còn nút nhĩ thất và bó His nằm ở phía trên và trước của tam giác. Hiểu các mốc này là nền tảng để biết vì sao triệt đốt đường chậm giữ được dẫn truyền nhĩ thất bình thường.",
   "sites": [
     {
       "marker": "site_avnrt_slow",
       "title": "Đường chậm nằm ngay trước lỗ xoang vành, trên eo vách giữa lỗ xoang vành và vòng van ba lá",
       "anatomy": "Tam giác Koch có ba cạnh: lỗ xoang vành (coronary sinus – CS), chỗ bám của lá vách van ba lá và dây chằng Todaro (dải sợi dưới nội mạc đi từ van Eustachian tới thân sợi trung tâm). Tam giác này không phẳng mà cong, có sàn đỉnh và sàn trong. Nút nhĩ thất nằm dưới và sau vách màng; nút và động mạch nuôi nút là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác. Vùng hoạt hoá nhĩ sớm nhất khi dẫn qua đường chậm nằm trước lỗ CS, nghĩa là đầu vào nhĩ–nút dạng dải, không phải một sợi riêng lẻ. Đường nhanh có điểm hoạt hoá nhĩ sớm nhất ngay sau bó His. Trên giải phẫu bệnh, phần kéo dài sau bên phải của nút nhĩ thất gặp ở 20/21 tim, dài trung bình 4,4 mm (độ lệch chuẩn 2,0), có thể tới mức lỗ CS; các tác giả đưa ra giả thuyết phần này liên quan đường chậm.",
-      "approach": "Catheter triệt đốt đặt trong nhĩ phải, trên eo vách ngay trước lỗ CS, thiên về phía thất của tiền đình nhĩ phải. Điện đồ đích có tỷ lệ A/V khoảng 1:3–4. Có thể dò điện thế đầu nhĩ của đường chậm (atrial slow pathway potential – ASP). Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ và thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas và trong abstract đã tra; cần tra thêm sách giáo khoa EP hoặc đồng thuận chuyên gia.",
+      "approach": "Về giải phẫu: vùng đích nằm trong nhĩ phải, trên eo vách giữa lỗ xoang vành và vòng van ba lá, thiên về phía thất của tiền đình nhĩ phải; điện đồ ở đây có tỷ lệ A/V khoảng 1:3–4 (Atlas, Hình 2-20).",
       "tips": [
         {
           "text": "Bước 1: dùng chính catheter đốt tìm vị trí His, ở cả RAO 30° và LAO 30°. Đánh dấu vị trí His bằng mốc trên X-quang (như lưng catheter thất) hoặc trên bản đồ 3D.",
@@ -42,41 +42,12 @@
           "cite": [
             "atlas-2-20"
           ]
-        },
-        {
-          "text": "Điện thế đầu nhĩ của đường chậm (ASP) là đích đốt: trong 80 bệnh nhân AVNRT, đốt tại đó (RF, catheter thế hệ năm 1992) loại bỏ hoặc làm biến đổi dẫn truyền đường chậm ở 78 bệnh nhân.",
-          "source": "tài liệu",
-          "cite": [
-            "jackman1992"
-          ]
-        },
-        {
-          "text": "Nhịp bộ nối khi phát RF nhạy nhưng không đặc hiệu: gặp ở 100% lần đốt hiệu quả và 65% lần không hiệu quả. Không dùng riêng nhịp bộ nối để khẳng định đúng đích.",
-          "source": "tài liệu",
-          "cite": [
-            "jentzer1994"
-          ]
-        },
-        {
-          "text": "Khi có nhịp bộ nối, kỳ vọng dẫn ngược thất–nhĩ (VA) kể cả ở bệnh nhân dẫn VA kém lúc nền. Ngừng phát năng lượng ngay khi xuất hiện block VA trong nhịp bộ nối, vì đây là dấu báo trước block nhĩ thất (AV).",
-          "source": "tài liệu",
-          "cite": [
-            "jentzer1994"
-          ]
-        },
-        {
-          "text": "Chọn năng lượng lạnh thay RF cần cân nhắc: trong thử nghiệm 509 bệnh nhân, thành công tức thì 96,8% (lạnh) so với 98,4% (RF); tái phát sau 6 tháng 9,4% so với 4,4%; block AV vĩnh viễn 0% so với 0,4%.",
-          "source": "tài liệu",
-          "cite": [
-            "deisenhofer2010"
-          ]
         }
       ],
       "pitfalls": [
-        "Block AV là biến chứng cần tránh nhất: nút AV nằm dưới và sau vách màng, ngay sát đích. Trong loạt 80 bệnh nhân năm 1992 có 1 ca block AV (1,3%), do tổn thương nhầm nhánh phải ở bệnh nhân đã có block nhánh trái; trong thử nghiệm CYRANO, block AV vĩnh viễn gặp ở 0,4% nhóm RF.",
-        "Đốt ở hoặc trên mái CS làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20).",
-        "Động mạch nút nhĩ thất và nút nhĩ thất là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác Koch; vùng này không phải vách nhĩ thất thuần tuý mà là 'bánh sandwich' nhĩ thất (Atlas, Hình 2-29).",
-        "Không dùng riêng nhịp bộ nối để xác định đích: dấu hiệu này xuất hiện cả ở phần lớn lần đốt không hiệu quả."
+        "Nút nhĩ thất nằm dưới và sau vách màng, và bó His xuyên qua thân sợi trung tâm (Atlas, Hình 5-5), nên cần phân biệt rõ đích đốt với vùng của nút và bó His.",
+        "Đốt ở hoặc trên mái xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20).",
+        "Nút và động mạch nuôi nút nhĩ thất là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác Koch; vùng này là 'bánh sandwich' nhĩ thất chứ không phải vách thuần tuý (Atlas, Hình 2-29)."
       ],
       "atlas": [
         "fig_2-20",
@@ -85,7 +56,8 @@
         "fig_2-21",
         "fig_1-14",
         "fig_2-31",
-        "fig_2-29"
+        "fig_2-29",
+        "fig_5-5"
       ],
       "refs": [
         {
@@ -115,34 +87,15 @@
           "doi": "10.1056/NEJM199207303270504"
         },
         {
-          "id": "jentzer1994",
-          "citation": "Jentzer JH, Goyal R, Williamson BD, et al. Analysis of junctional ectopy during radiofrequency ablation of the slow pathway in patients with atrioventricular nodal reentrant tachycardia. Circulation. 1994;90(6):2820-2826.",
-          "pmid": "7994826",
-          "doi": "10.1161/01.cir.90.6.2820"
-        },
-        {
           "id": "inoue1998",
           "citation": "Inoue S, Becker AE. Posterior extensions of the human compact atrioventricular node: a neglected anatomic feature of potential clinical significance. Circulation. 1998;97(2):188-193.",
           "pmid": "9445172",
           "doi": "10.1161/01.cir.97.2.188"
         },
         {
-          "id": "deisenhofer2010",
-          "citation": "Deisenhofer I, Zrenner B, Yin YH, et al. Cryoablation versus radiofrequency energy for the ablation of atrioventricular nodal reentrant tachycardia (the CYRANO Study). Circulation. 2010;122(22):2239-2245.",
-          "pmid": "21098435",
-          "doi": "10.1161/CIRCULATIONAHA.110.970350"
-        },
-        {
-          "id": "page2015",
-          "citation": "Page RL, Joglar JA, Caldwell MA, et al. 2015 ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia. Circulation. 2016;133(14):e506-e574.",
-          "pmid": "26399663",
-          "doi": "10.1161/CIR.0000000000000311"
-        },
-        {
-          "id": "brugada2019",
-          "citation": "Brugada J, Katritsis DG, Arbelo E, et al. 2019 ESC Guidelines for the management of patients with supraventricular tachycardia. Eur Heart J. 2020;41(5):655-720.",
-          "pmid": "31504425",
-          "doi": "10.1093/eurheartj/ehz467"
+          "id": "atlas-5-5",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-5 (tr. 138).",
+          "atlas": "fig_5-5"
         }
       ]
     },
@@ -150,7 +103,7 @@
       "marker": "site_avnrt_left_slow",
       "title": "Đường chậm bên trái hiếm gặp được đốt từ vùng cạnh vách của tiền đình van hai lá",
       "anatomy": "Đường chậm bên trái là đầu vào nhĩ trái lệch tâm, gặp hiếm, nằm gần mái xoang vành. Vòng van hai lá ở phía nền so với vòng van ba lá, nên thất trái nền đối diện sàn tam giác Koch.",
-      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái); có thể cần thành phần thất lớn hơn của điện đồ (Atlas, Hình 4-7). Trong loạt đơn trung tâm của Narayanan 2021, đường xuyên vách tới vòng van hai lá sau vách được dùng khi đốt bên phải thất bại. Sheath, curve catheter, năng lượng: [CHƯA KIỂM CHỨNG] chưa có nguồn.",
+      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái), đối diện sàn tam giác Koch qua mặt phẳng vòng van hai lá nằm ở phía nền (Atlas, Hình 4-7).",
       "tips": [
         {
           "text": "Chỉ thử bên vách trái khi đốt bên phải không thành công; vị trí đốt thường là vòng van hai lá sau vách.",
@@ -170,7 +123,7 @@
       ],
       "pitfalls": [
         "Cần đốt bên trái hiếm: 9/587 bệnh nhân (1,5%) ở Kilic 2005 và 5/154 (3,2%) ở Narayanan 2021, đều là loạt đơn trung tâm.",
-        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation (Atlas, Hình 4-7); tác động lên chức năng nút nhĩ thất: [CHƯA KIỂM CHỨNG]."
+        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation (Atlas, Hình 4-7)."
       ],
       "atlas": [
         "fig_4-7",
