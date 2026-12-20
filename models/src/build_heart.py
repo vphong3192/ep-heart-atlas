@@ -550,6 +550,14 @@ SITES['site_ovt_lcc_rcc_commissure'] = SIN_C + cusp_dir((CUSP_ANG['left'] + CUSP
 SITES['site_ovt_amc'] = on_inner((AO_MV + MV_AO) / 2, -0.08)
 SITES['site_ovt_lv_summit'] = SUMMIT_C + nrm(grad(S, G, SUMMIT_C[None])[0]) * 0.1
 SITES['site_ovt_left_bundle'] = LV_SEPT_TOP.copy()
+# NCC: cùng cách đặt như LCC/RCC
+SITES['site_ovt_ncc'] = SIN_C + cusp_dir(CUSP_ANG['non']) * 0.95
+# Xoang phổi trái kề (left adjacent pulmonary sinus): ngay trên vòng van ĐM phổi, phía sau–trái (hướng về gốc ĐM chủ, lệch trái)
+def _perp(v, n): v = np.asarray(v, float) - n * (np.asarray(v, float) @ n); return nrm(v)
+_to_ao = _perp(AV - PV_C, PV_N); _left = _perp(np.array([1.0, 0, 0]), PV_N)
+SITES['site_ovt_pulmonary_sinus'] = PV_C + PV_N * 0.45 + nrm(_to_ao + _left * 0.8) * 0.72
+log('site_ovt_pulmonary_sinus L =', float(sample(L, G, SITES['site_ovt_pulmonary_sinus'][None])[0]),
+    '; NCC L =', float(sample(L, G, SITES['site_ovt_ncc'][None])[0]))
 
 # ============================================================ xuất GLB
 log('xuất GLB')

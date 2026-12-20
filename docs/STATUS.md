@@ -47,6 +47,7 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
 - Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.
 - Marker mới `site_avnrt_left_slow` (đường chậm trái, theo yêu cầu luồng B): đặt ở phía nhĩ trái của vòng van hai lá vùng sau vách, cạnh lỗ xoang vành. E đã thêm vào GLB và một dòng trong `docs/mesh-names.md`; D thêm tên vào `SITE_NAMES` trong `js/heart-proc.js` để script sinh danh sách không làm mất dòng này.
+- Marker mới (anh P đồng ý 2026-12-20, câu hỏi của B2): `site_ovt_pulmonary_sinus` (xoang phổi trái kề, ngay trên vòng van ĐM phổi, phía sau–trái) và `site_ovt_ncc` (xoang không vành, cùng cách đặt như LCC/RCC). E đã thêm vào GLB và chạy lại `tests/gen-mesh-names.mjs`; D cần thêm hai tên vào `SITE_NAMES` của `js/heart-proc.js` (cột tim tạm hiện ghi "không").
 
 ## Yêu cầu của E cho luồng F (anh đã chọn bảng màu lai, 2026-12-20)
 - Anh Phong chọn phương án **lai** (`hybrid` trong `models/preview/palette.js`): ĐM đỏ gạch trầm `#9C4B3E` (ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành), TM xanh `#6F87B5` (TM chủ, ĐM phổi, xoang vành, TM tim lớn), cơ thất `#D98A78`, thành nhĩ `#E3A291`, van/vòng van `#EFE3C8`, lá van–dây chằng `#F5F1E8`, dẫn truyền `#E6B42E`, mặt cắt `#B8665A`.
