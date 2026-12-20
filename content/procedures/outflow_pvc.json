@@ -1,6 +1,6 @@
 {
   "id": "outflow_pvc",
-  "name": "PVC đường ra – RVOT và ngoài RVOT: gốc ĐM chủ, AMC, LV summit, bó nhánh trái",
+  "name": "PVC đường ra – RVOT và ngoài RVOT: gốc ĐM chủ, AMC, LV summit, phân nhánh trái",
   "status": "draft",
   "camera": {
     "view": "lao45"
@@ -19,7 +19,7 @@
     "lad"
   ],
   "cut": "short-axis",
-  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng nguồn nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi, ba xoang vành ĐM chủ, tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và vùng bó nhánh trái. RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều điểm đốt nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ: chụp mạch vành là bước cần làm trước khi đốt ở các vị trí này. Chỉ định, mức khuyến cáo và thông số năng lượng: [CHƯA KIỂM CHỨNG] cần tra đồng thuận 2019 (Cronin 2019, mới đọc abstract).",
+  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng nguồn nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi, ba xoang vành ĐM chủ, tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều điểm đốt nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ: chụp mạch vành là bước cần làm trước khi đốt ở các vị trí này. Chỉ định, mức khuyến cáo và thông số năng lượng: [CHƯA KIỂM CHỨNG] cần tra đồng thuận 2019 (Cronin 2019, mới đọc abstract).",
   "sites": [
     {
       "marker": "site_ovt_rvot",
@@ -574,15 +574,36 @@
     },
     {
       "marker": "site_ovt_left_bundle",
-      "title": "Bó nhánh trái tách ra từ bó His xuyên thân sợi trung tâm, ngay dưới vách màng và sát gốc ĐM chủ",
-      "anatomy": "Bó His xuyên thân sợi trung tâm rồi cho bó nhánh trái; bó nhánh phải đi trên và trước bó nhánh trái (Atlas, Hình 1-14, 2-24). Bó His nằm ở chỗ lõm dọc bờ dưới vách màng (Hình 5-6). Độ dày, độ dài và gốc của đoạn gần bó nhánh trái so với vách màng và chỗ bám lá vách van ba lá thay đổi giữa các người (Hình 1-14). Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách; phân nhánh 'trước' hướng lên, 'sau' hướng xuống (Hình 5-7), và điện thế Purkinje đi trước QRS (Hình 5-8). Gần sát: bó nhánh phải ghi được dưới RCC (Hình 1-13) và NCC kề vùng cạnh His (Hình 4-18). PVC phân nhánh có thể trùng lặp với PVC cơ nhú (Hình 5-13).",
-      "approach": "Atlas chỉ mô tả giải phẫu của hệ dẫn truyền, không mô tả cách đốt PVC từ bó nhánh trái. [CHƯA KIỂM CHỨNG] Đường vào (ngược dòng qua van ĐM chủ hay từ thất phải), tiêu chí điện đồ nhận diện bó nhánh/phân nhánh, dấu hiệu dừng phát năng lượng: cần tìm tài liệu. Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ, thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas và các abstract đã tra; cần tra sách giáo khoa EP hoặc đồng thuận 2019 (Cronin 2019, chỉ đọc abstract).",
+      "title": "PVC phân nhánh trái xuất phát từ mạng Purkinje ở vách thất trái và dễ nhầm với PVC cơ nhú",
+      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Vùng đích rộng vì các phân nhánh dạng cây (Hình 5-9). Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do, nên có thể đi từ thất phải sang thất trái qua vách (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng và sát gốc ĐM chủ (Hình 1-14, 5-6). Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có nguồn ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú; QRS rộng và dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
+      "approach": "Đích đốt là điện thế phân nhánh (fascicular potential) sớm nhất, ghi trước QRS (Zhang 2019). Atlas không mô tả cách đốt PVC phân nhánh, chỉ mô tả giải phẫu và cách tiếp cận cơ nhú: đường ngược dòng qua van ĐM chủ hướng về gốc cơ nhú dưới–giữa, đường xuyên vách chạy dọc cơ nhú trên–bên; thao tác phức tạp trong thất trái có nguy cơ vướng catheter (Hình 5-15). [CHƯA KIỂM CHỨNG] Đường vào chọn cho PVC phân nhánh, dấu hiệu dừng phát năng lượng, nguy cơ block nhánh: cần đọc toàn văn. Đường vào mạch máu, loại sheath, curve catheter, kích thước đầu catheter, công suất, nhiệt độ, thời gian phát năng lượng: [CHƯA KIỂM CHỨNG] không có trong Atlas và các abstract đã tra; cần tra sách giáo khoa EP hoặc đồng thuận 2019 (Cronin 2019, chỉ đọc abstract).",
       "tips": [
         {
-          "text": "Điện thế Purkinje đi trước QRS ghi ở vách nền thất trái là mốc nhận diện hệ dẫn truyền. [CHƯA KIỂM CHỨNG] khi dùng làm đích đốt PVC.",
+          "text": "Đốt tại vị trí ghi điện thế phân nhánh sớm nhất, đi trước QRS trung bình 32,7 ms: thành công tức thì ở cả 27 ca, thành công sau một lần thủ thuật 88,9%.",
+          "source": "tài liệu",
+          "cite": [
+            "zhang2019"
+          ]
+        },
+        {
+          "text": "Ở nhịp nhanh phân nhánh không tái vào (không đáp ứng verapamil), điện thế Purkinje tiền tâm thu đi trước QRS khoảng 25 ms; đốt theo bản đồ hoạt hoá hiệu quả hơn đốt theo tạo nhịp dò.",
+          "source": "tài liệu",
+          "cite": [
+            "talib2016"
+          ]
+        },
+        {
+          "text": "Điện thế Purkinje đi trước QRS ghi ở vách nền thất trái là mốc nhận diện hệ dẫn truyền (Atlas mô tả hoạt hoá sinh lý).",
           "source": "tài liệu",
           "cite": [
             "atlas-5-8"
+          ]
+        },
+        {
+          "text": "Tạo nhịp hệ dẫn truyền trái xa cho trục dưới, trung gian hoặc trên tuỳ phân nhánh được dẫn. [CHƯA KIỂM CHỨNG] khi suy ra trục QRS của PVC phân nhánh.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-7"
           ]
         },
         {
@@ -593,29 +614,44 @@
           ]
         },
         {
-          "text": "Với VA vùng cạnh His, mapping trong RCC hoặc NCC là phương án thay thế vì gốc ĐM chủ sát vùng này.",
+          "text": "Dùng ICE để phân biệt gốc với đỉnh cơ nhú, vì ICE cho phép bản đồ quanh cả cơ nhú và theo dõi tổn thương khi phát RF.",
           "source": "tài liệu",
           "cite": [
-            "atlas-2-24"
+            "atlas-5-14"
+          ]
+        },
+        {
+          "text": "Thất trái có thể vào bằng đường xuyên vách từ thất phải vì mặt vách không có cơ nhú.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-3"
           ]
         }
       ],
       "pitfalls": [
-        "Nguy cơ block nhánh hoặc block nhĩ thất khi đốt gần bó His và bó nhánh: [CHƯA KIỂM CHỨNG] số liệu và cách phòng tránh; Atlas chỉ nêu quan hệ giải phẫu (Hình 1-13, 1-14).",
-        "Vị trí bó nhánh trái so với vách màng thay đổi giữa người: không dựa vào vị trí 'chuẩn' (Atlas, Hình 1-14)."
+        "Vướng catheter trong thất trái là nguy cơ khi thao tác phức tạp quanh cơ nhú (Atlas, Hình 5-15).",
+        "Bó nhánh trái, phân nhánh và vách màng thay đổi giữa người: không dựa vào vị trí 'chuẩn' (Atlas, Hình 1-14).",
+        "Nguy cơ block nhánh hoặc block nhĩ thất khi đốt gần bó His và hệ dẫn truyền: [CHƯA KIỂM CHỨNG] số liệu và cách phòng tránh."
       ],
       "atlas": [
-        "fig_1-14",
-        "fig_5-5",
-        "fig_5-6",
         "fig_5-7",
         "fig_5-8",
-        "fig_2-24",
-        "fig_1-13",
+        "fig_5-9",
         "fig_5-13",
-        "fig_4-18"
+        "fig_5-14",
+        "fig_5-15",
+        "fig_5-3",
+        "fig_5-5",
+        "fig_5-6",
+        "fig_1-14"
       ],
       "refs": [
+        {
+          "id": "zhang2019",
+          "citation": "Zhang J, Tang C, Zhang Y, Su X. Catheter ablation of premature ventricular complexes arising from the left fascicular system. Heart Rhythm. 2019;16(4):527-535.",
+          "pmid": "30340061",
+          "doi": "10.1016/j.hrthm.2018.10.009"
+        },
         {
           "id": "cronin2019",
           "citation": "Cronin EM, Bogun FM, Maury P, et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Heart Rhythm. 2020;17(1):e2-e154.",
@@ -623,9 +659,20 @@
           "doi": "10.1016/j.hrthm.2019.03.002"
         },
         {
+          "id": "talib2016",
+          "citation": "Talib AK, Nogami A, Morishima I, et al. Non-reentrant fascicular tachycardia: clinical and electrophysiological characteristics of a distinct type of idiopathic ventricular tachycardia. Circ Arrhythm Electrophysiol. 2016;9(10):e004177.",
+          "pmid": "27729344",
+          "doi": "10.1161/CIRCEP.116.004177"
+        },
+        {
           "id": "atlas-5-8",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-8 (tr. 141).",
           "atlas": "fig_5-8"
+        },
+        {
+          "id": "atlas-5-7",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-7 (tr. 140).",
+          "atlas": "fig_5-7"
         },
         {
           "id": "atlas-5-13",
@@ -633,9 +680,14 @@
           "atlas": "fig_5-13"
         },
         {
-          "id": "atlas-2-24",
-          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-24 (tr. 57).",
-          "atlas": "fig_2-24"
+          "id": "atlas-5-14",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-14 (tr. 147).",
+          "atlas": "fig_5-14"
+        },
+        {
+          "id": "atlas-5-3",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-3 (tr. 136).",
+          "atlas": "fig_5-3"
         }
       ]
     }
