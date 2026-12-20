@@ -68,7 +68,7 @@ function labelSprite(text, fontFamily) {
   g.fillStyle = hex(t.text); g.fillText(text, 7 * scale, h / 2 + scale / 2);
   const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: true, transparent: true }));
-  const hh = 0.55; s.scale.set(hh * w / h, hh, 1); s.renderOrder = 900;
+  const hh = 0.45; s.scale.set(hh * w / h, hh, 1); s.renderOrder = 900;
   return s;
 }
 
@@ -104,8 +104,8 @@ async function loadGLB() {
   return { group, meshes, sites, center: HEART_CENTER.clone(), source: 'glb' };
 }
 
-export async function loadModel(stage, { forceProc = false } = {}) {
-  let built = forceProc ? null : await loadGLB().catch((e) => { console.warn('[EP] Không nạp được models/heart.glb, dùng tim tạm.', e); return null; });
+export async function loadModel(stage, { tryGlb = false } = {}) {
+  let built = !tryGlb ? null : await loadGLB().catch((e) => { console.warn('[EP] Không nạp được models/heart.glb, dùng tim tạm.', e); return null; });
   if (!built) { built = buildHeart(); built.source = 'procedural'; }
   return createModel(stage, built);
 }
@@ -125,6 +125,10 @@ function createModel(stage, built) {
     const role = roleFor(n);
     const capped = m.userData.capped != null ? !!m.userData.capped : !OPEN_ROLES.has(role);
     m.userData.capped = capped; m.userData.role = role;
+    if (n === 'ra_free_wall') {                /* GLB: extras là JSON thuần, dựng lại trục xoay; gốc xoay của mesh phải ở bản lề */
+      const d = m.userData.door || {}, a = d.axis || { x: 0, y: 1, z: 0 };
+      m.userData.door = { axis: new THREE.Vector3(a.x, a.y, a.z).normalize(), max: d.max != null ? d.max : -1.75 };
+    }
     state[n] = { highlighted: false, dimmed: false, visible: true, opacity: 1 };
     m.material = new THREE.MeshStandardMaterial({
       color: 0xffffff, roughness: 0.85, metalness: 0,
@@ -149,8 +153,9 @@ function createModel(stage, built) {
   if (meshes.his_bundle) addLabel('his_bundle', LABEL_TEXT('his_bundle'), centre('his_bundle').add(new THREE.Vector3(1.6, -1.5, 1.5)));
   if (meshes.esophagus) addLabel('esophagus', LABEL_TEXT('esophagus'), centre('esophagus').add(new THREE.Vector3(0, 1.2, -1.4)));
   if (meshes.phrenic_nerve) {
-    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (P)', new THREE.Vector3(-7.4, 4.8, 0.4));
-    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (T)', new THREE.Vector3(7.8, 3.4, 0.9));
+    const b = new THREE.Box3().setFromObject(meshes.phrenic_nerve), cz = (b.min.z + b.max.z) / 2, yy = b.min.y + (b.max.y - b.min.y) * 0.8;
+    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (P)', new THREE.Vector3(b.min.x - 1.0, yy, cz));
+    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (T)', new THREE.Vector3(b.max.x + 1.0, yy - 1.2, cz));
   }
   for (const n of ['rca', 'lad', 'lcx']) if (meshes[n]) {
     const mid = meshes[n].geometry.attributes.position; const i = Math.floor(mid.count / 2);
@@ -161,7 +166,7 @@ function createModel(stage, built) {
   /* Marker vị trí triệt đốt */
   const sitesList = Object.keys(sites);
   const markerGeo = new THREE.SphereGeometry(1, 20, 14);
-  const markers = {};
+  const markers = {}, wscale = new THREE.Vector3();
   let selectedSite = null, activeSites = new Set();
   for (const n of sitesList) {
     const root = sites[n];
@@ -177,19 +182,27 @@ function createModel(stage, built) {
   }
   function paintMarkers() {
     for (const n of sitesList) {
-      const k = markers[n], sel = n === selectedSite, spec = siteSpec(sel), r = spec.radius * MARKER_SCALE;
+      const k = markers[n], sel = n === selectedSite, spec = siteSpec(sel);
+      k.root.updateWorldMatrix(true, false);
+      const r = spec.radius * MARKER_SCALE / (k.root.getWorldScale(wscale).x || 1);   /* bù co giãn của GLB */
       k.root.visible = activeSites.has(n) && !(sites[n].userData.hidden);
-      k.ball.scale.setScalar(r); k.ghost.scale.setScalar(r * (sel ? 1.0 : 0.85)); k.hit.scale.setScalar(Math.max(r * 1.8, 0.85));
+      k.ball.scale.setScalar(r); k.ghost.scale.setScalar(r * (sel ? 1.0 : 0.85)); k.hit.scale.setScalar(Math.max(r * 1.8, 0.85 / (k.root.getWorldScale(wscale).x || 1)));
       k.mat.color.setHex(spec.color); k.mat.emissive.setHex(spec.emissive); k.mat.emissiveIntensity = spec.emissiveIntensity;
       k.ghostMat.color.setHex(spec.color); k.ghostMat.opacity = sel ? 0.4 : 0.16;
     }
     stage.requestRender();
   }
 
+  /* Khi có mặt cắt, cấu trúc bị làm mờ vẫn phải đủ rõ để đọc mặt cắt: sàn độ mờ DIM_CUT (yêu cầu F đưa vào theme, xem STATUS.md) */
+  const DIM_CUT = 0.55;
+  const opacityOf = (name) => {
+    const s = state[name], spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
+    return (clipActive && s.dimmed ? Math.max(spec.opacity, DIM_CUT) : spec.opacity) * s.opacity;
+  };
   function paint(name) {
     const m = meshes[name], s = state[name];
     const spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
-    const mat = m.material, op = spec.opacity * s.opacity;
+    const mat = m.material, op = opacityOf(name);
     mat.color.setHex(spec.color); mat.roughness = spec.roughness;
     mat.opacity = op; mat.transparent = op < 1 || clipActive; mat.depthWrite = op >= 0.5;
     m.visible = s.visible;
@@ -227,6 +240,7 @@ function createModel(stage, built) {
     selectSite(n) { selectedSite = n && sites[n] ? n : null; paintMarkers(); },
     sitePosition(n) { const o = sites[n]; if (!o) return null; o.updateWorldMatrix(true, false); return new THREE.Vector3().setFromMatrixPosition(o.matrixWorld); },
     hasSite: (n) => !!sites[n],
+    opacityOf,
     /** Raycast marker đang hiện; trả về tên marker hoặc null */
     pickSite(ndc) {
       const rc = new THREE.Raycaster(); rc.setFromCamera(ndc, stage.camera);

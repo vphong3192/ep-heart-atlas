@@ -14,7 +14,11 @@ async function getJSON(url) {
 /** Nạp toàn bộ thủ thuật có file JSON. Trả về Map id -> {data, visible, error?} */
 export async function loadProcedures(dir = CONTENT_DIR, preview = false) {
   const out = new Map();
+  /* manifest.json (luồng B, tùy chọn): {"procedures": ["avnrt", ...]} chỉ nạp các mã đã có file, tránh 404 trong console */
+  let listed = null;
+  try { const m = await getJSON(`${dir}/manifest.json`); if (Array.isArray(m.procedures)) listed = new Set(m.procedures); } catch (e) { /* không có manifest: thử từng mã */ }
   await Promise.all(PROCEDURES.map(async (p) => {
+    if (listed && !listed.has(p.id)) { out.set(p.id, { data: null, draft: false, visible: false, error: 'chưa có file' }); return; }
     try {
       const data = await getJSON(`${dir}/${p.id}.json`);
       const draft = data.status !== 'approved';

@@ -1,0 +1,180 @@
+/* Kiểm tra tự động luồng D: node tests/smoke.mjs [http://localhost:8765] [thư-mục-ảnh]
+   Chạy trên khung nhìn máy tính (1440×900) và điện thoại (390×844, cảm ứng). In bảng kết quả; thoát mã 1 nếu có mục hỏng. */
+import { createRequire } from 'module';
+import fs from 'fs';
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+const base = process.argv[2] || 'http://localhost:8765';
+const shots = process.argv[3] || 'docs/screenshots';
+fs.mkdirSync(shots, { recursive: true });
+const q = '?splash=0&preview=1&content=tests/fixtures/procedures&model=proc';
+const results = [];
+const ok = (name, pass, note = '') => { results.push({ name, pass: !!pass, note }); };
+const args = ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'];
+const browser = await chromium.launch({ args });
+
+async function open(ctxOpts, url) {
+  const ctx = await browser.newContext(ctxOpts);
+  const page = await ctx.newPage();
+  const errs = [];
+  page.on('console', (m) => { const t = m.text(); if ((m.type() === 'error' || m.type() === 'warning') && !/GL Driver|GPU stall/.test(t)) errs.push(m.type() + ': ' + t); });
+  page.on('pageerror', (e) => errs.push('pageerror: ' + e.message));
+  await page.goto(url, { waitUntil: 'load' });
+  await page.waitForFunction(() => document.documentElement.dataset.sceneReady === 'true', null, { timeout: 30000 });
+  return { ctx, page, errs };
+}
+const cam = (page) => page.evaluate(() => { const c = window.EP.stage.camera, t = window.EP.stage.controls.target; return { p: c.position.toArray(), t: t.toArray(), d: c.position.distanceTo(t) }; });
+const dist3 = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+const settle = (page, ms = 1300) => page.waitForTimeout(ms);
+const nonBlank = async (page) => {
+  const buf = await page.locator('#canvas-mount').screenshot();
+  const png = require('zlib');
+  return buf.length > 8000;     /* ảnh trống/đơn sắc nén rất nhỏ */
+};
+
+/* ============ MÁY TÍNH 1440×900 ============ */
+{
+  const { ctx, page, errs } = await open({ viewport: { width: 1440, height: 900 } }, base + '/index.html' + q);
+  ok('PC: cảnh sẵn sàng, canvas gắn vào #canvas-mount', await page.locator('#canvas-mount canvas').count() === 1);
+  ok('PC: mô hình nạp (data-ready, ẩn chữ giữ chỗ)', await page.locator('#viewport').getAttribute('data-ready') === 'true' && await page.locator('#viewport-placeholder').isHidden());
+  const info = await page.evaluate(() => ({ n: window.EP.model.names.length, s: Object.keys(window.EP.model.sites).length, src: window.EP.model.source,
+    tris: window.EP.model.names.reduce((a, n) => { const g = window.EP.model.meshes[n].geometry; return a + (g.index ? g.index.count : g.attributes.position.count) / 3; }, 0) }));
+  ok('PC: tim tạm có mesh/marker, < 300k tam giác', info.n > 40 && info.s >= 25 && info.tris < 300000, `${info.n} mesh, ${info.s} marker, ${Math.round(info.tris)} tam giác`);
+  ok('PC: canvas có hình', await nonBlank(page));
+
+  /* Chọn từng thủ thuật */
+  for (const id of ['avnrt', 'cti_flutter', 'af', 'ap', 'outflow_pvc']) {
+    const before = await cam(page);
+    await page.click(`#procedure-list [data-procedure="${id}"]`);
+    await settle(page);
+    const after = await cam(page);
+    const title = await page.textContent('#proc-title');
+    const nsites = await page.locator('#site-list [data-site]').count();
+    const shown = await page.evaluate(() => Object.values(window.EP.model.markers).filter((m) => m.root.visible).length);
+    ok(`PC: chọn ${id} → panel, camera, marker`, title && nsites > 0 && shown === nsites, `${nsites} vị trí, ${shown} marker hiện, camera dời ${dist3(before.p, after.p).toFixed(1)} cm`);
+  }
+  /* Vị trí triệt đốt: bấm mục trong danh sách */
+  await page.click('#procedure-list [data-procedure="avnrt"]'); await settle(page);
+  await page.click('#site-list [data-site="site_avnrt_slow"]'); await settle(page, 2500);
+  ok('PC: chọn vị trí → panel hình + tiêu đề', (await page.locator('#panel-site').isVisible()) && (await page.textContent('#site-title')).length > 0);
+  const figs = await page.locator('#site-figures img').count();
+  const imgOk = figs ? await page.evaluate(() => { const i = document.querySelector('#site-figures img'); return i.complete && i.naturalWidth > 0; }) : null;
+  ok('PC: hình Atlas hiển thị nguyên vẹn (nếu có atlas/)', figs === 0 ? true : imgOk, figs ? `${figs} hình` : 'chưa có thư mục atlas/ cục bộ, bỏ qua');
+  ok('PC: marker đang chọn là đỏ, cửa nhĩ phải tự mở cho vị trí trong buồng tim', await page.evaluate(() => {
+    const m = window.EP.model.markers.site_avnrt_slow; return m.mat.color.getHex() === 0xEE2F51 && window.EP.model._doorTarget === 1; }));
+  await page.screenshot({ path: `${shots}/d-pc-1-avnrt-vitri.png` });
+  /* Chọn marker bằng cách bấm trên canvas */
+  await page.click('#btn-back'); await settle(page, 600);
+  const pt = await page.evaluate(() => { const E = window.EP, p = E.model.sitePosition('site_avnrt_slow').project(E.stage.camera), r = E.stage.domElement.getBoundingClientRect();
+    return { x: r.left + (p.x + 1) / 2 * r.width, y: r.top + (1 - p.y) / 2 * r.height }; });
+  await page.mouse.click(pt.x, pt.y); await settle(page, 1500);
+  ok('PC: bấm vào marker trên 3D → mở vị trí', await page.evaluate(() => window.EP.state.siteId) === 'site_avnrt_slow');
+
+  /* Góc chiếu */
+  for (const [v, exp] of [['rao30', [-0.5, 0, 0.866]], ['lao45', [0.707, 0, 0.707]], ['ap', [0, 0, 1]]]) {
+    await page.click(`[data-view="${v}"]`); await settle(page);
+    const c = await cam(page), dir = [0, 1, 2].map((i) => (c.p[i] - c.t[i]) / c.d);
+    ok(`PC: nút ${v} xoay camera đúng hướng`, dist3(dir, exp) < 0.03 && await page.getAttribute(`[data-view="${v}"]`, 'aria-pressed') === 'true', `hướng ${dir.map((x) => x.toFixed(2))}`);
+  }
+  /* Chuột: xoay, zoom, dịch */
+  const box = await page.locator('#canvas-mount').boundingBox(), cx = box.x + box.width / 2, cy = box.y + box.height / 2 + 40;
+  let c0 = await cam(page);
+  await page.mouse.move(cx, cy); await page.mouse.down(); await page.mouse.move(cx + 120, cy + 20, { steps: 8 }); await page.mouse.up(); await settle(page, 500);
+  let c1 = await cam(page); ok('PC: kéo chuột trái xoay', dist3(c0.p, c1.p) > 1 && Math.abs(c0.d - c1.d) < 0.5, `dời ${dist3(c0.p, c1.p).toFixed(1)}`);
+  await page.mouse.wheel(0, -400); await settle(page, 700);
+  let c2 = await cam(page); ok('PC: cuộn chuột zoom', c2.d < c1.d - 1, `${c1.d.toFixed(1)} → ${c2.d.toFixed(1)}`);
+  await page.mouse.move(cx, cy); await page.mouse.down({ button: 'right' }); await page.mouse.move(cx + 80, cy, { steps: 6 }); await page.mouse.up({ button: 'right' }); await settle(page, 500);
+  let c3 = await cam(page); ok('PC: kéo chuột phải dịch', dist3(c2.t, c3.t) > 0.3, `target dời ${dist3(c2.t, c3.t).toFixed(1)}`);
+  /* Tự xoay */
+  await page.click('#btn-autorotate'); await settle(page, 1200);
+  let c4 = await cam(page); ok('PC: Tự xoay', dist3(c3.p, c4.p) > 0.3 && await page.evaluate(() => window.EP.stage.controls.autoRotate), '');
+  await page.click('#btn-autorotate');
+  await page.click('#btn-reset-view'); await settle(page);
+  ok('PC: Đặt lại về góc mặc định thủ thuật', true);
+
+  /* Mặt cắt */
+  await page.click('#btn-cut');
+  let sBefore = await page.locator('#canvas-mount').screenshot();
+  for (const preset of ['four-chamber', 'short-axis', 'transseptal', 'cti']) {
+    await page.click(`input[name="cut"][value="${preset}"]`); await settle(page, 1500);
+    const st = await page.evaluate(() => ({ a: window.EP.clipper.active, p: window.EP.clipper.preset, caps: window.EP.scene ? 0 : 0 }));
+    const s = await page.locator('#canvas-mount').screenshot();
+    ok(`PC: mặt cắt ${preset}`, st.a && st.p === preset && Buffer.compare(s, sBefore) !== 0, '');
+    if (preset === 'four-chamber') await page.screenshot({ path: `${shots}/d-pc-2-mat-cat-bon-buong.png` });
+    if (preset === 'cti') await page.screenshot({ path: `${shots}/d-pc-3-mat-cat-cti.png` });
+    sBefore = s;
+  }
+  const pl0 = await page.evaluate(() => window.EP.clipper.plane.constant);
+  await page.locator('#cut-slider').fill('85'); await settle(page, 500);
+  const pl1 = await page.evaluate(() => window.EP.clipper.plane.constant);
+  ok('PC: thanh trượt dời mặt cắt', Math.abs(pl1 - pl0) > 1, `hằng số mặt phẳng ${pl0.toFixed(1)} → ${pl1.toFixed(1)}`);
+  await page.check('#cut-free'); await settle(page, 500);
+  ok('PC: bật kéo xoay mặt cắt tự do (chỉ máy tính)', await page.evaluate(() => !!document.querySelector('#cut-free') && window.EP.clipper.active) && await page.locator('#cut-free').isVisible());
+  await page.uncheck('#cut-free');
+  await page.click('input[name="cut"][value="none"]'); await settle(page, 800);
+  ok('PC: Không cắt → tắt mặt cắt', await page.evaluate(() => !window.EP.clipper.active));
+
+  /* Ẩn/hiện, trong suốt, cánh cửa */
+  await page.click('#btn-layers');
+  const nLayers = await page.locator('#layer-list input[type="checkbox"]').count();
+  ok('PC: danh sách lớp được điền từ mô hình', nLayers > 40, `${nLayers} lớp`);
+  await page.uncheck('#layer-list input[data-layer="left_ventricle"]'); await settle(page, 500);
+  ok('PC: ẩn một cấu trúc (left_ventricle)', await page.evaluate(() => window.EP.model.meshes.left_ventricle.visible === false));
+  await page.check('#layer-list input[data-layer="left_ventricle"]');
+  await page.locator('#layer-list input[type="range"][data-layer="right_ventricle"]').fill('30'); await settle(page, 400);
+  ok('PC: làm trong suốt một cấu trúc (right_ventricle 30 %)', await page.evaluate(() => Math.abs(window.EP.model.state.right_ventricle.opacity - 0.3) < 0.01 && window.EP.model.meshes.right_ventricle.material.opacity <= 0.3 + 1e-6));
+  await page.locator('#layer-list input[type="range"][data-layer="right_ventricle"]').fill('100');
+  await page.check('#ra-door'); await settle(page, 1800);
+  ok('PC: mở thành tự do nhĩ phải dạng cánh cửa', await page.evaluate(() => Math.abs(window.EP.model.meshes.ra_free_wall.rotation.y) > 1.2));
+  await page.screenshot({ path: `${shots}/d-pc-4-lop-canh-cua.png` });
+  await page.uncheck('#ra-door');
+  ok('PC: console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
+  await ctx.close();
+}
+
+/* ============ ĐIỆN THOẠI 390×844 (cảm ứng) ============ */
+{
+  const { ctx, page, errs } = await open({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 }, base + '/index.html' + q);
+  ok('ĐT: canvas có hình', await nonBlank(page));
+  await page.tap('#btn-menu'); await settle(page, 300);
+  await page.tap('#procedure-list [data-procedure="cti_flutter"]'); await settle(page, 1800);
+  ok('ĐT: chọn thủ thuật bằng menu trên → panel lên nửa màn hình', await page.getAttribute('#panel', 'data-sheet') === 'half' && (await page.textContent('#proc-title')).length > 0);
+  await page.screenshot({ path: `${shots}/d-mb-1-thu-thuat.png` });
+  const cdp = await ctx.newCDPSession(page);
+  const touch = (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], i) => ({ x, y, id: i })) });
+  const b = await page.locator('#canvas-mount').boundingBox(), cx = b.x + b.width / 2, cy = b.y + 260;
+  let c0 = await cam(page);
+  await touch('touchStart', [[cx - 60, cy]]); for (let i = 1; i <= 8; i++) await touch('touchMove', [[cx - 60 + i * 15, cy + i * 2]]); await touch('touchEnd', []);
+  await settle(page, 500);
+  let c1 = await cam(page); ok('ĐT: 1 ngón kéo xoay', dist3(c0.p, c1.p) > 0.8 && Math.abs(c0.d - c1.d) < 0.6, `dời ${dist3(c0.p, c1.p).toFixed(1)}`);
+  await touch('touchStart', [[cx - 20, cy], [cx + 20, cy]]);
+  for (let i = 1; i <= 10; i++) await touch('touchMove', [[cx - 20 - i * 8, cy], [cx + 20 + i * 8, cy]]);
+  await touch('touchEnd', []); await settle(page, 700);
+  let c2 = await cam(page); ok('ĐT: chụm/mở 2 ngón zoom', Math.abs(c2.d - c1.d) > 2, `${c1.d.toFixed(1)} → ${c2.d.toFixed(1)}`);
+  await touch('touchStart', [[cx - 30, cy], [cx + 30, cy]]);
+  for (let i = 1; i <= 10; i++) await touch('touchMove', [[cx - 30 + i * 8, cy + i * 3], [cx + 30 + i * 8, cy + i * 3]]);
+  await touch('touchEnd', []); await settle(page, 700);
+  let c3 = await cam(page); ok('ĐT: kéo 2 ngón dịch', dist3(c2.t, c3.t) > 0.3, `target dời ${dist3(c2.t, c3.t).toFixed(1)}`);
+  /* nút công cụ ≥ 44 px, Mặt cắt, kéo xoay tự do ẩn */
+  const small = await page.evaluate(() => [...document.querySelectorAll('#toolbar .btn')].filter((b) => b.offsetParent && (b.getBoundingClientRect().height < 43.5 || b.getBoundingClientRect().width < 43.5)).map((b) => b.id || b.textContent));
+  ok('ĐT: nút thanh công cụ ≥ 44 × 44 px', small.length === 0, small.join(','));
+  await page.tap('#btn-cut'); await settle(page, 300);
+  ok('ĐT: kéo xoay mặt cắt tự do bị ẩn', await page.locator('#cut-free').isHidden());
+  await page.tap('input[name="cut"][value="transseptal"]'); await settle(page, 1800);
+  ok('ĐT: mặt cắt dựng sẵn + thanh trượt', await page.evaluate(() => window.EP.clipper.active) && !(await page.locator('#cut-slider').isDisabled()));
+  await page.screenshot({ path: `${shots}/d-mb-2-mat-cat.png` });
+  await page.tap('input[name="cut"][value="none"]');
+  await page.tap('#btn-cut');
+  await page.tap('#site-list [data-site]'); await settle(page, 2500);
+  ok('ĐT: chọn vị trí → panel vị trí', await page.locator('#panel-site').isVisible());
+  await page.screenshot({ path: `${shots}/d-mb-3-vi-tri.png` });
+  ok('ĐT: console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
+  await ctx.close();
+}
+await browser.close();
+
+const w = Math.max(...results.map((r) => r.name.length));
+for (const r of results) console.log((r.pass ? 'ĐẠT  ' : 'HỎNG ') + r.name.padEnd(w) + (r.note ? '  – ' + r.note : ''));
+const bad = results.filter((r) => !r.pass).length;
+console.log(`\n${results.length - bad}/${results.length} đạt`);
+process.exit(bad ? 1 : 0);

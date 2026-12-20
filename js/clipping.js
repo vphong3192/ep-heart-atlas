@@ -57,7 +57,7 @@ export function createClipper(stage, model) {
     plane.setFromNormalAndCoplanarPoint(np.n, np.p);
     for (const c of caps) {
       const vis = active && c.mesh.visible && model.state[c.name].visible;
-      const op = model.state[c.name].opacity * (model.state[c.name].dimmed ? THEME.dim.opacity : 1);
+      const op = model.opacityOf(c.name);
       c.cap.visible = vis; c.stencils.forEach((s) => { s.visible = vis; });
       c.cap.material.opacity = op;
       c.cap.material.depthWrite = op >= 0.5;
@@ -86,7 +86,7 @@ export function createClipper(stage, model) {
     gizmo = new THREE.Object3D(); stage.scene.add(gizmo);
     tc = new TransformControls(stage.camera, stage.domElement);
     tc.setMode('rotate'); tc.setSize(0.8); tc.setSpace('world');
-    tc.setColors(THEME.brand.navy, THEME.brand.ink, 0x6B7280, THEME.brand.navy);   /* không dùng đỏ: đỏ chỉ cho vị trí triệt đốt */
+    tc.setColors(THEME.brand.navy, THEME.brand.ink, THEME.roles.valve.color, THEME.brand.navy);   /* không dùng đỏ: đỏ chỉ cho vị trí triệt đốt */
     tc.attach(gizmo);
     const helper = tc.getHelper(); helper.visible = false; stage.scene.add(helper);
     tc.addEventListener('dragging-changed', (e) => { stage.controls.enabled = !e.value; });

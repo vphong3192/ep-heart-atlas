@@ -17,6 +17,9 @@ export const PROCEDURES = [
 export const CONTENT_DIR = 'content/procedures';
 export const ATLAS_INDEX = 'atlas/atlas-index.json';
 export const MODEL_URL = 'models/heart.glb';
+/* Luồng E: đặt true khi models/heart.glb đã được commit. false → dùng tim tạm (không gửi yêu cầu tới file chưa có,
+   tránh lỗi 404 trong console). Có thể thử bằng ?model=glb. */
+export const USE_GLB = false;
 
 /* Góc chiếu huỳnh quang: hướng từ tâm tim tới camera (hệ bệnh nhân: x+ trái, y+ trên, z+ trước).
    RAO: ống phát ở phía sau-trái, camera nhìn từ trước-phải bệnh nhân. */

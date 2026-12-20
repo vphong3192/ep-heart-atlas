@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import { createStage } from './scene.js';
 import { loadModel } from './model.js';
 import { createClipper } from './clipping.js';
-import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR } from './config.js';
+import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB } from './config.js';
 import { loadProcedures, figuresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
 import { labelOf } from './labels-vi.js';
 
@@ -35,7 +35,7 @@ async function boot() {
   catch (e) { fail('Trình duyệt này không bật được WebGL nên chưa hiện được mô hình 3D.'); return; }
 
   EPUI.renderProcedureList(PROCEDURES.map((p) => ({ id: p.id, name: p.name, sub: p.sub, number: p.number })), null);
-  model = await loadModel(stage, { forceProc: params.get('model') === 'proc' });
+  model = await loadModel(stage, { tryGlb: params.get('model') === 'glb' || (USE_GLB && params.get('model') !== 'proc') });
   clipper = createClipper(stage, model);
   window.EP = { stage, model, clipper, state, THREE };   /* tay nắm gỡ lỗi/kiểm thử */
 
