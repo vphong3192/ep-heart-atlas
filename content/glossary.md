@@ -40,7 +40,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
 | Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
 | Roof (ví dụ roof of the coronary sinus) | trần (trần xoang vành) | chủ dự án xác nhận 2026-12-20; không dùng "mái" |
-| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20; ngoại lệ: nội dung PVC đường ra giữ "nền" cho basal (vd vách nền) theo chủ dự án |
+| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20; ngoại lệ: nội dung PVC đường ra giữ "nền" cho basal (vd vách nền) theo chủ dự án; riêng vị trí vòng van hai lá so với ba lá dùng "về phía đáy tim hơn" (chủ dự án chỉnh 2026-12-20, nội dung `ap`); "sàn tam giác Koch" giữ nguyên (floor) |
 | Vestibule (atrial vestibule, mitral vestibule) | tiền đình (tiền đình nhĩ phải, tiền đình van hai lá) | chủ dự án xác nhận giữ 2026-12-20 |
 | Orifice of the venae cavae | lỗ đổ vào của các tĩnh mạch chủ (không dùng "miệng") | chủ dự án chỉnh 2026-12-20 |
 | Prominent Eustachian valve | van Eustachian dày (không dùng "nổi rõ") | chủ dự án chỉnh 2026-12-20 |
@@ -54,5 +54,5 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Supravalvular / subvalvular | trên van / dưới van | [CẦN DUYỆT] |
 | Inferoseptal process | mỏm vách dưới (thất trái) | [CẦN DUYỆT] |
 | Crux of the heart | điểm gặp nhau của bốn buồng (crux) | [CẦN DUYỆT] |
-| Inferior pyramidal space | không gian tháp dưới | đã có ở trên |
+| Inferior pyramidal space | không gian tháp dưới: khoang mỡ thượng tâm mạc ở điểm gặp nhau phía dưới của tim, chứa động mạch nuôi nút nhĩ thất | [CẦN DUYỆT]; giải thích ở lần nhắc đầu trong `ap` |
 | Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | [CẦN DUYỆT] |

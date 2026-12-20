@@ -14,32 +14,24 @@
     "his_bundle"
   ],
   "cut": "four-chamber",
-  "overview": "Đường phụ (accessory pathway – AP) là đường dẫn nhĩ thất nằm ngoài hệ nút nhĩ thất–His, vượt qua rãnh nhĩ thất nên được mô tả theo vị trí quanh vòng van. Trong loạt 804 bệnh nhân đốt từ hai trung tâm ở Israel, đường phụ nằm ở thành tự do trái (57,8%), sau vách (22,8%), thành tự do phải (9,3%), trước vách phải (7%) và vị trí khác (3,1%) (Birati 2012). Hai vòng van lệch nhau: vòng van ba lá nằm về phía mỏm so với vòng van hai lá, nên vùng cạnh vách có phần nhĩ phải và thất trái đối diện nhau qua lớp mỡ thượng tâm mạc; hiểu độ lệch này và các cấu trúc nằm trong rãnh nhĩ thất (xoang vành, động mạch vành phải – right coronary artery, RCA, động mạch mũ – LCx, nút nhĩ thất, bó His) là nền tảng của giải phẫu đường phụ.",
+  "overview": "Đường phụ (accessory pathway – AP) là đường dẫn nhĩ thất nằm ngoài hệ nút nhĩ thất–His, đi qua rãnh nhĩ thất nên được gọi tên theo vị trí quanh vòng van. Trong loạt 804 bệnh nhân được đốt tại hai trung tâm ở Israel, đường phụ nằm ở thành tự do trái (57,8%), sau vách (22,8%), thành tự do phải (9,3%), trước vách phải (7%) và vị trí khác (3,1%) (Birati 2012). Hai vòng van nằm lệch nhau: vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá, do vậy vùng cạnh vách có phần nhĩ phải và thất trái đối diện nhau qua lớp mỡ thượng tâm mạc; hiểu độ lệch này và các cấu trúc nằm trong rãnh nhĩ thất (xoang vành, động mạch vành phải – right coronary artery, RCA, động mạch mũ – LCx, nút nhĩ thất, bó His) là nền tảng để hiểu giải phẫu đường phụ.",
   "sites": [
     {
       "marker": "site_ap_left_free_wall",
       "name": "Thành tự do trái",
       "title": "Đường phụ thành tự do trái bám quanh vòng van hai lá, nơi catheter xoang vành chạy trong rãnh nhĩ thất trái làm mốc",
-      "anatomy": "Vòng van hai lá là ranh giới nhĩ–thất của thành tự do trái, và vòng này nằm ở phía sàn so với vòng van ba lá (Atlas, Hình 1-11). Catheter xoang vành (coronary sinus – CS) nằm trong rãnh nhĩ thất trái, ôm quanh chỗ nối nhĩ thất trái nên là mốc của mặt phẳng vòng van: đoạn gần ở phía nhĩ trái, đoạn xa gần phía thất hơn, vì vậy điện cực xa ghi tỷ lệ A/V thấp hơn điện cực gần (Hình 1-11, 1-20). Tiểu nhĩ trái nằm ở khoảng 10–11 giờ trên vòng van hai lá; van mở xiên, mép van trên–ngoài gần lỗ tiểu nhĩ (Hình 4-4). Động mạch mũ (LCx) nằm ngay dưới tiểu nhĩ trái (Hình 1-21).",
-      "approach": "Hai đường tới vòng van hai lá. Đường xuyên vách đi qua hố bầu dục vào nhĩ trái, tiếp cận vòng van từ phía nhĩ (trên van). Đường ngược dòng đi qua động mạch chủ và van ĐM chủ vào thất trái, tiếp cận từ phía thất (dưới van). Catheter xuyên vách cũng có thể quay chữ U xuống dưới van (Atlas, Hình 5-12, 5-37). Hai đường bổ sung cho nhau: trong một loạt 106 bệnh nhân, gộp cả hai đường đạt thành công 96,2% (Lesh 1993).",
+      "anatomy": "Vòng van hai lá là ranh giới nhĩ–thất của thành tự do bên trái, và vòng này nằm về phía đáy tim hơn so với vòng van ba lá (Atlas, Hình 1-11). Catheter xoang vành (coronary sinus – CS) nằm trong rãnh nhĩ thất trái, ôm quanh chỗ nối nhĩ thất trái nên cho biết mặt phẳng của vòng van: các điện cực gần nằm ở phía nhĩ trái, các điện cực xa nằm gần phía thất hơn nên ghi tỷ lệ A/V thấp hơn (Hình 1-11, 1-20). Lỗ tiểu nhĩ trái nằm ở khoảng 10–11 giờ trên vòng van hai lá; van hai lá mở theo hướng xiên, mép van phía trên–ngoài nằm gần lỗ tiểu nhĩ (Hình 4-4). Động mạch mũ (LCx) đi ngay dưới tiểu nhĩ trái (Hình 1-21).",
+      "approach": "Có hai đường tới vòng van hai lá. Đường xuyên vách đi qua hố bầu dục vào nhĩ trái và tới vòng van từ phía nhĩ (trên van). Đường ngược dòng đi qua ĐM chủ, van ĐM chủ rồi vào thất trái và tới vòng van từ phía thất (dưới van). Catheter đi xuyên vách cũng có thể quay chữ U xuống dưới van (Atlas, Hình 5-12, 5-37). Hai đường bổ sung cho nhau: trong một loạt 106 bệnh nhân, phối hợp cả hai đường cho tỷ lệ thành công 96,2% (Lesh 1993).",
       "tips": [
         {
-          "text": "Dùng catheter CS làm mốc mặt phẳng vòng van hai lá: điện cực xa gần phía thất hơn nên ghi A/V thấp hơn điện cực gần.",
+          "text": "Dùng catheter CS để xác định mặt phẳng vòng van hai lá: điện cực xa nằm gần phía thất hơn nên ghi A/V thấp hơn điện cực gần.",
           "source": "tài liệu",
           "cite": [
             "atlas-1-11"
           ]
         },
         {
-          "text": "Góc LAO cho thấy catheter CS kéo dài tối đa khi ôm rãnh nhĩ thất trái, và ĐM chủ cũng kéo dài tối đa nên thuận lợi khi đi ngược dòng.",
-          "source": "tài liệu",
-          "cite": [
-            "atlas-1-20",
-            "atlas-1-15"
-          ]
-        },
-        {
-          "text": "Khi chọc vách, catheter pigtail đặt ở xoang Valsalva lá không vành (NCC) làm mốc vì hố bầu dục nằm sát xoang này, giúp tránh chọc nhầm vào ĐM chủ.",
+          "text": "Khi chọc vách, đặt catheter pigtail ở xoang Valsalva lá không vành (NCC) làm mốc, vì hố bầu dục nằm sát xoang này; cách làm giúp tránh chọc nhầm vào ĐM chủ.",
           "source": "tài liệu",
           "cite": [
             "atlas-1-12"
@@ -47,14 +39,12 @@
         }
       ],
       "pitfalls": [
-        "Trước khi đốt trên vòng van hai lá cần chụp mạch vành để xác định đường đi của LCx (Atlas, Hình 5-37, nêu trong bối cảnh đỉnh thất trái (LV summit)).",
-        "Đường ngược dòng qua ĐM chủ có biến chứng riêng: trong loạt 106 bệnh nhân của Lesh 1993, biến chứng nặng nhất là bóc tách ĐM vành trái gây nhồi máu cơ tim ở một ca ngược dòng; tỷ lệ biến chứng chung tương đương giữa hai đường (6,7% so với 6,1%)."
+        "Đường ngược dòng qua ĐM chủ có biến chứng riêng: trong loạt 106 bệnh nhân của Lesh 1993, biến chứng nặng nhất là bóc tách ĐM vành trái gây nhồi máu cơ tim, xảy ra ở một ca đi ngược dòng. Tỷ lệ biến chứng chung tương đương giữa hai đường (6,7% so với 6,1%)."
       ],
       "atlas": [
         "fig_1-11",
         "fig_1-20",
         "fig_4-4",
-        "fig_1-15",
         "fig_1-12",
         "fig_5-12",
         "fig_5-37",
@@ -75,11 +65,6 @@
           "id": "atlas-4-4",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-4 (tr. 113).",
           "atlas": "fig_4-4"
-        },
-        {
-          "id": "atlas-1-15",
-          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 1-15 (tr. 20).",
-          "atlas": "fig_1-15"
         },
         {
           "id": "atlas-1-12",
@@ -113,18 +98,18 @@
       "marker": "site_ap_left_posteroseptal",
       "name": "Sau vách trái",
       "title": "Vùng sau vách trái nằm ở tiền đình van hai lá cạnh lỗ xoang vành, và trần xoang vành nằm sát đường nhanh",
-      "anatomy": "Vùng cạnh vách dưới (thường gọi là sau vách) của nhĩ trái, ở tiền đình van hai lá cạnh lỗ xoang vành, là đích quan trọng của đường phụ; đây cũng là vùng đốt đường chậm trái và trùng với đám rối hạch nhĩ trái sau trong (Atlas, Hình 4-6, 4-7). Vòng van hai lá nằm ở phía sàn so với vòng van ba lá, nên sàn thất trái vùng này đối diện sàn tam giác Koch (Hình 4-7). Một số đường phụ sau vách và sau trái không bám vòng van mà là nối giữa lớp áo cơ của xoang vành (kéo dài dọc tĩnh mạch tim giữa hoặc tĩnh mạch sau) với thất: 171 trên 480 bệnh nhân đốt đường phụ sau vách hoặc sau trái (khoảng 36%) thuộc dạng này (Sun 2002).",
-      "approach": "Hai cách tới vùng này: từ trong xoang vành, hoặc xuyên vách rồi đặt catheter cuộn chặt ở phía nhĩ của vòng van (trên van) (Atlas, Hình 4-6).",
+      "anatomy": "Vùng cạnh vách phía dưới của nhĩ trái (thường gọi là sau vách), nằm ở tiền đình van hai lá cạnh lỗ xoang vành, là đích quan trọng của đường phụ. Đây cũng là vùng đốt đường chậm bên trái và trùng với đám rối hạch nhĩ trái sau trong (Atlas, Hình 4-6, 4-7). Vòng van hai lá nằm về phía đáy tim hơn so với vòng van ba lá, nên phần đáy thất trái ở vùng này đối diện sàn tam giác Koch (Hình 4-7). Một số đường phụ sau vách và sau trái không bám vào vòng van mà nối giữa lớp áo cơ của xoang vành (kéo dài dọc tĩnh mạch tim giữa hoặc tĩnh mạch sau) với cơ thất: trong 480 bệnh nhân được đốt đường phụ sau vách hoặc sau trái, 171 ca (khoảng 36%) thuộc dạng này (Sun 2002).",
+      "approach": "Có hai cách tới vùng này: từ trong xoang vành, hoặc đi xuyên vách rồi đặt catheter cuộn chặt ở phía nhĩ của vòng van (trên van) (Atlas, Hình 4-6).",
       "tips": [
         {
-          "text": "Điện thế đường phụ hoặc hoạt hoá sớm nhất ở tĩnh mạch tim giữa hay tĩnh mạch sau gợi đường phụ qua lớp áo cơ xoang vành.",
+          "text": "Điện thế đường phụ hoặc hoạt hoá sớm nhất ở tĩnh mạch tim giữa hay tĩnh mạch sau gợi ý đường phụ đi qua lớp áo cơ xoang vành.",
           "source": "tài liệu",
           "cite": [
             "sun2002"
           ]
         },
         {
-          "text": "Chụp xoang vành bình thường ở 120 trên 171 ca (70%) thuộc loại đường phụ này; túi thừa xoang vành chỉ thấy ở 36 ca (21%), nên chụp bình thường không loại trừ được.",
+          "text": "Chụp xoang vành cho hình ảnh bình thường ở 120/171 ca (70%) thuộc loại đường phụ này; túi thừa xoang vành chỉ gặp ở 36 ca (21%), nên hình ảnh bình thường không loại trừ được.",
           "source": "tài liệu",
           "cite": [
             "sun2002"
@@ -132,8 +117,8 @@
         }
       ],
       "pitfalls": [
-        "Đốt ở trần xoang vành làm tăng nguy cơ tổn thương đường nhanh; khi đốt từ trong xoang vành cần chụp mạch vành để tránh nhánh sau–bên của RCA (Atlas, Hình 4-6).",
-        "Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt (mọi loại thủ thuật), đốt đường phụ sau vách chiếm 35,6% số ca, nhiều nhất trong các thủ thuật, và RCA là vị trí tổn thương ở hơn hai phần ba toàn bộ 61 ca. Đây là số ca được báo cáo trong tổng quan hệ thống, không phải tỷ lệ biến chứng."
+        "Đốt ở trần xoang vành làm tăng nguy cơ tổn thương đường nhanh. Khi đốt từ trong xoang vành, nhánh sau–bên của RCA nằm sát vị trí đốt (Atlas, Hình 4-6).",
+        "Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt (mọi loại thủ thuật), đốt đường phụ sau vách chiếm 35,6%, cao nhất trong các thủ thuật, và RCA là vị trí tổn thương ở hơn hai phần ba trong 61 ca (Pothineni 2019). Đây là số ca được báo cáo, không phải tỷ lệ biến chứng."
       ],
       "atlas": [
         "fig_4-6",
@@ -191,19 +176,19 @@
     {
       "marker": "site_ap_right_posteroseptal",
       "name": "Sau vách phải",
-      "title": "Vùng sau vách phải đối diện sàn thất trái qua lớp mỡ của không gian tháp dưới, nên không phải vách nhĩ thất thực sự",
-      "anatomy": "Vòng van ba lá nằm về phía mỏm so với vòng van hai lá. Vì vậy phần sàn vách dưới thất trái (mỏm vách dưới – inferoseptal process) đối diện phần mỏm trong của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của không gian tháp dưới, chứa động mạch nuôi nút nhĩ thất, nên Atlas gọi là \"bánh sandwich\" nhĩ thất (Atlas, Hình 2-29, 2-30). Điểm gặp nhau của bốn buồng (crux) không phải chữ thập chuẩn vì hai vòng van lệch nhau; phần chung giữa nhĩ phải và thất trái là mấu chốt để hiểu tam giác Koch, đường chậm và đường phụ sau vách dưới (Hình 2-33, 2-34). Lỗ xoang vành nằm khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Hình 2-4).",
+      "title": "Vùng sau vách phải đối diện đáy thất trái qua lớp mỡ thượng tâm mạc, nên không phải vách nhĩ thất thực sự",
+      "anatomy": "Vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá. Do vậy, phần đáy của vách dưới thất trái (mỏm vách dưới – inferoseptal process) đối diện với phần trong, phía mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của không gian tháp dưới (inferior pyramidal space), tức khoang mỡ ở điểm gặp nhau phía dưới của tim, chứa động mạch nuôi nút nhĩ thất và chêm sâu về phía thân sợi trung tâm. Atlas gọi vùng này là \"bánh sandwich\" nhĩ thất (Atlas, Hình 2-29, 2-30). Điểm gặp nhau của bốn buồng tim (crux) không tạo thành chữ thập chuẩn vì hai vòng van lệch nhau. Phần dùng chung giữa nhĩ phải và thất trái là mấu chốt để hiểu tam giác Koch, đường chậm và đường phụ sau vách dưới (Hình 2-33, 2-34). Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Hình 2-4).",
       "approach": "Từ nhĩ phải, vùng đích nằm ở sàn phía mỏm của tam giác Koch, gần lỗ xoang vành (khoảng 4–5 giờ trên vòng van ba lá) (Atlas, Hình 2-4, 2-29).",
       "tips": [
         {
-          "text": "Lỗ xoang vành ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (nhìn LAO), dùng làm mốc để mô tả vị trí đường phụ sau vách phải.",
+          "text": "Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (nhìn LAO), dùng làm mốc để mô tả vị trí đường phụ sau vách phải.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-4"
           ]
         },
         {
-          "text": "Trên mặt cắt bốn buồng thấy độ lệch của hai vòng van: vòng ba lá về phía mỏm, vòng hai lá về phía sàn, nên sàn thất trái đối diện nhĩ phải.",
+          "text": "Trên mặt cắt bốn buồng thấy rõ độ lệch của hai vòng van: vòng van ba lá nằm về phía mỏm, vòng van hai lá nằm về phía đáy tim, nên đáy thất trái đối diện nhĩ phải.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-29"
@@ -211,7 +196,7 @@
         }
       ],
       "pitfalls": [
-        "Lớp mỡ của không gian tháp dưới chứa động mạch nuôi nút, và sàn tam giác Koch nằm gần nút nhĩ thất, nên cần phân biệt đích đốt với vùng của nút (Atlas, Hình 2-29, 2-30).",
+        "Lớp mỡ của không gian tháp dưới chứa động mạch nuôi nút, và sàn tam giác Koch nằm gần nút nhĩ thất, nên cần phân biệt rõ đích đốt với vùng của nút (Atlas, Hình 2-29, 2-30).",
         "Đốt đường phụ sau vách chiếm 35,6% trong 61 ca tổn thương mạch vành do triệt đốt được báo cáo (Pothineni 2019); đây là số ca, không phải tỷ lệ biến chứng."
       ],
       "atlas": [
@@ -265,11 +250,11 @@
       "marker": "site_ap_right_free_wall",
       "name": "Thành tự do phải",
       "title": "Thành tự do phải nằm ở khoảng 8–10 giờ trên mặt đồng hồ vòng van ba lá, sát RCA trong rãnh nhĩ thất phải",
-      "anatomy": "Trên LAO, vòng van ba lá được mô tả như mặt đồng hồ: bó His ở khoảng 1–2 giờ, xoang vành ở 4–5 giờ, eo tĩnh mạch chủ dưới–van ba lá (CTI) ở 6 giờ, và thành tự do ở khoảng 8–10 giờ (Atlas, Hình 2-3, 2-4). Chỗ nối nhĩ thất phải được đánh dấu bằng lớp mỡ thượng tâm mạc dày của rãnh nhĩ thất phải bao quanh RCA, hiện trên X-quang như dải sáng (Hình 1-10). Mặt phẳng vòng van ba lá, do RCA đánh dấu, nằm về phía mỏm so với vòng van hai lá (Hình 1-11). Trong loạt 804 bệnh nhân hai trung tâm, thành tự do phải chiếm 9,3% các đường phụ, thường gặp hơn ở nữ (13% so với 7,2%) (Birati 2012).",
+      "anatomy": "Trên LAO, vòng van ba lá được mô tả như mặt đồng hồ: bó His ở khoảng 1–2 giờ, xoang vành ở 4–5 giờ, eo tĩnh mạch chủ dưới–van ba lá (CTI) ở 6 giờ, và thành tự do ở khoảng 8–10 giờ (Atlas, Hình 2-3, 2-4). Chỗ nối nhĩ thất phải được đánh dấu bằng lớp mỡ thượng tâm mạc dày của rãnh nhĩ thất phải bao quanh RCA, hiện trên X-quang như một dải sáng (Hình 1-10). Mặt phẳng vòng van ba lá, được RCA đánh dấu, nằm về phía mỏm hơn so với vòng van hai lá (Hình 1-11). Trong loạt 804 bệnh nhân ở hai trung tâm, thành tự do phải chiếm 9,3% số đường phụ, gặp nhiều hơn ở nữ (13% so với 7,2% ở nam) (Birati 2012).",
       "approach": "Từ nhĩ phải, quanh vòng van ba lá ở khoảng 8–10 giờ trên LAO (Atlas, Hình 2-4).",
       "tips": [
         {
-          "text": "Dùng dải sáng của mỡ rãnh nhĩ thất phải quanh RCA trên X-quang để ước lượng vị trí vòng van ba lá.",
+          "text": "Dải sáng do mỡ rãnh nhĩ thất phải quanh RCA trên X-quang giúp ước lượng vị trí vòng van ba lá.",
           "source": "tài liệu",
           "cite": [
             "atlas-1-10"
@@ -284,8 +269,8 @@
         }
       ],
       "pitfalls": [
-        "RCA nằm trong rãnh nhĩ thất phải, sát vòng van ba lá; trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, RCA là vị trí tổn thương ở hơn hai phần ba các ca (Pothineni 2019). Đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
-        "Thành tự do phải, nhất là ở 8–10 giờ, là vùng khó nhất vì phải xoay catheter ngược chiều kim đồng hồ và giữ ổn định, thường cần dáng chữ C ngược (Atlas, Hình 2-4)."
+        "RCA nằm trong rãnh nhĩ thất phải, sát vòng van ba lá. Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, RCA là vị trí tổn thương ở hơn hai phần ba số ca (Pothineni 2019); đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
+        "Thành tự do phải, nhất là ở 8–10 giờ, là vùng khó nhất vì phải xoay catheter ngược chiều kim đồng hồ và giữ cho ổn định, thường cần catheter có dáng chữ C ngược (Atlas, Hình 2-4)."
       ],
       "atlas": [
         "fig_2-4",
@@ -337,19 +322,19 @@
     {
       "marker": "site_ap_midseptal",
       "name": "Giữa vách (cạnh His)",
-      "title": "Vùng giữa vách cạnh His chia thành sáu đoạn quanh điện thế His, và đoạn sau–dưới His là nơi nút nhĩ thất, nguy hiểm nhất",
-      "anatomy": "Bó His xuyên qua thân sợi trung tâm: tín hiệu ở phía sau His thuộc nhĩ, phía trước His thuộc thất (Atlas, Hình 2-24). Vùng cạnh His (para-Hisian) được chia thành sáu đoạn quanh điện thế His gần trường: đoạn 2 là chính vị trí His, đoạn 4 nằm dưới và sau His, nơi có nút nhĩ thất, còn đoạn 5 và 6 nằm dưới bó nhĩ thất (Hình 2-25, 2-26). Bó His thường nằm ở khoảng 1–2 giờ trên vòng van ba lá (Hình 2-3). Xoang Valsalva không vành (NCC) là một cấu trúc nhĩ, liên quan với thành trước–trong của cả hai nhĩ, nên là điểm nhìn cho vùng trước vách, gồm cả vùng cạnh His phía trên vách màng (Hình 4-18, 4-19).",
-      "approach": "Từ nhĩ phải, quanh vòng van ba lá ở gần His. Khi đoạn gần His nguy hiểm, xoang Valsalva lá không vành (NCC) có thể là điểm nhìn thay thế (Atlas, Hình 2-26, 4-18).",
+      "title": "Vùng cạnh His ở giữa vách chia thành sáu đoạn quanh điện thế His; đoạn sau–dưới His chứa nút nhĩ thất nên nguy hiểm nhất",
+      "anatomy": "Bó His xuyên qua thân sợi trung tâm, nên rối loạn nhịp xuất phát từ phía sau His được xem là của nhĩ, còn từ phía trước His là của thất (Atlas, Hình 2-24). Vùng cạnh His (para-Hisian) được chia thành sáu đoạn quanh điện thế His cận trường (near field): đoạn 2 là chính vị trí His, đoạn 4 nằm dưới và sau His, nơi có nút nhĩ thất, còn đoạn 5 và 6 nằm dưới bó nhĩ thất (Hình 2-25, 2-26). Bó His thường nằm ở khoảng 1–2 giờ trên vòng van ba lá (Hình 2-3). Xoang Valsalva lá không vành (NCC) được xem là cấu trúc của nhĩ, tiếp giáp với thành trước–trong của cả hai nhĩ, nên là điểm quan sát cho vùng trước vách, gồm cả vùng cạnh His phía trên vách màng (Hình 4-18, 4-19).",
+      "approach": "Từ nhĩ phải, quanh vòng van ba lá ở gần His. Khi đốt từ nhĩ phải có nguy cơ cho nút nhĩ thất hoặc bó His, NCC là điểm quan sát thay thế (Atlas, Hình 2-26, 4-18).",
       "tips": [
         {
-          "text": "Lấy điện thế His gần trường làm mốc chia sáu đoạn: đoạn 5 và 6, dưới bó nhĩ thất, là vùng an toàn hơn để đốt.",
+          "text": "Lấy điện thế His cận trường làm mốc để chia sáu đoạn; đoạn 5 và 6, nằm dưới bó nhĩ thất, là vùng an toàn hơn để đốt.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-25"
           ]
         },
         {
-          "text": "Điện thế ở sau His thuộc nhĩ, ở trước His thuộc thất, nên vị trí so với His giúp phân biệt nguồn gốc.",
+          "text": "Vị trí so với His giúp xác định nguồn gốc: rối loạn nhịp xuất phát từ sau His thuộc nhĩ, từ trước His thuộc thất.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-24"
@@ -357,8 +342,8 @@
         }
       ],
       "pitfalls": [
-        "Đoạn 4, dưới và sau His, là nơi nút nhĩ thất nên là đoạn nguy hiểm nhất; đốt ở đoạn 3 có nguy cơ block nhánh phải (Atlas, Hình 2-25).",
-        "Đoạn 1 khá an toàn nhưng vẫn có thể tổn thương nút nhĩ thất khi catheter cắm sâu vào xoang ĐM chủ; đường qua NCC là lựa chọn thay thế (Atlas, Hình 2-26)."
+        "Đoạn 4, nằm dưới và sau His, chứa nút nhĩ thất nên là đoạn nguy hiểm nhất; đốt ở đoạn 3 có nguy cơ block nhánh phải (Atlas, Hình 2-25).",
+        "Đoạn 1 khá an toàn nhưng vẫn có thể gây tổn thương nút nhĩ thất nếu catheter tì sâu vào xoang Valsalva của ĐM chủ; đường qua NCC là lựa chọn thay thế an toàn hơn (Atlas, Hình 2-26)."
       ],
       "atlas": [
         "fig_2-25",
