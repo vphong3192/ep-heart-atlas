@@ -12,8 +12,8 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Coronary sinus (CS) ostium | lỗ xoang vành | chủ dự án xác nhận 2026-12-20; mesh `cs_ostium` |
 | Membranous septum | vách màng | |
 | Central fibrous body | thân sợi trung tâm | [CẦN DUYỆT] |
-| Inferior pyramidal space | khoang tháp dưới | chủ dự án chỉnh 2026-12-20 (không dùng "không gian"); lần nhắc đầu giải thích: vùng mỡ thượng tâm mạc ở phía dưới, nơi các buồng tim giao nhau, chứa động mạch nuôi nút nhĩ thất [CẦN DUYỆT] |
-| Atrioventricular sandwich | "bánh sandwich" nhĩ thất | [CẦN DUYỆT] |
+| Inferior pyramidal space | khoang tháp dưới | chủ dự án chỉnh 2026-12-20 (không dùng "không gian"); lần nhắc đầu giải thích: vùng mỡ thượng tâm mạc ở phía dưới, nơi các buồng tim giao nhau, chứa động mạch nuôi nút nhĩ thất chủ dự án duyệt 2026-12-20 |
+| Atrioventricular sandwich | "bánh sandwich" nhĩ thất | chủ dự án duyệt 2026-12-20 |
 | Eustachian valve | van Eustachian | |
 | Chiari network | mạng Chiari | [CẦN DUYỆT] |
 | Terminal crest | mào tận | |
@@ -69,10 +69,10 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Tenting (thành nhĩ bị catheter đẩy lồi) | 'lều' (tenting) | chủ dự án chốt 2026-12-20: dùng "đẩy 'lều'" |
 | Accessory pathway (AP) | đường phụ | theo mục 4 |
 | Left free wall / posteroseptal / right free wall (AP) | thành tự do trái / sau vách / thành tự do phải | |
-| Paraseptal / para-Hisian region | cạnh vách / vùng cạnh His | [CẦN DUYỆT] |
+| Paraseptal / para-Hisian region | cạnh vách / vùng cạnh His | chủ dự án duyệt 2026-12-20 |
 | Retrograde aortic / transseptal approach | đường ngược dòng qua ĐM chủ / đường xuyên vách | |
-| Supravalvular / subvalvular | trên van / dưới van | [CẦN DUYỆT] |
-| Inferoseptal process | mỏm vách dưới (thất trái) | [CẦN DUYỆT] |
-| Crux of the heart | vùng gặp nhau của bốn buồng tim (crux); không phải một điểm giao duy nhất | [CẦN DUYỆT]; theo Shivkumar 2025 |
-| Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | [CẦN DUYỆT] |
+| Supravalvular / subvalvular | trên van / dưới van | chủ dự án duyệt 2026-12-20 |
+| Inferoseptal process | mỏm vách dưới (thất trái) | chủ dự án duyệt 2026-12-20 |
+| Crux of the heart | vùng gặp nhau của bốn buồng tim (crux); không phải một điểm giao duy nhất | chủ dự án duyệt 2026-12-20; theo Shivkumar 2025 |
+| Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | chủ dự án duyệt 2026-12-20 |
 | Anteroseptal (AP) | trước vách (Atlas gọi là vùng cạnh vách phía trên, superior paraseptal) | |
