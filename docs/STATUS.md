@@ -111,18 +111,20 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 ## Trạng thái thủ thuật (nội dung)
 Chưa có (luồng B chưa chạy). App đọc được bản thử `tests/fixtures/procedures/` (nội dung giữ chỗ, không phải chuyên môn).
 
-## Luồng B – nội dung (AVNRT, cuồng nhĩ CTI)
+## Luồng B – nội dung (AVNRT, cuồng nhĩ CTI, PVC đường ra, rung nhĩ)
 Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/tools/validate_content.py atlas/atlas-index.json <danh-sách-mesh>` (0 lỗi trên main, 2026-12-20).
 | id | trạng thái | ghi chú |
 |---|---|---|
 | `avnrt` | approved (chủ dự án duyệt 2026-12-20) | 2 vị trí: `site_avnrt_slow`, `site_avnrt_left_slow`; 6 tip (2 tip kinh nghiệm của chủ dự án); rút gọn theo hướng giải phẫu 2026-12-20 |
 | `cti_flutter` | approved (chủ dự án duyệt 2026-12-20) | 1 vị trí: `site_flutter_cti`; 2 tip; rút gọn theo hướng giải phẫu 2026-12-20 |
 | `outflow_pvc` | approved (luồng B2, PR #6, #9, #12; chủ dự án duyệt 2026-12-20) | 9 vị trí `site_ovt_*`, 21 tip, tập trung giải phẫu, không còn chỗ chưa kiểm chứng trong JSON (đã bỏ tip kỹ thuật đốt): RVOT, xoang Valsalva trái kề của ĐM phổi, LCC, RCC, NCC, LCC–RCC, AMC, LV summit, phân nhánh trái. Danh sách chưa kiểm chứng: `docs/outflow_pvc-chua-kiem-chung.md` |
+| `af` | draft (luồng B3, chờ chủ dự án duyệt; chỉ hiện với `?preview=1`) | 8 vị trí `site_af_*` có sẵn trong GLB: 4 antrum TM phổi, trần, thành sau, sàn, eo van hai lá; 14 tip (1 tip kinh nghiệm của chủ dự án), tập trung giải phẫu (không có thông số năng lượng, sheath, curve). Nguồn chính: đồng thuận EHRA/HRS/APHRS/LAHRS 2024 (đọc toàn văn, mục 3 "Anatomical considerations") và chú thích Atlas; các bài giải phẫu/CT còn lại mới đối chiếu abstract PubMed. Ghi chú nguồn và chỗ chưa đọc toàn văn: `docs/af-ghi-chu-nguon.md` |
 
 ## Yêu cầu cho luồng khác
 - (đã xong) marker `site_avnrt_left_slow` (đường chậm trái, hiếm; đặt ở vùng cạnh vách tiền đình van hai lá, phía nhĩ trái). Các tên còn lại trong JSON đã khớp `docs/mesh-names.md` của D (nhánh `claude/project-thread-nk50i7`); nếu chủ dự án bỏ vị trí này thì B sẽ xoá khỏi `avnrt.json`.
 - **D**: đọc `camera.view`, `cut`, `tips[].cite` → `refs[]` như mô tả trong `content/README.md`.
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
+- **D (từ B3, `af`)**: `af.json` dùng `camera` có `azimuth`/`elevation` (nhìn từ phía sau nhĩ trái; mặc định 180°/12°, chủ dự án đã đồng ý 2026-12-20) cho thủ thuật và từng vị trí; cấu trúc nguy hiểm dùng mặc định `DANGER_BY_PROC.af` (thực quản, thần kinh hoành; chủ dự án quyết không thêm ĐM mũ). Khi xem từ phía sau, thực quản (viền đứt nét) che gần hết giữa nhĩ trái; nếu D thấy khó đọc, có thể làm thực quản trong hơn ở thủ thuật AF. Nhãn "Thần kinh hoành (T)/(P)", "Động mạch mũ", "Thực quản" chồng nhau ở khung điện thoại 390×844.
 - **C**: AVNRT và CTI không còn mục `[CHƯA KIỂM CHỨNG]` (định hướng "hiểu giải phẫu" của chủ dự án: bỏ sheath/curve/năng lượng/đường vào). Số liệu còn lại lấy từ abstract PubMed: Kilic 2005, Narayanan 2021, Caldwell 2010, Pothineni 2019, Cosio 1993, Inoue 1998; cần đối chiếu toàn văn nếu C muốn.
 
 ## Đã chốt với chủ dự án (2026-12-20)

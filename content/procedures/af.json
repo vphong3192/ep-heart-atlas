@@ -1,0 +1,583 @@
+{
+  "id": "af",
+  "name": "Rung nhĩ – giải phẫu nhĩ trái cho cô lập tĩnh mạch phổi, đường trần, thành sau và eo van hai lá",
+  "status": "draft",
+  "camera": {
+    "view": "ap",
+    "azimuth": 180,
+    "elevation": 12
+  },
+  "highlight": [
+    "left_atrium",
+    "lspv",
+    "lipv",
+    "rspv",
+    "ripv",
+    "laa",
+    "mitral_annulus"
+  ],
+  "overview": "Rung nhĩ (atrial fibrillation – AF) thường được khởi kích từ các ổ ngoại vị bên trong tĩnh mạch phổi (TM phổi), nên cô lập TM phổi (pulmonary vein isolation – PVI) là phần bắt buộc trong mọi thủ thuật triệt đốt AF (Tzeis 2024, mục 3.1 và 8.1.1). Đường trần, thành sau nhĩ trái và eo van hai lá là các đường bổ sung, giá trị trong triệt đốt AF chưa được chứng minh chắc chắn (Tzeis 2024, mục 8.2.2 và 8.2.5). Phần lớn vùng đích nằm ở mặt sau nhĩ trái, nên mô hình mặc định nhìn từ phía sau; đường vào nhĩ trái đi qua hố bầu dục, phần mỏng nhất của vách liên nhĩ (Tzeis 2024, mục 3.3). Bề dày thành nhĩ trái thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ giữa TM phổi trên trái và tiểu nhĩ trái (đo trên giải phẫu; trên CT chỉ đo phần cơ thì độ dày nhĩ trái dao động khoảng 0,5–3,5 mm, Beinart 2011), và thực quản cùng thần kinh hoành nằm sát các đường đốt, nên nội dung tập trung vào các quan hệ giải phẫu này (Tzeis 2024, mục 3.1, 3.9, 3.10).",
+  "sites": [
+    {
+      "marker": "site_af_lspv_antrum",
+      "name": "TM phổi trên trái (LSPV)",
+      "title": "Gờ giữa tiểu nhĩ trái và TM phổi trên trái dày tới 8 mm, dày hơn nhiều so với thành sau",
+      "anatomy": "TM phổi trên trái (LSPV) đổ vào phần trên–sau nhĩ trái, ngay sau lỗ tiểu nhĩ trái (LAA); lỗ LAA nằm ở vị trí 10–11 giờ của vòng van hai lá (Atlas, Hình 4-4). Giữa LAA và các TM phổi bên trái là một nếp gấp gọi là gờ nhĩ trái (left atrial ridge, còn gọi là gờ warfarin), nổi rõ hơn ở phần trên so với phần dưới (Atlas, Hình 4-4, 4-9). Bề dày thành nhĩ quanh các TM phổi thay đổi từ khoảng 2 mm ở thành sau tới 8 mm ở gờ này (Tzeis 2024, mục 3.1). Bao cơ (myocardial sleeve) kéo dài vào TM phổi khoảng 2–3 cm kể từ chỗ nối với nhĩ trái, dài nhất ở các TM phổi trên trái (Tzeis 2024, mục 3.1; Ho 1999). Nhìn từ mặt ngoài, gờ là một nếp gấp sâu; tĩnh mạch Marshall chạy trong nếp gấp này từ xoang vành lên tới ngang LSPV và có bó cơ Marshall cùng sợi thần kinh đi kèm (Atlas, Hình 4-9, 4-12). Hơn một nửa số nối thượng tâm mạc của TM phổi nằm ở các TM phổi bên trái và đi qua dây chằng Marshall (Tzeis 2024, mục 3.2).",
+      "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; các TM phổi trên đổ vào phần trên–sau nhĩ trái (Tzeis 2024, mục 3.1).",
+      "tips": [
+        {
+          "text": "Gờ nhĩ trái là vùng kém thuận lợi cho tiếp xúc catheter quanh các TM phổi bên trái. Bề dày thay đổi từ 2 đến 8 mm quanh các TM phổi là một trong những khó khăn để cô lập TM phổi bền vững.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-9",
+            "tzeis2024"
+          ]
+        },
+        {
+          "text": "Siêu âm trong buồng tim (ICE) thấy gờ khi đặt đầu dò ở phần thấp RVOT, xoay thuận chiều kim đồng hồ từ lát cắt đáy thất trái, ngay trước khi thấy trục ngắn van động mạch chủ.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-10"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Cầu nối thượng tâm mạc qua gờ, gồm bó Marshall, có thể dẫn xung vào TM phổi bên trái dù nội mạc đã bị tổn thương, làm block không hoàn toàn (Atlas, Hình 4-12).",
+        "Động mạch nút xoang sau chạy trong nếp gấp tương ứng với gờ nhĩ trái (Atlas, Hình 4-16).",
+        "Thần kinh hoành trái chạy ở mặt ngoài màng ngoài tim cạnh LAA. Khoảng cách từ nội mạc gần các TM phổi tới thần kinh thường trên 7–10 mm, nên tổn thương hiếm gặp khi tạo tổn thương từ nội mạc (Tzeis 2024, mục 3.9).",
+        "Thực quản thường nằm gần các TM phổi bên trái hơn bên phải, nhưng đường đi thay đổi (Tzeis 2024, mục 3.10)."
+      ],
+      "atlas": [
+        "fig_4-4",
+        "fig_4-9",
+        "fig_4-10",
+        "fig_4-12",
+        "fig_4-16"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "ho1999",
+          "citation": "Ho SY, Sánchez-Quintana D, Cabrera JA, Anderson RH. Anatomy of the left atrium: implications for radiofrequency ablation of atrial fibrillation. J Cardiovasc Electrophysiol. 1999;10(11):1525-1533.",
+          "pmid": "10571372",
+          "doi": "10.1111/j.1540-8167.1999.tb00211.x"
+        },
+        {
+          "id": "atlas-4-4",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-4 (tr. 113).",
+          "atlas": "fig_4-4"
+        },
+        {
+          "id": "atlas-4-9",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-9 (tr. 118).",
+          "atlas": "fig_4-9"
+        },
+        {
+          "id": "atlas-4-10",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-10 (tr. 119).",
+          "atlas": "fig_4-10"
+        },
+        {
+          "id": "atlas-4-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-12 (tr. 121).",
+          "atlas": "fig_4-12"
+        },
+        {
+          "id": "atlas-4-16",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-16 (tr. 125).",
+          "atlas": "fig_4-16"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 160,
+        "elevation": 15
+      }
+    },
+    {
+      "marker": "site_af_lipv_antrum",
+      "name": "TM phổi dưới trái (LIPV)",
+      "title": "TM phổi dưới trái là điểm khởi đầu của eo van hai lá và nằm sát đường đi của thực quản",
+      "anatomy": "TM phổi dưới trái (LIPV) đổ vào nhĩ trái ở phía sau–dưới so với LSPV (Tzeis 2024, mục 3.1). Từ lỗ LIPV, eo van hai lá chạy tới vòng van hai lá; đây là đường 'inferior mitral line' kinh điển (Atlas, Hình 4-10). Dây chằng Marshall nối vào thành tự do nhĩ trái ngang mức LIPV (Tzeis 2024, mục 3.2), và một đám rối hạch nằm ở thành bên–sau gần LIPV (Tzeis 2024, mục 3.7). Thực quản thường đi song song và gần các TM phổi bên trái: trên CT của 50 bệnh nhân AF, thực quản cách lỗ TM phổi bên trái 10 ± 6 mm ở 56% bệnh nhân (Lemola 2004). Hai TM phổi bên trái có thể đổ chung một thân; tỷ lệ này phụ thuộc định nghĩa thân chung, và gặp ở 8% bệnh nhân AF khi thân dài từ 1,5 cm trở lên trong một loạt 428 bệnh nhân chụp CT (Kaseno 2008).",
+      "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; LIPV đổ vào thấp hơn và ra sau so với LSPV (Tzeis 2024, mục 3.1).",
+      "tips": [
+        {
+          "text": "Tĩnh mạch Marshall chạy từ nếp gấp giữa LAA và các TM phổi bên trái xuống xoang vành, và có quan hệ giải phẫu gần với eo van hai lá.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-12",
+            "tzeis2024"
+          ]
+        },
+        {
+          "text": "Gờ trước LIPV thường khó cố định catheter, nhiều trường hợp phải đốt đường sâu vào trong.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "Phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che giữa nhĩ trái và thực quản (Tzeis 2024, mục 3.10).",
+        "Thực quản nằm sát các TM phổi bên trái trong 56% bệnh nhân của nghiên cứu CT (Lemola 2004); vị trí này còn thay đổi trong thủ thuật (xem thành sau nhĩ trái).",
+        "Do nằm sát các TM phổi, đám rối hạch có thể bị tác động ngoài ý muốn khi PVI (Tzeis 2024, mục 3.7)."
+      ],
+      "atlas": [
+        "fig_4-10",
+        "fig_4-12"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "lemola2004",
+          "citation": "Lemola K, Sneider M, Desjardins B, et al. Computed tomographic analysis of the anatomy of the left atrium and the esophagus: implications for left atrial catheter ablation. Circulation. 2004;110(24):3655-3660.",
+          "pmid": "15569839",
+          "doi": "10.1161/01.CIR.0000149714.31471.FD"
+        },
+        {
+          "id": "kaseno2008",
+          "citation": "Kaseno K, Tada H, Koyama K, et al. Prevalence and characterization of pulmonary vein variants in patients with atrial fibrillation determined using 3-dimensional computed tomography. Am J Cardiol. 2008;101(11):1638-1642.",
+          "pmid": "18489943",
+          "doi": "10.1016/j.amjcard.2008.01.053"
+        },
+        {
+          "id": "atlas-4-10",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-10 (tr. 119).",
+          "atlas": "fig_4-10"
+        },
+        {
+          "id": "atlas-4-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-12 (tr. 121).",
+          "atlas": "fig_4-12"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 160,
+        "elevation": 0
+      }
+    },
+    {
+      "marker": "site_af_rspv_antrum",
+      "name": "TM phổi trên phải (RSPV)",
+      "title": "TM phổi trên phải áp sát TM chủ trên, và thần kinh hoành phải đi ngay phía trước nó",
+      "anatomy": "Phần trước của TM phổi trên phải (RSPV) áp vào mặt sau–trong của TM chủ trên (SVC) ở rãnh liên nhĩ sau (Atlas, Hình 4-1, 2-14). Thần kinh hoành phải đi xuống từ mặt bên SVC, qua giữa hai nhĩ dọc phần trước–vách của RSPV, rồi vòng ra sau nhĩ phải và thường bắt chéo mào tận (Tzeis 2024, mục 3.9). Trên 19 xác, thần kinh cách SVC tối thiểu 0,3 ± 0,5 mm và cách RSPV tối thiểu 2,1 ± 0,4 mm; thành trước RSPV cách thần kinh dưới 2 mm ở 32% mẫu (Sánchez-Quintana 2005). Các bó liên tĩnh mạch chủ (intercaval bundle) là đường nối giữa hai nhĩ, có thể làm khó cô lập các TM phổi bên phải nếu không tác động vào carina, tức chỗ chia giữa hai TM phổi cùng bên (Atlas, Hình 2-14).",
+      "approach": "Từ nhĩ phải qua hố bầu dục; gờ trên (superior limbus) là bờ nằm giữa SVC và hố bầu dục (Atlas, Hình 2-9, 2-10; Tzeis 2024, mục 3.3).",
+      "tips": [
+        {
+          "text": "Điện thế xa của SVC có thể thấy trong RSPV vì hai cấu trúc kề nhau. Tạo nhịp phân biệt (differential pacing) giúp xác nhận block vào antrum RSPV.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-1"
+          ]
+        },
+        {
+          "text": "Nhịp nhanh nhĩ khởi phát từ RSPV có thể cho điểm sớm nhất bên phải ở bờ trong SVC, nên cần dò phía nhĩ trái để xác nhận.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-1"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Thần kinh hoành phải nằm sát RSPV và SVC. Tổn thương thần kinh gặp nhiều nhất khi cô lập RSPV, đặc biệt với bóng áp lạnh (Tzeis 2024, mục 3.9).",
+        "TM phổi bên phải có đường kính lớn và góc phẳng giữa TM phổi bên phải với thân nhĩ trái được báo cáo là yếu tố dự báo tổn thương thần kinh hoành; nhĩ trái giãn có thể có tác dụng bảo vệ (Tzeis 2024, mục 3.9).",
+        "Vùng vách phía trên hố bầu dục là nếp gấp thành nhĩ giữa SVC và các TM phổi bên phải, chứa mỡ ngoài tim; chọc nhầm vùng này có thể gây bóc tách vách, tụ máu thành nhĩ hoặc tràn máu màng tim (Tzeis 2024, mục 3.3)."
+      ],
+      "atlas": [
+        "fig_4-1",
+        "fig_2-14",
+        "fig_2-9",
+        "fig_2-10"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "sanchezquintana2005pn",
+          "citation": "Sánchez-Quintana D, Cabrera JA, Climent V, Farré J, Weiglein A, Ho SY. How close are the phrenic nerves to cardiac structures? Implications for cardiac interventionalists. J Cardiovasc Electrophysiol. 2005;16(3):309-313.",
+          "pmid": "15817092",
+          "doi": "10.1046/j.1540-8167.2005.40759.x"
+        },
+        {
+          "id": "atlas-4-1",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-1 (tr. 110).",
+          "atlas": "fig_4-1"
+        },
+        {
+          "id": "atlas-2-14",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-14 (tr. 47).",
+          "atlas": "fig_2-14"
+        },
+        {
+          "id": "atlas-2-9",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-9 (tr. 42).",
+          "atlas": "fig_2-9"
+        },
+        {
+          "id": "atlas-2-10",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-10 (tr. 43).",
+          "atlas": "fig_2-10"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 200,
+        "elevation": 15
+      }
+    },
+    {
+      "marker": "site_af_ripv_antrum",
+      "name": "TM phổi dưới phải (RIPV)",
+      "title": "TM phổi dưới phải nằm thấp và ra sau, sát rãnh Waterston và có thể sát đường chéo của thực quản",
+      "anatomy": "TM phổi dưới phải (RIPV) đổ vào nhĩ trái ở phía sau–dưới so với RSPV (Tzeis 2024, mục 3.1). Ở mặt sau, ranh giới giữa hai nhĩ là rãnh liên nhĩ sau (rãnh Waterston), và đám rối hạch nhĩ phải sau nằm trong lớp mỡ thượng tâm mạc của rãnh này (Atlas, Hình 2-13). Đám rối hạch của vùng nhĩ phải–nhĩ trái phía sau–dưới tập trung cạnh rãnh liên nhĩ (Tzeis 2024, mục 3.7). Thực quản có thể đi chéo từ LSPV tới RIPV, gặp ở 36% bệnh nhân trong nghiên cứu CT của Lemola (Lemola 2004). Phía bên phải còn có thể có một TM phổi giữa, gặp ở 13% bệnh nhân AF trong loạt 428 CT (Kaseno 2008). Các bao cơ của TM phổi bên phải có thể nối với nhĩ phải hoặc với thành sau nhĩ trái qua nối thượng tâm mạc (Tzeis 2024, mục 3.2).",
+      "approach": "Từ nhĩ phải qua hố bầu dục vào nhĩ trái; RIPV đổ vào thấp hơn và ra sau so với RSPV (Tzeis 2024, mục 3.1).",
+      "tips": [
+        {
+          "text": "Khi PVI antrum rộng, đám rối hạch gần các TM phổi bị tác động ngoài ý muốn ở khoảng 20–50% bệnh nhân (số Tzeis dẫn lại từ bài khác), nên tần số tim và biến thiên nhịp tim có thể đổi sau thủ thuật.",
+          "source": "tài liệu",
+          "cite": [
+            "tzeis2024"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che giữa nhĩ trái và thực quản (Tzeis 2024, mục 3.10).",
+        "Cạnh rãnh liên nhĩ sau, nối thượng tâm mạc giữa TM phổi bên phải và nhĩ phải hoặc thành sau nhĩ trái có thể làm cô lập TM phổi bên phải không hoàn toàn (Tzeis 2024, mục 3.2; Atlas, Hình 2-14)."
+      ],
+      "atlas": [
+        "fig_2-13",
+        "fig_2-14"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "lemola2004",
+          "citation": "Lemola K, Sneider M, Desjardins B, et al. Computed tomographic analysis of the anatomy of the left atrium and the esophagus: implications for left atrial catheter ablation. Circulation. 2004;110(24):3655-3660.",
+          "pmid": "15569839",
+          "doi": "10.1161/01.CIR.0000149714.31471.FD"
+        },
+        {
+          "id": "kaseno2008",
+          "citation": "Kaseno K, Tada H, Koyama K, et al. Prevalence and characterization of pulmonary vein variants in patients with atrial fibrillation determined using 3-dimensional computed tomography. Am J Cardiol. 2008;101(11):1638-1642.",
+          "pmid": "18489943",
+          "doi": "10.1016/j.amjcard.2008.01.053"
+        },
+        {
+          "id": "atlas-2-13",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-13 (tr. 46).",
+          "atlas": "fig_2-13"
+        },
+        {
+          "id": "atlas-2-14",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-14 (tr. 47).",
+          "atlas": "fig_2-14"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 200,
+        "elevation": 0
+      }
+    },
+    {
+      "marker": "site_af_roof",
+      "name": "Trần nhĩ trái",
+      "title": "Trần nhĩ trái nối hai TM phổi trên và có bó vách–phổi phủ ở thượng tâm mạc, nên đường trần có thể không xuyên thành",
+      "anatomy": "Trần (dome) nhĩ trái là đoạn nối phần trên của hai vòng TM phổi (Tzeis 2024, mục 8.2.2). Thành ở đây dày hơn thành sau và sàn: trên CT của 60 bệnh nhân AF dai dẳng, trần dày hơn thành sau và sàn có ý nghĩa thống kê, trong khi độ dày thành nhĩ trái nói chung dao động từ 0,5 đến 3,5 mm (Beinart 2011). Bó vách–phổi (septopulmonary bundle) gồm các sợi thượng tâm mạc xuất phát từ vách và phủ qua trần nhĩ trái tới tiền đình (Atlas, Hình 4-17). Bó này chồng lên bó vách–nhĩ (septoatrial bundle) ở trần và thành sau tạo thành cấu trúc hai lớp, và lớp mỡ xen giữa có thể cách điện nó khỏi thành nhĩ phía trong (Tzeis 2024, mục 3.4). Phía thượng tâm mạc, các xoang màng ngoài tim giới hạn đường đưa catheter: phần giữa của trần không tiếp cận được từ thượng tâm mạc (Tzeis 2024, mục 3.8).",
+      "approach": "Đường trần nối phần trên của hai vòng TM phổi, đi dọc trần nhĩ trái từ phía LSPV sang phía RSPV (Tzeis 2024, mục 8.2.2).",
+      "tips": [
+        {
+          "text": "Dấu hiệu của cầu nối thượng tâm mạc qua bó vách–phổi là hoạt hoá khu trú nằm giữa vùng đã tạo hộp (box). Dò trực tiếp thượng tâm mạc xác nhận hoạt hoá thượng tâm mạc và điểm thoát nội mạc nằm trong hộp.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-17"
+          ]
+        },
+        {
+          "text": "Bó vách–phổi, bó Bachmann, bó liên tĩnh mạch chủ và các cơ lược trong LAA là những vùng dày hơn của thành nhĩ trái, nên tổn thương nội mạc có thể không xuyên thành.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-5"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Đường trần không đạt block có thể thành chất nền cho nhịp nhanh nhĩ trái (Tzeis 2024, mục 8.2.2).",
+        "Lớp mỡ cách bó vách–phổi khỏi thành nhĩ có thể làm đường trần hoặc cô lập thành sau không hoàn tất (Tzeis 2024, mục 3.4)."
+      ],
+      "atlas": [
+        "fig_4-17",
+        "fig_4-5"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "beinart2011",
+          "citation": "Beinart R, Abbara S, Blum A, et al. Left atrial wall thickness variability measured by CT scans in patients undergoing pulmonary vein isolation. J Cardiovasc Electrophysiol. 2011;22(11):1232-1236.",
+          "pmid": "21615817",
+          "doi": "10.1111/j.1540-8167.2011.02100.x"
+        },
+        {
+          "id": "atlas-4-17",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-17 (tr. 126).",
+          "atlas": "fig_4-17"
+        },
+        {
+          "id": "atlas-4-5",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-5 (tr. 114).",
+          "atlas": "fig_4-5"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 180,
+        "elevation": 50
+      }
+    },
+    {
+      "marker": "site_af_posterior_wall",
+      "name": "Thành sau nhĩ trái",
+      "title": "Thành sau nhĩ trái mỏng khoảng 2 mm và nằm sát thực quản trên một diện rộng",
+      "anatomy": "Thành sau là phần 'tĩnh mạch' của buồng nhĩ trái, nằm giữa bốn TM phổi, giới hạn trên bởi đường trần và dưới bởi sàn (Tzeis 2024, mục 3.4, 8.2.5). Thành sau dày khoảng 2 mm (Tzeis 2024, mục 3.1); trên xác, thành sau dày nhất ở sát xoang vành và mỏng nhất ở phần cao (Sánchez-Quintana 2005). Thực quản đi dọc mặt sau nhĩ trái với đường đi thay đổi. Trên CT của 50 bệnh nhân AF, đoạn thực quản tiếp xúc nhĩ trái dài trung bình 58 ± 14 mm và rộng 13 ± 6 mm; thành sau nhĩ trái dày 2,2 ± 0,9 mm và thành trước thực quản dày 3,6 ± 1,7 mm (Lemola 2004). Giữa hai thành có lớp mỡ ở 98% bệnh nhân nhưng thường không liên tục (Lemola 2004); trên xác, thành thực quản cách nội mạc nhĩ trái dưới 5 mm ở 40% mẫu (Sánchez-Quintana 2005). Đám rối thần kinh phế vị ở mặt trước thực quản và các động mạch thực quản đường kính ngoài khoảng 0,4 mm nằm trong lớp mô mỡ–sợi phía sau nhĩ trái (Sánchez-Quintana 2005).",
+      "approach": "Thành sau nằm giữa bốn vòng TM phổi. Hộp thành sau gồm các vòng TM phổi, đường trần và đường sàn (Tzeis 2024, mục 8.2.5).",
+      "tips": [
+        {
+          "text": "Thực quản di động: ở 67% bệnh nhân (số Tzeis dẫn lại từ bài khác), thực quản dịch ngang từ 2 cm trở lên trong thủ thuật, nên vị trí đo trước đó chỉ mang tính tham khảo.",
+          "source": "tài liệu",
+          "cite": [
+            "tzeis2024"
+          ]
+        },
+        {
+          "text": "Thành sau nhĩ trái cùng nguồn gốc phôi với các TM phổi và có các đám rối thần kinh phó giao cảm kéo tới antrum TM phổi.",
+          "source": "tài liệu",
+          "cite": [
+            "tzeis2024"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Dò nhĩ–thực quản hiếm gặp nhưng tỷ lệ tử vong cao. Biến chứng này gặp ở 0,025% bệnh nhân của sổ bộ POTTER-AF (553 729 thủ thuật), khác nhau rất nhiều giữa các trung tâm (Tzeis 2024, mục 11.3.1).",
+        "Khi thành sau bị đẩy 'lều' (tenting) về phía thực quản đang bị cột sống hoặc động mạch chủ xuống kẹp lại, toàn bộ tác động dồn lên thành thực quản. Tổn thương mạch nuôi thực quản làm loét khó lành, có thể tiến tới thủng và dò vào màng ngoài tim hoặc nhĩ trái (Tzeis 2024, mục 3.10).",
+        "Cầu nối thượng tâm mạc qua bó vách–phổi có thể làm cô lập thành sau không đạt dù đã tạo hộp nội mạc (Atlas, Hình 4-17)."
+      ],
+      "atlas": [
+        "fig_4-17",
+        "fig_4-5",
+        "fig_2-13"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "lemola2004",
+          "citation": "Lemola K, Sneider M, Desjardins B, et al. Computed tomographic analysis of the anatomy of the left atrium and the esophagus: implications for left atrial catheter ablation. Circulation. 2004;110(24):3655-3660.",
+          "pmid": "15569839",
+          "doi": "10.1161/01.CIR.0000149714.31471.FD"
+        },
+        {
+          "id": "sanchezquintana2005eso",
+          "citation": "Sánchez-Quintana D, Cabrera JA, Climent V, Farré J, de Mendonça MC, Ho SY. Anatomic relations between the esophagus and left atrium and relevance for ablation of atrial fibrillation. Circulation. 2005;112(10):1400-1405.",
+          "pmid": "16129790",
+          "doi": "10.1161/CIRCULATIONAHA.105.551291"
+        },
+        {
+          "id": "atlas-4-17",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-17 (tr. 126).",
+          "atlas": "fig_4-17"
+        },
+        {
+          "id": "atlas-4-5",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-5 (tr. 114).",
+          "atlas": "fig_4-5"
+        },
+        {
+          "id": "atlas-2-13",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-13 (tr. 46).",
+          "atlas": "fig_2-13"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 180,
+        "elevation": 0
+      }
+    },
+    {
+      "marker": "site_af_floor",
+      "name": "Sàn nhĩ trái",
+      "title": "Sàn nhĩ trái nối hai TM phổi dưới và mỏng hơn trần; các TM phổi dưới thường thiếu đệm mỡ che thực quản",
+      "anatomy": "Sàn nhĩ trái là đoạn nối phần dưới của hai vòng TM phổi; cùng với đường trần, nó khép kín hộp thành sau (Tzeis 2024, mục 8.2.5). Trên CT của bệnh nhân AF dai dẳng, sàn mỏng hơn trần, eo van hai lá và gờ giữa TM phổi bên trái với LAA (Beinart 2011). Các TM phổi dưới đổ vào nhĩ trái ở phía sau–dưới (Tzeis 2024, mục 3.1), nên sàn nằm ở phần thấp nhất của mặt sau, nơi phần lớn các TM phổi dưới không có đệm mỡ quanh tĩnh mạch che chắn (Tzeis 2024, mục 3.10). Ở phía sau–dưới, nơi nhĩ trái và nhĩ phải gặp nhau cạnh rãnh liên nhĩ, có đám rối hạch (Tzeis 2024, mục 3.7; Atlas, Hình 2-14). Từ thành sau, các lưỡi cơ nhĩ trái kéo xuống thành xoang vành (Ho 1999), dù xoang vành có lớp cơ riêng cách nhĩ trái bằng mỡ và chỉ nối thưa qua các dải cơ (Tzeis 2024, mục 3.5).",
+      "approach": "Đường sàn nối bờ dưới hai vòng TM phổi dưới, ở phần thấp của mặt sau nhĩ trái (Tzeis 2024, mục 8.2.5).",
+      "tips": [
+        {
+          "text": "Trần, eo van hai lá và gờ giữa TM phổi bên trái với LAA dày hơn thành sau và sàn ở đa số bệnh nhân.",
+          "source": "tài liệu",
+          "cite": [
+            "beinart2011"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Phần lớn các TM phổi dưới không có đệm mỡ che chắn, nên vùng sàn thiếu lớp bảo vệ có thể có giữa nhĩ trái và thực quản (Tzeis 2024, mục 3.10); xem thêm thành sau nhĩ trái."
+      ],
+      "atlas": [
+        "fig_2-14"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "beinart2011",
+          "citation": "Beinart R, Abbara S, Blum A, et al. Left atrial wall thickness variability measured by CT scans in patients undergoing pulmonary vein isolation. J Cardiovasc Electrophysiol. 2011;22(11):1232-1236.",
+          "pmid": "21615817",
+          "doi": "10.1111/j.1540-8167.2011.02100.x"
+        },
+        {
+          "id": "ho1999",
+          "citation": "Ho SY, Sánchez-Quintana D, Cabrera JA, Anderson RH. Anatomy of the left atrium: implications for radiofrequency ablation of atrial fibrillation. J Cardiovasc Electrophysiol. 1999;10(11):1525-1533.",
+          "pmid": "10571372",
+          "doi": "10.1111/j.1540-8167.1999.tb00211.x"
+        },
+        {
+          "id": "atlas-2-14",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 2-14 (tr. 47).",
+          "atlas": "fig_2-14"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 180,
+        "elevation": -30
+      }
+    },
+    {
+      "marker": "site_af_mitral_isthmus",
+      "name": "Eo van hai lá",
+      "title": "Eo van hai lá nối LIPV với vòng van; tĩnh mạch Marshall, xoang vành và ĐM mũ có thể nằm sát mặt ngoài",
+      "anatomy": "Eo van hai lá nằm ở tiền đình nhĩ trái, giữa lỗ LIPV và chỗ bám của vòng van hai lá (Tzeis 2024, mục 3.4; Atlas, Hình 4-10). Trên CT của 46 bệnh nhân AF, khoảng cách tới vòng van hai lá là 29 ± 11,2 mm từ LIPV, 39 ± 8,2 mm từ RIPV và 48 ± 8,2 mm từ RSPV; ĐM mũ (LCx) và xoang vành nằm gần nhất ở đường LIPV–vòng van (Cismaru 2015). Thành bên nhĩ trái ở eo dày, hiếm khi vượt 4 mm (Tzeis 2024, mục 3.5), và trên CT eo dày hơn thành sau và sàn (Beinart 2011). Phía dưới lỗ LAA, trên eo có nhiều túi thừa nhỏ (Atlas, Hình 4-4). Phía thượng tâm mạc, tĩnh mạch tim lớn đi trong rãnh nhĩ thất; khoảng cách từ tĩnh mạch tới van thay đổi từ 17 đến 51 mm trên 20 tim, nên tĩnh mạch này không phải mốc chính xác của mức van hai lá (Becker 2004). Tĩnh mạch Marshall chạy trong nếp gấp từ gờ nhĩ trái xuống xoang vành và có quan hệ gần với eo (Atlas, Hình 4-12; Tzeis 2024, mục 3.5).",
+      "approach": "Đường eo van hai lá đi từ lỗ LIPV tới vòng van hai lá ở thành bên nhĩ trái (đường nét đứt vàng trong Atlas, Hình 4-10).",
+      "tips": [
+        {
+          "text": "Cầu nối thượng tâm mạc dọc gờ qua tĩnh mạch Marshall có thể làm đường eo van hai lá không đạt block: khoảng trống hoạt hoá lớn nằm ngay vùng đường đã đốt trước đó.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-4-11"
+          ]
+        },
+        {
+          "text": "ICE đặt trong xoang vành thấy được ĐM mũ, xoang vành, thực quản và màng ngoài tim quanh eo; mức độ gần nhau thay đổi nhiều giữa bệnh nhân.",
+          "source": "tài liệu",
+          "cite": [
+            "west2008"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "ĐM mũ nằm trực tiếp trên mặt ngoài của eo ở 12% và chen giữa xoang vành–tĩnh mạch tim lớn với eo ở 20% trong 50 tim bình thường (Randhawa 2016).",
+        "Trên ICE từ xoang vành của 30 bệnh nhân, ĐM mũ thấy được ở 25 bệnh nhân, cách thành nhĩ trái trung vị 3,3 mm (0,7–19,6 mm) (West 2008).",
+        "Thực quản thấy được ở 17 trong 30 bệnh nhân khi quan sát từ xoang vành, cách xoang vành trung vị 4,0 mm (1,4–16,2 mm) (West 2008).",
+        "Đường eo không đạt block có thể thành chất nền cho nhịp nhanh nhĩ trái (Tzeis 2024, mục 8.2.2)."
+      ],
+      "atlas": [
+        "fig_4-10",
+        "fig_4-11",
+        "fig_4-12",
+        "fig_4-4"
+      ],
+      "refs": [
+        {
+          "id": "tzeis2024",
+          "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (đồng xuất bản: Heart Rhythm. 2024;21(9):e31-e149).",
+          "pmid": "38587017",
+          "doi": "10.1093/europace/euae043"
+        },
+        {
+          "id": "becker2004",
+          "citation": "Becker AE. Left atrial isthmus: anatomic aspects relevant for linear catheter ablation procedures in humans. J Cardiovasc Electrophysiol. 2004;15(7):809-812.",
+          "pmid": "15250867",
+          "doi": "10.1046/j.1540-8167.2004.03651.x"
+        },
+        {
+          "id": "cismaru2015",
+          "citation": "Cismaru G, Rosu R, El Kamar N, et al. Distance between the left atrial appendage and mitral annulus evaluated by CARTO 3 integrated computed tomography imaging. Med Princ Pract. 2015;24(6):555-559.",
+          "pmid": "26227785",
+          "doi": "10.1159/000431371"
+        },
+        {
+          "id": "beinart2011",
+          "citation": "Beinart R, Abbara S, Blum A, et al. Left atrial wall thickness variability measured by CT scans in patients undergoing pulmonary vein isolation. J Cardiovasc Electrophysiol. 2011;22(11):1232-1236.",
+          "pmid": "21615817",
+          "doi": "10.1111/j.1540-8167.2011.02100.x"
+        },
+        {
+          "id": "randhawa2016",
+          "citation": "Randhawa A, Saini A, Aggarwal A, et al. Spatial relationship of coronary sinus-great cardiac vein to mitral valve annulus and left circumflex coronary artery: implications for cardiovascular interventional procedures. Cardiovasc Pathol. 2016;25(5):375-380.",
+          "pmid": "27318127",
+          "doi": "10.1016/j.carpath.2016.06.001"
+        },
+        {
+          "id": "west2008",
+          "citation": "West JJ, Norton PT, Kramer CM, et al. Characterization of the mitral isthmus for atrial fibrillation ablation using intracardiac ultrasound from within the coronary sinus. Heart Rhythm. 2008;5(1):19-27.",
+          "pmid": "18180018",
+          "doi": "10.1016/j.hrthm.2007.08.029"
+        },
+        {
+          "id": "atlas-4-4",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-4 (tr. 113).",
+          "atlas": "fig_4-4"
+        },
+        {
+          "id": "atlas-4-10",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-10 (tr. 119).",
+          "atlas": "fig_4-10"
+        },
+        {
+          "id": "atlas-4-11",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-11 (tr. 120).",
+          "atlas": "fig_4-11"
+        },
+        {
+          "id": "atlas-4-12",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 4-12 (tr. 121).",
+          "atlas": "fig_4-12"
+        }
+      ],
+      "camera": {
+        "view": "ap",
+        "azimuth": 120,
+        "elevation": 10
+      }
+    }
+  ]
+}
