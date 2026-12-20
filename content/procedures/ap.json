@@ -177,7 +177,7 @@
       "marker": "site_ap_right_posteroseptal",
       "name": "Sau vách phải",
       "title": "Vùng sau vách phải đối diện đáy thất trái qua lớp mỡ thượng tâm mạc, nên không phải vách nhĩ thất thực sự",
-      "anatomy": "Vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá. Do vậy, phần đáy của vách dưới thất trái (mỏm vách dưới – inferoseptal process) đối diện với phần trong, phía mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của khoang tháp dưới (inferior pyramidal space), tức vùng mỡ ở điểm gặp nhau phía dưới của tim, chứa động mạch nuôi nút nhĩ thất và chêm sâu về phía thân sợi trung tâm. Atlas gọi vùng này là \"bánh sandwich\" nhĩ thất (Atlas, Hình 2-29, 2-30). Điểm gặp nhau của bốn buồng tim (crux) không tạo thành chữ thập chuẩn vì hai vòng van lệch nhau. Phần dùng chung giữa nhĩ phải và thất trái là mấu chốt để hiểu tam giác Koch, đường chậm và đường phụ sau vách dưới (Hình 2-33, 2-34). Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Hình 2-4).",
+      "anatomy": "Vòng van ba lá nằm về phía mỏm hơn so với vòng van hai lá. Do vậy, phần đáy của vách dưới thất trái (mỏm vách dưới – inferoseptal process) đối diện với phần trong, phía mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của khoang tháp dưới (inferior pyramidal space), tức vùng mỡ ở phía dưới, nơi các buồng tim giao nhau, chứa động mạch nuôi nút nhĩ thất và chêm sâu về phía thân sợi trung tâm. Atlas gọi vùng này là \"bánh sandwich\" nhĩ thất (Atlas, Hình 2-29, 2-30). Trên sơ đồ bốn buồng nhìn từ mặt hoành (mặt dưới) của tim, nhiều hình vẽ đơn giản ngầm cho thấy bốn buồng gặp nhau ở một điểm duy nhất như chữ thập (crux). Thực tế không có điểm giao như vậy: thất trái và vòng van hai lá nằm ở những mặt phẳng khác nhau, nên có một vùng thất trái tiếp giáp thành trong của nhĩ phải (Shivkumar 2025). Phần dùng chung giữa nhĩ phải và thất trái này là mấu chốt để hiểu tam giác Koch, đường chậm và đường phụ sau vách dưới (Atlas, Hình 2-33, 2-34), cũng là lý do rối loạn nhịp thất từ vùng đáy dưới–trong thất trái có thể đốt được từ nhĩ phải (Shivkumar 2025). Lỗ xoang vành nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Hình 2-4).",
       "approach": "Từ nhĩ phải, vùng đích nằm ở sàn phía mỏm của tam giác Koch, gần lỗ xoang vành (khoảng 4–5 giờ trên vòng van ba lá) (Atlas, Hình 2-4, 2-29).",
       "tips": [
         {
@@ -243,6 +243,11 @@
           "citation": "Pothineni NV, Kancharla K, Katoor AJ, et al. Coronary artery injury related to catheter ablation of cardiac arrhythmias: a systematic review. J Cardiovasc Electrophysiol. 2019;30(1):92-101.",
           "pmid": "30288838",
           "doi": "10.1111/jce.13764"
+        },
+        {
+          "id": "shivkumar2025",
+          "citation": "Shivkumar K. Amara Yad Image: Understanding of the 'Crux' of the Heart. J Am Coll Cardiol. 2025;86(13):1012-1014.",
+          "doi": "10.1016/j.jacc.2025.08.044"
         }
       ]
     },
