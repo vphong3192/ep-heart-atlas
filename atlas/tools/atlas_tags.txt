@@ -34,7 +34,7 @@
 2-13|F2|svc,ivc,rspv,interatrial_groove,ganglionated_plexus|Nhìn sau: rãnh Waterston, RSPV sát SVC (PVI: thần kinh hoành, điện thế xa)|
 2-15|C1|cti,coronary_sinus,tricuspid_annulus,halo_catheter|Spotlight cuồng nhĩ điển hình ngược chiều kim đồng hồ: chẩn đoán chiều quay, block eo|
 2-16|C1|cti,eustachian_valve,cs_ostium,tricuspid_annulus|Địa hình CTI thay đổi: túi (phía trong) và gờ (phía ngoài); ICE chọn profile catheter|
-2-17|C1|cti,eustachian_valve,tricuspid_annulus,right_phrenic_nerve|Catheter prolapse khi van Eustachian nổi rõ; thần kinh hoành gần|
+2-17|C1|cti,eustachian_valve,tricuspid_annulus,rca|Catheter prolapse khi van Eustachian nổi rõ; động mạch vành phải kề CTI (nguy cơ tổn thương/nhồi máu)|
 2-19|A1|koch_triangle,cs_ostium,septal_tricuspid_leaflet,tendon_of_todaro,av_node,av_nodal_artery,inferior_pyramidal_space|Tam giác Koch: ranh giới và vị trí AVN|
 2-20|A1,C3|koch_triangle,cs_ostium,tricuspid_annulus,av_node,membranous_septum,his_bundle|Spotlight AVNRT: vị trí đường chậm, tỷ lệ A/V, nguy cơ block AV|
 2-21|A1,P3|koch_triangle,his_bundle,cs_ostium,coronary_sinus|Vị trí đường nhanh/chậm bằng bản đồ độ phân giải cao; phân vùng vách (trên/giữa/dưới)|

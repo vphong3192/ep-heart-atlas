@@ -1804,10 +1804,10 @@
     "cti",
     "eustachian_valve",
     "tricuspid_annulus",
-    "right_phrenic_nerve"
+    "rca"
    ],
    "general": false,
-   "tag_note": "Catheter prolapse khi van Eustachian nổi rõ; thần kinh hoành gần",
+   "tag_note": "Catheter prolapse khi van Eustachian nổi rõ; động mạch vành phải kề CTI (nguy cơ tổn thương/nhồi máu)",
    "credit": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology (Anatomical Basis of Cardiac Interventions, Vol 2). Hopkins (MN): Cardiotext Publishing; 2024. Figure 2-17, p. 50. https://cardiotextpublishing.com/electrophysiology-heart-rhythm-mgmt/atlas-of-interventional-electrophysiology"
   },
   {
@@ -1843,10 +1843,10 @@
     "cti",
     "eustachian_valve",
     "tricuspid_annulus",
-    "right_phrenic_nerve"
+    "rca"
    ],
    "general": false,
-   "tag_note": "Catheter prolapse khi van Eustachian nổi rõ; thần kinh hoành gần",
+   "tag_note": "Catheter prolapse khi van Eustachian nổi rõ; động mạch vành phải kề CTI (nguy cơ tổn thương/nhồi máu)",
    "credit": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology (Anatomical Basis of Cardiac Interventions, Vol 2). Hopkins (MN): Cardiotext Publishing; 2024. Figure 2-18, p. 51. https://cardiotextpublishing.com/electrophysiology-heart-rhythm-mgmt/atlas-of-interventional-electrophysiology"
   },
   {
