@@ -6,7 +6,8 @@
 import * as THREE from 'three';
 import { THEME, specFor, roleOf, siteSpec, DANGER_LABELS, hex } from './theme.js';
 import { buildHeart, HEART_CENTER } from './heart-proc.js';
-import { MODEL_URL, MARKER_SCALE, MODEL_SIZE } from './config.js';
+import { MODEL_URL, MARKER_SCALE, MODEL_SIZE, NEIGHBOURS, DANGER_BY_PROC, LOOK, CUTS } from './config.js';
+import { viewCentre, deriveCuts } from './anchors.js';
 import { labelOf } from './labels-vi.js';
 
 const roleFor = roleOf;
@@ -55,8 +56,8 @@ function labelSprite(text, fontFamily) {
   g.strokeStyle = hex(t.border); g.lineWidth = 2 * scale; g.strokeRect(scale, scale, w - 2 * scale, h - 2 * scale);
   g.fillStyle = hex(t.text); g.fillText(text, 7 * scale, h / 2 + scale / 2);
   const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
-  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: true, transparent: true }));
-  const hh = 0.45; s.scale.set(hh * w / h, hh, 1); s.renderOrder = 900;
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false, depthWrite: false, transparent: true }));
+  s.userData.aspect = w / h; s.scale.set(0.45 * w / h, 0.45, 1); s.renderOrder = 990;   /* nhãn luôn nổi trên cùng: chỉ hiện cho cấu trúc của thủ thuật đang chọn */
   return s;
 }
 
@@ -104,10 +105,18 @@ export async function loadModel(stage, { tryGlb = false } = {}) {
 function createModel(stage, built) {
   const { group, meshes, sites } = built;
   stage.scene.add(group);
+  group.updateMatrixWorld(true);
+  /* GLB: tâm khung nhìn và mặt cắt tính từ mốc của chính mô hình; tim tạm: giá trị chỉnh tay */
+  const glb = built.source === 'glb';
+  const centre0 = glb ? viewCentre(meshes, built.center) : built.center.clone();
+  const derived = glb ? deriveCuts(meshes) : { cuts: CUTS, anchors: {} };
+  const look = { ...LOOK, ...(THEME.scene.look || {}) };
+  /* Cấu trúc có thể được viền/gắn nhãn: vai trò nguy hiểm hoặc có trong bảng DANGER_BY_PROC */
+  const dangerable = new Set(Object.values(DANGER_BY_PROC).flat());
   const font = getComputedStyle(document.documentElement).getPropertyValue('--font').trim() || 'Arial, Helvetica, sans-serif';
   const names = Object.keys(meshes);
   const state = {};               /* name -> {highlighted, dimmed, visible, opacity} */
-  let hasFocus = false, clipActive = false;
+  let hasFocus = false, clipActive = false, dangerFocus = new Set();
   const outlines = {}, labels = [];
 
   for (const n of names) {
@@ -119,14 +128,15 @@ function createModel(stage, built) {
       const d = m.userData.door || {}, a = d.axis || { x: 0, y: 1, z: 0 };
       m.userData.door = { axis: new THREE.Vector3(a.x, a.y, a.z).normalize(), max: d.max != null ? d.max : -1.75 };
     }
-    state[n] = { highlighted: false, dimmed: false, visible: true, opacity: 1 };
-    m.material = new THREE.MeshStandardMaterial({
-      color: 0xffffff, roughness: 0.85, metalness: 0,
+    state[n] = { highlighted: false, dimmed: false, visible: !NEIGHBOURS.includes(n), opacity: 1 };
+    m.material = new THREE.MeshPhysicalMaterial({
+      color: 0xffffff, roughness: look.roughness, metalness: 0,
+      clearcoat: look.clearcoat, clearcoatRoughness: look.clearcoatRoughness,
       side: capped ? THREE.FrontSide : THREE.DoubleSide,
       polygonOffset: !capped, polygonOffsetFactor: -1, polygonOffsetUnits: -1
     });
     m.castShadow = m.receiveShadow = false;
-    if (role === 'danger') {
+    if (role === 'danger' || dangerable.has(n)) {
       const o = new THREE.Mesh(m.geometry, outlineMaterial()); o.name = n + '__outline'; o.raycast = () => {};
       m.add(o); outlines[n] = o;
     }
@@ -147,7 +157,7 @@ function createModel(stage, built) {
     addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (P)', new THREE.Vector3(b.min.x - 1.0, yy, cz));
     addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (T)', new THREE.Vector3(b.max.x + 1.0, yy - 1.2, cz));
   }
-  for (const n of ['rca', 'lad', 'lcx']) if (meshes[n]) {
+  for (const n of ['rca', 'lad', 'lcx', 'left_main']) if (meshes[n]) {
     const mid = meshes[n].geometry.attributes.position; const i = Math.floor(mid.count / 2);
     const p = new THREE.Vector3().fromBufferAttribute(mid, i).add(new THREE.Vector3(0, 0.7, 0.9));
     addLabel(n, LABEL_TEXT(n), p);
@@ -164,10 +174,12 @@ function createModel(stage, built) {
     const ball = new THREE.Mesh(markerGeo, mat); ball.name = n + '__ball';
     const ghostMat = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.0, depthTest: false, depthWrite: false });
     const ghost = new THREE.Mesh(markerGeo, ghostMat); ghost.renderOrder = 950;
+    const haloMat = new THREE.MeshBasicMaterial({ side: THREE.BackSide });
+    const halo = new THREE.Mesh(markerGeo, haloMat); halo.name = n + '__halo'; halo.visible = false; halo.raycast = () => {};
     const hit = new THREE.Mesh(markerGeo, new THREE.MeshBasicMaterial({ visible: false })); hit.scale.setScalar(1);
     hit.userData.siteName = n; hit.name = n + '__hit';
-    root.add(ball, ghost, hit);
-    markers[n] = { root, ball, ghost, hit, mat, ghostMat };
+    root.add(ball, halo, ghost, hit);
+    markers[n] = { root, ball, halo, ghost, hit, mat, ghostMat, haloMat };
     root.visible = false;
   }
   function paintMarkers() {
@@ -179,6 +191,9 @@ function createModel(stage, built) {
       k.ball.scale.setScalar(r); k.ghost.scale.setScalar(r * (sel ? 1.0 : 0.85)); k.hit.scale.setScalar(Math.max(r * 1.8, 0.85 / (k.root.getWorldScale(wscale).x || 1)));
       k.mat.color.setHex(spec.color); k.mat.emissive.setHex(spec.emissive); k.mat.emissiveIntensity = spec.emissiveIntensity;
       k.ghostMat.color.setHex(spec.color); k.ghostMat.opacity = sel ? 0.4 : 0.16;
+      /* Viền trắng quanh vị trí đang chọn (THEME.site.selected.halo) */
+      k.halo.visible = spec.halo != null;
+      if (k.halo.visible) { k.haloMat.color.setHex(spec.halo); k.halo.scale.setScalar(r * (spec.haloScale || 1.45)); }
     }
     stage.requestRender();
   }
@@ -186,27 +201,42 @@ function createModel(stage, built) {
   /* Khi có mặt cắt, cấu trúc bị làm mờ vẫn phải đủ rõ để đọc mặt cắt: sàn độ mờ THEME.dim.opacityCut */
   const opacityOf = (name) => {
     const s = state[name], spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
-    return (clipActive && s.dimmed ? Math.max(spec.opacity, THEME.dim.opacityCut) : spec.opacity) * s.opacity;
+    /* Cấu trúc nguy hiểm không liên quan thủ thuật đang chọn được làm mờ như cấu trúc thường (vd. RCA khi xem AVNRT) */
+    const base = s.dimmed && spec.role === 'danger' && !dangerFocus.has(name) ? THEME.dim.opacity : spec.opacity;
+    return (clipActive && s.dimmed ? Math.max(base, THEME.dim.opacityCut) : base) * s.opacity;
   };
   function paint(name) {
     const m = meshes[name], s = state[name];
     const spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
     const mat = m.material, op = opacityOf(name);
-    mat.color.setHex(spec.color); mat.roughness = spec.roughness;
+    mat.color.setHex(spec.color); mat.roughness = s.highlighted ? spec.roughness : look.roughness;
     mat.opacity = op; mat.transparent = op < 1 || clipActive; mat.depthWrite = op >= 0.5;
     m.visible = s.visible;
-    if (outlines[name]) outlines[name].visible = s.visible;
+    if (outlines[name]) outlines[name].visible = s.visible && dangerFocus.has(name);
   }
   function paintAll() {
     names.forEach(paint);
     const vis = (n) => state[n] && state[n].visible;
-    labels.forEach((l) => { l.visible = vis(l.userData.mesh); });
+    labels.forEach((l) => { l.visible = vis(l.userData.mesh) && dangerFocus.has(l.userData.mesh); });
     stage.requestRender();
   }
   paintAll();
 
   const api = {
-    root: group, meshes, sites, names, center: built.center, source: built.source, state, markers, labels,
+    root: group, meshes, sites, names, center: centre0, source: built.source, state, markers, labels,
+    cuts: derived.cuts, anchors: derived.anchors,
+    /** Viền đứt nét + nhãn chỉ cho các cấu trúc nguy hiểm này; cấu trúc lân cận (thực quản, thần kinh hoành) hiện theo.
+        null/[]: không viền, không nhãn, ẩn lại cấu trúc lân cận. */
+    setDangerFocus(list) {
+      const next = new Set((list || []).filter((n) => meshes[n]));
+      for (const n of NEIGHBOURS) if (state[n]) {
+        if (next.has(n)) state[n].visible = true;
+        else if (dangerFocus.has(n)) state[n].visible = false;
+      }
+      dangerFocus = next;
+      paintAll();
+    },
+    get dangerFocus() { return [...dangerFocus]; },
     /** Làm nổi (navy) danh sách cấu trúc; phần còn lại làm mờ. null: bỏ nhấn mạnh. */
     setHighlight(list) {
       const set = new Set(list || []);
@@ -246,6 +276,19 @@ function createModel(stage, built) {
       return names.map((n) => ({ id: n, name: labelOf(n), visible: state[n].visible, opacity: state[n].opacity, danger: roleFor(n) === 'danger' }));
     }
   };
+
+  /* Nhãn giữ cỡ chữ ổn định trên màn hình (~LABEL_PX px chiều cao khung nhãn) ở mọi mức zoom, máy tính và điện thoại */
+  const LABEL_PX = 24, cam = stage.camera, ctl = stage.controls;
+  let lastK = 0;
+  stage.onFrame(() => {
+    if (!labels.length) return false;
+    const hpx = stage.renderer.domElement.clientHeight || 1;
+    const k = cam.position.distanceTo(ctl.target) * 2 * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2) / hpx * LABEL_PX;
+    if (Math.abs(k - lastK) < 1e-3) return false;
+    lastK = k;
+    for (const l of labels) l.scale.set(k * l.userData.aspect, k, 1);
+    return true;
+  });
 
   /* Hoạt họa mở cửa (mượt, nhẹ) */
   stage.onFrame((now) => {

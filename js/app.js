@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import { createStage } from './scene.js';
 import { loadModel } from './model.js';
 import { createClipper } from './clipping.js';
-import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB } from './config.js';
+import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC } from './config.js';
 import { loadProcedures, figuresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
 import { labelOf } from './labels-vi.js';
 
@@ -94,10 +94,10 @@ function syncCutUI(preset, offset = 0.5) {
   const f = $('#cut-free'); f.checked = false;
 }
 function applyCut(preset, offset = 0.5, { fly = true } = {}) {
-  if (!preset || preset === 'none' || !CUTS[preset]) { clipper.clear(); syncCutUI('none'); return; }
+  if (!preset || preset === 'none' || !(model.cuts || CUTS)[preset]) { clipper.clear(); syncCutUI('none'); return; }
   clipper.setPreset(preset); clipper.setOffset(offset); syncCutUI(preset, offset);
   if (fly) {
-    const c = CUTS[preset], p = clipper.pose();
+    const p = clipper.pose();
     state.view = null; EPUI.setActiveView(null);
     flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.95 }));
   }
@@ -108,7 +108,12 @@ function setDoor(open) {
 
 /* ---------- Thủ thuật / vị trí ---------- */
 function resetScene() {
-  model.setHighlight(null); model.setSites([], null); setDoor(false); applyCut('none', 0.5, { fly: false });
+  model.setHighlight(null); model.setSites([], null); setDanger(null); setDoor(false); applyCut('none', 0.5, { fly: false });
+}
+/* Viền + nhãn cấu trúc nguy hiểm theo thủ thuật; thực quản/thần kinh hoành hiện theo, đồng bộ lại bảng Lớp */
+function setDanger(list) {
+  model.setDangerFocus(list);
+  EPUI.renderLayers(model.layers());
 }
 function selectProcedure(id, siteId) {
   const meta = PROCEDURES.find((p) => p.id === id); if (!meta) return;
@@ -116,6 +121,8 @@ function selectProcedure(id, siteId) {
   EPUI.selectProcedureItem(id);
   resetScene();
   const c = state.content.get(id);
+  const dz = c && c.visible && c.data && Array.isArray(c.data.danger) ? c.data.danger : DANGER_BY_PROC[id];
+  setDanger(dz || null);
   if (!c || !c.visible || !c.data) {
     EPUI.showProcedure({
       kicker: `Thủ thuật ${meta.number}`, title: meta.name,

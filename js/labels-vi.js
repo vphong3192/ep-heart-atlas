@@ -12,6 +12,7 @@ export const LABELS_VI = {
   cti: 'Eo tĩnh mạch chủ dưới–van ba lá (CTI)', eustachian_ridge: 'Gờ Eustachian', crista_terminalis: 'Mào tận (crista terminalis)',
   cs_ostium: 'Lỗ xoang vành',
   tricuspid_annulus: 'Vòng van ba lá', mitral_annulus: 'Vòng van hai lá', pulmonic_annulus: 'Vòng van động mạch phổi', aortic_annulus: 'Vòng van động mạch chủ',
+  mitral_leaflet: 'Lá van hai lá', tricuspid_leaflet: 'Lá van ba lá',
   aortic_cusp_left: 'Xoang vành trái (LCC)', aortic_cusp_right: 'Xoang vành phải (RCC)', aortic_cusp_non: 'Xoang không vành (NCC)',
   aortomitral_continuity: 'Vùng liên tục ĐM chủ–van hai lá (AMC)', lv_summit: 'LV summit',
   av_node: 'Nút nhĩ thất', his_bundle: 'Bó His', left_bundle_branch: 'Bó nhánh trái',

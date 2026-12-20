@@ -10,6 +10,7 @@ Xem nhanh giao diện với dữ liệu giữ chỗ: chạy server tĩnh rồi m
 - Nhận diện HMU tối giản + assertion–evidence (Alley): nền trắng, không gradient, không hoạ tiết, không bóng đổ, không kính mờ, bo góc ≤ 6 px, căn trái (chỉ màn hình mở đầu căn giữa).
 - **Logo: chỉ dùng logo Khoa** (`assets/brand/logo_khoa.png`), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Không dùng logo Bệnh viện (đây là dự án riêng của Khoa, theo yêu cầu của chủ dự án; điều chỉnh so với mục 6 của project instructions).
 - Màu **chỉ** lấy từ `css/tokens.css`. Màu vật liệu 3D **chỉ** lấy từ `js/theme.js`.
+- Ngoại lệ có chủ đích (chủ dự án chọn bảng màu **lai** cho tim 3D, 2026-12-20): giải phẫu 3D tô màu như mô hình giảng dạy (động mạch đỏ gạch trầm, tĩnh mạch xanh, cơ tim hồng). Điều này thay cho "3D tông trung tính nhạt" ở mục 6 ban đầu. Giao diện 2D (HTML) không đổi.
 - Đỏ (`--red`): dải thương hiệu, vạch đỏ ngắn trên tiêu đề panel, và **một** điểm nhấn mỗi màn hình (vị trí triệt đốt đang chọn trên 3D). Không dùng đỏ cho nút, cảnh báo hay trạng thái khác.
 - `--gray` chỉ đặt trên nền trắng (4,8:1). Trên nền `--pale` (khung 3D) dùng `--ink`.
 - Không emoji, icon trang trí, ảnh stock, thẻ lưới đều nhau, "stat" khổng lồ, ô chú thích nền màu, badge.
@@ -151,20 +152,33 @@ Thứ tự trong `#panel-site` (bằng chứng trước, lời giải thích sau
 
 ## 9. Màu 3D (`js/theme.js`)
 
-ES module, không phụ thuộc Three.js: `THEME`, `roleOf(tênMesh)`, `specFor(tênMesh, {highlighted, dimmed})`, `siteSpec(selected)`, `DANGER_LABELS`, `hex(n)`.
+ES module, không phụ thuộc Three.js: `THEME`, `roleOf(tênMesh)`, `groupOf(tênMesh)`, `specFor(tênMesh, {highlighted, dimmed})`, `siteSpec(selected)`, `DANGER_LABELS`, `hex(n)`.
 
-| Vai trò | Màu | Dùng cho |
+**Vai trò** (`roleOf`) quyết định hành vi: `danger` (viền đứt nét + nhãn), mesh hở/kín, v.v. **Nhóm** (`groupOf`) quyết định màu. Bảng lai (khớp `--c3d-*` trong `tokens.css` cho chú giải):
+
+| Nhóm | Màu | Mesh |
 |---|---|---|
-| `myocardium` `atrium` `septum` `landmark` | hồng nhạt / xám ấm (#E6D3CF · #E9DAD6 · #DCC8C4 · #D4C2BE) | cơ tim, nhĩ, vách, mốc |
-| `vessel` | xám xanh nhạt #C9D2E2 | mạch máu |
-| `valve` | xám navy #A9B4C8 | van, vòng van |
-| `highlight` | **navy** #00387B | cấu trúc liên quan thủ thuật đang chọn |
-| `site.selected` | **đỏ** #EE2F51 | vị trí triệt đốt đang chọn (đỏ chỉ dùng ở đây) |
-| `site.other` | navy | các vị trí còn lại của thủ thuật |
-| `danger` | xám trung tính #CFC9CF + **viền ink nét đứt** + nhãn | nút nhĩ thất/His, thực quản, động mạch vành, thần kinh hoành |
-| `dim.opacity` · `dim.opacityCut` | 0,25 · 0,55 | làm mờ cấu trúc không liên quan (tránh chồng nhiều lớp trong suốt); dùng `opacityCut` khi đang có mặt cắt |
+| `ventricle` | #D98A78 | thất trái, thất phải, RVOT |
+| `atrium` | #E3A291 | nhĩ, tiểu nhĩ, thành tự do nhĩ phải, vách liên nhĩ |
+| `artery` | **#9C4B3E** đỏ gạch trầm | ĐM chủ, gốc ĐM chủ, TM phổi, ĐM vành |
+| `vein` | #6F87B5 | TM chủ, ĐM phổi, xoang vành, TM tim lớn, lỗ xoang vành |
+| `valve` · `leaflet` | #EFE3C8 · #F5F1E8 | vòng van, vùng liên tục ĐM chủ–hai lá · lá van, xoang Valsalva |
+| `conduction` | #E6B42E | nút nhĩ thất, bó His, bó nhánh trái |
+| `landmark` · `ridge` | #E8AE9A · #CF7E6C | tam giác Koch, CTI, hố bầu dục, LV summit · gờ Eustachian, mào tận |
+| `esophagus` · `nerve` | #D8B89A · #E2C866 | thực quản · thần kinh hoành |
 
-Màu theo tên mesh qua bảng quy tắc `RULES` trong file; mesh lạ rơi vào `other`. E/D thêm tên mesh mới bằng cách bổ sung quy tắc ở đó (ghi vào `docs/STATUS.md`), không gán màu nơi khác. Màu thương hiệu trong `theme.js` phải trùng `tokens.css` (đã đối chiếu thủ công khi viết).
+| Trạng thái | Màu |
+|---|---|
+| Cấu trúc liên quan thủ thuật đang chọn (`highlighted`) | **navy** #00387B (trừ cấu trúc nguy hiểm: giữ màu nhóm + viền) |
+| Vị trí triệt đốt đang chọn (`siteSpec(true)`) | **đỏ thương hiệu #EE2F51 + viền trắng** (`halo`, `haloScale`); đỏ tươi chỉ dành cho vị trí này |
+| Vị trí triệt đốt còn lại | navy |
+| Cấu trúc nguy hiểm (`outline`) | viền ink nét đứt + nhãn trắng viền ink; không dùng đỏ |
+| Làm mờ (`dim.opacity` · `dim.opacityCut`) | 0,25 · 0,55 khi đang có mặt cắt |
+| Mặt cắt tô đặc (`cap.color`) | #B8665A |
+| Tay nắm xoay mặt cắt (`gizmo`) | navy / ink / xám navy, không đỏ |
+| Nền khung 3D | #F3F5F9 (`--pale`) |
+
+Mesh tên lạ rơi vào nhóm/vai trò `other`. E/D thêm tên mesh mới bằng quy tắc ở `GROUP_RULES` / `RULES` trong file (ghi vào `docs/STATUS.md`), không gán màu nơi khác.
 
 ## 10. Tự kiểm tra của F (ghi tại PR)
 Màu chỉ từ tokens (không còn mã hex/rgba trong `app.css` và `index.html`); không gradient/bóng đổ/blur; bo góc ≤ 6 px; tương phản AA (quét tự động chữ hiện ra ở cả 2 khung nhìn); vùng bấm ≥ 44 px trên điện thoại; logo chỉ ở màn hình mở đầu và Giới thiệu; đỏ ≤ 1 điểm nhấn mỗi màn hình ngoài các dấu hiệu thương hiệu; console không lỗi.

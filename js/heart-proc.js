@@ -20,7 +20,7 @@ const smooth = (a, b, t) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a
 
 /* Tên mesh và marker (nguồn sự thật cho luồng B/E; xem docs/mesh-names.md) */
 export const SITE_NAMES = [
-  'site_avnrt_slow',
+  'site_avnrt_slow', 'site_avnrt_left_slow',
   'site_flutter_cti', 'site_flutter_cti_tv_end', 'site_flutter_cti_ivc_end',
   'site_af_lspv_antrum', 'site_af_lipv_antrum', 'site_af_rspv_antrum', 'site_af_ripv_antrum',
   'site_af_roof', 'site_af_posterior_wall', 'site_af_floor', 'site_af_mitral_isthmus',
@@ -240,6 +240,8 @@ export function buildHeart() {
   const osR = RAin(-0.2, 2.4, 0).p;
   site('site_ap_left_free_wall', ringToward(maS.p, maAxis, maR, maS.p.clone().add(V(10, 0, 0))));
   site('site_ap_left_posteroseptal', ringToward(maS.p, maAxis, maR, osR));
+  /* Đường chậm trái (luồng E thêm 2026-12-20 theo yêu cầu B): mặt nhĩ trái gần vòng van hai lá vùng sau vách, phía lỗ xoang vành */
+  site('site_avnrt_left_slow', ringToward(maS.p, maAxis, maR, osR).lerp(osR, 0.25));
   site('site_ap_right_free_wall', ringToward(tvS.p, tvAxis, tvR, tvS.p.clone().add(V(-10, 0, -2))));
   site('site_ap_right_posteroseptal', ringToward(tvS.p, tvAxis, tvR, osR));
   site('site_ap_midseptal', ringToward(tvS.p, tvAxis, tvR, avn.p));
