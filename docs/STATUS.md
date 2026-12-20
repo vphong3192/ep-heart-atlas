@@ -131,3 +131,10 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 - Đã rà soát `avnrt`, `cti_flutter`, `outflow_pvc` (trạng thái `draft`) trên `main`: `docs/reviews/avnrt-review.md`, `docs/reviews/cti_flutter-review.md`, `docs/reviews/outflow_pvc-review.md`. Mỗi file có bảng nhận định | kết luận | nguồn | đề xuất sửa, kèm mục "Việc anh cần quyết".
 - Kết quả: không có nhận định sai; số liệu khớp Atlas, PubMed và toàn văn Cheung 2019. Có chỗ cần sửa diễn đạt (AVNRT 3, CTI 1, PVC 13); chủ dự án đã chốt: "xoang Valsalva lá vành…" cho xoang ĐM chủ, viết lại câu nút nhĩ thất, giữ tip kinh nghiệm AVNRT và các tiêu chí ECG kèm "theo Atlas" và hai tiêu chí ECG còn **[CHƯA KIỂM CHỨNG]** (PVC phân nhánh vs cơ nhú; R đồng pha ở rìa hai lá của LV summit).
 - Luồng C không sửa file nội dung. Luồng B/B2 áp dụng đề xuất sau khi chủ dự án duyệt; chuyển `approved` chỉ khi chủ dự án xác nhận.
+
+## Luồng C – rà soát đợt 4 (2026-12-20)
+- Đã rà soát `af` (PR #16) và `ap` (PR #15), trạng thái `draft`: `docs/reviews/af-review.md`, `docs/reviews/ap-review.md`. Không sửa file nội dung.
+- AF: không có nhận định sai; 7 mục cần sửa diễn đạt/nhất quán (F3, F6, F10, F27, F32, F54, F57); 1 tip kinh nghiệm (LIPV) không kiểm chứng được. Cần B3 thêm `fig_2-14` vào `atlas[]` của `site_af_ripv_antrum`.
+- AP: số liệu khớp nguồn; 3 mục cần sửa diễn đạt (P16, P22, P24). **[CHƯA KIỂM CHỨNG]** bài Shivkumar 2025 (hình crux): không tìm thấy trên PubMed, chờ chủ dự án xác nhận bài và điều khoản truy cập mở; chú thích gốc của hình cần là nguyên văn tiếng Anh, tách khỏi phần giải thích.
+- **D**: xác nhận app đọc `extra_figures`, `name` và `camera` theo vị trí (trường ngoài schema mục 8).
+- Chuyển `approved` chỉ khi chủ dự án xác nhận.
