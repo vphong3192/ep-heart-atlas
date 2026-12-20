@@ -12,7 +12,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Coronary sinus (CS) ostium | lỗ xoang vành | chủ dự án xác nhận 2026-12-20; mesh `cs_ostium` |
 | Membranous septum | vách màng | |
 | Central fibrous body | thân sợi trung tâm | [CẦN DUYỆT] |
-| Inferior pyramidal space | không gian tháp dưới | [CẦN DUYỆT] |
+| Inferior pyramidal space | khoang tháp dưới | chủ dự án chỉnh 2026-12-20 (trước đây "không gian tháp dưới") |
 | Atrioventricular sandwich | "bánh sandwich" nhĩ thất | [CẦN DUYỆT] |
 | Eustachian valve | van Eustachian | |
 | Chiari network | mạng Chiari | [CẦN DUYỆT] |
@@ -40,7 +40,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
 | Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
 | Roof (ví dụ roof of the coronary sinus) | trần (trần xoang vành) | chủ dự án xác nhận 2026-12-20; không dùng "mái" |
-| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20; ngoại lệ: nội dung PVC đường ra giữ "nền" cho basal (vd vách nền) theo chủ dự án |
+| Base / basal | sàn (không dùng "nền"); khi so vị trí hai vòng van: "về phía đáy tim hơn" (góp ý AP 2026-12-20) | chủ dự án xác nhận 2026-12-20; ngoại lệ: nội dung PVC đường ra giữ "nền" cho basal (vd vách nền) theo chủ dự án |
 | Vestibule (atrial vestibule, mitral vestibule) | tiền đình (tiền đình nhĩ phải, tiền đình van hai lá) | chủ dự án xác nhận giữ 2026-12-20 |
 | Orifice of the venae cavae | lỗ đổ vào của các tĩnh mạch chủ (không dùng "miệng") | chủ dự án chỉnh 2026-12-20 |
 | Prominent Eustachian valve | van Eustachian dày (không dùng "nổi rõ") | chủ dự án chỉnh 2026-12-20 |
