@@ -25,7 +25,7 @@
     {
       "marker": "site_ovt_rvot",
       "title": "Vùng 'vách trước' của RVOT thực chất là thành tự do mỏng kề LAD; RVOT nằm trước và trái gốc ĐM chủ",
-      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là nguồn ngoại tâm thu thất (PVC) (Hình 3-11). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
+      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là nguồn ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
       "approach": "Từ thân RVOT lên xoang phổi; phía sau–bên có thể nhìn thấy từ RCC qua lớp mô sợi mỏng (Atlas, Hình 3-15, 3-16).",
       "tips": [
         {
@@ -70,6 +70,12 @@
       ],
       "refs": [
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "benhayon2017",
           "citation": "Benhayon D, Nof E, Chik WW, Marchlinski F. Catheter ablation in the right ventricular outflow tract associated with occlusion of left anterior descending coronary artery. J Cardiovasc Electrophysiol. 2017;28(3):347-350.",
           "pmid": "27885742",
@@ -100,7 +106,7 @@
     {
       "marker": "site_ovt_pulmonary_sinus",
       "title": "Xoang phổi trái kề là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
-      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho nguồn ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
+      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho nguồn ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Các xoang phổi trái và phải cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
       "approach": "Từ gốc ĐM phổi (xuôi dòng) hoặc từ phía gốc ĐM chủ (ngược dòng) vì hai tam giác gian lá sát nhau (Atlas, Hình 5-30).",
       "tips": [
         {
@@ -135,6 +141,12 @@
       ],
       "refs": [
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "zhang2016",
           "citation": "Zhang F, Yang B, Chen H, et al. Non-contact mapping-guided ablation of ventricular arrhythmias originating from the pulmonary artery. Europace. 2016;18(2):281-287.",
           "pmid": "25957038",
@@ -150,7 +162,7 @@
     {
       "marker": "site_ovt_lcc",
       "title": "Xoang vành trái (LCC) tựa trên rìa ĐM chủ của LV summit, ngay dưới thân chung ĐM vành trái",
-      "anatomy": "LAO tách tốt xoang vành phải và trái, và thân chung ĐM vành trái hiện rõ từ LCC (Atlas, Hình 1-16). RCC và nửa trước LCC được nâng đỡ trực tiếp bởi liềm cơ; chỗ nối thất–động mạch nằm xa hơn đường bám lá van (Hình 5-27). Cơ nâng đỡ LCC mỏng, hình mỏ chim, nằm ở rìa ĐM chủ của LV summit (Hình 5-2, 5-26). Trong loạt 265 bệnh nhân có PVC/VT vô căn trục dưới, 44 ca (16,6%) đốt được trong hoặc dưới xoang vành ĐM chủ: LCC 24 ca (54,5%), RCC 14 ca (31,8%), chỗ nối LCC–RCC 5 ca (11,4%), NCC 1 ca (2,3%) (Yamada 2008).",
+      "anatomy": "LAO tách tốt xoang vành phải và trái, và thân chung ĐM vành trái hiện rõ từ LCC (Atlas, Hình 1-16). RCC và nửa trước LCC được nâng đỡ trực tiếp bởi liềm cơ; chỗ nối thất–động mạch nằm xa hơn đường bám lá van (Hình 5-27). Cơ nâng đỡ LCC mỏng, hình mỏ chim, nằm ở rìa ĐM chủ của LV summit (Hình 5-2, 5-26). Lá van trái, tựa trên LCC, tạo chỗ bám bên của ĐM chủ vào LVOT: phần trước lá tiếp xúc cơ LVOT, phần sau kề tam giác sợi trái và vùng AMC, nên cơ trong LCC ít hơn trong RCC; trong 604 tim giải phẫu, mô thất kéo dài trên chỗ bám lá van trung bình tối đa 1,5 mm (độ lệch chuẩn 0,5) ở LCC so với 2,8 mm (1,2) ở RCC (Cheung 2019). Trong loạt 265 bệnh nhân có PVC/VT vô căn trục dưới, 44 ca (16,6%) đốt được trong hoặc dưới xoang vành ĐM chủ: LCC 24 ca (54,5%), RCC 14 ca (31,8%), chỗ nối LCC–RCC 5 ca (11,4%), NCC 1 ca (2,3%) (Yamada 2008).",
       "approach": "Từ LCC, tiếp cận ngược dòng qua van động mạch chủ (Atlas, Hình 5-29).",
       "tips": [
         {
@@ -191,6 +203,12 @@
       ],
       "refs": [
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "yamada2008",
           "citation": "Yamada T, McElderry HT, Doppalapudi H, et al. Idiopathic ventricular arrhythmias originating from the aortic root: prevalence, electrocardiographic and electrophysiologic characteristics, and results of radiofrequency catheter ablation. J Am Coll Cardiol. 2008;52(2):139-147.",
           "pmid": "18598894",
@@ -212,7 +230,7 @@
     {
       "marker": "site_ovt_rcc",
       "title": "Xoang vành phải (RCC) là xoang nằm trước nhất, chung cơ vách nền với RVOT vách",
-      "anatomy": "RCC là xoang nằm trước nhất của gốc ĐM chủ; nó chung cơ vách nền với RVOT vách ở dưới chỗ nối thất–động mạch, còn phía trên chỗ nối, thành tự do sau–bên của RVOT phủ lên RCC (Atlas, Hình 5-41). Hai thành phần chỉ cách nhau một lớp mô sợi mỏng, lỏng; ICE trục ngắn thấy catheter ở RCC và RVOT hội tụ, với thành sau–bên RVOT kẹp giữa (Hình 3-15, 3-16). PVC từ liềm cơ thường có dạng block nhánh trái với chuyển tiếp quanh V3 (Hình 5-41). Bó nhánh phải ghi được ở vị trí dưới RCC (Hình 1-13).",
+      "anatomy": "RCC là xoang nằm trước nhất của gốc ĐM chủ; nó chung cơ vách nền với RVOT vách ở dưới chỗ nối thất–động mạch, còn phía trên chỗ nối, thành tự do sau–bên của RVOT phủ lên RCC (Atlas, Hình 5-41). Hai thành phần chỉ cách nhau một lớp mô sợi mỏng, lỏng; ICE trục ngắn thấy catheter ở RCC và RVOT hội tụ, với thành sau–bên RVOT kẹp giữa (Hình 3-15, 3-16). PVC từ liềm cơ thường có dạng block nhánh trái với chuyển tiếp quanh V3 (Hình 5-41). Bó nhánh phải ghi được ở vị trí dưới RCC (Hình 1-13). Lá van phải, tựa trên RCC, tạo chỗ bám trước của ĐM chủ vào LVOT; các liềm cơ ở đáy xoang do đường bám lá van nằm sâu hơn chỗ nối thất–động mạch, và RCC chứa nhiều cơ hơn LCC (Cheung 2019).",
       "approach": "Từ RCC (ngược dòng qua van ĐM chủ); thành sau–bên RVOT nằm ngay phía trước RCC (Atlas, Hình 3-15, 3-16).",
       "tips": [
         {
@@ -232,8 +250,7 @@
       ],
       "pitfalls": [
         "Nguồn ở RCC hoặc RVOT sau–bên khó tách bạch vì hai thành chỉ cách nhau lớp mô lỏng (Atlas, Hình 3-15, 3-16).",
-        "Bó nhánh phải ghi được dưới RCC và vùng cạnh His nằm gần (Atlas, Hình 1-13).",
-        "Quan hệ giữa lỗ ĐM vành phải với RCC chưa có nguồn trong tài liệu đã đọc [CHƯA KIỂM CHỨNG]."
+        "Bó nhánh phải ghi được dưới RCC và vùng cạnh His nằm gần (Atlas, Hình 1-13)."
       ],
       "atlas": [
         "fig_5-41",
@@ -244,6 +261,12 @@
         "fig_1-16"
       ],
       "refs": [
+        {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
         {
           "id": "atlas-5-41",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-41 (tr. 174).",
@@ -259,7 +282,7 @@
     {
       "marker": "site_ovt_ncc",
       "title": "NCC kề hai nhĩ và vùng cạnh His nên hiếm là nguồn PVC thất, nhưng là điểm nhìn cho nguồn cạnh His",
-      "anatomy": "NCC được xem là cấu trúc kề nhĩ vì tiếp xúc thành trước–giữa của cả nhĩ phải và nhĩ trái; đây là điểm tiếp cận cho vùng cạnh His ở phía trên vách màng (Atlas, Hình 4-18). Ngoại lệ hiếm là phần đáy cơ của chỗ bám sau–bên của thất phải, kề đỉnh vách màng, có thể kéo dài nâng đỡ NCC; quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi giữa người (Hình 3-8, 3-9). Trong loạt 265 bệnh nhân PVC/VT vô căn, nguồn ở NCC chỉ 1 trong 44 ca đốt trong xoang vành (2,3%) (Yamada 2008).",
+      "anatomy": "NCC được xem là cấu trúc kề nhĩ vì tiếp xúc thành trước–giữa của cả nhĩ phải và nhĩ trái; đây là điểm tiếp cận cho vùng cạnh His ở phía trên vách màng (Atlas, Hình 4-18). Lá van không vành tạo phần chính của vùng AMC; bờ phải của vùng này thuộc thân sợi trung tâm, gồm vách màng nằm ở đáy tam giác gian lá giữa lá phải và lá không vành, và bó His xuyên qua phần nhĩ thất của vách màng tới đỉnh vách cơ (Cheung 2019). Hiếm khi lá không vành có cơ nâng đỡ; thường chỉ vùng vách, trước và trước–bên của LVOT dưới lá van mới là cơ (Cheung 2019). Ngoại lệ hiếm là phần đáy cơ của chỗ bám sau–bên của thất phải, kề đỉnh vách màng, có thể kéo dài nâng đỡ NCC; quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi giữa người (Hình 3-8, 3-9). Trong loạt 265 bệnh nhân PVC/VT vô căn, nguồn ở NCC chỉ 1 trong 44 ca đốt trong xoang vành (2,3%) (Yamada 2008).",
       "approach": "Từ NCC, sát vùng cạnh His; chụp ĐM chủ cho thấy NCC so với catheter His (Atlas, Hình 4-18).",
       "tips": [
         {
@@ -291,6 +314,12 @@
       ],
       "refs": [
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "yamada2008",
           "citation": "Yamada T, McElderry HT, Doppalapudi H, et al. Idiopathic ventricular arrhythmias originating from the aortic root: prevalence, electrocardiographic and electrophysiologic characteristics, and results of radiofrequency catheter ablation. J Am Coll Cardiol. 2008;52(2):139-147.",
           "pmid": "18598894",
@@ -306,7 +335,7 @@
     {
       "marker": "site_ovt_lcc_rcc_commissure",
       "title": "Tam giác gian lá LCC–RCC là cấu trúc dưới lá van, chỉ phần đáy có cơ nâng nên nguồn nằm dưới lá van",
-      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ đáy có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang vành (11,4%) trong loạt của Yamada 2008.",
+      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ đáy có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang vành (11,4%) trong loạt của Yamada 2008. VA có vẻ xuất phát từ chỗ nối LCC–RCC nhiều khả năng bắt nguồn từ mô ở mức chỗ nối thất–động mạch, ngay dưới đáy tam giác gian lá; việc gọi tên nguồn theo xoang có thể tuỳ ý, phụ thuộc vào cách bản đồ từ trên hay từ dưới lá van (Cheung 2019).",
       "approach": "Từ dưới lá van, ở đáy tam giác gian lá (Atlas, Hình 5-32); phía trên là tam giác gian lá của gốc ĐM phổi (Hình 5-30).",
       "tips": [
         {
@@ -344,6 +373,12 @@
           "doi": "10.1016/j.jacc.2008.03.040"
         },
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "atlas-5-30",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-30 (tr. 163).",
           "atlas": "fig_5-30"
@@ -358,7 +393,7 @@
     {
       "marker": "site_ovt_amc",
       "title": "'AMC' là màn sợi không có cơ tim, nên VA gọi là từ AMC thường xuất phát từ cơ kế cận ở mỏm lỗ trái",
-      "anatomy": "Van hai lá và van động mạch chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi aortomitral continuity (AMC); khi tháo cả hai van sẽ thấy một lỗ liền, là lỗ ra thất trái, với LV summit nằm phía trên và inferoseptal process nằm phía dưới–vách (Atlas, Hình 5-21). Góc giữa rìa vách và rìa van hai lá của LV summit gọi là mỏm lỗ trái (left ostial process), tương ứng tam giác sợi trái ở phía nội mạc; vùng này trong điện sinh lý trước đây gọi là AMC, nhưng AMC thật là vùng sợi ở gốc lá trước van hai lá, không có liên tục cơ (Hình 5-39). Phía rìa van hai lá, ECG thường có R đồng pha (concordance) với QRS rộng hơn (Hình 5-42).",
+      "anatomy": "Van hai lá và van động mạch chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi aortomitral continuity (AMC); khi tháo cả hai van sẽ thấy một lỗ liền, là lỗ ra thất trái, với LV summit nằm phía trên và inferoseptal process nằm phía dưới–vách (Atlas, Hình 5-21). Góc giữa rìa vách và rìa van hai lá của LV summit gọi là mỏm lỗ trái (left ostial process), tương ứng tam giác sợi trái ở phía nội mạc; vùng này trong điện sinh lý trước đây gọi là AMC, nhưng AMC thật là vùng sợi ở gốc lá trước van hai lá, không có liên tục cơ (Hình 5-39). Vùng AMC được nâng đỡ bởi một vùng cơ hình tam giác, là nơi có VA vô căn và VA liên quan sẹo (Cheung 2019). Phía rìa van hai lá, ECG thường có R đồng pha (concordance) với QRS rộng hơn (Hình 5-42).",
       "approach": "Từ dưới lá van (ngược dòng hoặc xuyên vách) hoặc từ phía trên van hai lá (Atlas, Hình 5-37, 5-39).",
       "tips": [
         {
@@ -389,6 +424,12 @@
       ],
       "refs": [
         {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
           "id": "atlas-5-37",
           "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-37 (tr. 170).",
           "atlas": "fig_5-37"
@@ -404,7 +445,7 @@
     {
       "marker": "site_ovt_lv_summit",
       "title": "LV summit nằm ngay dưới thân chung ĐM vành trái; chỉ phần dưới tĩnh mạch tim lớn tiếp cận được dễ",
-      "anatomy": "LV summit là điểm cao nhất của thất trái dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2); PVC từ đây phát sinh ngay dưới thân chung (Hình 5-29). Có bốn rìa: rìa vách là chỗ bám trên của thất phải, đối diện thành tự do sau của phễu; rìa ĐM chủ đối diện LCC và tam giác gian lá LCC–RCC; rìa van hai lá đối diện vòng van; rìa bên không có cấu trúc đối ứng (Hình 5-22). Hố vành trái, chứa mỡ thượng tâm mạc dày, nằm giữa tiểu nhĩ trái và LV summit, và chứa ĐM vành trái, tĩnh mạch tim lớn và tĩnh mạch liên thất trước (Hình 5-26, 4-2). Tam giác động–tĩnh mạch, tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước, là vùng 'không tiếp cận' chỉ đến được bằng phẫu thuật hoặc thượng tâm mạc (Hình 5-25). Mô hình sáu đoạn: đoạn 5–6 là LV summit thật, đoạn 1–2 ngay dưới LCC, đoạn 3–4 nằm trong thành (Hình 5-36). Tĩnh mạch tim lớn chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
+      "anatomy": "LV summit là điểm cao nhất của thất trái dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2). Về mặt thượng tâm mạc, LV summit là vùng hình tam giác: đỉnh tại chỗ chia LAD và ĐM mũ, đáy là cung từ nhánh vách đầu tiên của LAD tới ĐM mũ (Cheung 2019). Tĩnh mạch tim lớn chia đôi vùng này thành phần nền (phía trong), gần thân chung ĐM vành trái và có mỡ thượng tâm mạc, và phần đỉnh (phía ngoài); mối quan hệ giữa tĩnh mạch tim lớn và ĐM vành thay đổi nhiều (Cheung 2019). Các nhánh thông của tĩnh mạch tim lớn đi trên thượng tâm mạc vùng này, còn các tĩnh mạch xuyên vách dẫn lưu cơ trong thành phía dưới LV summit (Cheung 2019). PVC từ đây phát sinh ngay dưới thân chung (Hình 5-29). Có bốn rìa: rìa vách là chỗ bám trên của thất phải, đối diện thành tự do sau của phễu; rìa ĐM chủ đối diện LCC và tam giác gian lá LCC–RCC; rìa van hai lá đối diện vòng van; rìa bên không có cấu trúc đối ứng (Hình 5-22). Hố vành trái, chứa mỡ thượng tâm mạc dày, nằm giữa tiểu nhĩ trái và LV summit, và chứa ĐM vành trái, tĩnh mạch tim lớn và tĩnh mạch liên thất trước (Hình 5-26, 4-2). Tam giác động–tĩnh mạch, tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước, là vùng 'không tiếp cận' chỉ đến được bằng phẫu thuật hoặc thượng tâm mạc (Hình 5-25). Mô hình sáu đoạn: đoạn 5–6 là LV summit thật, đoạn 1–2 ngay dưới LCC, đoạn 3–4 nằm trong thành (Hình 5-36). Tĩnh mạch tim lớn chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
       "approach": "Bốn điểm nhìn: (1) từ LCC, thấy liềm cơ; (2) dưới lá van; (3) nội mạc, phía dưới lá van; (4) thượng tâm mạc qua hệ tĩnh mạch vành (Atlas, Hình 5-33, 5-34). Rìa vách nhìn từ chỗ bám trên của thất phải, thành tự do sau thất phải và xoang phổi trái kề (Hình 5-38).",
       "tips": [
         {
@@ -440,6 +481,12 @@
         "fig_5-29"
       ],
       "refs": [
+        {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
         {
           "id": "yamada2010",
           "citation": "Yamada T, McElderry HT, Doppalapudi H, et al. Idiopathic ventricular arrhythmias originating from the left ventricular summit: anatomic concepts relevant to ablation. Circ Arrhythm Electrophysiol. 2010;3(6):616-623.",
