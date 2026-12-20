@@ -18,7 +18,9 @@ Luồng B3, 2026-12-20. Nội dung ở `content/procedures/af.json` (status `dra
 - Tỷ lệ thân chung TM phổi trái rất khác nhau tùy định nghĩa (8% với thân từ 1,5 cm, Kaseno 2008; 44% với "common left ostium", PMID 38890232). Nội dung chỉ dẫn Kaseno kèm định nghĩa.
 - Các câu "đường trần/thành sau/eo van hai lá không đạt block có thể thành chất nền nhịp nhanh nhĩ trái" lấy từ Tzeis mục 8.2.2.
 
-## Câu hỏi cho chủ dự án
-1. Trường `danger` của `af` thêm `lcx` (ĐM mũ) bên cạnh thực quản và thần kinh hoành, vì eo van hai lá nằm sát ĐM mũ. Đồng ý không?
-2. Góc nhìn mặc định từ phía sau (azimuth 180°) thay vì RAO/LAO: PV, trần, thành sau nằm ở mặt sau nhĩ trái. Đồng ý không?
-3. Các thuật ngữ mới trong `content/glossary.md` (bao cơ, gờ nhĩ trái, bó vách–phổi, đệm mỡ, carina, antrum…) đều đang [CẦN DUYỆT].
+## Đã chốt với chủ dự án (2026-12-20)
+- Không thêm ĐM mũ vào danh sách cấu trúc nguy hiểm của AF (giữ mặc định: thực quản, thần kinh hoành).
+- Góc nhìn mặc định từ phía sau (azimuth 180°) cho AF, và góc mặc định của AP: đồng ý.
+
+## Còn chờ chủ dự án
+- Các thuật ngữ mới trong `content/glossary.md` (bao cơ, gờ nhĩ trái, bó vách–phổi, đệm mỡ, carina, antrum…) đang [CẦN DUYỆT]; anh sẽ duyệt sau khi đọc bản nháp.
