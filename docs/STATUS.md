@@ -1,12 +1,12 @@
 # Trạng thái dự án và yêu cầu giữa các luồng
 
-Cập nhật lần cuối: 2026-12-20 (luồng F).
+Cập nhật lần cuối: 2026-12-20 (luồng F). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
 
 ## Luồng F – giao diện
 | Hạng mục | Trạng thái |
 |---|---|
 | `assets/brand/logo_khoa.png` | xong (chỉ logo Khoa, theo yêu cầu chủ dự án) |
-| `css/tokens.css`, `css/app.css` | xong, chờ chủ dự án duyệt |
+| `css/tokens.css`, `css/app.css` | xong, chủ dự án duyệt sơ bộ 2026-12-20 (chưa merge) |
 | `js/theme.js` | xong (màu 3D theo tên mesh) |
 | `index.html` (màn hình mở đầu, thanh thủ thuật, khung 3D, thanh công cụ, panel, Giới thiệu) | xong |
 | `docs/ui-spec.md` | xong |
