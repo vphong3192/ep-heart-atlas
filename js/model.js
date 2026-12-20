@@ -23,7 +23,7 @@ const specOf = (name, state) => specFor(name, state);
 /* ---------- Viền đứt nét cho cấu trúc nguy hiểm: vỏ lật mặt, bỏ từng sọc theo tọa độ màn hình ---------- */
 function outlineMaterial() {
   return new THREE.ShaderMaterial({
-    side: THREE.BackSide, clipping: true, transparent: false, depthWrite: false,
+    side: THREE.BackSide, clipping: true, transparent: true, depthWrite: false,
     uniforms: { color: { value: new THREE.Color(THEME.danger.outline.color) }, width: { value: 0.07 } },
     vertexShader: `
       #include <clipping_planes_pars_vertex>
@@ -145,6 +145,8 @@ function createModel(stage, built) {
     m.add(dp); depthPass[n] = dp;
     if (role === 'danger' || dangerable.has(n)) {
       const o = new THREE.Mesh(m.geometry, outlineMaterial()); o.name = n + '__outline'; o.raycast = () => {};
+      /* Vẽ sau lượt chiều sâu (-1000), trước màu của vật trong suốt: phần vỏ nằm sau mặt trước của mesh bị loại, chỉ còn viền ngoài */
+      o.renderOrder = -999;
       m.add(o); outlines[n] = o;
     }
   }
@@ -210,7 +212,7 @@ function createModel(stage, built) {
      vị trí triệt đốt (occluding, tính lại khi camera dừng): mờ ở mức ≥ THEME.dim.opacityCut. */
   const opacityOf = (name) => {
     const s = state[name], plain = specOf(name, {}).opacity;
-    const base = s.dimmed && s.occluding ? Math.max(THEME.dim.opacity, THEME.dim.opacityCut) : plain;
+    const base = (s.dimmed || NEIGHBOURS.includes(name)) && s.occluding ? Math.max(THEME.dim.opacity, THEME.dim.opacityCut) : plain;
     return base * s.opacity;
   };
   function paint(name) {
@@ -218,7 +220,9 @@ function createModel(stage, built) {
     const spec = specOf(name, { highlighted: s.highlighted, dimmed: s.dimmed });
     const mat = m.material, op = opacityOf(name);
     mat.color.setHex(spec.color); mat.roughness = s.highlighted ? spec.roughness : look.roughness;
-    mat.opacity = op; mat.transparent = op < 1 || clipActive; mat.depthWrite = op >= 0.5;
+    const tr = op < 1 || clipActive;
+    if (mat.transparent !== tr) { mat.transparent = tr; mat.needsUpdate = true; }
+    mat.opacity = op; mat.depthWrite = op >= 0.5;
     m.visible = s.visible;
     depthPass[name].visible = s.visible && op < 1 && !clipActive;
     if (outlines[name]) outlines[name].visible = s.visible && dangerFocus.has(name);
@@ -302,11 +306,12 @@ function createModel(stage, built) {
     const before = names.map((n) => state[n].occluding).join();
     names.forEach((n) => { state[n].occluding = false; });
     if (hasFocus) {
-      if (!sampleCache) sampleCache = names.filter((n) => state[n].highlighted && state[n].visible).flatMap(samplesOf);
+      if (!sampleCache) sampleCache = names.filter((n) => state[n].highlighted && state[n].visible && !NEIGHBOURS.includes(n)).flatMap(samplesOf);
       const pts = sampleCache.slice();
       const siteList = selectedSite ? [selectedSite] : [...activeSites];
       for (const n of siteList) pts.push(api.sitePosition(n));
-      const cand = names.filter((n) => state[n].dimmed && state[n].visible).map((n) => meshes[n]);
+      /* Thực quản, thần kinh hoành: kể cả khi được làm nổi vẫn mờ đi nếu chắn tim */
+      const cand = names.filter((n) => (state[n].dimmed || NEIGHBOURS.includes(n)) && state[n].visible).map((n) => meshes[n]);
       const eye = stage.camera.position;
       for (const p of pts) {
         const d = tmp.copy(p).sub(eye).length();
