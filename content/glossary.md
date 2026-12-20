@@ -66,3 +66,4 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Left/right superior/inferior pulmonary vein (LSPV, LIPV, RSPV, RIPV) | TM phổi trên trái, dưới trái, trên phải, dưới phải; nhóm cùng bên: TM phổi bên trái / bên phải | chủ dự án chốt 2026-12-20: vị trí trên/dưới trước, bên sau (không viết "TM phổi trái trên"); viết tắt giữ LSPV, LIPV, RSPV, RIPV |
 | Ectopic focus (trong TM phổi) | ổ ngoại vị | chủ dự án chỉnh 2026-12-20: AF "được khởi kích từ các ổ ngoại vị bên trong TM phổi" |
 | Durable (PVI) | bền vững | chủ dự án chỉnh 2026-12-20 |
+| Tenting (thành nhĩ bị catheter đẩy lồi) | 'lều' (tenting) | chủ dự án chốt 2026-12-20: dùng "đẩy 'lều'" |
