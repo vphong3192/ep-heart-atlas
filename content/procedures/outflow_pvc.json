@@ -1,7 +1,7 @@
 {
   "id": "outflow_pvc",
   "name": "PVC đường ra – giải phẫu RVOT và ngoài RVOT: gốc ĐM chủ, AMC, LV summit, phân nhánh trái",
-  "status": "draft",
+  "status": "approved",
   "camera": {
     "view": "lao45"
   },
