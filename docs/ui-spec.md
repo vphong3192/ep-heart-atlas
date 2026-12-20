@@ -1,0 +1,169 @@
+# Đặc tả giao diện – EP Heart Atlas 3D
+
+Luồng F sở hữu: `docs/ui-spec.md`, `css/tokens.css`, `css/app.css`, `js/theme.js`, khung `index.html`, `assets/brand/`.
+Luồng D dùng các id/class và sự kiện dưới đây, **không tự đặt màu, font, bố cục**. Cần đổi giao diện → ghi yêu cầu vào `docs/STATUS.md`.
+
+Xem nhanh giao diện với dữ liệu giữ chỗ: chạy server tĩnh rồi mở `index.html?ui-demo=site` (các giá trị: `collapsed`, `procedure`, `site`, `site-full`, `cut`, `layers`, `legend`, `menu`). Ảnh chụp mẫu: `docs/screenshots/`.
+
+## 1. Nguyên tắc
+
+- Nhận diện HMU tối giản + assertion–evidence (Alley): nền trắng, không gradient, không hoạ tiết, không bóng đổ, không kính mờ, bo góc ≤ 6 px, căn trái (chỉ màn hình mở đầu căn giữa).
+- **Logo: chỉ dùng logo Khoa** (`assets/brand/logo_khoa.png`), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Không dùng logo Bệnh viện (đây là dự án riêng của Khoa, theo yêu cầu của chủ dự án; điều chỉnh so với mục 6 của project instructions).
+- Màu **chỉ** lấy từ `css/tokens.css`. Màu vật liệu 3D **chỉ** lấy từ `js/theme.js`.
+- Đỏ (`--red`): dải thương hiệu, vạch đỏ ngắn trên tiêu đề panel, và **một** điểm nhấn mỗi màn hình (vị trí triệt đốt đang chọn trên 3D). Không dùng đỏ cho nút, cảnh báo hay trạng thái khác.
+- `--gray` chỉ đặt trên nền trắng (4,8:1). Trên nền `--pale` (khung 3D) dùng `--ink`.
+- Không emoji, icon trang trí, ảnh stock, thẻ lưới đều nhau, "stat" khổng lồ, ô chú thích nền màu, badge.
+
+## 2. Token (`css/tokens.css`)
+
+| Nhóm | Biến | Giá trị |
+|---|---|---|
+| Màu | `--navy` `--red` `--white` `--ink` `--gray` `--light` `--pale` | #00387B · #EE2F51 · #FFFFFF · #1F2937 · #6B7280 · #E5E7EB · #F3F5F9 |
+| Font | `--font` | Arial, Helvetica, sans-serif |
+| Cỡ chữ | `--fs-body` 16 (điện thoại 15) · `--fs-caption` 14 · `--fs-small` 13 · `--fs-source` 12 · `--fs-title` 22 (điện thoại 20) · `--fs-h1` 34 (điện thoại 28) | |
+| Khoảng cách | `--sp-1…7` | 4 · 8 · 12 · 16 · 24 · 32 · 48 px |
+| Hình khối | `--radius` 4 px · `--line` 1 px · `--focus` 2 px | |
+| Vùng bấm | `--tap` 44 px (điện thoại) · `--tap-pc` 36 px | |
+| Bố cục | `--topbar-h` 52 · `--sidebar-w` 288 · `--panel-w` 400 · `--sheet-collapsed` 96 · `--sheet-half` 52dvh | |
+
+Điểm ngắt: **máy tính ≥ 900 px**, điện thoại < 900 px (thiết kế chuẩn 390 × 844).
+
+## 3. Bố cục
+
+### Máy tính (1440 × 900)
+```
+┌───────────────────────────────────────────────────────────────┐
+│ EP Heart Atlas 3D                                  (#topbar) │
+│═══ dải xanh + dải đỏ mảnh (.brand-rule) ═════════════════════│
+│ THỦ THUẬT   │ [RAO30][LAO45][AP]        [Tự xoay][Đặt lại] │ Tiêu đề = câu  │
+│ 1 AVNRT     │                                              │ khẳng định     │
+│ 2 Cuồng nhĩ │          khung 3D  (#viewport)               │ Hình Atlas +   │
+│ 3 Rung nhĩ  │                                              │ nguồn          │
+│ 4 Đường phụ │ [Mặt cắt][Lớp]                  chú giải     │ Giải phẫu…     │
+│ 5 PVC       │                                              │ Tip & trick…   │
+│ #procedure-nav            #stage                   #panel (400 px)         │
+└───────────────────────────────────────────────────────────────┘
+```
+Thanh trái 288 px dạng mục lục sách (số thứ tự, tên đậm, mô tả xám). Mục đang chọn: vạch navy 3 px bên trái, tên navy.
+
+### Điện thoại (390 × 844)
+- Khung 3D phủ toàn màn hình. Đầu trang: tên app (trái) + nút **Thủ thuật** (phải, ≥ 44 px) mở danh sách thả xuống (cùng `#procedure-nav`).
+- Thanh công cụ nổi, 2 hàng, nút ≥ 44 px: hàng 1 góc chiếu (RAO 30° · LAO 45° · AP); hàng 2 Tự xoay · Đặt lại · Mặt cắt · Lớp · Chú giải. Mặt cắt, Lớp, Chú giải mở bảng nhỏ dưới thanh công cụ.
+- Panel nội dung là bảng trượt từ dưới lên, **3 nấc**: `collapsed` (96 px, chỉ hiện tiêu đề 2 dòng), `half` (52 % chiều cao), `full` (đến dưới đầu trang). Bấm hoặc kéo tay nắm `#panel-handle` để đổi nấc. Khi chọn thủ thuật, panel tự lên `half`.
+- Kéo xoay mặt cắt tự do **không** có trên điện thoại (`.only-desktop`).
+
+## 4. Màn hình mở đầu (`#splash`)
+Căn giữa, theo slide tiêu đề: logo Khoa (nhỏ) → **EP HEART ATLAS 3D** (viết hoa, navy, đậm) → vạch đỏ ngắn → câu mô tả → tên Khoa/Bệnh viện (chữ xám, không logo) → nút **Bắt đầu** (navy) → ghi chú "mô hình minh họa giản lược" → liên kết Giới thiệu. Dải xanh + đỏ ở chân màn hình. Bỏ qua bằng `?splash=0` (dùng khi phát triển).
+
+## 5. Thành phần và trạng thái
+
+| Thành phần | Mặc định | Hover | Đang chọn / bật | Focus | Vô hiệu |
+|---|---|---|---|---|---|
+| `.btn` (nút công cụ) | nền trắng, viền `--light`, chữ navy đậm 14 px | viền navy | `aria-pressed="true"` / `aria-expanded="true"`: nền navy, chữ trắng | viền navy 2 px, cách 2 px | chữ/viền nhạt (do trình duyệt) |
+| `.btn-primary` | nền navy, chữ trắng | độ mờ 0,9 | | như trên | |
+| `.toc-item` (thủ thuật, vị trí) | vạch trái trong suốt | vạch trái `--light` | `aria-current="true"`: vạch trái navy, tên navy | như trên | |
+| `.link-btn` | chữ navy gạch chân | | | | |
+| Checkbox/radio/range | `accent-color: navy`, nhãn bấm được | | | | slider mờ khi chưa có mô hình hoặc "Không cắt" |
+| Panel | 3 trạng thái: `#panel-empty` → `#panel-procedure` → `#panel-site` | | | | |
+| Bản nháp (`?preview=1`) | `.toc-draft` "Bản nháp" chữ xám nghiêng; dòng cảnh báo ở chân thanh trái | | | | |
+
+Mục `draft` không hiện khi không bật `?preview=1` (D lọc trước khi gọi `EPUI`).
+
+## 6. Id và class DOM (hợp đồng cho D)
+
+| Id / class | Vai trò |
+|---|---|
+| `#splash`, `#btn-start`, `#btn-about-splash` | màn hình mở đầu |
+| `#app` | khung ứng dụng (`hidden` đến khi bấm Bắt đầu) |
+| `#topbar`, `#btn-menu`, `#menu-current` | đầu trang, nút menu thủ thuật (điện thoại) |
+| `#procedure-nav`, `#procedure-list` | thanh chọn thủ thuật; mỗi mục `button[data-procedure="<id>"]` |
+| `#stage` > `#viewport` | khung 3D; `#viewport[data-ready="true"]` khi mô hình đã nạp |
+| **`#canvas-mount`** | **D gắn renderer/canvas vào đây** (đã `position:absolute; inset:0`) |
+| `#viewport-placeholder` | chữ giữ chỗ, ẩn bằng `EPUI.setReady(true)` |
+| `#view-state` | dòng "Góc chiếu: …" |
+| `#toolbar`; `#toolbar-views` (`button[data-view]`), `#toolbar-actions` (`#btn-autorotate`, `#btn-reset-view`), `#toolbar-tools` (`#btn-cut`, `#btn-layers`, `#btn-legend`) | thanh công cụ |
+| `#popover-cut`: `input[name="cut"]` (`none` `four-chamber` `short-axis` `transseptal` `cti`), `#cut-slider`, `#cut-free` (`.only-desktop`) | mặt cắt |
+| `#popover-layers`: `#layer-list`, `#ra-door` | lớp, mở thành tự do nhĩ phải |
+| `#legend` | chú giải (luôn hiện trên máy tính, bảng nhỏ trên điện thoại) |
+| `#panel` (`data-sheet="collapsed|half|full"`), `#panel-handle`, `#panel-body` | panel nội dung |
+| `#panel-empty`, `#panel-procedure`, `#panel-site` | ba trạng thái panel |
+| `#proc-kicker` `#proc-title` `#proc-overview` `#site-list` | thủ thuật; mỗi vị trí `button[data-site="<marker>"]` |
+| `#site-kicker` `#site-title` `#site-figures` `#site-anatomy` `#site-approach` `#site-tips` `#site-pitfalls` `#site-refs` `#btn-back` | vị trí triệt đốt |
+| `#about` | hộp Giới thiệu |
+| `.only-desktop`, `.only-mobile`, `.visually-hidden` | tiện ích |
+
+Danh sách thủ thuật trong HTML là mặc định (khớp mục 4); D có thể thay bằng `EPUI.renderProcedureList(...)` khi đọc `content/procedures/*.json`.
+
+## 7. Hợp đồng sự kiện và `window.EPUI`
+
+Giao diện phát `CustomEvent` trên `document`, D lắng nghe:
+
+| Sự kiện | `detail` |
+|---|---|
+| `ep:start` | |
+| `ep:select-procedure` | `{id}` |
+| `ep:select-site` | `{id}` (= tên marker, ví dụ `site_avnrt_slow`) |
+| `ep:back-to-procedure` | |
+| `ep:view` | `{view}`: `rao30`, `lao45` hoặc `ap` |
+| `ep:autorotate` | `{on}` |
+| `ep:reset-view` | |
+| `ep:cut` | `{preset}`: `none`, `four-chamber`, `short-axis`, `transseptal`, `cti` |
+| `ep:cut-offset` | `{value: 0…1}` |
+| `ep:cut-free` | `{on}` (chỉ máy tính) |
+| `ep:layer` | `{id, visible}` hoặc `{id, opacity}` |
+| `ep:door` | `{open}` |
+| `ep:sheet` | `{state}` |
+
+D đẩy dữ liệu vào giao diện qua `window.EPUI` (chỉ ghi `textContent`, không `innerHTML`):
+
+| Hàm | Dùng để |
+|---|---|
+| `renderProcedureList(items, activeId)` | `items: [{id, name, sub, number?, draft?}]` |
+| `selectProcedureItem(id)` | đánh dấu mục đang chọn |
+| `showEmpty()` · `showProcedure(p)` · `showSite(s)` | đổi trạng thái panel (xem dạng dữ liệu bên dưới) |
+| `setActiveView(view)` | tô nút góc chiếu + dòng "Góc chiếu" |
+| `renderLayers(layers)` | `layers: [{id, name, visible, opacity, danger?}]` |
+| `setReady(on)` | mô hình đã nạp: ẩn chữ giữ chỗ, bật thanh trượt mặt cắt, `#cut-free`, `#ra-door` |
+| `setSheet(state)` | `collapsed|half|full` (điện thoại) |
+
+```js
+showProcedure({ kicker, title, overview, sites: [{ id /*marker*/, name, sub }] })
+showSite({ kicker, title, anatomy, approach, tips: [], pitfalls: [], refs: [],
+           figures: [{ src, alt, caption /*chú thích gốc, nguyên văn*/, source /*chuỗi ghi nguồn*/, link, linkText }] })
+```
+Khối script "SHELL" ở cuối `index.html` hiện do F viết (hành vi khung, không có logic 3D). Khi D nhận bàn giao có thể chuyển nguyên khối sang `js/ui-shell.js` và ghi vào `docs/STATUS.md`.
+
+## 8. Panel: assertion–evidence
+
+Thứ tự trong `#panel-site` (bằng chứng trước, lời giải thích sau):
+1. Liên kết "Quay lại thủ thuật", dòng nhỏ tên thủ thuật/vị trí.
+2. **Tiêu đề = câu khẳng định** (≤ 120 ký tự, 22 px đậm, navy), có vạch đỏ ngắn phía trên. Không dùng tên chủ đề ("Tổng quan", "Điểm chính").
+3. Hình Atlas (nguyên vẹn) + chú thích gốc + ghi nguồn. Góc nhìn 3D tương ứng chính là khung 3D bên cạnh (máy tính) hoặc phía sau bảng (điện thoại).
+4. Giải phẫu liên quan, Cách tiếp cận: đoạn văn ngắn.
+5. Tip & trick, Cạm bẫy: **chỉ** hai mục này được dùng gạch đầu dòng.
+6. Tài liệu: danh sách đánh số, chữ 12 px.
+
+### Hình Atlas (CC BY-NC-ND 4.0, bắt buộc)
+- `<figure class="atlas-figure">`: ảnh hiển thị nguyên vẹn (`width:100%; height:auto`), không cắt, không bo, không lớp HTML/CSS phủ lên ảnh, không nhãn/mũi tên đè lên, không ghép hình.
+- `<figcaption>`: chú thích gốc tiếng Anh nguyên văn (`.atlas-orig`) rồi **chuỗi ghi nguồn** (`.atlas-source`, 12 px xám): tác giả, tên sách, số hình, trang, "CC BY-NC-ND 4.0", liên kết Cardiotext. Chuỗi do luồng A lập trong `atlas-index.json`; giao diện chỉ hiển thị, không tự soạn.
+- Chú thích của dự án đặt trên mô hình 3D hoặc trong văn bản panel, không đặt trên ảnh.
+
+## 9. Màu 3D (`js/theme.js`)
+
+ES module, không phụ thuộc Three.js: `THEME`, `roleOf(tênMesh)`, `specFor(tênMesh, {highlighted, dimmed})`, `siteSpec(selected)`, `DANGER_LABELS`, `hex(n)`.
+
+| Vai trò | Màu | Dùng cho |
+|---|---|---|
+| `myocardium` `atrium` `septum` `landmark` | hồng nhạt / xám ấm (#E6D3CF · #E9DAD6 · #DCC8C4 · #D4C2BE) | cơ tim, nhĩ, vách, mốc |
+| `vessel` | xám xanh nhạt #C9D2E2 | mạch máu |
+| `valve` | xám navy #A9B4C8 | van, vòng van |
+| `highlight` | **navy** #00387B | cấu trúc liên quan thủ thuật đang chọn |
+| `site.selected` | **đỏ** #EE2F51 | vị trí triệt đốt đang chọn (đỏ chỉ dùng ở đây) |
+| `site.other` | navy | các vị trí còn lại của thủ thuật |
+| `danger` | xám trung tính #CFC9CF + **viền ink nét đứt** + nhãn | nút nhĩ thất/His, thực quản, động mạch vành, thần kinh hoành |
+| `dim.opacity` | 0,25 | làm mờ cấu trúc không liên quan (tránh chồng nhiều lớp trong suốt) |
+
+Màu theo tên mesh qua bảng quy tắc `RULES` trong file; mesh lạ rơi vào `other`. E/D thêm tên mesh mới bằng cách bổ sung quy tắc ở đó (ghi vào `docs/STATUS.md`), không gán màu nơi khác. Màu thương hiệu trong `theme.js` phải trùng `tokens.css` (đã đối chiếu thủ công khi viết).
+
+## 10. Tự kiểm tra của F (ghi tại PR)
+Màu chỉ từ tokens (không còn mã hex/rgba trong `app.css` và `index.html`); không gradient/bóng đổ/blur; bo góc ≤ 6 px; tương phản AA (quét tự động chữ hiện ra ở cả 2 khung nhìn); vùng bấm ≥ 44 px trên điện thoại; logo chỉ ở màn hình mở đầu và Giới thiệu; đỏ ≤ 1 điểm nhấn mỗi màn hình ngoài các dấu hiệu thương hiệu; console không lỗi.
