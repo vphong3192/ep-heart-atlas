@@ -11,8 +11,14 @@ export const PROCEDURES = [
   { id: 'ap', number: 4, name: 'Đường phụ (AP)', sub: 'Thành tự do trái, sau vách, thành tự do phải' },
   { id: 'pvc_rvot', number: 5, name: 'PVC đường ra thất phải',
     sub: 'RVOT, xoang Valsalva của ĐM phổi' },
-  { id: 'pvc_non_rvot', number: 6, name: 'PVC ngoài RVOT',
-    sub: 'Xoang Valsalva ĐM chủ, AMC, LV summit, bó nhánh trái' }
+  { id: 'pvc_aortic_root', number: 6, name: 'PVC xoang Valsalva ĐM chủ',
+    sub: 'LCC, RCC, NCC, tam giác gian lá LCC–RCC' },
+  { id: 'pvc_amc', number: 7, name: 'PVC vùng AMC',
+    sub: 'Màn sợi ĐM chủ–van hai lá, mỏm lỗ trái' },
+  { id: 'pvc_lv_summit', number: 8, name: 'PVC LV summit',
+    sub: 'Dưới thân chung ĐM vành trái, tĩnh mạch tim lớn' },
+  { id: 'pvc_left_fascicular', number: 9, name: 'PVC phân nhánh trái',
+    sub: 'Bó nhánh trái và các phân nhánh, phân biệt với cơ nhú' }
 ];
 
 /* Thư mục nội dung; ghi đè bằng ?content=<đường dẫn> khi thử (vd. tests/fixtures/procedures) */
@@ -54,7 +60,10 @@ export const DANGER_BY_PROC = {
   af:          ['esophagus', 'phrenic_nerve'],
   ap:          ['av_node', 'his_bundle', 'lcx', 'rca'],
   pvc_rvot:    ['left_main', 'lad'],
-  pvc_non_rvot: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
+  pvc_aortic_root: ['left_main', 'his_bundle', 'av_node'],
+  pvc_amc:     ['lcx'],
+  pvc_lv_summit: ['left_main', 'lad', 'lcx'],
+  pvc_left_fascicular: ['his_bundle', 'av_node']
 };
 
 /* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:

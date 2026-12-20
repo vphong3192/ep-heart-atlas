@@ -44,7 +44,7 @@ for (const r of main.rows) L.push(`| \`${r.n}\` | ${r.vi} | ${r.role} | ${r.capp
 for (const r of extraProc) L.push(`| \`${r.n}\` | ${r.vi} | ${r.role} | ${r.capped ? 'có' : 'không'} | (chỉ tim tạm) | có |`);
 L.push('', '## Marker vị trí triệt đốt (Object3D rỗng)', '',
   'Tên dạng `site_<thủ-thuật>_<tên>`. Luồng B chỉ dùng các tên dưới đây trong `sites[].marker`; cần vị trí mới thì ghi yêu cầu vào `docs/STATUS.md` để D/E thêm.', '', '| Marker | Thủ thuật (mã) | Có trong tim tạm |', '|---|---|---|');
-const proc_ = (s) => s.startsWith('site_avnrt') ? 'avnrt' : s.startsWith('site_flutter') ? 'cti_flutter' : s.startsWith('site_af') ? 'af' : s.startsWith('site_ap') ? 'ap' : (s === 'site_ovt_rvot' || s === 'site_ovt_pulmonary_sinus') ? 'pvc_rvot' : 'pvc_non_rvot';
+const proc_ = (s) => s.startsWith('site_avnrt') ? 'avnrt' : s.startsWith('site_flutter') ? 'cti_flutter' : s.startsWith('site_af') ? 'af' : s.startsWith('site_ap') ? 'ap' : (s === 'site_ovt_rvot' || s === 'site_ovt_pulmonary_sinus') ? 'pvc_rvot' : s === 'site_ovt_amc' ? 'pvc_amc' : s === 'site_ovt_lv_summit' ? 'pvc_lv_summit' : s === 'site_ovt_left_bundle' ? 'pvc_left_fascicular' : 'pvc_aortic_root';
 const allSites = [...main.sites, ...proc.sites.filter((s) => !main.sites.includes(s))];
 for (const s of allSites) L.push(`| \`${s}\` | ${proc_(s)} | ${procSites.has(s) ? 'có' : 'không'} |`);
 console.log(L.join('\n'));

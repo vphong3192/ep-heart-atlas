@@ -1,0 +1,93 @@
+{
+  "id": "pvc_lv_summit",
+  "name": "PVC LV summit – giải phẫu đỉnh thất trái và tĩnh mạch tim lớn",
+  "status": "approved",
+  "camera": {
+    "view": "lao45"
+  },
+  "highlight": [
+    "lv_summit",
+    "great_cardiac_vein",
+    "aortic_root",
+    "left_main",
+    "lad",
+    "lcx"
+  ],
+  "cut": "short-axis",
+  "overview": "LV summit là điểm cao nhất của thất trái, nằm dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2). Mỡ thượng tâm mạc ở hố vành trái dày, và các ĐM vành (thân chung, LAD, ĐM mũ) nằm sát vùng này (Hình 4-3; Yamada 2010). Tĩnh mạch tim lớn chia LV summit thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
+  "sites": [
+    {
+      "marker": "site_ovt_lv_summit",
+      "title": "LV summit nằm ngay dưới thân chung ĐM vành trái; chỉ phần dưới tĩnh mạch tim lớn tiếp cận được dễ",
+      "anatomy": "LV summit là điểm cao nhất của thất trái dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2). Về mặt thượng tâm mạc, LV summit là vùng hình tam giác: đỉnh tại chỗ chia LAD và ĐM mũ, đáy là cung từ nhánh vách đầu tiên của LAD tới ĐM mũ (Cheung 2019). Tĩnh mạch tim lớn chia đôi vùng này thành phần nền (phía trong), gần thân chung ĐM vành trái và có mỡ thượng tâm mạc, và phần đỉnh (phía ngoài); mối quan hệ giữa tĩnh mạch tim lớn và ĐM vành thay đổi nhiều (Cheung 2019). Các nhánh thông của tĩnh mạch tim lớn đi trên thượng tâm mạc vùng này, còn các tĩnh mạch xuyên vách dẫn lưu cơ trong thành phía dưới LV summit (Cheung 2019). PVC từ đây phát sinh ngay dưới thân chung (Hình 5-29). Có bốn rìa: rìa vách là chỗ bám trên của thất phải, đối diện thành tự do sau của phễu; rìa ĐM chủ đối diện LCC và tam giác gian lá LCC–RCC; rìa van hai lá đối diện vòng van; rìa bên không có cấu trúc đối ứng (Hình 5-22). Hố vành trái, chứa mỡ thượng tâm mạc dày, nằm giữa tiểu nhĩ trái và LV summit, và chứa ĐM vành trái, tĩnh mạch tim lớn và tĩnh mạch liên thất trước (Hình 5-26, 4-2). Tam giác động–tĩnh mạch, tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước, là vùng 'không tiếp cận' chỉ đến được bằng phẫu thuật hoặc thượng tâm mạc (Hình 5-25). Mô hình sáu đoạn: đoạn 5–6 là LV summit thật, đoạn 1–2 ngay dưới LCC, đoạn 3–4 nằm trong thành (Hình 5-36). Tĩnh mạch tim lớn chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
+      "approach": "Bốn vị trí tiếp cận: (1) từ LCC, thấy liềm cơ; (2) dưới lá van; (3) nội mạc, phía dưới lá van; (4) thượng tâm mạc qua hệ tĩnh mạch vành (Atlas, Hình 5-33, 5-34). Rìa vách nhìn từ chỗ bám trên của thất phải, thành tự do sau thất phải và xoang Valsalva trái kề của ĐM phổi (Hình 5-38).",
+      "tips": [
+        {
+          "text": "Phía vách của LV summit, gần V1–V2, có thể cho dạng LBBB với chuyển tiếp V3 đột ngột; theo Atlas, phía van hai lá thường cho R đồng pha và QRS rộng hơn.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-42",
+            "liao2021"
+          ]
+        },
+        {
+          "text": "Ổ khởi phát ở bên cạnh LCC thường có R ở II nhỏ hơn R ở III và Q ở aVL lớn hơn Q ở aVR.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-42",
+            "yamada2010"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Mỡ thượng tâm mạc ở hố vành trái dày gần bằng thành thất trái (Atlas, Hình 4-3).",
+        "ĐM vành (thân chung, LAD, ĐM mũ) nằm sát LV summit; phần trên tĩnh mạch tim lớn thường không tiếp cận được (Yamada 2010; Yamada 2016)."
+      ],
+      "atlas": [
+        "fig_5-33",
+        "fig_5-34",
+        "fig_5-22",
+        "fig_5-36",
+        "fig_5-25",
+        "fig_5-26",
+        "fig_5-42",
+        "fig_5-38",
+        "fig_4-2",
+        "fig_4-3",
+        "fig_5-29",
+        "fig_5-2"
+      ],
+      "refs": [
+        {
+          "id": "cheung2019",
+          "citation": "Cheung JW, Anderson RH, Markowitz SM, Lerman BB. Catheter ablation of arrhythmias originating from the left ventricular outflow tract. JACC Clin Electrophysiol. 2019;5(1):1-12.",
+          "pmid": "30678772",
+          "doi": "10.1016/j.jacep.2018.11.012"
+        },
+        {
+          "id": "yamada2010",
+          "citation": "Yamada T, McElderry HT, Doppalapudi H, et al. Idiopathic ventricular arrhythmias originating from the left ventricular summit: anatomic concepts relevant to ablation. Circ Arrhythm Electrophysiol. 2010;3(6):616-623.",
+          "pmid": "20855374",
+          "doi": "10.1161/CIRCEP.110.939744"
+        },
+        {
+          "id": "yamada2016",
+          "citation": "Yamada T, Doppalapudi H, Litovsky SH, McElderry HT, Kay GN. Challenging radiofrequency catheter ablation of idiopathic ventricular arrhythmias originating from the left ventricular summit near the left main coronary artery. Circ Arrhythm Electrophysiol. 2016;9(10):e004202.",
+          "pmid": "27729345",
+          "doi": "10.1161/CIRCEP.116.004202"
+        },
+        {
+          "id": "atlas-5-42",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-42 (tr. 175).",
+          "atlas": "fig_5-42"
+        },
+        {
+          "id": "liao2021",
+          "citation": "Liao H, Wei W, Tanager KS, et al. Left ventricular summit arrhythmias with an abrupt V3 transition: anatomy of the aortic interleaflet triangle vantage point. Heart Rhythm. 2021;18(1):10-19.",
+          "pmid": "32707175",
+          "doi": "10.1016/j.hrthm.2020.07.021"
+        }
+      ]
+    }
+  ]
+}

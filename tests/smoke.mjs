@@ -48,7 +48,7 @@ const nonBlank = async (page) => {
   ok('PC: canvas có hình', await nonBlank(page));
 
   /* Chọn từng thủ thuật */
-  for (const id of ['avnrt', 'cti_flutter', 'af', 'ap', 'pvc_rvot', 'pvc_non_rvot']) {
+  for (const id of ['avnrt', 'cti_flutter', 'af', 'ap', 'pvc_rvot', 'pvc_aortic_root', 'pvc_amc', 'pvc_lv_summit', 'pvc_left_fascicular']) {
     const before = await cam(page);
     await page.click(`#procedure-list [data-procedure="${id}"]`);
     await settle(page);

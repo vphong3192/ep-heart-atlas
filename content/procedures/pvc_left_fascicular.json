@@ -1,0 +1,80 @@
+{
+  "id": "pvc_left_fascicular",
+  "name": "PVC phân nhánh trái (left fascicular) – giải phẫu bó nhánh trái và các phân nhánh",
+  "status": "approved",
+  "camera": {
+    "view": "lao45"
+  },
+  "highlight": [
+    "left_bundle_branch",
+    "his_bundle"
+  ],
+  "cut": "short-axis",
+  "overview": "Một số PVC khởi phát từ hệ phân nhánh trái (left fascicular), xuất phát từ mạng Purkinje trên mặt nội mạc vách thất trái. Bó nhánh trái tách từ bó His ngay dưới vách màng rồi chia dạng cây thành các phân nhánh trước và sau (Atlas, Hình 5-6, 5-7). Trong loạt 648 bệnh nhân PVC vô căn của Zhang 2019, 27 ca (4,2%) có ổ khởi phát ở hệ phân nhánh trái, QRS tương đối hẹp và dạng block nhánh phải. PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú (Hình 5-13).",
+  "sites": [
+    {
+      "marker": "site_ovt_left_bundle",
+      "title": "PVC phân nhánh trái xuất phát từ mạng Purkinje ở vách thất trái và dễ nhầm với PVC cơ nhú",
+      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Từ cấu trúc dạng cây có thể suy ra vùng đích rộng; Hình 5-9 bàn về vùng đặt lead tạo nhịp hệ dẫn truyền, không phải vùng đốt. Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng (Hình 2-24, 5-6); độ dày, độ dài và nguồn gốc của bó nhánh trái thay đổi giữa người (Hình 1-14). Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có ổ khởi phát ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). Theo Atlas, PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú, và QRS rộng với dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
+      "approach": "Từ mặt nội mạc vách thất trái: đi từ thất phải qua vách (mặt vách không có cơ nhú) hoặc ngược dòng qua van ĐM chủ (Atlas, Hình 5-3, 5-15).",
+      "tips": [
+        {
+          "text": "Điện thế Purkinje đi trước QRS ghi ở vách nền thất trái là mốc nhận diện hệ dẫn truyền (Atlas mô tả hoạt hoá sinh lý).",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-8"
+          ]
+        },
+        {
+          "text": "Trong 27 PVC phân nhánh, phân nhánh trước chiếm 15 ca; điện thế phân nhánh sớm nhất đi trước QRS trung bình 32,7 ms.",
+          "source": "tài liệu",
+          "cite": [
+            "zhang2019"
+          ]
+        },
+        {
+          "text": "Theo Atlas, QRS rộng và dạng block nhánh phải không điển hình gợi ý ổ khởi phát từ cơ nhú hơn là phân nhánh.",
+          "source": "tài liệu",
+          "cite": [
+            "atlas-5-13"
+          ]
+        }
+      ],
+      "pitfalls": [
+        "Bó nhánh trái, phân nhánh và vách màng thay đổi giữa người: không dựa vào vị trí 'chuẩn' (Atlas, Hình 1-14).",
+        "Bó His xuyên thân sợi trung tâm rồi cho bó nhánh trái; nút nhĩ thất và bó His nằm gần gốc bó nhánh (Atlas, Hình 2-24, 5-6)."
+      ],
+      "atlas": [
+        "fig_5-7",
+        "fig_5-8",
+        "fig_5-9",
+        "fig_5-13",
+        "fig_5-3",
+        "fig_5-5",
+        "fig_5-6",
+        "fig_1-14",
+        "fig_2-24",
+        "fig_5-4",
+        "fig_5-15"
+      ],
+      "refs": [
+        {
+          "id": "zhang2019",
+          "citation": "Zhang J, Tang C, Zhang Y, Su X. Catheter ablation of premature ventricular complexes arising from the left fascicular system. Heart Rhythm. 2019;16(4):527-535.",
+          "pmid": "30340061",
+          "doi": "10.1016/j.hrthm.2018.10.009"
+        },
+        {
+          "id": "atlas-5-8",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-8 (tr. 141).",
+          "atlas": "fig_5-8"
+        },
+        {
+          "id": "atlas-5-13",
+          "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Hình 5-13 (tr. 146).",
+          "atlas": "fig_5-13"
+        }
+      ]
+    }
+  ]
+}
