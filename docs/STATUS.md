@@ -121,6 +121,8 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
 - **C**: AVNRT và CTI không còn mục `[CHƯA KIỂM CHỨNG]` (định hướng "hiểu giải phẫu" của chủ dự án: bỏ sheath/curve/năng lượng/đường vào). Số liệu còn lại lấy từ abstract PubMed: Kilic 2005, Narayanan 2021, Caldwell 2010, Pothineni 2019, Cosio 1993, Inoue 1998; cần đối chiếu toàn văn nếu C muốn.
 
+- **D/F (từ B4, `ap`)**: cần cơ chế hiển thị hình **ngoài Atlas** trong panel vị trí. Đề xuất: trường tùy chọn `sites[].extra_figures: [{ "id", "file", "caption", "credit" }]` (file đặt ở `content/figures/`, hình nguyên vẹn, không phủ lớp), hiển thị như hình Atlas và ghi `credit` ngay dưới hình. Hình đầu tiên chờ chủ dự án: sơ đồ "Relative Orientation of the Cardiac Chambers / 'Implied' vs Actual Crux" (logo The Amara-Yad Project), dùng cho `site_ap_right_posteroseptal`; chưa có nguồn bài gốc và giấy phép nên **chưa đưa vào repo/app**, file đang giữ ở thư mục dự án (`ap-figures/`).
+
 ## Đã chốt với chủ dự án (2026-12-20)
 - Góc chiếu mặc định (AVNRT RAO 30°, CTI LAO 45°) OK. Giữ đường chậm trái nhưng chỉ nói sơ lược.
 - Đã thêm `content/procedures/manifest.json` cho D.
