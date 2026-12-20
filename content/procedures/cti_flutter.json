@@ -13,23 +13,23 @@
     "cs_ostium"
   ],
   "cut": "cti",
-  "overview": "Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, bị giới hạn bởi vòng van ba lá, mào tận và miệng các tĩnh mạch chủ. Eo tĩnh mạch chủ dưới–van ba lá (cavotricuspid isthmus – CTI) là đoạn bắt buộc của vòng vào, nên tạo block dẫn truyền qua eo làm chấm dứt cuồng nhĩ. Eo CTI có hình thái rất thay đổi và nằm sát động mạch vành phải.",
+  "overview": "Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, giới hạn bởi vòng van ba lá, mào tận và lỗ đổ vào của các tĩnh mạch chủ (Saoudi 2001); dạng thường gặp quay ngược chiều kim đồng hồ (Atlas, Hình 2-15). Eo tĩnh mạch chủ dưới–van ba lá (cavotricuspid isthmus – CTI) là đoạn bắt buộc của vòng vào, nên tạo block dẫn truyền qua eo sẽ cắt được cuồng nhĩ (Cosio 1993). Eo CTI có hình thái rất thay đổi và nằm sát động mạch vành phải.",
   "sites": [
     {
       "marker": "site_flutter_cti",
       "title": "Eo CTI là vùng thấp của nhĩ phải giữa vòng van ba lá và tĩnh mạch chủ dưới, có hình thái rất thay đổi",
-      "anatomy": "Eo CTI nằm giữa vòng van ba lá và tĩnh mạch chủ dưới, là một đoạn bắt buộc của vòng vào cuồng nhĩ điển hình. Hình thái eo thay đổi rất nhiều: có nơi tương đối phẳng, có nơi có túi và bè cơ nổi rõ. Phần trong (gần lỗ xoang vành) thường có nhiều túi hơn, phần ngoài thường có nhiều gờ và bè hơn. Van Eustachian cao tạo điểm tựa làm giảm tiếp xúc mô khi kéo catheter lùi từ vòng van ba lá. Động mạch vành phải (right coronary artery – RCA) nằm sát eo; mỡ thượng tâm mạc và dòng máu trong động mạch là những rào cản giúp bảo vệ động mạch, nhưng tổn thương và nhồi máu đã được báo cáo.",
-      "approach": "Đường đốt đi qua eo CTI, từ vòng van ba lá về phía tĩnh mạch chủ dưới. Van Eustachian cao và các túi, bè cơ của eo quyết định mức tiếp xúc mô; siêu âm trong tim (intracardiac echocardiography – ICE) cho thấy rõ các đặc điểm này (Atlas, Hình 2-16 đến 2-18).",
+      "anatomy": "Eo CTI nằm giữa vòng van ba lá và tĩnh mạch chủ dưới, là đoạn bắt buộc của vòng vào cuồng nhĩ điển hình. Hình thái eo rất thay đổi: eo có thể tương đối phẳng, hoặc có túi thừa, hoặc có nhiều bè cơ. Phần trong (gần lỗ xoang vành) thường hay gặp túi thừa hơn, phần ngoài hay gặp gờ và bè cơ hơn. Van Eustachian dày và cao tạo điểm tựa, làm catheter khó tiếp xúc mô khi kéo lùi từ vòng van ba lá. Động mạch vành phải (right coronary artery – RCA) nằm sát eo; lớp mỡ thượng tâm mạc và dòng máu trong lòng động mạch có thể hạn chế năng lượng truyền tới thành mạch, nhưng Atlas nhấn mạnh đây chỉ là rào cản tình cờ, không chắc chắn; y văn vẫn ghi nhận tổn thương động mạch vành phải.",
+      "approach": "Đường đốt đi qua eo CTI, từ vòng van ba lá về phía tĩnh mạch chủ dưới. Van Eustachian dày, túi thừa và bè cơ của eo quyết định mức tiếp xúc mô; siêu âm trong buồng tim (intracardiac echocardiography – ICE) cho thấy rõ các đặc điểm này (Atlas, Hình 2-16 đến 2-18).",
       "tips": [
         {
-          "text": "Cuồng nhĩ thường chấm dứt khi tạo block eo, giữa hoạt hoá thành bên thấp nhĩ phải và xoang vành gần. Điện thế tách đôi trên catheter đốt xuất hiện trước khi cuồng nhĩ chấm dứt.",
+          "text": "Cuồng nhĩ được cắt khi block eo hình thành: xung từ thành bên thấp nhĩ phải không còn truyền qua eo tới xoang vành gần. Ngay trước đó, catheter đốt ghi được điện thế bị tách đôi.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-15"
           ]
         },
         {
-          "text": "Dùng ICE để thấy độ cao van Eustachian và độ gồ ghề của nội mạc, vì tia X khó đánh giá các đặc điểm này.",
+          "text": "Dùng ICE để thấy độ cao của van Eustachian và độ gồ ghề của nội mạc, vì tia X khó đánh giá các đặc điểm này.",
           "source": "tài liệu",
           "cite": [
             "atlas-2-16"
@@ -37,9 +37,9 @@
         }
       ],
       "pitfalls": [
-        "Tổn thương RCA: eo CTI nằm sát RCA; tổn thương và nhồi máu đã được báo cáo (Atlas, Hình 2-18). Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, cuồng nhĩ phụ thuộc CTI chiếm 19,3% số ca và RCA là vị trí tổn thương ở hơn hai phần ba số ca. Đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
-        "Dấu hiệu sớm gợi ý có liên quan RCA: chậm dẫn nhĩ thất khi tạo nhịp xoang vành, được mô tả trong một ca lâm sàng (các ca trước đó đều phát hiện sau đốt qua ST chênh lên thành dưới). Cần thêm dữ liệu để khẳng định giá trị.",
-        "Van Eustachian nổi rõ có thể làm vướng hoặc quấn catheter. Mạng Chiari (van Eustachian có lỗ) di động, có thể giống huyết khối di động trên ICE; theo dõi ngược về chỗ nối tĩnh mạch chủ dưới–nhĩ phải để phân biệt (Atlas, Hình 2-36)."
+        "Tổn thương RCA: eo CTI nằm sát RCA, và y văn vẫn ghi nhận tổn thương động mạch vành phải, kể cả nhồi máu cơ tim (Atlas, Hình 2-18). Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt (mọi loại thủ thuật), cuồng nhĩ phụ thuộc CTI chiếm 19,3% số ca, và RCA là vị trí tổn thương ở hơn hai phần ba toàn bộ 61 ca. Đây là số ca được báo cáo, không phải tỷ lệ biến chứng.",
+        "Dấu hiệu sớm gợi ý tổn thương liên quan RCA: chậm dẫn nhĩ thất khi tạo nhịp từ xoang vành, được mô tả trong một ca lâm sàng; các ca báo cáo trước đó đều chỉ phát hiện sau thủ thuật nhờ ST chênh lên ở thành dưới. Cần thêm dữ liệu để khẳng định giá trị.",
+        "Van Eustachian dày có thể làm catheter bị vướng hoặc quấn. Mạng Chiari (van Eustachian có lỗ) di động và có thể giống huyết khối di động trên ICE; theo dõi ngược về chỗ nối tĩnh mạch chủ dưới–nhĩ phải để phân biệt (Atlas, Hình 2-36)."
       ],
       "atlas": [
         "fig_2-15",

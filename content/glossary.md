@@ -18,7 +18,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Chiari network | mạng Chiari | [CẦN DUYỆT] |
 | Terminal crest | mào tận | |
 | Halo catheter | catheter halo (đa cực dạng vòng) | |
-| Intracardiac echocardiography (ICE) | siêu âm trong tim | |
+| Intracardiac echocardiography (ICE) | siêu âm trong buồng tim | chủ dự án chỉnh 2026-12-20 |
 | Prolapsed catheter | catheter gập vòng (prolapse) | [CẦN DUYỆT] |
 | Junctional ectopy / junctional rhythm | nhịp bộ nối | |
 | Ventriculoatrial (VA) block | block thất–nhĩ (VA) | |
@@ -39,3 +39,11 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Maximum deflection index (MDI) | chỉ số độ lệch tối đa | [CẦN DUYỆT] |
 | Prolapsed ("candy cane") catheter | catheter gập chữ U ("candy cane") | [CẦN DUYỆT] |
 | Pace mapping | tạo nhịp dò | [CẦN DUYỆT] |
+| Roof (ví dụ roof of the coronary sinus) | trần (trần xoang vành) | chủ dự án xác nhận 2026-12-20; không dùng "mái" |
+| Base / basal | sàn (không dùng "nền") | chủ dự án xác nhận 2026-12-20 |
+| Vestibule (atrial vestibule, mitral vestibule) | tiền đình (tiền đình nhĩ phải, tiền đình van hai lá) | chủ dự án xác nhận giữ 2026-12-20 |
+| Orifice of the venae cavae | lỗ đổ vào của các tĩnh mạch chủ (không dùng "miệng") | chủ dự án chỉnh 2026-12-20 |
+| Prominent Eustachian valve | van Eustachian dày (không dùng "nổi rõ") | chủ dự án chỉnh 2026-12-20 |
+| Pouch (của eo CTI) | túi thừa | chủ dự án chỉnh 2026-12-20 |
+| Trabeculation / ridge | bè cơ / gờ | |
+| "Injury has been reported" | y văn vẫn ghi nhận ... (viết tự nhiên, không dịch từng chữ "đã được báo cáo") | chủ dự án chỉnh 2026-12-20 |
