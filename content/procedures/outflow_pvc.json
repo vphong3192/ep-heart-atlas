@@ -20,23 +20,23 @@
     "lad"
   ],
   "cut": "short-axis",
-  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng nguồn nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi trái kề, ba xoang Valsalva ĐM chủ (lá vành trái – LCC, lá vành phải – RCC, lá không vành – NCC), tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều vị trí nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ, và một số nằm sát bó His. Nội dung tập trung vào quan hệ giải phẫu giữa các cấu trúc này.",
+  "overview": "Ngoại tâm thu thất (PVC) đường ra có trục dưới (R dương ở II, III, aVF) nhưng ổ khởi phát có thể nằm ở nhiều cấu trúc sát nhau: RVOT, xoang phổi trái kề, ba xoang Valsalva ĐM chủ (lá vành trái – LCC, lá vành phải – RCC, lá không vành – NCC), tam giác gian lá, vùng aortomitral continuity (AMC), LV summit và phân nhánh trái (left fascicular). RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau (Atlas, Hình 1-24, 3-27). Nhiều vị trí nằm sát thân chung ĐM vành trái, LAD hoặc ĐM mũ, và một số nằm sát bó His. Nội dung tập trung vào quan hệ giải phẫu giữa các cấu trúc này.",
   "sites": [
     {
       "marker": "site_ovt_rvot",
       "title": "Vùng 'vách trước' của RVOT thực chất là thành tự do mỏng kề LAD; RVOT nằm trước và trái gốc ĐM chủ",
-      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là nguồn ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
+      "anatomy": "Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên: RVOT nằm trước–trên và trái so với gốc ĐM chủ (Atlas, Hình 1-24). RVOT có sáu đoạn; đoạn vách nằm sau–dưới, còn phần dưới van phổi là thành tự do bao quanh (Hình 3-26). Thành tự do sau–bên chỉ cách phía trước RCC một lớp mô sợi mỏng, lỏng (Hình 3-15). Thành tự do giữa, thường gọi nhầm là 'vách' hay 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Cả ba xoang phổi được nâng đỡ bởi liềm cơ (myocardial crescent) của phễu dưới van phổi, nên có thể là ổ khởi phát ngoại tâm thu thất (PVC) (Hình 3-11). RVOT quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; đoạn gần của RVOT áp vào RCC, và ở một số người phần trái nhất của RVOT cách tĩnh mạch liên thất trước và LV summit dưới 10 mm (Cheung 2019). Điện tâm đồ (ECG): điện cực V2 nằm ngay trước RVOT, nên vector hướng ra sau từ RVOT tạo sóng S chiếm ưu thế ở V1–V2, còn vector hướng ra trước từ LVOT tạo sóng R lớn ở V1–V2 (Hình 3-27, 3-28).",
       "approach": "Từ thân RVOT lên xoang phổi; phía sau–bên có thể nhìn thấy từ RCC qua lớp mô sợi mỏng (Atlas, Hình 3-15, 3-16).",
       "tips": [
         {
-          "text": "Dùng hướng vector để đoán nguồn: PVC từ LVOT cho sóng R cao ở V1–V2, từ RVOT cho sóng S ở V1–V2.",
+          "text": "Dùng hướng vector để đoán ổ khởi phát: PVC từ LVOT cho sóng R cao ở V1–V2, từ RVOT cho sóng S ở V1–V2.",
           "source": "tài liệu",
           "cite": [
             "atlas-3-27"
           ]
         },
         {
-          "text": "Chuyển tiếp ở V3 có thể gặp ở cả nguồn phải lẫn nguồn trái, vì V3 nằm ngay vùng gian thất.",
+          "text": "Chuyển tiếp ở V3 có thể gặp ở cả ổ khởi phát bên phải lẫn bên trái, vì V3 nằm ngay vùng gian thất.",
           "source": "tài liệu",
           "cite": [
             "atlas-3-26"
@@ -108,18 +108,18 @@
     {
       "marker": "site_ovt_pulmonary_sinus",
       "title": "Xoang phổi trái kề là điểm tiếp cận rìa vách của LV summit, nhưng thân chung và LAD ôm sát xoang này",
-      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho nguồn ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Các xoang phổi trái và phải cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
+      "anatomy": "Xoang phổi trái kề là xoang nằm sau–dưới nhất trong ba xoang phổi, là điểm tiếp cận cho ổ khởi phát ở phía vách của LV summit (Atlas, Hình 3-10, 5-38). Cả ba xoang phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi; đáy mỗi xoang vẫn thấy được sau khi cắt gốc ĐM phổi (Hình 3-11, 3-14). Thân chung ĐM vành trái xuất hiện ngay xa chỗ nối xoang–ống hoặc tại đó, ra phía sau gốc ĐM phổi và ngay trước miệng tiểu nhĩ trái; đoạn gần LAD ôm sát xoang phổi trái kề (Hình 3-17, 3-18). Các xoang phổi trái và phải cùng lớp cơ áp phía sau của chúng nằm sát LCC và chỗ nối LCC–RCC (Cheung 2019). Xoang này đối diện LV summit; tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Xoang phổi trái kề là thành trước của hố vành trái (Hình 4-2).",
       "approach": "Tam giác gian lá của xoang phổi trái kề và phải kề nằm sát tam giác gian lá LCC–RCC của gốc ĐM chủ (Atlas, Hình 5-30).",
       "tips": [
         {
-          "text": "Xoang phổi trái kề là vị trí tiếp cận cho nguồn ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
+          "text": "Xoang phổi trái kề là vị trí tiếp cận cho ổ khởi phát ở rìa vách của LV summit, cùng với chỗ bám trên của thất phải và thành tự do sau thất phải.",
           "source": "tài liệu",
           "cite": [
             "atlas-5-38"
           ]
         },
         {
-          "text": "Ở 20 bệnh nhân có nguồn ở ĐM phổi trên van (không riêng xoang phổi trái kề), ECG không phân biệt được với RVOT vách; điểm nguồn nằm trung bình 10,8 mm trên van phổi (độ lệch chuẩn 15,1).",
+          "text": "Ở 20 bệnh nhân có ổ khởi phát ở ĐM phổi trên van (không riêng xoang phổi trái kề), ECG không phân biệt được với RVOT vách; điểm khởi phát nằm trung bình 10,8 mm trên van phổi (độ lệch chuẩn 15,1).",
           "source": "tài liệu",
           "cite": [
             "zhang2016"
@@ -128,7 +128,7 @@
       ],
       "pitfalls": [
         "Thân chung ĐM vành trái và LAD ôm sát xoang phổi trái kề; Atlas nêu cần chụp mạch vành để xác định đường đi của chúng trước khi đốt trong xoang này (Hình 3-10, 3-18).",
-        "Nguồn trong xoang phổi và nguồn RVOT vách khó phân biệt bằng ECG, nguồn ở ĐM phổi trên van (Zhang 2016)."
+        "Ổ khởi phát trong xoang phổi và ổ khởi phát RVOT vách khó phân biệt bằng ECG, ổ khởi phát ở ĐM phổi trên van (Zhang 2016)."
       ],
       "atlas": [
         "fig_3-10",
@@ -182,7 +182,7 @@
           ]
         },
         {
-          "text": "Trong 5 ca có nguồn ở LCC, điểm nguồn nằm trung bình 12,2 mm (khoảng 7,3–16,1) dưới lỗ thân chung ĐM vành trái.",
+          "text": "Trong 5 ca có ổ khởi phát ở LCC, điểm khởi phát nằm trung bình 12,2 mm (khoảng 7,3–16,1) dưới lỗ thân chung ĐM vành trái.",
           "source": "tài liệu",
           "cite": [
             "ouyang2002"
@@ -191,7 +191,7 @@
       ],
       "pitfalls": [
         "Thân chung ĐM vành trái nằm ngay trên lá van LCC (Atlas, Hình 1-16, 5-29; Ouyang 2002).",
-        "Nguồn trong thành (đoạn 3–4 theo mô hình sáu đoạn): LCC là vị trí tiếp cận tốt nhất cho đoạn 3, còn đoạn 4 cách đều các điểm tiếp cận (Atlas, Hình 5-36)."
+        "Ổ khởi phát trong thành (đoạn 3–4 theo mô hình sáu đoạn): LCC là vị trí tiếp cận tốt nhất cho đoạn 3, còn đoạn 4 cách đều các điểm tiếp cận (Atlas, Hình 5-36)."
       ],
       "atlas": [
         "fig_1-16",
@@ -236,7 +236,7 @@
       "approach": "Từ RCC (ngược dòng qua van ĐM chủ); thành sau–bên RVOT nằm ngay phía trước RCC (Atlas, Hình 3-15, 3-16).",
       "tips": [
         {
-          "text": "PVC dạng block nhánh trái với chuyển tiếp quanh V3 gợi ý nguồn ở liềm cơ, như RCC hoặc đoạn RVOT kề.",
+          "text": "PVC dạng block nhánh trái với chuyển tiếp quanh V3 gợi ý ổ khởi phát ở liềm cơ, như RCC hoặc đoạn RVOT kề.",
           "source": "tài liệu",
           "cite": [
             "atlas-5-41"
@@ -251,7 +251,7 @@
         }
       ],
       "pitfalls": [
-        "Nguồn ở RCC hoặc RVOT sau–bên khó tách bạch vì hai thành chỉ cách nhau lớp mô lỏng (Atlas, Hình 3-15, 3-16).",
+        "Ổ khởi phát ở RCC hoặc RVOT sau–bên khó tách bạch vì hai thành chỉ cách nhau lớp mô lỏng (Atlas, Hình 3-15, 3-16).",
         "Bó nhánh phải ghi được dưới RCC và vùng cạnh His nằm gần (Atlas, Hình 1-13)."
       ],
       "atlas": [
@@ -283,12 +283,12 @@
     },
     {
       "marker": "site_ovt_ncc",
-      "title": "Xoang Valsalva lá không vành (NCC) kề hai nhĩ và vùng cạnh His nên là vị trí tiếp cận nguồn cạnh His, hiếm là nguồn PVC",
-      "anatomy": "NCC được xem là cấu trúc kề nhĩ vì tiếp xúc thành trước–giữa của cả nhĩ phải và nhĩ trái; đây là điểm tiếp cận cho vùng cạnh His ở phía trên vách màng (Atlas, Hình 4-18). Lá van không vành tạo phần chính của vùng AMC; bờ phải của vùng này thuộc thân sợi trung tâm, gồm vách màng nằm ở sàn tam giác gian lá giữa lá phải và lá không vành, và bó His xuyên qua phần nhĩ thất của vách màng tới đỉnh vách cơ (Cheung 2019). Hiếm khi lá không vành có cơ nâng đỡ; thường chỉ vùng vách, trước và trước–bên của LVOT dưới lá van mới là cơ (Cheung 2019). Ngoại lệ hiếm là phần đáy cơ của chỗ bám sau–bên của thất phải, kề đỉnh vách màng, có thể kéo dài nâng đỡ NCC; quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi giữa người (Hình 3-8, 3-9). Trong loạt 265 bệnh nhân PVC/VT vô căn, nguồn ở NCC chỉ 1 trong 44 ca đốt trong xoang Valsalva (2,3%) (Yamada 2008).",
+      "title": "Xoang Valsalva lá không vành (NCC) kề hai nhĩ và vùng cạnh His nên là vị trí tiếp cận ổ khởi phát cạnh His, hiếm là ổ khởi phát PVC",
+      "anatomy": "NCC được xem là cấu trúc kề nhĩ vì tiếp xúc thành trước–giữa của cả nhĩ phải và nhĩ trái; đây là điểm tiếp cận cho vùng cạnh His ở phía trên vách màng (Atlas, Hình 4-18). Lá van không vành tạo phần chính của vùng AMC; bờ phải của vùng này thuộc thân sợi trung tâm, gồm vách màng nằm ở sàn tam giác gian lá giữa lá phải và lá không vành, và bó His xuyên qua phần nhĩ thất của vách màng tới đỉnh vách cơ (Cheung 2019). Hiếm khi lá không vành có cơ nâng đỡ; thường chỉ vùng vách, trước và trước–bên của LVOT dưới lá van mới là cơ (Cheung 2019). Ngoại lệ hiếm là phần đáy cơ của chỗ bám sau–bên của thất phải, kề đỉnh vách màng, có thể kéo dài nâng đỡ NCC; quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi giữa người (Hình 3-8, 3-9). Trong loạt 265 bệnh nhân PVC/VT vô căn, ổ khởi phát ở NCC chỉ 1 trong 44 ca đốt trong xoang Valsalva (2,3%) (Yamada 2008).",
       "approach": "Từ NCC, sát vùng cạnh His; chụp ĐM chủ cho thấy NCC so với catheter His (Atlas, Hình 4-18).",
       "tips": [
         {
-          "text": "Trong một ca minh họa của Atlas, điện thế thất bất thường trên điện đồ His và chuyển đạo II/III không cùng chiều gợi ý nguồn cạnh His, kể cả nguồn ở NCC.",
+          "text": "Trong một ca minh họa của Atlas, điện thế thất bất thường trên điện đồ His và chuyển đạo II/III không cùng chiều gợi ý ổ khởi phát cạnh His, kể cả ổ khởi phát ở NCC.",
           "source": "tài liệu",
           "cite": [
             "atlas-3-7",
@@ -305,7 +305,7 @@
       ],
       "pitfalls": [
         "Vùng cạnh His có nút nhĩ thất ở phía sau–dưới bó His (khu vực nguy hiểm nhất), và nguy cơ block nhánh phải ở khu vực kề bó His (Atlas, Hình 2-25).",
-        "NCC hiếm khi là nguồn PVC thất: cần loại trừ RCC và nguồn nhĩ kề (Atlas, Hình 3-7, 3-8)."
+        "NCC hiếm khi là ổ khởi phát PVC thất: cần loại trừ RCC và ổ khởi phát nhĩ kề (Atlas, Hình 3-7, 3-8)."
       ],
       "atlas": [
         "fig_4-18",
@@ -344,7 +344,7 @@
     {
       "marker": "site_ovt_lcc_rcc_commissure",
       "title": "Tam giác gian lá LCC–RCC là cấu trúc dưới lá van, chỉ phần sàn có cơ nâng nên VA vùng này cần tiếp cận từ dưới lá van",
-      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ sàn có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang Valsalva (11,4%) trong loạt của Yamada 2008. Theo Cheung 2019, VA ở chỗ nối LCC–RCC nhiều khả năng xuất phát từ mô ở mức chỗ nối thất–động mạch, ngay dưới sàn tam giác gian lá; việc gọi tên nguồn theo xoang có thể tuỳ ý, phụ thuộc vào cách lập bản đồ từ trên hay từ dưới lá van.",
+      "anatomy": "Gốc ĐM chủ có ba tam giác gian lá, nhưng chỉ tam giác giữa LCC và RCC được cơ lỗ ra thất trái nâng đỡ; phần cơ này chính là rìa ĐM chủ của LV summit (Atlas, Hình 5-28). Vì là cấu trúc dưới lá van và chỉ sàn có cơ, VA liên quan vùng này cần được nhìn từ dưới lá van (Hình 5-28). Phía trên, tam giác gian lá giữa xoang phổi trái kề và phải kề phủ lên tam giác gian lá LCC–RCC (Hình 3-29, 5-30). Chỗ nối LCC–RCC chiếm 5/44 ca đốt trong xoang Valsalva (11,4%) trong loạt của Yamada 2008. Theo Cheung 2019, VA ở chỗ nối LCC–RCC nhiều khả năng xuất phát từ mô ở mức chỗ nối thất–động mạch, ngay dưới sàn tam giác gian lá; việc gọi tên ổ khởi phát theo xoang có thể tuỳ ý, phụ thuộc vào cách lập bản đồ từ trên hay từ dưới lá van.",
       "approach": "Từ dưới lá van, ở sàn tam giác gian lá (Atlas, Hình 5-32); phía trên là tam giác gian lá của gốc ĐM phổi (Hình 5-30).",
       "tips": [
         {
@@ -364,7 +364,7 @@
         }
       ],
       "pitfalls": [
-        "Nguồn trong thành: hoạt hoá rộng, hoạt hoá sớm nhất dưới 30 ms và thời điểm bằng nhau giữa nội mạc với thượng tâm mạc; điện đồ là điện đồ xa (Atlas, Hình 5-31).",
+        "Ổ khởi phát trong thành: hoạt hoá rộng, hoạt hoá sớm nhất dưới 30 ms và thời điểm bằng nhau giữa nội mạc với thượng tâm mạc; điện đồ là điện đồ xa (Atlas, Hình 5-31).",
         "Tam giác gian lá nằm sát thân chung ĐM vành trái và xoang phổi trái kề (Atlas, Hình 3-10, 5-29)."
       ],
       "atlas": [
@@ -422,7 +422,7 @@
           ]
         },
         {
-          "text": "Trong nhóm ca khó đốt đã đốt được bằng cách tiếp cận từ phía đối diện (22 trên 39 ca), nguồn thường nằm trong thành LVOT, giữa LCC, AMC và thượng tâm mạc.",
+          "text": "Trong nhóm ca khó đốt đã đốt được bằng cách tiếp cận từ phía đối diện (22 trên 39 ca), ổ khởi phát thường nằm trong thành LVOT, giữa LCC, AMC và thượng tâm mạc.",
           "source": "tài liệu",
           "cite": [
             "yamada2017"
@@ -475,7 +475,7 @@
           ]
         },
         {
-          "text": "Nguồn ở bên cạnh LCC thường có R ở II nhỏ hơn R ở III và Q ở aVL lớn hơn Q ở aVR.",
+          "text": "Ổ khởi phát ở bên cạnh LCC thường có R ở II nhỏ hơn R ở III và Q ở aVL lớn hơn Q ở aVR.",
           "source": "tài liệu",
           "cite": [
             "atlas-5-42",
@@ -536,7 +536,7 @@
     {
       "marker": "site_ovt_left_bundle",
       "title": "PVC phân nhánh trái xuất phát từ mạng Purkinje ở vách thất trái và dễ nhầm với PVC cơ nhú",
-      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Từ cấu trúc dạng cây có thể suy ra vùng đích rộng; Hình 5-9 bàn về vùng đặt lead tạo nhịp hệ dẫn truyền, không phải vùng đốt. Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng (Hình 2-24, 5-6); độ dày, độ dài và nguồn gốc của bó nhánh trái thay đổi giữa người (Hình 1-14). Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có nguồn ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). Theo Atlas, PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú, và QRS rộng với dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
+      "anatomy": "Bó nhánh trái chia dạng cây ở mặt nội mạc thất trái của vách: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-7); bản đồ mật độ cao cho thấy ba vùng hoạt hoá tương ứng ba phân nhánh trên, vách và dưới, với điện thế Purkinje đi trước QRS (Hình 5-8). Từ cấu trúc dạng cây có thể suy ra vùng đích rộng; Hình 5-9 bàn về vùng đặt lead tạo nhịp hệ dẫn truyền, không phải vùng đốt. Mặt vách của thất trái không có cơ nhú, còn cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do (Hình 5-3, 5-4). Bó nhánh trái tách từ bó His ngay dưới vách màng (Hình 2-24, 5-6); độ dày, độ dài và nguồn gốc của bó nhánh trái thay đổi giữa người (Hình 1-14). Trong loạt 648 bệnh nhân PVC vô căn, 27 ca (4,2%) có ổ khởi phát ở hệ phân nhánh trái: 15 ca phân nhánh trước, 7 ca phân nhánh sau, 2 ca phân nhánh giữa, 3 ca thân chung bó nhánh trái; tất cả có QRS tương đối hẹp (trung bình 117,4 ms) và dạng block nhánh phải (Zhang 2019). Theo Atlas, PVC phân nhánh trùng lặp đáng kể với PVC cơ nhú, và QRS rộng với dạng block nhánh phải không điển hình gợi ý cơ nhú (Hình 5-13).",
       "approach": "Từ mặt nội mạc vách thất trái: đi từ thất phải qua vách (mặt vách không có cơ nhú) hoặc ngược dòng qua van ĐM chủ (Atlas, Hình 5-3, 5-15).",
       "tips": [
         {
@@ -554,7 +554,7 @@
           ]
         },
         {
-          "text": "Theo Atlas, QRS rộng và dạng block nhánh phải không điển hình gợi ý nguồn cơ nhú hơn là phân nhánh.",
+          "text": "Theo Atlas, QRS rộng và dạng block nhánh phải không điển hình gợi ý ổ khởi phát từ cơ nhú hơn là phân nhánh.",
           "source": "tài liệu",
           "cite": [
             "atlas-5-13"
