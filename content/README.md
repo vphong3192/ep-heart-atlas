@@ -13,7 +13,7 @@
 - Mọi chỗ chưa có nguồn đã kiểm được ghi `[CHƯA KIỂM CHỨNG]` ngay trong câu; luồng C lập bảng kiểm chứng.
 
 ## Marker và mesh dùng trong nội dung (đề nghị cho D/E)
-Tên lấy từ `docs/mesh-names.md` của luồng D (nhánh `claude/project-thread-nk50i7`). Marker đang dùng: `site_avnrt_slow`, `site_flutter_cti`, và `site_avnrt_left_slow` (CHƯA có trong tim tạm, đã yêu cầu thêm ở `docs/STATUS-B.md`).
+Tên lấy từ `docs/mesh-names.md` của luồng D (nhánh `claude/project-thread-nk50i7`). Marker đang dùng: `site_avnrt_slow`, `site_flutter_cti`, và `site_avnrt_left_slow` (CHƯA có trong tim tạm, đã yêu cầu thêm ở `docs/STATUS.md`).
 
 ## Kiểm tra
 ```
