@@ -27,7 +27,7 @@ export const SITE_NAMES = [
   'site_ap_left_free_wall', 'site_ap_left_posteroseptal',
   'site_ap_right_free_wall', 'site_ap_right_posteroseptal', 'site_ap_midseptal', 'site_ap_anteroseptal',
   'site_ovt_rvot', 'site_ovt_lcc', 'site_ovt_rcc', 'site_ovt_lcc_rcc_commissure',
-  'site_ovt_amc', 'site_ovt_lv_summit', 'site_ovt_left_bundle'
+  'site_ovt_amc', 'site_ovt_lv_summit', 'site_ovt_left_bundle', 'site_ovt_pulmonary_sinus', 'site_ovt_ncc'
 ];
 
 /** Tâm khung nhìn mặc định (cm) */
@@ -250,6 +250,10 @@ export function buildHeart() {
   site('site_ovt_rvot', rvotC.getPointAt(0.55).add(V(0, 0.15, 1.55)));
   site('site_ovt_lcc', cuspAt(ANG.lcc).addScaledVector(cuspDir(ANG.lcc), 0.1));
   site('site_ovt_rcc', cuspAt(ANG.rcc).addScaledVector(cuspDir(ANG.rcc), 0.1));
+  site('site_ovt_ncc', cuspAt(ANG.ncc).addScaledVector(cuspDir(ANG.ncc), 0.1));
+  /* Xoang van ĐM phổi (luồng E thêm 2026-12-20): ngay trên vòng van ĐM phổi, sát thành sau–trái */
+  { const c = rvotC.getPointAt(1), t = rvotC.getTangentAt(1), side = V(1, 0, -0.6); side.addScaledVector(t, -side.dot(t)).normalize();
+    site('site_ovt_pulmonary_sinus', c.clone().addScaledVector(t, 0.5).addScaledVector(side, 1.1)); }
   site('site_ovt_lcc_rcc_commissure', cuspAt((ANG.lcc + ANG.rcc) / 2, 0.15).addScaledVector(cuspDir((ANG.lcc + ANG.rcc) / 2), 0.35));
   site('site_ovt_amc', amcC.clone().addScaledVector(amcDir, 0.2));
   site('site_ovt_lv_summit', LV.point(sm.phi, sm.th, { off: 0.12 }));

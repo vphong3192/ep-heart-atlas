@@ -91,5 +91,5 @@ Tên dạng `site_<thủ-thuật>_<tên>`. Luồng B chỉ dùng các tên dư�
 | `site_ovt_amc` | outflow_pvc | có |
 | `site_ovt_lv_summit` | outflow_pvc | có |
 | `site_ovt_left_bundle` | outflow_pvc | có |
-| `site_ovt_ncc` | outflow_pvc | không |
-| `site_ovt_pulmonary_sinus` | outflow_pvc | không |
+| `site_ovt_ncc` | outflow_pvc | có |
+| `site_ovt_pulmonary_sinus` | outflow_pvc | có |
