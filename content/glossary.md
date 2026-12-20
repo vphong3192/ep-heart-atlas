@@ -26,7 +26,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Pacing capture | tạo nhịp / dẫn (không dùng "bắt") | theo mục 12 |
 | Posteromedial left atrial ganglionated plexus | đám rối hạch nhĩ trái sau trong | [CẦN DUYỆT] |
 | Cardioneuroablation | triệt đốt thần kinh tim (cardioneuroablation) | [CẦN DUYỆT] |
-| Right / left coronary cusp (RCC / LCC), noncoronary cusp (NCC) | xoang vành phải / trái, xoang không vành | dùng viết tắt tiếng Anh sau lần đầu (luồng B2) |
+| Left / right coronary cusp (LCC / RCC), noncoronary cusp (NCC) | xoang Valsalva lá vành trái / lá vành phải / lá không vành | chủ dự án chốt 2026-12-20; "xoang vành" chỉ dành cho coronary sinus; dùng viết tắt tiếng Anh sau lần đầu |
 | Interleaflet triangle | tam giác gian lá | [CẦN DUYỆT] |
 | Myocardial crescent | liềm cơ | [CẦN DUYỆT] |
 | Left ventricular (LV) summit | đỉnh thất trái (LV summit) | giữ "LV summit" trong câu; [CẦN DUYỆT] |
