@@ -1,6 +1,6 @@
 # Trạng thái dự án và yêu cầu giữa các luồng
 
-Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F; luồng E thêm mục E). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
+Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồng F; luồng E thêm mục E, chủ dự án duyệt mô hình mẫu). Giao diện F đã được chủ dự án duyệt sơ bộ, luồng D có thể dựng scene trên khung này; PR #2 chưa merge.
 
 ## Luồng F – giao diện
 | Hạng mục | Trạng thái |
@@ -28,12 +28,12 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 ## Luồng E – mô hình 3D (bản mẫu, chờ duyệt)
 | Hạng mục | Trạng thái |
 |---|---|
-| `models/heart.glb` dựng bằng SDF (`models/src/build_heart.py`): bề mặt liền khối, van + dây chằng, bè cơ, hệ dẫn truyền, mạch vành trong rãnh; 46 mesh (44 tên cũ + `mitral_leaflet`, `tricuspid_leaflet`), 25 marker; 206k tam giác, 3,7 MB | bản mẫu 2026-12-20, chờ chủ dự án duyệt hình |
+| `models/heart.glb` dựng bằng SDF (`models/src/build_heart.py`): bề mặt liền khối, van + dây chằng, bè cơ, hệ dẫn truyền, mạch vành trong rãnh; 46 mesh (44 tên cũ + `mitral_leaflet`, `tricuspid_leaflet`), 25 marker; 206k tam giác, 3,7 MB | **chủ dự án duyệt hình 2026-12-20**; `USE_GLB = true` (PR #5) |
 | Trang xem thử `models/preview/` (hai bảng màu đề xuất `models/preview/palette.js`), ảnh `models/preview/shots/` | xong |
-| Thử nạp vào app (`?model=glb`) | nạp được, đủ tên mesh/marker; `USE_GLB` vẫn `false` |
+| Nạp vào app (mặc định) | `node tests/smoke.mjs`: 41/43 đạt; 2 mục hỏng chỉ do thiếu ảnh Atlas trên nhánh này (`atlas/` chưa merge từ PR #1), không liên quan mô hình |
 
-## Yêu cầu của E cho luồng D (sau khi anh duyệt mẫu)
-- GLB dùng cm, hệ trục bệnh nhân như tim tạm (`scenes[0].extras.units = "cm"`). Loader đang co giãn về cạnh 16 và dời tâm về `HEART_CENTER`: nên bỏ chuẩn hóa khi có `units: "cm"` để `CUTS`/`SITE_HINTS` dùng thẳng toạ độ trong `models/src/build-meta.json` (mốc `TV_C`, `MV_C`, `AV`, `CS_OS`, `AVN`, trục mỏm `apex_dir`).
+## Yêu cầu của E cho luồng D (anh đã duyệt mẫu 2026-12-20, D làm tiếp)
+- GLB dùng cm, hệ trục bệnh nhân như tim tạm (`scenes[0].extras.units = "cm"`); loader đã giữ nguyên toạ độ (D, PR #4). Chỉnh `CUTS`/`SITE_HINTS`/`HEART_CENTER` theo `models/src/build-meta.json` (mốc `TV_C`, `MV_C`, `AV`, `CS_OS`, `AVN`, trục mỏm `apex_dir`).
 - Mặt cắt bốn buồng gợi ý: mặt phẳng qua `TV_C`, `MV_C` và mỏm (xem `models/preview/index.html`, hàm `setCut('four')`).
 - Hiển thị mặc định nên **đặc (không trong suốt)**, chỉ làm mờ khi chọn thủ thuật; viền đứt nét chỉ hiện cho cấu trúc nguy hiểm liên quan thủ thuật đang chọn. Đây là phần chính làm hình "đỡ rối mắt".
 - Mesh mới `mitral_leaflet`, `tricuspid_leaflet` cần thêm vào `docs/mesh-names.md`.

@@ -1,7 +1,7 @@
 # Mô hình tim 3D (luồng E)
 
 `heart.glb` – tim minh họa giản lược, dựng bằng SDF (trường khoảng cách có dấu) rồi trích lưới.
-**Bản mẫu chờ chủ dự án duyệt**: `USE_GLB` trong `js/config.js` vẫn để `false`; thử trong app bằng `?model=glb`.
+Chủ dự án duyệt 2026-12-20; app dùng mặc định (`USE_GLB = true` trong `js/config.js`), ép tim tạm cũ bằng `?model=proc`.
 
 ## Xem thử
 `python3 -m http.server 8765` ở gốc repo, mở `http://localhost:8765/models/preview/index.html`

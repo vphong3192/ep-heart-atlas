@@ -19,7 +19,7 @@ export const ATLAS_INDEX = 'atlas/atlas-index.json';
 export const MODEL_URL = 'models/heart.glb';
 /* Luồng E: đặt true khi models/heart.glb đã được commit. false → dùng tim tạm (không gửi yêu cầu tới file chưa có,
    tránh lỗi 404 trong console). Có thể thử bằng ?model=glb. */
-export const USE_GLB = false;
+export const USE_GLB = true;      /* luồng E: tim mẫu SDF, anh Phong duyệt 2026-12-20 */
 
 /* Góc chiếu huỳnh quang: hướng từ tâm tim tới camera (hệ bệnh nhân: x+ trái, y+ trên, z+ trước).
    RAO: ống phát ở phía sau-trái, camera nhìn từ trước-phải bệnh nhân. */
