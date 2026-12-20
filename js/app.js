@@ -97,13 +97,32 @@ function syncCutUI(preset, offset = 0.5) {
   const f = $('#cut-free'); f.checked = false;
 }
 function applyCut(preset, offset = 0.5, { fly = true } = {}) {
-  if (!preset || preset === 'none' || !(model.cuts || CUTS)[preset]) { clipper.clear(); syncCutUI('none'); return; }
-  clipper.setPreset(preset); clipper.setOffset(offset); syncCutUI(preset, offset);
-  if (fly) {
-    const p = clipper.pose();
-    state.view = null; EPUI.setActiveView(null);
-    flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.82 }));
+  if (!preset || preset === 'none' || !(model.cuts || CUTS)[preset]) { clipper.clear(); syncCutUI('none'); syncMarkerClip(); return; }
+  clipper.setPreset(preset); clipper.setOffset(offset); syncCutUI(preset, offset); syncMarkerClip();
+  if (fly) flyToCut();
+}
+/* Camera nhìn vào mặt cắt từ phía bị cắt bỏ */
+function flyToCut() {
+  const p = clipper.pose(); if (!p) return;
+  state.view = null; EPUI.setActiveView(null);
+  flyCam(() => ({ target: p.p.clone().lerp(model.center, 0.5), dir: p.n.clone().negate(), dist: stage.fitDistance() * 0.82 }));
+}
+/* Marker không bị cắt nên nếu nằm phía bị cắt bỏ sẽ lơ lửng ngoài tim, còn nếu chìm sâu sau mặt cắt tô đặc thì không thấy.
+   Mặt cắt có cờ snap (ngang gốc ĐM chủ): luôn dịch mặt phẳng qua vị trí đang chọn. Mặt cắt khác: chỉ dịch khi marker bị cắt bỏ. */
+function snapCutToSite(pos) {
+  const d = clipper.distanceTo(pos);
+  if (d == null || !(clipper.snaps || d < 0.05)) return;
+  const v = clipper.snapTo(pos);
+  const s = $('#cut-slider'); if (s && v != null) s.value = String(Math.round(v * 100));
+}
+/* Mặt cắt có cờ snap: marker bị cắt bỏ cùng mô (không lơ lửng ngoài tim); vị trí đang chọn luôn nằm trên mặt cắt nên không bị cắt */
+function syncMarkerClip() {
+  const on = clipper.active && clipper.snaps;
+  for (const [n, k] of Object.entries(model.markers)) {
+    const planes = on && n !== state.siteId ? [clipper.plane] : null;
+    for (const m of [k.mat, k.ghostMat, k.haloMat]) { if ((m.clippingPlanes || null) !== planes) { m.clippingPlanes = planes; m.needsUpdate = true; } }
   }
+  stage.requestRender();
 }
 function setDoor(open) {
   state.door = !!open; model.setDoor(open); $('#ra-door').checked = !!open;
@@ -169,6 +188,8 @@ async function selectSite(markerId) {
   const pos = model.sitePosition(markerId), hint = SITE_HINTS[markerId] || {};
   const hasCam = !!s.camera, cs = cutSpec(s.cut);
   if (cs) applyCut(cs.preset, cs.offset, { fly: !hasCam });
+  else if (clipper.active) snapCutToSite(pos);
+  syncMarkerClip();
   if (s.door != null) setDoor(!!s.door); else if (!cs && hint.door) setDoor(true);
   if (hasCam) { applyCamera(s.camera); return; }
   if (cs) return;
@@ -179,10 +200,17 @@ async function selectSite(markerId) {
   flyCam(() => ({ target, dir, dist: stage.fitDistance() * (hint.zoom || 0.73) }));
   if (v || hint.dir) { state.view = v ? hint.view : null; EPUI.setActiveView(state.view); }
 }
+/* Khung nhìn của thủ thuật: camera JSON, rồi (nếu có mặt cắt mặc định) camera bay tới nhìn mặt cắt, giống lúc mới chọn thủ thuật */
+function showProcedureView() {
+  const c = state.content.get(state.procId);
+  if (!c || !c.data) { placeDefault(false); return; }
+  applyCamera(c.data.camera);
+  const cs = cutSpec(c.data.cut);
+  if (cs) applyCut(cs.preset, cs.offset); else applyCut('none', 0.5, { fly: false });
+}
 function backToProcedure() {
   state.siteId = null; model.selectSite(null);
-  const c = state.content.get(state.procId);
-  if (c && c.data) { applyCamera(c.data.camera); const cs = cutSpec(c.data.cut); if (cs) applyCut(cs.preset, cs.offset, { fly: false }); else applyCut('none', 0.5, { fly: false }); setDoor(false); }
+  setDoor(false); showProcedureView();
 }
 
 /* ---------- Bảng nội dung che đáy khung 3D (điện thoại) ---------- */
@@ -208,7 +236,9 @@ function wire() {
   on('autorotate', ({ on: v }) => { stage.controls.autoRotate = v; stage.requestRender(); });
   on('reset-view', () => {
     const c = state.content.get(state.procId);
-    if (c && c.data && c.data.camera) applyCamera(c.data.camera); else placeDefault(false);
+    if (!c || !c.data) { placeDefault(false); return; }
+    applyCamera(c.data.camera);
+    if (clipper.active) flyToCut();       /* đang có mặt cắt: "Đặt lại" đưa camera về nhìn vào mặt cắt như lúc mới chọn thủ thuật */
   });
   on('cut', ({ preset }) => applyCut(preset));
   on('cut-offset', ({ value }) => clipper.setOffset(value));

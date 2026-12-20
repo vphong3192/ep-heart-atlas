@@ -38,7 +38,10 @@ export const CUTS = {
   'four-chamber': { n: new THREE.Vector3(-0.16, -0.78, -0.57).normalize(), p: new THREE.Vector3(-0.55, -0.6, -0.2), range: 7, label: 'Bốn buồng' },
   'short-axis':   { n: new THREE.Vector3(0.505, -0.778, 0.375).normalize(), p: new THREE.Vector3(2.4, -1.9, 0.2), range: 8, label: 'Trục ngắn' },
   'transseptal':  { n: new THREE.Vector3(0.75, 0.0, -0.66).normalize(), p: new THREE.Vector3(-1.7, 0.8, -1.6), range: 7, label: 'Qua vách liên nhĩ' },
-  'cti':          { n: new THREE.Vector3(1, 0, 0), p: new THREE.Vector3(-3.1, 0, 0), range: 6, label: 'Dọc qua CTI' }
+  'cti':          { n: new THREE.Vector3(1, 0, 0), p: new THREE.Vector3(-3.1, 0, 0), range: 6, label: 'Dọc qua CTI' },
+  /* Ngang qua các xoang Valsalva, nhìn từ trên xuống: thấy trọn ba xoang ĐM chủ, RVOT, xoang ĐM phổi, AMC cùng một mặt phẳng.
+     snap: khi chọn một vị trí triệt đốt, mặt phẳng tự dịch để đi qua vị trí đó (marker nằm trên mặt cắt, không lơ lửng, không chìm). */
+  'aortic-root':  { n: new THREE.Vector3(0, -0.94, -0.33).normalize(), p: new THREE.Vector3(0, 1.55, 0.4), range: 5, label: 'Ngang gốc ĐM chủ', snap: true }
 };
 
 /* Cấu trúc lân cận ngoài tim: ẩn mặc định, chỉ hiện khi thủ thuật đang chọn cần cảnh báo (hoặc người dùng bật ở Lớp) */

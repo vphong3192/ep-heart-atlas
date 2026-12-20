@@ -56,6 +56,18 @@ export function deriveCuts(meshes) {
     out['short-axis'] = { ...out['short-axis'], n: axis.clone(), p: mv.clone().lerp(apex, 0.4) };
   }
 
+  if (has('aortic_cusp_left', 'aortic_cusp_right', 'aortic_cusp_non', 'aortic_root')) {
+    /* Ngang gốc ĐM chủ: trục gốc = từ tâm ba xoang Valsalva tới tâm gốc ĐM chủ; giữ phía dưới (thất), camera nhìn từ trên xuống.
+       Mặt phẳng nằm cao hơn tâm các xoang 0,85 cm dọc trục để cắt qua phần giữa-trên của xoang, RVOT và xoang ĐM phổi. */
+    const c3 = centreOf(m.aortic_cusp_left).add(centreOf(m.aortic_cusp_right)).add(centreOf(m.aortic_cusp_non)).multiplyScalar(1 / 3);
+    const axis = centreOf(m.aortic_root).sub(c3);
+    if (axis.lengthSq() > 1e-6) {
+      axis.normalize();
+      out['aortic-root'] = { ...out['aortic-root'], n: axis.clone().negate(), p: c3.clone().addScaledVector(axis, 0.85) };
+      Object.assign(anchors, { AO_SINUS_C: c3, AO_AXIS: axis });
+    }
+  }
+
   if (has('right_atrium', 'left_atrium')) {
     const ra = centreOf(m.right_atrium), la = centreOf(m.left_atrium);
     const n = la.clone().sub(ra).normalize();

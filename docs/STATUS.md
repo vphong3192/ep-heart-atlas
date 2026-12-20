@@ -40,6 +40,7 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
 | Hình ngoài Atlas `sites[].extra_figures` (`file`, `title_original`, `caption_original`, `note_vi`, `credit`): nguyên vẹn, chú thích gốc + ghi chú dự án tách riêng + dòng nguồn có liên kết | xong (D, 2026-12-20, theo yêu cầu B4) |
 | AF nhìn từ sau trên điện thoại: thực quản/thần kinh hoành mờ hẳn khi chắn tim; nhãn không chồng nhau, không che marker đỏ | xong (D, 2026-12-20, theo B3) |
+| Sửa PVC đường ra trên điện thoại (2026-12-20): mặt cắt mặc định "trục ngắn" giữ phía mỏm nên cắt mất gốc ĐM chủ/RVOT, marker (không bị cắt) lơ lửng. Thêm mặt cắt `aortic-root` "Ngang gốc ĐM chủ" (nhìn từ trên xuống, thấy ba xoang Valsalva, RVOT, xoang ĐM phổi, AMC); cờ `snap`: chọn vị trí thì mặt phẳng tự dịch qua vị trí đó, marker khác bị cắt cùng mô. "Quay lại"/"Đặt lại" đưa camera về nhìn vào mặt cắt như lúc mới chọn thủ thuật | xong (D); `smoke.mjs` thêm 4 mục |
 | Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt (2026-12-20), xem `docs/test-report-v1.md` |
 | Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
@@ -87,7 +88,11 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Chú giải 3D thu gọn sẵn (bấm nút "Chú giải" ở góc dưới trái để mở), không còn che góc dưới phải của tim.
 - `.atlas-note` có kiểu riêng (vạch trái navy 2 px) để tách khỏi chú thích gốc.
 
-## Yêu cầu của D cho luồng B
+## Yêu cầu của D cho luồng B (PVC đường ra)
+- `outflow_pvc.json`: đã đổi `"cut": "short-axis"` → `"aortic-root"` trong PR này (một dòng, ngoài phạm vi D; B xem lại). PR #24 (B) tách thành `pvc_rvot` và `pvc_non_rvot` cũng đang để `"cut": "short-axis"`: **đổi cả hai thành `"aortic-root"`** sau khi PR D này merge (mặt cắt trục ngắn giữ phía mỏm, cắt mất RVOT và gốc ĐM chủ). Nếu merge #24 trước thì hai mục tạm không có mặt cắt (preset lạ → không cắt, marker nằm kín trong tim).
+- `docs/ui-spec.md` (F): thêm giá trị `aortic-root` vào danh sách `input[name="cut"]` và sự kiện `ep:cut`; D đã thêm radio "Ngang gốc ĐM chủ" vào `index.html`.
+
+## Yêu cầu của D cho luồng B (cũ)
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
 - Thêm `content/procedures/manifest.json` dạng `{"procedures": ["avnrt", "cti_flutter"]}` để app chỉ nạp file có thật.
 - Dạng dữ liệu app chấp nhận: `camera` = `"rao30"|"lao45"|"ap"` hoặc `{view, azimuth, elevation, dist, target}`; `cut` = `"four-chamber"|"short-axis"|"transseptal"|"cti"` hoặc `{preset, offset}`; `tips[]`/`pitfalls[]`/`refs[]` = chuỗi hoặc `{text, source, cite}`; `sites[].atlas` = mã hình (vd. `fig_2-19`); trường tùy chọn của vị trí: `name` (tên ngắn trong danh sách), `camera`, `cut`, `door` (true: mở cửa nhĩ phải).

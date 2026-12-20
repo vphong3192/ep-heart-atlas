@@ -111,7 +111,7 @@ const nonBlank = async (page) => {
   /* Mặt cắt */
   await page.click('#btn-cut');
   let sBefore = await page.locator('#canvas-mount').screenshot();
-  for (const preset of ['four-chamber', 'short-axis', 'transseptal', 'cti']) {
+  for (const preset of ['four-chamber', 'short-axis', 'transseptal', 'cti', 'aortic-root']) {
     await page.click(`input[name="cut"][value="${preset}"]`); await settle(page, 1500);
     const st = await page.evaluate(() => ({ a: window.EP.clipper.active, p: window.EP.clipper.preset, caps: window.EP.scene ? 0 : 0 }));
     const s = await page.locator('#canvas-mount').screenshot();
@@ -144,6 +144,16 @@ const nonBlank = async (page) => {
   ok('PC: mở thành tự do nhĩ phải dạng cánh cửa', await page.evaluate(() => Math.abs(window.EP.model.meshes.ra_free_wall.rotation.y) > 1.2));
   await page.screenshot({ path: `${shots}/d-pc-4-lop-canh-cua.png` });
   await page.uncheck('#ra-door');
+  /* Mặt cắt ngang gốc ĐM chủ (snap): chọn vị trí → mặt phẳng đi qua marker; marker khác bị cắt cùng mô; bỏ chọn → marker lại thấy */
+  await page.click('#btn-cut');
+  await page.click('input[name="cut"][value="aortic-root"]'); await settle(page, 1200);
+  await page.evaluate(() => document.querySelector('#site-list [data-site="site_avnrt_slow"]').click()); await settle(page, 1800);
+  const sn = await page.evaluate(() => { const E = window.EP, k = E.model.markers;
+    return { d: E.clipper.distanceTo(E.model.sitePosition('site_avnrt_slow')), selClip: !!k.site_avnrt_slow.mat.clippingPlanes, otherClip: !!k.site_avnrt_left_slow.mat.clippingPlanes, slider: +document.querySelector('#cut-slider').value }; });
+  ok('PC: mặt cắt snap đi qua vị trí đang chọn', Math.abs(sn.d - 0.1) < 0.02, `khoảng cách ${sn.d}`);
+  ok('PC: mặt cắt snap: vị trí chọn không bị cắt, marker khác bị cắt cùng mô', !sn.selClip && sn.otherClip, '');
+  await page.click('#btn-back'); await settle(page, 1500);
+  ok('PC: quay lại thủ thuật → marker hết bị cắt (mặt cắt mặc định không snap)', await page.evaluate(() => !window.EP.model.markers.site_avnrt_left_slow.mat.clippingPlanes));
   ok('PC: console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
   await ctx.close();
 }
