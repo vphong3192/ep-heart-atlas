@@ -2,13 +2,14 @@
 
 Luồng C, 2026-12-20. Bản rà soát trên `main` (commit fcbfe90). Trạng thái nội dung: `draft`. Không sửa file nội dung; mọi đề xuất sửa nằm ở cột cuối để luồng B áp dụng sau khi anh duyệt.
 
-**Kết luận ngắn:** không có nhận định sai. Số liệu và trích dẫn khớp nguồn (đối chiếu PubMed và chú thích Atlas). Có 3 chỗ cần sửa (A8, A10, A15; hai chỗ sau là diễn đạt mạnh hơn nguồn hoặc thiếu ngữ cảnh) và 1 chỗ cần anh quyết định về giải phẫu: nút nhĩ thất "thượng tâm mạc, nằm trong mỡ" (A8). Hai tip "kinh nghiệm" không có tài liệu để đối chiếu.
+**Kết luận ngắn:** không có nhận định sai. Số liệu và trích dẫn khớp nguồn (đối chiếu PubMed và chú thích Atlas). Có 3 chỗ cần sửa (A8, A10, A15; hai chỗ sau là diễn đạt mạnh hơn nguồn hoặc thiếu ngữ cảnh) và 1 chỗ về giải phẫu nút nhĩ thất (A8) mà anh đã quyết định viết lại cho tường minh. Hai tip "kinh nghiệm" không có tài liệu để đối chiếu; anh quyết giữ. Hai tip "kinh nghiệm" không có tài liệu để đối chiếu.
 
 **Cách làm:** (1) chú thích Atlas (`caption_full` trong `atlas/atlas-index.json`) cho 10 hình được dẫn; (2) abstract PubMed cho 7 bài trong `refs` (mã PMID khớp, tác giả, tạp chí, năm, tập, trang đều khớp); chưa đọc toàn văn các bài này. Nhãn: **ĐÚNG**, **CẦN SỬA**, **[CHƯA KIỂM CHỨNG]**.
 
-## Việc anh cần quyết
-1. **A8:** giữ hay đổi câu "nút nhĩ thất nằm trong mỡ của không gian tháp dưới". Atlas nói *động mạch nuôi nút* nằm trong mỡ đó; nút được Atlas gọi là cấu trúc thượng tâm mạc, khác mô tả kinh điển. Cần một nguồn thứ hai nếu giữ.
-2. **A13:** hai tip "kinh nghiệm" của anh về lái catheter (tìm His rồi kéo xuống): giữ, rút gọn hay bỏ, theo định hướng "hiểu giải phẫu". Cũng lưu ý tip ghi LAO 30° trong khi nút góc chiếu của app là LAO 45°.
+## Quyết định của chủ dự án (2026-12-20)
+1. **A8:** giữ ý, viết lại cho tường minh (câu cũ tối nghĩa trong tiếng Việt). Đề xuất câu thay thế, bám sát Atlas 2-19, 2-29, 2-31: "Khi bỏ thành nhĩ phải ở sàn tam giác Koch sẽ thấy nút nhĩ thất và động mạch nuôi nút; Atlas gọi chúng là cấu trúc thượng tâm mạc. Mỡ thượng tâm mạc của không gian tháp dưới chèn từ góc dưới vách tim (inferior crux) về phía thân sợi trung tâm và chứa động mạch nuôi nút." Áp dụng cho cả `anatomy` và cạm bẫy thứ 3. Vẫn chưa có nguồn thứ hai cho ý "nút ở thượng tâm mạc", nên giữ cụm "Atlas gọi".
+2. **A13:** giữ hai tip kinh nghiệm (không đổi).
+3. **Tiền đình:** giữ cách dịch "tiền đình" (vestibule); không đổi.
 
 ## Bảng nhận định
 
@@ -26,7 +27,7 @@ Luồng C, 2026-12-20. Bản rà soát trên `main` (commit fcbfe90). Trạng th
 | A5 | Dây chằng Todaro là dải sợi dưới nội mạc từ van Eustachian tới thân sợi trung tâm | ĐÚNG | Atlas 2-19 | Không. |
 | A6 | Tam giác không phẳng mà cong, có sàn đỉnh và sàn trong | ĐÚNG | Atlas 2-20 ("apical and medial floor") | Không. |
 | A7 | Nút nhĩ thất nằm dưới và sau vách màng | ĐÚNG | Atlas 2-20, 1-13 | Không. |
-| A8 | "Nút và động mạch nuôi nút là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác" (có lặp lại ở pitfall thứ 3) | **CẦN SỬA** + **[CHƯA KIỂM CHỨNG]** | Atlas 2-19: nút và động mạch nuôi nút "là cấu trúc thượng tâm mạc". Atlas 2-29, 2-31: mỡ không gian tháp dưới *có chứa động mạch nuôi nút*. Atlas không viết nút nằm trong mỡ. Mô tả "nút ở thượng tâm mạc" khác cách mô tả quen thuộc (nút gọn ở đỉnh tam giác Koch, phía nội mạc nhĩ phải); chưa tìm được nguồn thứ hai trong lượt rà này. | Tách hai ý: "Theo Atlas, nút và động mạch nuôi nút được xem là cấu trúc thượng tâm mạc" và "mỡ của không gian tháp dưới chứa động mạch nuôi nút". Bỏ "nút nằm trong mỡ". Nếu anh muốn giữ ý nút ở thượng tâm mạc: cần tài liệu giải phẫu nút nhĩ thất (ví dụ các mô tả của nhóm Anderson/Sánchez-Quintana), luồng C sẽ tìm khi anh yêu cầu. |
+| A8 | "Nút và động mạch nuôi nút là cấu trúc thượng tâm mạc, nằm trong mỡ của không gian tháp dưới sát sàn tam giác" (có lặp lại ở pitfall thứ 3) | **CẦN SỬA** + **[CHƯA KIỂM CHỨNG]** | Atlas 2-19: nút và động mạch nuôi nút "là cấu trúc thượng tâm mạc". Atlas 2-29, 2-31: mỡ không gian tháp dưới *có chứa động mạch nuôi nút*. Atlas không viết nút nằm trong mỡ. Mô tả "nút ở thượng tâm mạc" khác cách mô tả quen thuộc (nút gọn ở đỉnh tam giác Koch, phía nội mạc nhĩ phải); chưa tìm được nguồn thứ hai trong lượt rà này. | **Đã chốt: viết lại.** Dùng câu thay thế ở mục "Quyết định của chủ dự án". Bỏ "nút nằm trong mỡ". Nguồn thứ hai về nút ở thượng tâm mạc vẫn chưa có; luồng C tìm khi anh yêu cầu. |
 | A9 | Vùng hoạt hoá nhĩ sớm nhất qua đường chậm nằm trước lỗ xoang vành; đầu vào nhĩ–nút dạng dải | ĐÚNG | Atlas 2-22 (các vùng này là nối nhĩ–nút chứ chưa phải vị trí thật của đường; dạng dải, không phải sợi riêng) | Có thể thêm nửa câu: "đây là nối nhĩ–nút, không phải vị trí thật của đường chậm". |
 | A10 | "Đường nhanh có điểm hoạt hoá nhĩ sớm nhất ngay sau bó His" | **CẦN SỬA** (nhẹ) | Atlas 2-22: vùng hoạt hoá nhĩ sớm nhất *ngược dòng* của đường nhanh *theo truyền thống*, trong AVNRT thường gặp, ở nhĩ phải ngay sau bó His. | Thêm "ngược dòng, trong AVNRT thường gặp, theo mô tả truyền thống" để câu không bị đọc thành vị trí giải phẫu của đường nhanh. |
 | A11 | Phần kéo dài sau bên phải của nút gặp ở 20/21 tim, dài trung bình 4,4 mm (độ lệch chuẩn 2,0), có thể tới mức lỗ xoang vành; các tác giả giả thuyết liên quan đường chậm | ĐÚNG | Inoue 1998 (PMID 9445172): 20/21; 16/20 tới mức lỗ xoang vành, 7 vượt qua; 4,4 ± 2,0 mm; "tempting to speculate" liên quan đường chậm. Abstract có đính chính (Circulation 1998;97:1216), nội dung đính chính chưa kiểm tra. | Nên nêu cụ thể "16/20 tim đến mức lỗ xoang vành". Kiểm tra đính chính khi có toàn văn. |
@@ -35,7 +36,7 @@ Luồng C, 2026-12-20. Bản rà soát trên `main` (commit fcbfe90). Trạng th
 ### Tip và cạm bẫy của `site_avnrt_slow`
 | # | Nhận định | Kết luận | Nguồn | Đề xuất sửa |
 |---|---|---|---|---|
-| A13 | Tip 1–2 (kinh nghiệm): tìm vị trí His ở RAO 30° và LAO 30°, đánh dấu His; từ His quặp nhẹ catheter rồi kéo xuống dưới và ra sau | [CHƯA KIỂM CHỨNG] (kinh nghiệm của chủ dự án, không có tài liệu để đối chiếu) | Không có | Anh quyết định giữ/rút gọn/bỏ (xem trên). Nếu giữ, ghi LAO theo góc nút của app (45°) hoặc nêu rõ 30° là thói quen của anh. |
+| A13 | Tip 1–2 (kinh nghiệm): tìm vị trí His ở RAO 30° và LAO 30°, đánh dấu His; từ His quặp nhẹ catheter rồi kéo xuống dưới và ra sau | [CHƯA KIỂM CHỨNG] (kinh nghiệm của chủ dự án, không có tài liệu để đối chiếu) | Không có | **Đã chốt: giữ.** Luồng B cân nhắc ghi rõ LAO 30° là thói quen của chủ dự án (nút góc chiếu của app là LAO 45°). |
 | A14 | Tip 3: nhắm A/V khoảng 1:3–4 ở eo vách ngay trước lỗ xoang vành | ĐÚNG | Atlas 2-20 | Trùng `approach`; bỏ một trong hai. |
 | A15 | Tip 4: "Không đốt ở hoặc cao hơn mức mái xoang vành, vì có thể tổn thương sợi đường nhanh" | **CẦN SỬA** (nhẹ) | Atlas 2-20: đốt ở hoặc trên mái xoang vành "tăng nguy cơ" tổn thương sợi đường nhanh | Viết thành nhận định giải phẫu ("đốt ở hoặc trên mái xoang vành làm tăng nguy cơ tổn thương…") thay vì mệnh lệnh; trùng cạm bẫy thứ 2, nên giữ ở cạm bẫy và bỏ tip. |
 | A16 | Cạm bẫy 1: nút nằm dưới và sau vách màng; bó His xuyên thân sợi trung tâm | ĐÚNG | Atlas 5-5, 2-20 | Không. |

@@ -2,21 +2,22 @@
 
 Luồng C, 2026-12-20. Bản rà soát trên `main` (commit fcbfe90). Trạng thái nội dung: `draft`, 9 vị trí. Không sửa file nội dung; đề xuất sửa nằm ở cột cuối để luồng B2 áp dụng sau khi anh duyệt.
 
-**Kết luận ngắn:** không có nhận định sai. Toàn bộ số liệu giải phẫu từ Cheung 2019 khớp toàn văn; số liệu từ Atlas khớp chú thích; số liệu từ 8 bài khác khớp abstract PubMed. Các tiêu chí ECG: 8/10 có nguồn độc lập hoặc nguồn gốc rõ; 2 tiêu chí chỉ có Atlas làm nguồn và đang để **[CHƯA KIỂM CHỨNG]** (mục E9, E10). Cần sửa 13 chỗ (đánh dấu **CẦN SỬA** trong bảng): phần lớn là diễn đạt mạnh hơn nguồn hoặc thiếu ngữ cảnh, kèm 2 chỗ nhãn nội bộ lọt vào văn bản hiển thị (O0.5), 1 chỗ thiếu cảnh báo an toàn (O2.6) và 1 vấn đề thuật ngữ "xoang vành" dùng cho cả xoang ĐM chủ lẫn xoang vành (CS).
+**Kết luận ngắn:** không có nhận định sai. Toàn bộ số liệu giải phẫu từ Cheung 2019 khớp toàn văn; số liệu từ Atlas khớp chú thích; số liệu từ 8 bài khác khớp abstract PubMed. Các tiêu chí ECG: 8/10 có nguồn độc lập hoặc nguồn gốc rõ; 2 tiêu chí chỉ có Atlas làm nguồn và đang để **[CHƯA KIỂM CHỨNG]** (mục E9, E10). Cần sửa 13 chỗ (đánh dấu **CẦN SỬA** trong bảng): phần lớn là diễn đạt mạnh hơn nguồn hoặc thiếu ngữ cảnh, kèm 2 chỗ nhãn nội bộ lọt vào văn bản hiển thị (O0.5), 1 chỗ thiếu cảnh báo an toàn (O2.6) và 1 vấn đề thuật ngữ "xoang vành" (đã chốt: đổi sang "xoang Valsalva lá vành…", xem trên).
 
 **Cách làm:** (1) chú thích Atlas của 54 hình được dẫn; (2) toàn văn Cheung 2019 (bản PDF anh gửi); (3) abstract PubMed cho 8 bài còn lại trong `refs` (PMID, tác giả, tạp chí, năm, tập, trang khớp; Yamada 2016 là bài không có số trang, chỉ mã e004202) và 5 bài tìm thêm để đối chiếu ECG (Lin 2008, Liao 2021, Zhao 2022, Clark 2020, Liu 2016). Chưa đọc toàn văn Yamada 2008/2010/2016/2017, Ouyang 2002, Zhang 2016/2019, Benhayon 2017. Cheung 2019 có đính chính (JACC CEP 2019;5(4):535, PMID 31000115); nội dung đính chính không đọc được qua PubMed, chưa kiểm tra. Nhãn: **ĐÚNG**, **CẦN SỬA**, **[CHƯA KIỂM CHỨNG]**.
 
-## Việc anh cần quyết
-1. **O0.3 (thuật ngữ):** "xoang vành" đang chỉ cả xoang ĐM chủ (LCC, RCC, NCC) trong bài này lẫn xoang vành (coronary sinus, CS) trong AVNRT và CTI ("lỗ xoang vành"). Fellow dễ nhầm. Đề xuất đổi bài PVC sang "xoang Valsalva vành trái / phải / không vành" (hoặc "xoang ĐM chủ vành trái…"); giữ "xoang vành" riêng cho CS. Đây là thuật ngữ anh đã chốt cho CS nên cần anh chọn.
-2. **E9, E10 (ECG):** hai tiêu chí chỉ có Atlas làm nguồn: (a) PVC phân nhánh trái và cơ nhú trùng lặp, QRS rộng và RBBB không điển hình gợi ý cơ nhú; (b) mô tả R đồng pha cho rìa van hai lá của LV summit. Giữ kèm nhãn "theo Atlas" hay tìm tài liệu thứ hai (luồng C làm khi anh yêu cầu).
-3. **O-AMC:** tiêu đề vị trí AMC kết luận "VA gọi là từ AMC thường xuất phát từ cơ kế cận ở mỏm lỗ trái". Atlas chỉ nói vùng này trước đây gọi là AMC, còn AMC thật là màn sợi; câu "nguồn nằm ở cơ kế cận" là suy luận hợp lý nhưng chưa có câu nguyên văn. Anh duyệt cách diễn đạt.
+## Quyết định của chủ dự án (2026-12-20)
+1. **O0.3 (thuật ngữ):** xoang động mạch chủ dịch là "xoang Valsalva lá vành trái / lá vành phải / lá không vành" (viết tắt giữ LCC, RCC, NCC); "xoang vành" chỉ còn dành cho coronary sinus (CS). Luồng B2 đổi toàn bộ bài PVC và cập nhật `content/glossary.md` (dòng 29). Lưu ý: "xoang phổi trái kề / phải kề" giữ nguyên.
+2. **O7.4 (AMC):** anh chưa chọn cách diễn đạt, đề xuất của luồng C ở bảng giữ nguyên chờ anh xem khi B2 sửa.
+3. **E9, E10 (ECG):** giữ kèm nhãn "theo Atlas" (chưa tìm nguồn thứ hai).
+4. **Tiền đình:** giữ cách dịch "tiền đình".
 
 ## O0. Phần chung
 | # | Nhận định | Kết luận | Nguồn | Đề xuất sửa |
 |---|---|---|---|---|
 | O0.1 | PVC đường ra có trục dưới (R dương ở II, III, aVF) | ĐÚNG | Kiến thức chuẩn; Yamada 2008 (PMID 18598894) tuyển chọn "inferior QRS-axis" | Không. |
 | O0.2 | RVOT nằm trước và trái gốc ĐM chủ, hai đường ra bắt chéo nhau nên ECG có thể giống nhau | ĐÚNG | Atlas 1-24 (giải phẫu). ECG giống nhau: Ouyang 2002 (PMID 11823089) "QRS morphology similar to RVOT"; Zhang 2016 (PMID 25957038) ĐM phổi "indistinguishable from RVOT" | Không. |
-| O0.3 | Dùng "xoang vành" cho xoang ĐM chủ (LCC, RCC, NCC) | **CẦN SỬA** (thuật ngữ) | `content/glossary.md` dòng 29 so với dòng 12 ("lỗ xoang vành" = CS). Atlas dùng "left coronary aortic sinus". | Xem "Việc anh cần quyết" 1. |
+| O0.3 | Dùng "xoang vành" cho xoang ĐM chủ (LCC, RCC, NCC) | **CẦN SỬA** (thuật ngữ) | `content/glossary.md` dòng 29 so với dòng 12 ("lỗ xoang vành" = CS). Atlas dùng "left coronary aortic sinus". | **Đã chốt**: đổi sang "xoang Valsalva lá vành trái / lá vành phải / lá không vành" (xem "Quyết định của chủ dự án"). |
 | O0.4 | Văn bản nhắc hình nhưng `atlas[]` của vị trí không có: RVOT (3-18, 3-28), LCC–RCC (3-10, 5-29), LV summit (5-2), phân nhánh trái (5-4, 5-15) | **CẦN SỬA** (nhất quán) | So khớp tự động văn bản với `atlas[]` | Thêm các mã hình vào `atlas[]` hoặc bỏ dẫn chiếu. |
 | O0.5 | Nhãn nội bộ nằm trong văn bản hiển thị: pitfall xoang phổi có "(Zhang 2016, chỉ đọc abstract)"; `anatomy` bó nhánh trái có "marker 3D đặt ở gốc bó nhánh trái… đại diện cho cả hệ phân nhánh" | **CẦN SỬA** | Rà văn bản | Bỏ "chỉ đọc abstract" (ghi ở tài liệu nội bộ). Câu về marker chuyển sang chú thích giao diện hoặc `docs/`, không để trong nội dung giải phẫu. |
 

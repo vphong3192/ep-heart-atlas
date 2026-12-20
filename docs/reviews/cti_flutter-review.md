@@ -6,9 +6,8 @@ Luồng C, 2026-12-20. Bản rà soát trên `main` (commit fcbfe90). Trạng th
 
 **Cách làm:** (1) chú thích Atlas cho 5 hình được dẫn (2-15, 2-16, 2-17, 2-18, 2-36); (2) abstract PubMed cho 4 bài trong `refs` (PMID, DOI, tác giả, tạp chí, năm, tập, trang đều khớp); chưa đọc toàn văn các bài này. Nhãn: **ĐÚNG**, **CẦN SỬA**, **[CHƯA KIỂM CHỨNG]**.
 
-## Việc anh cần quyết
-1. **C12:** tip về điện thế tách đôi và vị trí chấm dứt cuồng nhĩ là kiến thức điện đồ, không phải giải phẫu. Giữ hay bỏ theo định hướng "hiểu giải phẫu".
-2. Thêm tên hướng vòng vào (ngược chiều kim đồng hồ ở cuồng nhĩ điển hình thường gặp) vào tổng quan hay không: Atlas 2-15 dùng "common typical (counterclockwise)". Hiện JSON không nêu hướng; không phải lỗi.
+## Quyết định của chủ dự án (2026-12-20)
+- Anh chỉ phản hồi các mục của AVNRT và PVC; mục CTI chưa có quyết định riêng. Cách dịch "tiền đình" giữ nguyên. Hai việc còn mở: C12 (tip điện thế tách đôi: giữ hay bỏ; nếu giữ thì viết lại cho rõ như đề xuất) và có nêu hướng vòng vào ngược chiều kim đồng hồ ở tổng quan hay không.
 
 ## Bảng nhận định
 
