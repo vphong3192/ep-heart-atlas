@@ -127,3 +127,7 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 ## Câu hỏi cho chủ dự án
 - Đã thêm 2 tip `source: "kinh nghiệm"` của anh P (tìm His bằng catheter đốt ở RAO 30°/LAO 30°, rồi quặp nhẹ và kéo xuống, ra sau) vào `site_avnrt_slow`. Cần luồng C ghi nhận đây là kinh nghiệm, không phải tài liệu.
 
+## Luồng C – rà soát (2026-12-20)
+- Đã rà soát `avnrt`, `cti_flutter`, `outflow_pvc` (trạng thái `draft`) trên `main`: `docs/reviews/avnrt-review.md`, `docs/reviews/cti_flutter-review.md`, `docs/reviews/outflow_pvc-review.md`. Mỗi file có bảng nhận định | kết luận | nguồn | đề xuất sửa, kèm mục "Việc anh cần quyết".
+- Kết quả: không có nhận định sai; số liệu khớp Atlas, PubMed và toàn văn Cheung 2019. Có chỗ cần sửa diễn đạt (AVNRT 3, CTI 1, PVC 13) và hai tiêu chí ECG còn **[CHƯA KIỂM CHỨNG]** (PVC phân nhánh vs cơ nhú; R đồng pha ở rìa hai lá của LV summit).
+- Luồng C không sửa file nội dung. Luồng B/B2 áp dụng đề xuất sau khi chủ dự án duyệt; chuyển `approved` chỉ khi chủ dự án xác nhận.
