@@ -149,8 +149,8 @@
     {
       "marker": "site_avnrt_left_slow",
       "title": "Đường chậm bên trái hiếm gặp được đốt từ vùng cạnh vách của tiền đình van hai lá",
-      "anatomy": "Đầu vào nhĩ trái lệch tâm, được mô tả như đường chậm bên trái ở gần mái CS, gặp hiếm. Mặt phẳng vòng van hai lá nằm ở phía nền so với mặt phẳng vòng van ba lá, nên thất trái nền đối diện sàn tam giác Koch. Vùng cạnh vách của tiền đình van hai lá này cũng được gọi là vùng đám rối hạch nhĩ trái sau trong, là đích của cardioneuroablation (triệt đốt thần kinh tim) trong chậm nhịp chức năng của nút nhĩ thất.",
-      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá, tức là từ nhĩ trái. Vì mặt phẳng van hai lá ở phía nền hơn van ba lá, có thể cần thành phần thất lớn hơn của điện đồ (Atlas, Hình 4-7). Đường vào nhĩ trái (xuyên vách hay ngược dòng động mạch chủ), sheath, curve catheter, năng lượng: [CHƯA KIỂM CHỨNG] không có trong nguồn đã tra; chỉ dựa vào Atlas, luồng C cần kiểm chứng thêm.",
+      "anatomy": "Đường chậm bên trái là đầu vào nhĩ trái lệch tâm, gặp hiếm, nằm gần mái xoang vành. Vòng van hai lá ở phía nền so với vòng van ba lá, nên thất trái nền đối diện sàn tam giác Koch.",
+      "approach": "Đốt từ vùng cạnh vách của tiền đình van hai lá (nhĩ trái); có thể cần thành phần thất lớn hơn của điện đồ. Đường vào, sheath, năng lượng: [CHƯA KIỂM CHỨNG] chỉ dựa Atlas, chưa có nguồn khác.",
       "tips": [
         {
           "text": "Vì vòng van hai lá nằm ở phía nền so với vòng van ba lá, có thể cần thành phần thất lớn hơn trong điện đồ khi đốt đường chậm bên trái.",
@@ -161,8 +161,7 @@
         }
       ],
       "pitfalls": [
-        "Atlas chỉ nêu đường chậm bên trái là trường hợp hiếm. Chỉ định và trình tự quyết định chọn đích này so với eo vách bên phải: [CHƯA KIỂM CHỨNG] cần nguồn.",
-        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, nên đốt ở đây có thể ảnh hưởng điều hoà thần kinh tự chủ của nút nhĩ thất (Atlas, Hình 4-7). Hậu quả lâm sàng: [CHƯA KIỂM CHỨNG]."
+        "Vùng này trùng với vùng đám rối hạch nhĩ trái sau trong, đích của cardioneuroablation (Atlas, Hình 4-7); tác động lên chức năng nút nhĩ thất: [CHƯA KIỂM CHỨNG]."
       ],
       "atlas": [
         "fig_4-7",

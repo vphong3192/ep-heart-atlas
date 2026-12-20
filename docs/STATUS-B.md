@@ -15,7 +15,9 @@ Cập nhật: 2026-12-20. Ghép vào `docs/STATUS.md` sau khi PR của F đượ
 - **A**: trong atlas-index, `fig_2-17` và `fig_2-18` gắn cấu trúc `right_phrenic_nerve` nhưng chú thích nguyên văn chỉ nói tới động mạch vành phải; nên đổi sang `rca`.
 - **C**: kiểm chứng các mục `[CHƯA KIỂM CHỨNG]` trong JSON (sheath, curve, năng lượng, đường vào, tiêu chuẩn block hai chiều, chỉ định đường chậm trái, mức khuyến cáo guideline) và các số liệu lấy từ abstract PubMed (Jackman 1992, Jentzer 1994, CYRANO 2010, Pothineni 2019).
 
+## Đã chốt với chủ dự án (2026-12-20)
+- Góc chiếu mặc định (AVNRT RAO 30°, CTI LAO 45°) OK. Giữ đường chậm trái nhưng chỉ nói sơ lược.
+- Đã thêm `content/procedures/manifest.json` cho D.
+
 ## Câu hỏi cho chủ dự án
-- Góc chiếu mặc định: AVNRT = RAO 30°, CTI = LAO 45° có phù hợp? [CẦN DUYỆT]
 - Đã thêm 2 tip `source: "kinh nghiệm"` của anh P (tìm His bằng catheter đốt ở RAO 30°/LAO 30°, rồi quặp nhẹ và kéo xuống, ra sau) vào `site_avnrt_slow`. Cần luồng C ghi nhận đây là kinh nghiệm, không phải tài liệu.
-- Có giữ vị trí đường chậm trái (hiếm, chỉ dựa Atlas) trong bản v1 không?
