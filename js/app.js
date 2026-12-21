@@ -7,8 +7,9 @@ import * as THREE from 'three';
 import { createStage } from './scene.js';
 import { loadModel } from './model.js';
 import { createClipper } from './clipping.js';
-import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC, TARGET_LABELS } from './config.js';
-import { loadProcedures, figuresFor, extraFiguresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
+import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC, TARGET_LABELS, RA_OPEN } from './config.js';
+import { loadProcedures, loadStructureTexts, figuresFor, extraFiguresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
+import { createOverview } from './overview.js';
 import { labelOf } from './labels-vi.js';
 
 const $ = (s, r) => (r || document).querySelector(s);
@@ -17,11 +18,11 @@ const PREVIEW = params.get('preview') === '1';
 const DIR = params.get('content') || CONTENT_DIR;
 const DEG = Math.PI / 180;
 
-const state = { procId: null, siteId: null, view: null, content: new Map(), door: false };
-let stage, model, clipper, lastFly = null;
+const state = { procId: null, siteId: null, view: null, content: new Map(), door: false, texts: new Map() };
+let stage, model, clipper, overview, lastFly = null;
 
 /* Mọi lệnh bay camera đi qua đây để có thể bay lại khi bảng nội dung đổi nấc (khung nhìn khả dụng thay đổi) */
-function flyCam(optsFn, instant = false) { lastFly = optsFn; stage.flyTo(optsFn(), instant); }
+function flyCam(optsFn, instant = false) { lastFly = optsFn; stage.flyTo(optsFn(), instant); if (overview && !instant) overview.markMoving(1100); }
 
 function fail(msg) {
   const p = $('#viewport-placeholder');
@@ -38,10 +39,16 @@ async function boot() {
   model = await loadModel(stage, { tryGlb: params.get('model') === 'glb' || (USE_GLB && params.get('model') !== 'proc') });
   clipper = createClipper(stage, model);
   model.onChange(() => { if (clipper.active) clipper.refresh(); });
-  window.EP = { stage, model, clipper, state, THREE };   /* tay nắm gỡ lỗi/kiểm thử */
+  overview = createOverview({
+    stage, model, clipper, flyCam, placeDefault,
+    getContent: () => state.content, getTexts: () => state.texts, setDanger,
+    setView: (v) => { state.view = v; EPUI.setActiveView(v); }
+  });
+  window.EP = { stage, model, clipper, state, THREE, overview };   /* tay nắm gỡ lỗi/kiểm thử */
 
   EPUI.renderLayers(model.layers());
   EPUI.setReady(true);
+  overview.renderList();
   placeDefault(true);
   wire();
   updateInset();
@@ -53,8 +60,13 @@ async function boot() {
     const c = state.content.get(p.id);
     return { id: p.id, name: p.name, sub: p.sub, number: p.number, draft: !!(PREVIEW && c && c.data && c.draft) };
   }), state.procId);
+  state.texts = await loadStructureTexts(DIR, PREVIEW, params.get('structures'));
   const first = params.get('procedure');
   if (first) selectProcedure(first, params.get('site'));
+  else if (params.get('structure')) {      /* mở thẳng một cấu trúc ở chế độ Tổng quan (kiểm thử, liên kết) */
+    if (params.get('peel')) overview.setPeel(Number(params.get('peel')), { fly: false });
+    overview.select(params.get('structure'), { fly: false });
+  } else if (params.get('peel')) overview.setPeel(Number(params.get('peel')));
   document.documentElement.dataset.sceneReady = 'true';
 }
 
@@ -95,6 +107,7 @@ function syncCutUI(preset, offset = 0.5) {
   s.value = String(Math.round(offset * 100));
   s.disabled = !preset || preset === 'none';
   const f = $('#cut-free'); f.checked = false;
+  EPUI.setCut(preset || 'none', offset);
 }
 function applyCut(preset, offset = 0.5, { fly = true } = {}) {
   if (!preset || preset === 'none' || !(model.cuts || CUTS)[preset]) { clipper.clear(); syncCutUI('none'); syncMarkerClip(); return; }
@@ -125,11 +138,12 @@ function syncMarkerClip() {
   stage.requestRender();
 }
 function setDoor(open) {
-  state.door = !!open; model.setDoor(open); $('#ra-door').checked = !!open;
+  state.door = !!open; model.setDoor(open); $('#ra-door').checked = !!open; EPUI.setDoor(!!open);
 }
 
 /* ---------- Thủ thuật / vị trí ---------- */
 function resetScene() {
+  overview.reset();
   model.setHighlight(null); model.setFocusDim(false); model.setLabels('danger', []); model.setSites([], null); setDanger(null); setDoor(false); applyCut('none', 0.5, { fly: false });
 }
 /* Viền + nhãn cấu trúc nguy hiểm theo thủ thuật; thực quản/thần kinh hoành hiện theo, đồng bộ lại bảng Lớp */
@@ -142,6 +156,7 @@ function selectProcedure(id, siteId) {
   state.procId = id; state.siteId = null;
   EPUI.selectProcedureItem(id);
   resetScene();
+  setTimeout(() => updateInset(true), 60);     /* thanh công cụ Tổng quan ẩn đi: trả lại đáy khung 3D */
   const c = state.content.get(id);
   const dz = c && c.visible && c.data && Array.isArray(c.data.danger) ? c.data.danger : DANGER_BY_PROC[id];
   setDanger(dz || null);
@@ -216,14 +231,31 @@ function backToProcedure() {
   setDoor(false); showProcedureView();
 }
 
-/* ---------- Bảng nội dung che đáy khung 3D (điện thoại) ---------- */
+/* ---------- Chế độ Tổng quan (mặc định): cảnh tim nguyên vẹn ---------- */
+function enterOverview() {
+  state.procId = null; state.siteId = null;
+  resetScene();
+  placeDefault(false);
+  setTimeout(() => updateInset(true), 60);
+}
+
+/* ---------- Bảng nội dung che đáy khung 3D ---------- */
 function updateInset(refly = false) {
-  const panel = $('#panel'), vp = $('#viewport'), tb = $('#toolbar');
+  const panel = $('#panel'), vp = $('#viewport'), tb = $('#toolbar'), tov = $('#toolbar-overview');
   let bottom = 0, top = 0;
-  if (panel && vp && !window.matchMedia('(min-width: 900px)').matches) {
-    const pr = panel.getBoundingClientRect(), vr = vp.getBoundingClientRect(), tr = tb.getBoundingClientRect();
-    bottom = panel.dataset.sheet === 'full' ? 0 : Math.max(0, vr.bottom - Math.max(pr.top, vr.top));
-    top = Math.max(0, tr.bottom - vr.top);
+  const desktop = window.matchMedia('(min-width: 900px)').matches;
+  if (panel && vp) {
+    const vr = vp.getBoundingClientRect();
+    if (!desktop) {
+      const pr = panel.getBoundingClientRect(), tr = tb.getBoundingClientRect();
+      bottom = panel.dataset.sheet === 'full' ? 0 : Math.max(0, vr.bottom - Math.max(pr.top, vr.top));
+      top = Math.max(0, tr.bottom - vr.top);
+    }
+    /* Chế độ Tổng quan: thanh công cụ cắt/mở/bóc lớp nằm cuối khung 3D (điện thoại: ngay trên bảng trượt), chừa chỗ để không che mỏm tim */
+    if (tov && $('#app').dataset.mode === 'overview') {
+      const r = tov.getBoundingClientRect();
+      if (r.height > 0 && tov.offsetParent) bottom = Math.max(bottom, Math.max(0, vr.bottom - r.top));
+    }
   }
   const changed = stage.setInsets(bottom, top);
   if (refly && changed && lastFly) stage.flyTo(lastFly(), false);
@@ -231,15 +263,20 @@ function updateInset(refly = false) {
 
 /* ---------- Gắn sự kiện ---------- */
 function wire() {
+  const inOverview = () => $('#app').dataset.mode === 'overview';
   const on = (n, f) => document.addEventListener('ep:' + n, (e) => f(e.detail));
   on('select-procedure', ({ id }) => selectProcedure(id));
+  on('overview', enterOverview);
+  on('select-structure', ({ id }) => overview.select(id));
+  on('back-to-overview', () => overview.deselect({ ui: false }));
+  on('peel', ({ step }) => overview.setPeel(step));
   on('select-site', ({ id }) => selectSite(id));
   on('back-to-procedure', backToProcedure);
   on('view', ({ view }) => { state.view = view; goView(view); });
-  on('autorotate', ({ on: v }) => { stage.controls.autoRotate = v; stage.requestRender(); });
+  on('autorotate', ({ on: v }) => { stage.controls.autoRotate = v; stage.requestRender(); overview.markMoving(v ? 0 : 1100); });
   on('reset-view', () => {
     const c = state.content.get(state.procId);
-    if (!c || !c.data) { placeDefault(false); return; }
+    if (!c || !c.data) { placeDefault(false); if (clipper.active) flyToCut(); return; }
     applyCamera(c.data.camera);
     if (clipper.active) flyToCut();       /* đang có mặt cắt: "Đặt lại" đưa camera về nhìn vào mặt cắt như lúc mới chọn thủ thuật */
   });
@@ -251,18 +288,25 @@ function wire() {
     if (opacity != null) model.setOpacity(id, opacity);
     clipper.refresh();
   });
-  on('door', ({ open }) => { state.door = open; model.setDoor(open); });
+  on('door', ({ open }) => {
+    state.door = open; model.setDoor(open);
+    /* Tổng quan: mở cửa thì nhìn từ bên phải bệnh nhân để thấy trong nhĩ phải; đóng cửa thì về AP (trừ khi đang có mặt cắt, hoặc đã bóc lớp) */
+    if (!inOverview() || clipper.active || overview.peelStep) return;
+    if (open) { flyCam(() => ({ target: new THREE.Vector3(...RA_OPEN.target), dir: new THREE.Vector3(...RA_OPEN.dir).normalize(), dist: stage.fitDistance() * RA_OPEN.zoom })); state.view = null; EPUI.setActiveView(null); }
+    else placeDefault(false);
+  });
   on('sheet', () => { updateInset(); setTimeout(() => updateInset(true), 380); });
   on('start', () => setTimeout(() => updateInset(true), 60));
   window.addEventListener('resize', () => setTimeout(() => updateInset(true), 80));
   window.matchMedia('(min-width: 900px)').addEventListener('change', () => updateInset(true));
   stage.onPick((ndc) => {
+    if (inOverview()) { overview.pick(ndc); return; }
     const n = model.pickSite(ndc);
     if (n && state.procId) {
       const li = document.querySelector(`#site-list [data-site="${n}"]`);
       if (li) li.click(); else selectSite(n);
     }
-  }, (ndc) => { stage.domElement.style.cursor = model.pickSite(ndc) ? 'pointer' : ''; });
+  }, (ndc) => { stage.domElement.style.cursor = (inOverview() ? overview.hover(ndc) : model.pickSite(ndc)) ? 'pointer' : ''; });
 }
 
 if (!window.EPUI) console.error('[EP] Thiếu window.EPUI: khối SHELL của index.html chưa chạy.');

@@ -117,7 +117,7 @@ function createModel(stage, built) {
   const names = Object.keys(meshes);
   const state = {};               /* name -> {highlighted, dimmed, visible, opacity} */
   let hasFocus = false, clipActive = false, dangerFocus = new Set();
-  let focusDim = false, labelMode = 'danger', targetSet = new Set();   /* focusDim: cấu trúc không liên quan mờ hẳn; labelMode: 'target' (khung nhìn thủ thuật) | 'danger' (đã chọn vị trí) */
+  let focusDim = false, focusDimAll = false, labelMode = 'danger', targetSet = new Set();   /* focusDim: cấu trúc không liên quan mờ hẳn; labelMode: 'target' (khung nhìn thủ thuật) | 'danger' (đã chọn vị trí) */
   const outlines = {}, labels = [], depthPass = {}, changeHooks = [];
 
   for (const n of names) {
@@ -218,8 +218,8 @@ function createModel(stage, built) {
   const opacityOf = (name) => {
     const s = state[name];
     /* Chế độ làm nổi: cấu trúc không liên quan mờ hẳn (không phụ thuộc camera); có mặt cắt thì không mờ quá FOCUS_DIM_CUT */
-    if (focusDim && hasFocus && s.dimmed && !NEIGHBOURS.includes(name) && roleFor(name) !== 'danger') {
-      const o = specOf(name, { dimmed: true }).opacity;
+    if (focusDim && hasFocus && s.dimmed && !NEIGHBOURS.includes(name) && (focusDimAll || roleFor(name) !== 'danger')) {
+      const o = roleFor(name) === 'danger' ? THEME.dim.opacity : specOf(name, { dimmed: true }).opacity;
       return (clipActive ? Math.max(o, FOCUS_DIM_CUT) : o) * s.opacity;
     }
     const plain = specOf(name, {}).opacity;
@@ -269,8 +269,9 @@ function createModel(stage, built) {
     /** Tính lại cấu trúc che khuất từ vị trí camera hiện tại (gọi khi camera dừng, cửa nhĩ phải mở/đóng xong) */
     updateOcclusion,
     onChange(f) { changeHooks.push(f); },
-    /** Cấu trúc không làm nổi mờ hẳn (khung nhìn thủ thuật). Tắt: chỉ làm mờ cấu trúc che khuất. */
-    setFocusDim(on) { focusDim = !!on; paintAll(); changeHooks.forEach((f) => f()); },
+    /** Cấu trúc không làm nổi mờ hẳn (khung nhìn thủ thuật). Tắt: chỉ làm mờ cấu trúc che khuất.
+        dimDanger: mờ cả cấu trúc nguy hiểm (mạch vành, nút, bó His) không được chọn (chế độ Tổng quan). */
+    setFocusDim(on, dimDanger = false) { focusDim = !!on; focusDimAll = !!on && !!dimDanger; paintAll(); changeHooks.forEach((f) => f()); },
     /** Nhãn khung nhìn thủ thuật: list tên mesh theo thứ tự ưu tiên; mode 'target' hiện các nhãn này, 'danger' hiện nhãn cấu trúc nguy hiểm. */
     setLabels(mode, list) {
       labelMode = mode === 'target' ? 'target' : 'danger';
