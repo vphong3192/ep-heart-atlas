@@ -205,3 +205,5 @@ Theo yêu cầu anh P: màn hình home bỏ dòng Khoa/Bệnh viện (dự án c
 - **Không cần D làm gì thêm**: menu chỉ gọi lại `startApp()`, `EPUI.showOverview()` và phát `ep:start`, `ep:overview` đã có. Sự kiện mới `ep:home` (về màn hình menu chính) hiện chưa ai bắt; app 3D giữ nguyên trạng thái, vào lại bằng menu.
 - Hộp "Tài liệu tham khảo" tự đọc `content/procedures/manifest.json` và từng `<id>.json` (chỉ đọc, `textContent`); không có file tổng hợp mới.
 - Nút `#btn-start` và `#btn-about-splash` đã bỏ; `tests/` chỉ dùng `?splash=0` nên không ảnh hưởng.
+
+**Cập nhật 2026-12-21 (F, PR menu v2)**: theo anh P, menu home đổi thành MỘT nút "Menu" navy, bấm mới thả danh sách 4 mục (bản đầu hiện cả 4 ô ngay). Thêm `?v=20261221b` vào hai liên kết CSS trong `index.html` để trình duyệt/PWA trên điện thoại không giữ `app.css` cũ (ảnh anh P chụp cho thấy các ô hiện như nút mặc định vì CSS cũ). Khi sửa CSS lần sau, đổi số `v`.
