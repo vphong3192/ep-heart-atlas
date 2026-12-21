@@ -7,7 +7,7 @@ import * as THREE from 'three';
 import { createStage } from './scene.js';
 import { loadModel } from './model.js';
 import { createClipper } from './clipping.js';
-import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC } from './config.js';
+import { PROCEDURES, VIEWS, CUTS, SITE_HINTS, CONTENT_DIR, USE_GLB, DANGER_BY_PROC, TARGET_LABELS } from './config.js';
 import { loadProcedures, figuresFor, extraFiguresFor, asText, tipLine, cameraSpec, cutSpec } from './content.js';
 import { labelOf } from './labels-vi.js';
 
@@ -130,7 +130,7 @@ function setDoor(open) {
 
 /* ---------- Thủ thuật / vị trí ---------- */
 function resetScene() {
-  model.setHighlight(null); model.setSites([], null); setDanger(null); setDoor(false); applyCut('none', 0.5, { fly: false });
+  model.setHighlight(null); model.setFocusDim(false); model.setLabels('danger', []); model.setSites([], null); setDanger(null); setDoor(false); applyCut('none', 0.5, { fly: false });
 }
 /* Viền + nhãn cấu trúc nguy hiểm theo thủ thuật; thực quản/thần kinh hoành hiện theo, đồng bộ lại bảng Lớp */
 function setDanger(list) {
@@ -157,6 +157,8 @@ function selectProcedure(id, siteId) {
   const d = c.data;
   const hl = (d.highlight || []).filter((n) => { if (!model.meshes[n]) { console.warn('[EP] highlight: không có mesh', n); return false; } return true; });
   model.setHighlight(hl.length ? hl : null);
+  model.setFocusDim(hl.length > 0);
+  model.setLabels('target', TARGET_LABELS[id] || hl.filter((n) => !(DANGER_BY_PROC[id] || []).includes(n)).slice(0, 4));
   const sites = (d.sites || []).filter((s) => { if (!model.hasSite(s.marker)) { console.warn('[EP] marker không có trong mô hình:', s.marker); return false; } return true; });
   model.setSites(sites.map((s) => s.marker), null);
   EPUI.showProcedure({
@@ -174,6 +176,7 @@ async function selectSite(markerId) {
   const s = (d.sites || []).find((x) => x.marker === markerId); if (!s) return;
   state.siteId = markerId;
   model.selectSite(markerId);
+  model.setLabels('danger');
   const proc = PROCEDURES.find((p) => p.id === state.procId);
   const figures = [...await figuresFor(s.atlas), ...extraFiguresFor(s.extra_figures)];
   if (state.siteId !== markerId) return;                 /* người dùng đã chọn vị trí khác */
@@ -209,7 +212,7 @@ function showProcedureView() {
   if (cs) applyCut(cs.preset, cs.offset); else applyCut('none', 0.5, { fly: false });
 }
 function backToProcedure() {
-  state.siteId = null; model.selectSite(null);
+  state.siteId = null; model.selectSite(null); model.setLabels('target');
   setDoor(false); showProcedureView();
 }
 

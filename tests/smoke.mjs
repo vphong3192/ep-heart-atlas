@@ -58,20 +58,25 @@ const nonBlank = async (page) => {
     const shown = await page.evaluate(() => Object.values(window.EP.model.markers).filter((m) => m.root.visible).length);
     ok(`PC: chọn ${id} → panel, camera, marker`, title && nsites > 0 && shown === nsites, `${nsites} vị trí, ${shown} marker hiện, camera dời ${dist3(before.p, after.p).toFixed(1)} cm`);
     const dz = await page.evaluate(async (pid) => {
-      const { DANGER_BY_PROC } = await import('/js/config.js');
+      const { DANGER_BY_PROC, TARGET_LABELS } = await import('/js/config.js');
       const want = DANGER_BY_PROC[pid].slice().sort(), M = window.EP.model;
       const outl = Object.keys(M.meshes).filter((n) => M.meshes[n].children.some((c) => /__outline$/.test(c.name) && c.visible)).sort();
       const labs = [...new Set(M.labels.filter((l) => l.visible).map((l) => l.userData.mesh))].sort();
-      return { want, outl, labs, eso: M.meshes.esophagus.visible };
+      return { want, outl, labs, tl: TARGET_LABELS[pid], eso: M.meshes.esophagus.visible };
     }, id);
-    ok(`PC: ${id} → viền + nhãn chỉ cho cấu trúc nguy hiểm liên quan`, JSON.stringify(dz.outl) === JSON.stringify(dz.want) && dz.labs.every((n) => dz.want.includes(n)) && dz.labs.length > 0 && dz.eso === dz.want.includes('esophagus'), `${dz.outl.join(',')} | nhãn ${dz.labs.join(',')}`);
+    ok(`PC: ${id} → viền cho cấu trúc nguy hiểm liên quan; nhãn khung nhìn đầu là cấu trúc đốt/tiếp cận`, JSON.stringify(dz.outl) === JSON.stringify(dz.want) && dz.labs.every((n) => dz.tl.includes(n)) && dz.labs.length > 0 && dz.eso === dz.want.includes('esophagus'), `${dz.outl.join(',')} | nhãn ${dz.labs.join(',')}`);
   }
   /* Vị trí triệt đốt: bấm mục trong danh sách */
   await page.click('#procedure-list [data-procedure="avnrt"]'); await settle(page);
-  const occ = await page.evaluate(() => { const M = window.EP.model, dim = M.names.filter((n) => M.state[n].dimmed && M.state[n].visible);
-    const op = dim.map((n) => M.opacityOf(n)); return { n: dim.length, solid: op.filter((o) => o === 1).length, min: Math.min(...op), occ: M.names.filter((n) => M.state[n].occluding) }; });
-  ok('PC: chỉ làm mờ cấu trúc che khuất (≥ 0,5), còn lại vẽ đặc', occ.min >= 0.5 && occ.solid > 0 && occ.occ.length > 0, `${occ.occ.length} che khuất / ${occ.n} không liên quan: ${occ.occ.join(',')}`);
+  /* Khung nhìn thủ thuật: cấu trúc liên quan nổi (đặc), cấu trúc không liên quan mờ (có mặt cắt: ≥ FOCUS_DIM_CUT), cấu trúc nguy hiểm giữ đặc */
+  const occ = await page.evaluate(async () => { const M = window.EP.model, { FOCUS_DIM_CUT } = await import('/js/config.js');
+    const dim = M.names.filter((n) => M.state[n].dimmed && M.state[n].visible && !['esophagus', 'phrenic_nerve'].includes(n) && M.meshes[n].userData.role !== 'danger');
+    const op = dim.map((n) => M.opacityOf(n)), hl = M.names.filter((n) => M.state[n].highlighted).map((n) => M.opacityOf(n));
+    return { n: dim.length, max: Math.max(...op), min: Math.min(...op), cut: FOCUS_DIM_CUT, hl: hl.every((o) => o === 1) && hl.length > 0 }; });
+  ok('PC: khung nhìn thủ thuật: cấu trúc không liên quan mờ, cấu trúc liên quan đặc', occ.n > 20 && occ.max <= 0.5 && occ.min >= 0.25 - 1e-6 && occ.hl, `${occ.n} cấu trúc mờ, độ mờ ${occ.min.toFixed(2)}–${occ.max.toFixed(2)}`);
   await page.click('#site-list [data-site="site_avnrt_slow"]'); await settle(page, 2500);
+  const labAfter = await page.evaluate(async () => { const { DANGER_BY_PROC } = await import('/js/config.js'); return { want: DANGER_BY_PROC.avnrt, labs: [...new Set(window.EP.model.labels.filter((l) => l.visible).map((l) => l.userData.mesh))] }; });
+  ok('PC: chọn vị trí → nhãn chuyển sang cấu trúc nguy hiểm', labAfter.labs.length > 0 && labAfter.labs.every((n) => labAfter.want.includes(n)), labAfter.labs.join(','));
   ok('PC: chọn vị trí → panel hình + tiêu đề', (await page.locator('#panel-site').isVisible()) && (await page.textContent('#site-title')).length > 0);
   const figs = await page.locator('#site-figures img').count();
   const imgOk = figs ? await page.evaluate(() => { const i = document.querySelector('#site-figures img'); return i.complete && i.naturalWidth > 0; }) : null;

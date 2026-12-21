@@ -57,6 +57,22 @@ export const DANGER_BY_PROC = {
   outflow_pvc: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
 };
 
+/* Chế độ làm nổi khi chọn thủ thuật (chủ dự án yêu cầu 2026-12-21): cấu trúc liên quan + vị trí triệt đốt nổi (navy), mọi cấu trúc khác mờ
+   (THEME.dim.opacity); FOCUS_DIM_CUT: sàn độ mờ khi đang có mặt cắt để vẫn đọc được mặt cắt (cao hơn thì ít mờ hơn). */
+export const FOCUS_DIM_CUT = 0.4;
+
+/* Nhãn ở khung nhìn ban đầu của thủ thuật (chưa chọn vị trí): chú thích cấu trúc đốt/tiếp cận, theo thứ tự ưu tiên
+   (điện thoại chỉ hiện vài nhãn đầu). Chọn một vị trí thì nhãn chuyển sang cấu trúc nguy hiểm lân cận. */
+export const TARGET_LABELS = {
+  avnrt:        ['koch_triangle', 'cs_ostium', 'tricuspid_annulus', 'his_bundle'],
+  cti_flutter:  ['cti', 'ivc', 'tricuspid_annulus', 'eustachian_ridge'],
+  af:           ['lspv', 'lipv', 'rspv', 'ripv', 'left_atrium', 'laa'],
+  ap:           ['mitral_annulus', 'tricuspid_annulus', 'cs_ostium', 'his_bundle'],
+  outflow_pvc:  ['rvot', 'aortic_root', 'aortomitral_continuity', 'lv_summit'],
+  pvc_rvot:     ['rvot', 'pulmonic_annulus', 'aortic_root'],
+  pvc_non_rvot: ['aortic_root', 'aortomitral_continuity', 'lv_summit', 'left_bundle_branch']
+};
+
 /* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:
    màu đèn lấy từ THEME.scene. Nếu luồng F bổ sung THEME.scene.look thì giá trị của F được ưu tiên. */
 export const LOOK = {
