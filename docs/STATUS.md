@@ -40,7 +40,10 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 | Nạp `models/heart.glb` (Draco/meshopt) | xong; GLB khai báo `extras.units = "cm"` thì giữ nguyên toạ độ |
 | Hình ngoài Atlas `sites[].extra_figures` (`file`, `title_original`, `caption_original`, `note_vi`, `credit`): nguyên vẹn, chú thích gốc + ghi chú dự án tách riêng + dòng nguồn có liên kết | xong (D, 2026-12-20, theo yêu cầu B4) |
 | AF nhìn từ sau trên điện thoại: thực quản/thần kinh hoành mờ hẳn khi chắn tim; nhãn không chồng nhau, không che marker đỏ | xong (D, 2026-12-20, theo B3) |
-| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt (2026-12-20), xem `docs/test-report-v1.md` |
+| Khung nhìn ban đầu của thủ thuật (chủ dự án yêu cầu 2026-12-21): cấu trúc trong `highlight` + vị trí triệt đốt nổi (navy), mọi cấu trúc khác mờ (`THEME.dim.opacity`; có mặt cắt thì không mờ quá `FOCUS_DIM_CUT` = 0,4 trong `config.js`); cấu trúc nguy hiểm giữ màu + viền. Nhãn lúc này chú thích cấu trúc đốt/tiếp cận theo `TARGET_LABELS` (`config.js`, theo thủ thuật; có sẵn `pvc_rvot`, `pvc_non_rvot` cho PR #24); chọn một vị trí thì nhãn chuyển sang cấu trúc nguy hiểm lân cận, cấu trúc khác vẫn mờ. Điện thoại tối đa 3 nhãn | xong (D); `smoke.mjs` 55/55 |
+| Nhãn nguy hiểm trên điện thoại (khung 3D < 600 px) bớt che giải phẫu (2026-12-20): nhãn nhỏ hơn (21 px), hơi trong (0,86), tối đa 3 nhãn (ưu tiên nhãn gần vị trí đang chọn), dạt ra ngoài khối tim, đổi phía hoặc ẩn nếu tràn mép khung. Máy tính giữ nguyên. Kiểu nhãn (màu/viền) vẫn là `THEME.danger.label` của F, không đổi | xong (D) |
+| Sửa PVC đường ra trên điện thoại (2026-12-20): mặt cắt mặc định "trục ngắn" giữ phía mỏm nên cắt mất gốc ĐM chủ/RVOT, marker (không bị cắt) lơ lửng. Thêm mặt cắt `aortic-root` "Ngang gốc ĐM chủ" (nhìn từ trên xuống, thấy ba xoang Valsalva, RVOT, xoang ĐM phổi, AMC); cờ `snap`: chọn vị trí thì mặt phẳng tự dịch qua vị trí đó, marker khác bị cắt cùng mô. "Quay lại"/"Đặt lại" đưa camera về nhìn vào mặt cắt như lúc mới chọn thủ thuật | xong (D); `smoke.mjs` thêm 4 mục |
+| Kiểm thử tổng thể 5 thủ thuật: `node tests/e2e-all.mjs` | 182/182 đạt trên bản gộp thử; chạy lại trên `main` sau PR #22 (7ac2d43): **188/188 đạt** (máy tính 1440×900 + điện thoại 390×844), `tests/smoke.mjs` 50/50 (GLB) và 50/50 (`MODEL=proc`), không lỗi hay cảnh báo của app; không cần `?preview=1` vì cả 5 thủ thuật đã approved. Xem `docs/test-report-v1.md` mục "Chạy lại trên main" |
 | Tự kiểm tra: `node tests/smoke.mjs` (GLB) và `MODEL=proc node tests/smoke.mjs` (tim tạm) | 50/50 đạt cả hai (2026-12-20): máy tính 1440×900 và điện thoại 390×844 cảm ứng; console sạch |
 
 Lưu ý: nhánh D bật `USE_GLB` nhưng chưa chứa `models/heart.glb` (file nằm ở nhánh/PR của E, xếp chồng trên PR D). Mở riêng nhánh D sẽ thấy 404 của `models/heart.glb` rồi app tự dùng tim tạm; hết khi gộp PR của E.
@@ -87,7 +90,13 @@ Mã thủ thuật: `avnrt`, `cti_flutter`, `af`, `ap`, `outflow_pvc`. Marker: `s
 - Chú giải 3D thu gọn sẵn (bấm nút "Chú giải" ở góc dưới trái để mở), không còn che góc dưới phải của tim.
 - `.atlas-note` có kiểu riêng (vạch trái navy 2 px) để tách khỏi chú thích gốc.
 
-## Yêu cầu của D cho luồng B
+## Yêu cầu của D cho luồng B (PVC đường ra)
+- `outflow_pvc.json`: đã đổi `"cut": "short-axis"` → `"aortic-root"` trong PR này (một dòng, ngoài phạm vi D; B xem lại). PR #24 (B) tách thành `pvc_rvot` và `pvc_non_rvot` cũng đang để `"cut": "short-axis"`: **đổi cả hai thành `"aortic-root"`** sau khi PR D này merge (mặt cắt trục ngắn giữ phía mỏm, cắt mất RVOT và gốc ĐM chủ). Nếu merge #24 trước thì hai mục tạm không có mặt cắt (preset lạ → không cắt, marker nằm kín trong tim).
+- `docs/ui-spec.md` (F): thêm giá trị `aortic-root` vào danh sách `input[name="cut"]` và sự kiện `ep:cut`; D đã thêm radio "Ngang gốc ĐM chủ" vào `index.html`.
+
+- **Góc nhìn ban đầu (nhờ B xem lại `camera`/`cut`/`highlight` từng thủ thuật):** `highlight` quyết định cấu trúc nổi, thứ tự quyết định nhãn nếu thiếu `TARGET_LABELS`. Góc nhìn mặc định hiện lấy `camera` rồi mặt cắt `cut` (mặt cắt thắng khi cả hai có). AVNRT: tam giác Koch và lỗ xoang vành nằm mặt vách của nhĩ phải nên chưa thấy rõ ở bốn buồng; góc đẹp hơn có thể là nhìn từ phải với cánh cửa nhĩ phải mở (như `SITE_HINTS`) – cần anh P chọn góc.
+
+## Yêu cầu của D cho luồng B (cũ)
 - Dùng đúng tên mesh/marker trong `docs/mesh-names.md` cho `highlight` và `sites[].marker`. Cần vị trí/mesh mới thì ghi vào đây.
 - Thêm `content/procedures/manifest.json` dạng `{"procedures": ["avnrt", "cti_flutter"]}` để app chỉ nạp file có thật.
 - Dạng dữ liệu app chấp nhận: `camera` = `"rao30"|"lao45"|"ap"` hoặc `{view, azimuth, elevation, dist, target}`; `cut` = `"four-chamber"|"short-axis"|"transseptal"|"cti"` hoặc `{preset, offset}`; `tips[]`/`pitfalls[]`/`refs[]` = chuỗi hoặc `{text, source, cite}`; `sites[].atlas` = mã hình (vd. `fig_2-19`); trường tùy chọn của vị trí: `name` (tên ngắn trong danh sách), `camera`, `cut`, `door` (true: mở cửa nhĩ phải).

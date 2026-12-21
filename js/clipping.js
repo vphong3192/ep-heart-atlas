@@ -108,6 +108,16 @@ export function createClipper(stage, model) {
       if (gizmo) { gizmo.quaternion.identity(); }
       active = true; model.setClipActive(true); setPlanesOnMaterials(true); update();
     },
+    /** Khoảng cách có dấu từ điểm tới mặt cắt hiện tại: < 0 là điểm nằm phía bị cắt bỏ (marker sẽ lơ lửng ngoài tim). null nếu không cắt. */
+    distanceTo(point) { return active ? plane.distanceToPoint(point) : null; },
+    /** Dịch mặt phẳng dọc pháp tuyến để đi qua điểm (tâm điểm nằm trong phần giữ lại `depth` cm); trả về offset 0…1 đã áp dụng. */
+    snapTo(point, depth = 0.1) {
+      const def = cuts[base.preset]; if (!def || !active) return null;
+      const off = def.n.dot(point.clone().sub(def.p)) - depth;
+      api.setOffset(0.5 + off / (2 * def.range));
+      return base.offset;
+    },
+    get snaps() { return !!(cuts[base.preset] && cuts[base.preset].snap); },
     setOffset(v) { base.offset = Math.min(1, Math.max(0, v)); if (active) update(); },
     clear() {
       active = false; base.preset = 'none'; delta.identity();
