@@ -3,7 +3,7 @@
    content/procedures/<id>.json (luồng B, schema mục 8) và atlas/atlas-index.json (luồng A).
    Nội dung "draft" bị ẩn trừ khi bật ?preview=1. Mọi chuỗi chỉ được ghi vào DOM bằng textContent (qua EPUI).
    ========================================================================== */
-import { PROCEDURES, CONTENT_DIR, ATLAS_INDEX } from './config.js';
+import { PROCEDURES, CONTENT_DIR, ATLAS_INDEX, STRUCTURES_URL } from './config.js';
 
 async function getJSON(url) {
   const r = await fetch(url, { cache: 'no-cache' });
@@ -105,4 +105,28 @@ export function cutSpec(c) {
   if (!c) return null;
   if (typeof c === 'string') return { preset: c, offset: 0.5 };
   return { preset: c.preset || c.type, offset: c.offset == null ? 0.5 : c.offset };
+}
+
+/**
+ * Chú giải cấu trúc (chế độ Tổng quan): content/structures.json do luồng B soạn, dạng
+ * {"structures": {"<mã cấu trúc>": {"title": "câu khẳng định", "text": "...", "danger": "...", "status": "approved"|"draft"}}}.
+ * Chỉ nạp khi manifest.json có "structures": true (hoặc có ?structures=<đường dẫn>) để không sinh 404 khi chưa có file.
+ * Trả về Map mã -> {title, text, danger, draft}; mục draft chỉ hiện với ?preview=1.
+ */
+export async function loadStructureTexts(dir = CONTENT_DIR, preview = false, override = null) {
+  const out = new Map();
+  let url = override;
+  if (!url) {
+    try { const m = await getJSON(`${dir}/manifest.json`); if (m.structures) url = STRUCTURES_URL; } catch (e) { /* không có manifest */ }
+  }
+  if (!url) return out;
+  try {
+    const j = await getJSON(url);
+    for (const [id, v] of Object.entries(j.structures || {})) {
+      const draft = (v.status || j.status) !== 'approved';
+      if (draft && !preview) continue;
+      out.set(id, { title: asText(v.title), text: asText(v.text), danger: asText(v.danger), kicker: asText(v.kicker), draft });
+    }
+  } catch (e) { console.warn('[EP] Không đọc được chú giải cấu trúc:', e.message); }
+  return out;
 }

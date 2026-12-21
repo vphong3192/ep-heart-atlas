@@ -1,0 +1,8 @@
+{
+  "_ghi_chu": "Dữ liệu thử cho tests/smoke.mjs (?structures=tests/fixtures/structures.json). Không phải nội dung thật.",
+  "status": "draft",
+  "structures": {
+    "mv": { "title": "[Thử nghiệm] Van hai lá nằm giữa nhĩ trái và thất trái", "text": "[Thử nghiệm] Chú giải giữ chỗ.", "danger": "[Thử nghiệm] Cấu trúc nguy hiểm lân cận." },
+    "av_node": { "title": "[Thử nghiệm] Nút nhĩ thất nằm trong tam giác Koch", "text": "[Thử nghiệm] Chú giải giữ chỗ.", "status": "approved" }
+  }
+}

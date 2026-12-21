@@ -202,6 +202,104 @@ const nonBlank = async (page) => {
   ok('ĐT: console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
   await ctx.close();
 }
+
+/* ============ TỔNG QUAN (chế độ mặc định): chọn cấu trúc, bóc lớp, mặt cắt, cửa ============ */
+const qo = `?splash=0&preview=1&content=tests/fixtures/procedures&model=${MODEL}&structures=tests/fixtures/structures.json`;
+for (const dev of ['PC', 'ĐT']) {
+  const mobile = dev === 'ĐT';
+  const { ctx, page, errs } = await open(mobile ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } }, base + '/index.html' + qo);
+  const press = (sel) => (mobile ? page.tap(sel) : page.click(sel));
+  const T = `${dev} Tổng quan: `;
+  ok(T + 'mặc định là chế độ Tổng quan, danh sách cấu trúc theo nhóm', await page.getAttribute('#app', 'data-mode') === 'overview' && await page.locator('#ov-groups .struct-group').count() >= 6
+    && await page.locator('#ov-groups [data-structure]').count() === await page.evaluate(() => window.EP.overview.structureIds().length), `${await page.locator('#ov-groups [data-structure]').count()} cấu trúc`);
+  const d0 = await page.evaluate(() => { const M = window.EP.model;
+    return { hl: M.names.filter((n) => M.state[n].highlighted).length, out: Object.values(M.meshes).some((m) => m.children.some((c) => /__outline$/.test(c.name) && c.visible)),
+      lab: M.labels.some((l) => l.visible), sites: Object.values(M.markers).filter((m) => m.root.visible).length, solid: M.names.filter((n) => M.state[n].visible).every((n) => M.opacityOf(n) === 1) }; });
+  ok(T + 'cảnh nguyên vẹn: đặc, không làm nổi/viền/nhãn/marker', d0.hl === 0 && !d0.out && !d0.lab && d0.sites === 0 && d0.solid, JSON.stringify(d0));
+  const inset = await page.evaluate(() => { const E = window.EP, t = document.querySelector('#toolbar-overview').getBoundingClientRect(), r = E.stage.domElement.getBoundingClientRect(), b = new E.THREE.Box3();
+    ['left_ventricle', 'right_ventricle'].forEach((n) => b.expandByObject(E.model.meshes[n]));
+    const ys = [b.min.x, b.max.x].flatMap((x) => [b.min.z, b.max.z].map((z) => new E.THREE.Vector3(x, b.min.y, z).project(E.stage.camera)));
+    const low = Math.min(...ys.map((p) => p.y)); return { heartBottom: r.top + (1 - low) / 2 * r.height, toolbarTop: t.top }; });
+  ok(T + 'mỏm tim không bị thanh công cụ che', inset.heartBottom < inset.toolbarTop - 2, `đáy tim ${Math.round(inset.heartBottom)} px, thanh công cụ từ ${Math.round(inset.toolbarTop)} px`);
+  if (mobile) { await page.tap('#panel-handle'); await settle(page, 700); }
+  /* Chọn bằng danh sách */
+  await press('[data-structure="mv"]'); await settle(page, 2200);
+  const s1 = await page.evaluate(() => { const E = window.EP, M = E.model, hl = M.names.filter((n) => M.state[n].highlighted).sort();
+    return { sel: E.overview.selected, hl, lad: M.opacityOf('lad'), aorta: M.opacityOf('aorta'), labels: [...document.querySelectorAll('.stage-label')].map((n) => n.textContent + (n.classList.contains('is-selected') ? '*' : '')),
+      lines: document.querySelectorAll('#label-lines line').length }; });
+  ok(T + 'chọn Van hai lá: làm nổi đúng mesh, phần còn lại (kể cả mạch vành) mờ', s1.sel === 'mv' && JSON.stringify(s1.hl) === JSON.stringify(['mitral_annulus', 'mitral_leaflet'].filter((n) => s1.hl.includes(n)).sort()) && s1.hl.length > 0 && s1.lad <= 0.3 && s1.aorta <= 0.3, JSON.stringify(s1));
+  ok(T + 'panel chú giải (nội dung thử), nhãn nối vào cấu trúc', await page.locator('#panel-structure').isVisible() && (await page.textContent('#st-title')).includes('Van hai lá') && s1.labels.some((t) => t.endsWith('*')) && s1.lines === s1.labels.length, s1.labels.join(', '));
+  ok(T + 'nhãn nằm trong khung 3D', await page.evaluate(() => { const v = document.querySelector('#viewport').getBoundingClientRect();
+    return [...document.querySelectorAll('.stage-label')].every((n) => { const r = n.getBoundingClientRect(); return r.left >= v.left - 1 && r.right <= v.right + 1 && r.top >= v.top - 1 && r.bottom <= v.bottom + 1; }); }));
+  await page.screenshot({ path: `${shots}/d-${mobile ? 'mb' : 'pc'}-tq-chon-cau-truc.png` });
+  /* Bóc lớp ở chế độ cấu trúc: cấu trúc đang chọn bị bóc đi thì tự bỏ chọn */
+  await page.evaluate(() => window.EP.overview.setPeel(4, { fly: false })); await settle(page, 300);
+  ok(T + 'bóc hết lớp: Van hai lá vẫn còn (van và hệ dẫn truyền)', await page.evaluate(() => window.EP.overview.selected) === 'mv');
+  await page.evaluate(() => window.EP.overview.setPeel(0, { fly: false }));
+  await press('#btn-back-overview'); await settle(page, 300);
+  ok(T + 'Quay lại tổng quan: bỏ làm nổi, xoá nhãn', await page.evaluate(() => { const M = window.EP.model; return window.EP.overview.selected === null && M.names.every((n) => !M.state[n].highlighted) && document.querySelectorAll('.stage-label').length === 0; }));
+  /* Nút Bóc lớp */
+  const hidden = [];
+  for (let i = 1; i <= 4; i++) {
+    await press('#btn-peel-next'); await settle(page, 250);
+    hidden.push(await page.evaluate(() => window.EP.model.names.filter((n) => !window.EP.model.state[n].visible && !['esophagus', 'phrenic_nerve'].includes(n)).length));
+  }
+  ok(T + 'Bóc lớp 4 bước: số mesh ẩn tăng dần, nút khoá ở bước cuối', hidden.every((h, i) => i === 0 || h > hidden[i - 1]) && hidden[0] > 0 && await page.isDisabled('#btn-peel-next') && (await page.getAttribute('#peel-steps', 'aria-label')).includes('4'), hidden.join(' < '));
+  await page.screenshot({ path: `${shots}/d-${mobile ? 'mb' : 'pc'}-tq-boc-lop.png` });
+  await press('[data-structure="ra"]').catch(() => {});
+  if (!mobile) { await settle(page, 1500); ok(T + 'chọn cấu trúc đã bị bóc: trả lớp lại cho tới khi thấy', await page.evaluate(() => window.EP.overview.selected === 'ra' && window.EP.overview.peelStep < 3 && window.EP.model.state.right_atrium.visible)); }
+  await page.evaluate(() => { window.EP.overview.deselect(); window.EP.overview.setPeel(0, { fly: false }); }); await settle(page, 300);
+  ok(T + 'bóc lớp trả lại: mọi mesh hiện, bảng Lớp khớp', await page.evaluate(() => { const M = window.EP.model; return M.names.filter((n) => !['esophagus', 'phrenic_nerve'].includes(n)).every((n) => M.state[n].visible); }) && await page.getAttribute('#peel-steps', 'aria-label') === 'Chưa bóc lớp');
+  /* Mặt cắt dựng sẵn bằng chip */
+  await press('[data-ov-cut="four-chamber"]'); await settle(page, 1800);
+  ok(T + 'chip mặt cắt Bốn buồng: bật mặt cắt, thanh trượt mở, chip sáng', await page.evaluate(() => window.EP.clipper.active && window.EP.clipper.preset === 'four-chamber') && await page.getAttribute('[data-ov-cut="four-chamber"]', 'aria-pressed') === 'true' && !(await page.isDisabled(mobile ? '#ov-cut-slider-m' : '#ov-cut-slider')));
+  await press('[data-structure="av_node"]').catch(() => {});
+  if (!mobile) {
+    await settle(page, 1800);
+    const sh = await page.evaluate(() => { const M = window.EP.model; return { sel: window.EP.overview.selected, out: M.meshes.av_node.children.some((c) => /__outline$/.test(c.name) && c.visible), t: document.querySelector('#st-title').textContent, draft: document.querySelector('#st-kicker').textContent }; });
+    ok(T + 'chọn Nút nhĩ thất khi đang cắt: nút có viền; chú giải approved không ghi bản nháp', sh.sel === 'av_node' && sh.out && sh.t.includes('Nút nhĩ thất') && !/nháp/.test(sh.draft), JSON.stringify(sh));
+    await page.screenshot({ path: `${shots}/d-pc-tq-mat-cat-nut-nhi-that.png` });
+  }
+  await page.evaluate(() => window.EP.overview.deselect());
+  await press('[data-ov-cut="four-chamber"]'); await settle(page, 600);
+  ok(T + 'bấm lại chip: bỏ mặt cắt', await page.evaluate(() => !window.EP.clipper.active) && await page.getAttribute('[data-ov-cut="four-chamber"]', 'aria-pressed') === 'false');
+  /* Cửa nhĩ phải */
+  await press('#btn-ov-door'); await settle(page, 1800);
+  ok(T + 'Mở nhĩ phải: cửa mở, camera nhìn từ bên phải bệnh nhân', await page.evaluate(() => { const E = window.EP, c = E.stage.camera.position, t = E.stage.controls.target; return E.model._doorTarget === 1 && E.state.door && c.x < t.x - 1; }));
+  await press('#btn-ov-door'); await settle(page, 1500);
+  ok(T + 'Đóng nhĩ phải: cửa đóng, về AP', await page.evaluate(() => window.EP.model._doorTarget === 0 && window.EP.state.view === 'ap'));
+  if (!mobile) {
+    /* Bấm trực tiếp trên mô hình */
+    await settle(page, 2000);
+    const spot = await page.evaluate(() => { const E = window.EP, m = E.model.meshes.aorta, pos = m.geometry.attributes.position, v = new E.THREE.Vector3(); let best = null;
+      m.updateWorldMatrix(true, false);
+      for (let i = 0; i < pos.count; i += 7) { v.fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld); if (!best || v.y > best.y) best = v.clone(); }
+      const p = best.clone().add(new E.THREE.Vector3(0, -0.5, 0)).project(E.stage.camera), r = E.stage.domElement.getBoundingClientRect();
+      return { x: r.left + (p.x + 1) / 2 * r.width, y: r.top + (1 - p.y) / 2 * r.height }; });
+    await page.mouse.move(spot.x, spot.y); await settle(page, 200);
+    const cur = await page.evaluate(() => window.EP.stage.domElement.style.cursor);
+    await page.mouse.click(spot.x, spot.y); await settle(page, 1800);
+    const pickedAo = await page.evaluate(() => window.EP.overview.selected);
+    ok(T + 'bấm vào quai ĐM chủ trên mô hình → chọn ĐM chủ (con trỏ bàn tay)', pickedAo === 'ao' && cur === 'pointer', `chọn ${pickedAo}, con trỏ ${cur || '(mặc định)'}`);
+    const empty = await page.evaluate(() => { const E = window.EP, r = E.stage.domElement.getBoundingClientRect(), rc = new E.THREE.Raycaster(), all = E.model.names.map((n) => E.model.meshes[n]);
+      for (let gy = 0.5; gy < 0.8; gy += 0.05) for (const gx of [0.04, 0.96]) { const x = r.left + gx * r.width, y = r.top + gy * r.height;
+        rc.setFromCamera(new E.THREE.Vector2(gx * 2 - 1, -(gy * 2 - 1)), E.stage.camera); if (!rc.intersectObjects(all, false).length) return { x, y }; }
+      return null; });
+    await page.mouse.click(empty.x, empty.y); await settle(page, 400);
+    ok(T + 'bấm ra ngoài mô hình → bỏ chọn', await page.evaluate(() => window.EP.overview.selected) === null && await page.locator('#panel-overview').isVisible());
+  }
+  /* Sang thủ thuật rồi về Tổng quan */
+  if (mobile) { await page.tap('#btn-menu'); await settle(page, 200); }
+  await press('[data-procedure="avnrt"]'); await settle(page, 1800);
+  ok(T + 'chọn thủ thuật: thoát Tổng quan, thanh công cụ Tổng quan ẩn', await page.getAttribute('#app', 'data-mode') === 'procedure' && await page.locator('#toolbar-overview').isHidden());
+  if (mobile) { await page.tap('#btn-menu'); await settle(page, 200); }
+  await press('#btn-overview'); await settle(page, 1800);
+  const back = await page.evaluate(() => { const E = window.EP, M = E.model; return { mode: document.querySelector('#app').dataset.mode, hl: M.names.filter((n) => M.state[n].highlighted).length, sites: Object.values(M.markers).filter((m) => m.root.visible).length,
+    out: Object.values(M.meshes).some((m) => m.children.some((c) => /__outline$/.test(c.name) && c.visible)), proc: E.state.procId, view: E.state.view, door: M._doorTarget, cut: E.clipper.active }; });
+  ok(T + 'về Tổng quan: cảnh nguyên vẹn, góc AP', back.mode === 'overview' && back.hl === 0 && back.sites === 0 && !back.out && back.proc === null && back.view === 'ap' && back.door === 0 && !back.cut, JSON.stringify(back));
+  ok(T + 'console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
+  await ctx.close();
+}
 await browser.close();
 
 const w = Math.max(...results.map((r) => r.name.length));
