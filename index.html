@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>EP Heart Atlas 3D – Giải phẫu tim ứng dụng cho triệt đốt</title>
-  <meta name="description" content="Mô hình tim 3D minh họa vị trí triệt đốt cho fellow điện sinh lý tim. Khoa Rối loạn nhịp và Điện sinh lý tim, Bệnh viện Đại học Y Hà Nội.">
+  <meta name="description" content="Mô hình tim 3D minh họa vị trí triệt đốt cho fellow điện sinh lý tim.">
   <meta name="theme-color" content="#00387B">
   <link rel="icon" href="assets/brand/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/brand/favicon-32.png" type="image/png" sizes="32x32">
@@ -38,10 +38,27 @@
     <h1 id="splash-title" class="splash-title">EP HEART ATLAS 3D</h1>
     <span class="brand-mark" aria-hidden="true"></span>
     <p class="splash-sub">Giải phẫu tim ứng dụng cho thủ thuật triệt đốt, dành cho fellow điện sinh lý</p>
-    <p class="splash-unit">Khoa Rối loạn nhịp và Điện sinh lý tim<br>Bệnh viện Đại học Y Hà Nội</p>
-    <button id="btn-start" class="btn btn-primary btn-lg" type="button">Bắt đầu</button>
+    <nav class="home-menu" aria-label="Menu chính">
+      <ul class="home-list">
+        <li><button id="home-overview" class="home-item" type="button">
+          <span class="home-text"><span class="home-name">Mô hình tim chung</span>
+          <span class="home-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span>
+          <span class="home-go" aria-hidden="true">›</span></button></li>
+        <li><button id="home-procedures" class="home-item" type="button">
+          <span class="home-text"><span class="home-name">Thủ thuật triệt đốt</span>
+          <span class="home-sub">AVNRT, cuồng nhĩ CTI, rung nhĩ, đường phụ, PVC: góc chiếu và vị trí đốt</span></span>
+          <span class="home-go" aria-hidden="true">›</span></button></li>
+        <li><button id="home-refs" class="home-item" type="button">
+          <span class="home-text"><span class="home-name">Tài liệu tham khảo</span>
+          <span class="home-sub">Danh sách bài báo và sách dùng trong nội dung</span></span>
+          <span class="home-go" aria-hidden="true">›</span></button></li>
+        <li><button id="home-about" class="home-item" type="button">
+          <span class="home-text"><span class="home-name">Thông tin app</span>
+          <span class="home-sub">Tác giả, nguồn hình Atlas, lưu ý sử dụng</span></span>
+          <span class="home-go" aria-hidden="true">›</span></button></li>
+      </ul>
+    </nav>
     <p class="splash-note">Mô hình tim là minh họa giản lược, đúng quan hệ không gian giữa các cấu trúc, không thay thế hướng dẫn lâm sàng.</p>
-    <button id="btn-about-splash" class="link-btn" type="button">Giới thiệu và nguồn tư liệu</button>
   </div>
   <div class="brand-rule" aria-hidden="true"><i></i><i></i></div>
 </section>
@@ -51,7 +68,10 @@
 
   <header id="topbar" class="topbar">
     <div class="topbar-row">
-      <p class="app-name">EP Heart Atlas 3D</p>
+      <div class="topbar-brand">
+        <button id="btn-home" class="btn btn-home" type="button" aria-label="Về trang chính"><span aria-hidden="true">‹</span> Trang chính</button>
+        <p class="app-name">EP Heart Atlas 3D</p>
+      </div>
       <button id="btn-menu" class="btn btn-menu" type="button"
               aria-expanded="false" aria-controls="procedure-nav">
         <span class="btn-menu-label">Thủ thuật</span>
@@ -110,7 +130,8 @@
         <span class="toc-sub">Bó nhánh trái và các phân nhánh, phân biệt với cơ nhú</span></span></button></li>
     </ol>
     <div class="nav-foot">
-      <button id="btn-about" class="link-btn" type="button">Giới thiệu và nguồn tư liệu</button>
+      <button id="btn-refs" class="link-btn" type="button">Tài liệu tham khảo</button>
+      <button id="btn-about" class="link-btn" type="button">Thông tin app</button>
       <p id="preview-flag" class="nav-preview" hidden>Chế độ xem trước: đang hiện cả nội dung bản nháp.</p>
     </div>
   </nav>
@@ -291,7 +312,7 @@
       <img class="about-logo" src="assets/brand/logo_app.png" width="720" height="720" alt="Logo EP Heart Atlas 3D">
       <div>
         <h2 id="about-title" class="panel-title">EP Heart Atlas 3D là công cụ học giải phẫu cho thủ thuật triệt đốt</h2>
-        <p class="panel-text">Khoa Rối loạn nhịp và Điện sinh lý tim, Bệnh viện Đại học Y Hà Nội. Chủ dự án và người duyệt nội dung chuyên môn: BS V.Phong.</p>
+        <p class="panel-text">Tác giả và người duyệt nội dung chuyên môn: BS Đặng Việt Phong, Khoa Rối loạn nhịp và Điện sinh lý tim, Bệnh viện Đại học Y Hà Nội.</p>
       </div>
     </div>
     <h3 class="panel-label">Mô hình 3D</h3>
@@ -300,6 +321,16 @@
     <p class="panel-text">Hình và chú thích giải phẫu thật được trích từ Tung R, Mori S, Shivkumar K. <em>Atlas of Interventional Electrophysiology</em>. Cardiotext Publishing; 2024, dùng với sự cho phép cho mục đích giáo dục. Hình được hiển thị nguyên vẹn, không cắt và không vẽ thêm lên ảnh.</p>
     <h3 class="panel-label">Lưu ý sử dụng</h3>
     <p class="panel-text">Nội dung dùng cho đào tạo, không thay thế guideline hay đánh giá lâm sàng từng người bệnh. Nội dung chưa được duyệt hiển thị ở chế độ bản nháp chỉ khi bật xem trước.</p>
+    <div class="about-actions"><button class="btn btn-primary" value="close">Đóng</button></div>
+  </form>
+</dialog>
+
+<!-- ============ Tài liệu tham khảo (gộp từ trường refs của mọi thủ thuật) ============ -->
+<dialog id="refs-dialog" class="about refs-dialog" aria-labelledby="refs-title">
+  <form method="dialog" class="about-inner">
+    <h2 id="refs-title" class="panel-title">Tài liệu tham khảo của các thủ thuật</h2>
+    <p id="refs-intro" class="panel-text">Đang tải danh sách…</p>
+    <ol id="refs-all" class="refs refs-all"></ol>
     <div class="about-actions"><button class="btn btn-primary" value="close">Đóng</button></div>
   </form>
 </dialog>
@@ -327,11 +358,65 @@
     document.body.classList.add('in-app');
     emit('start');
   }
-  $('#btn-start').addEventListener('click', startApp);
   if (params.get('splash') === '0' || params.has('ui-demo')) startApp();
-  function openAbout() { if (about.showModal) about.showModal(); else about.setAttribute('open', ''); }
+  function openDialog(d) { if (d.showModal) d.showModal(); else d.setAttribute('open', ''); }
+  function openAbout() { openDialog(about); }
+
+  /* Tài liệu tham khảo: gộp refs[] của mọi thủ thuật (bỏ trùng); mỗi hình Atlas gộp thành một mục sách.
+     Chỉ đọc nội dung đã duyệt (hoặc cả bản nháp khi ?preview=1); chỉ dùng textContent, liên kết dựng từ PMID/DOI. */
+  var refsDlg = $('#refs-dialog'), refsLoaded = false;
+  function loadRefs() {
+    if (refsLoaded) return; refsLoaded = true;
+    var base = (params.get('content') || 'content/procedures').replace(/\/+$/, '') + '/';
+    var preview = params.get('preview') === '1';
+    fetch(base + 'manifest.json').then(function (r) { return r.json(); }).then(function (m) {
+      return Promise.all((m.procedures || []).map(function (id) {
+        return fetch(base + id + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+      }));
+    }).then(function (all) {
+      var map = {}, nAtlas = 0, seenAtlas = {};
+      all.forEach(function (d) {
+        if (!d || (d.status !== 'approved' && !preview)) return;
+        (d.sites || []).forEach(function (st) { (st.refs || []).forEach(function (r) {
+          if (r.atlas) { if (!seenAtlas[r.atlas]) { seenAtlas[r.atlas] = 1; nAtlas++; } return; }
+          if (r.citation) map[r.citation] = r;
+        }); });
+      });
+      var list = $('#refs-all'); clear(list);
+      var keys = Object.keys(map).sort(function (a, b) { return a.localeCompare(b, 'en'); });
+      if (nAtlas) {
+        var li = el('li', null, 'Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Dùng ' + nAtlas + ' hình, ghi số hình và trang ở từng vị trí.');
+        list.appendChild(li);
+      }
+      keys.forEach(function (k) {
+        var r = map[k], li = el('li', null, k + ' ');
+        var a = null;
+        if (r.pmid && /^\d+$/.test(r.pmid)) { a = el('a', null, 'PubMed ' + r.pmid); a.href = 'https://pubmed.ncbi.nlm.nih.gov/' + r.pmid + '/'; }
+        else if (r.doi && /^10\.\S+$/.test(r.doi)) { a = el('a', null, 'DOI ' + r.doi); a.href = 'https://doi.org/' + r.doi; }
+        if (a) { a.target = '_blank'; a.rel = 'noopener'; li.appendChild(a); }
+        list.appendChild(li);
+      });
+      $('#refs-intro').textContent = list.children.length
+        ? list.children.length + ' tài liệu, sắp theo tên tác giả. Mỗi vị trí đốt có danh sách riêng ở cuối panel.'
+        : 'Chưa có tài liệu để hiển thị.';
+    }).catch(function () { $('#refs-intro').textContent = 'Không tải được danh sách tài liệu.'; });
+  }
+  function openRefs() { loadRefs(); openDialog(refsDlg); }
   $('#btn-about').addEventListener('click', openAbout);
-  $('#btn-about-splash').addEventListener('click', openAbout);
+  $('#btn-refs').addEventListener('click', openRefs);
+
+  /* Menu chính (màn hình mở đầu) và nút về trang chính */
+  $('#home-overview').addEventListener('click', function () { startApp(); EPUI.showOverview(); emit('overview'); });
+  $('#home-procedures').addEventListener('click', function () {
+    startApp();
+    if (!mqDesktop.matches) setTimeout(function () { setMenu(true); }, 0); else { var f = $('#procedure-list [data-procedure]'); if (f) f.focus(); }
+  });
+  $('#home-refs').addEventListener('click', openRefs);
+  $('#home-about').addEventListener('click', openAbout);
+  $('#btn-home').addEventListener('click', function () {
+    app.hidden = true; splash.hidden = false; document.body.classList.remove('in-app'); setMenu(false);
+    emit('home');
+  });
   if (params.get('preview') === '1') $('#preview-flag').hidden = false;
 
   /* ---------- Menu thủ thuật (điện thoại) ---------- */

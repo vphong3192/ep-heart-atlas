@@ -81,7 +81,19 @@ fieldset { border: 0; min-width: 0; }
   font-weight: 700; letter-spacing: .02em; text-transform: uppercase;
 }
 .splash-sub { font-size: 18px; line-height: 1.4; max-width: 30em; text-wrap: balance; }
-.splash-unit { margin: var(--sp-4) 0 var(--sp-6); color: var(--gray); font-size: var(--fs-caption); line-height: 1.5; }
+.home-menu { width: min(440px, 100%); margin: var(--sp-6) 0 0; text-align: left; }
+.home-list { list-style: none; margin: 0; padding: 0; border-top: var(--line) solid var(--light); }
+.home-item {
+  display: flex; align-items: center; gap: var(--sp-3); width: 100%; min-height: var(--tap);
+  padding: var(--sp-3) var(--sp-2) var(--sp-3) var(--sp-3); border: 0; border-bottom: var(--line) solid var(--light);
+  background: transparent; color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.home-item:hover { background: var(--pale); }
+.home-item:hover .home-name { text-decoration: underline; text-underline-offset: 3px; }
+.home-text { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.home-name { color: var(--navy); font-weight: 700; line-height: 1.35; }
+.home-sub { margin-top: 2px; color: var(--gray); font-size: var(--fs-small); line-height: 1.4; }
+.home-go { flex: none; color: var(--gray); font-size: 22px; line-height: 1; }
 .splash-note { margin: var(--sp-5) 0 var(--sp-1); max-width: 34em; color: var(--gray); font-size: var(--fs-small); }
 .splash .brand-rule { position: absolute; left: 0; right: 0; bottom: 0; }
 
@@ -104,6 +116,9 @@ fieldset { border: 0; min-width: 0; }
   padding: 0 var(--sp-5);
 }
 .app-name { margin: 0; color: var(--navy); font-size: 18px; font-weight: 700; letter-spacing: .01em; }
+.topbar-brand { display: flex; align-items: center; gap: var(--sp-4); min-width: 0; }
+.btn-home { padding: 0 var(--sp-3); }
+.btn-home:hover { background: var(--pale); }
 .btn-menu { display: none; }
 
 /* ---------- Thanh chọn thủ thuật: mục lục sách ---------- */
@@ -131,7 +146,7 @@ fieldset { border: 0; min-width: 0; }
 .toc-name { font-weight: 700; line-height: 1.35; }
 .toc-sub { margin-top: 2px; color: var(--gray); font-size: var(--fs-small); line-height: 1.4; }
 .toc-draft { margin-top: 2px; color: var(--gray); font-size: var(--fs-source); font-style: italic; }
-.nav-foot { margin: auto 0 0 var(--sp-5); padding-top: var(--sp-5); }
+.nav-foot { margin: auto 0 0 var(--sp-5); padding-top: var(--sp-5); display: flex; flex-direction: column; align-items: flex-start; gap: var(--sp-1); }
 .nav-preview { margin: var(--sp-2) 0 0; color: var(--gray); font-size: var(--fs-source); }
 
 /* ---------- Khung 3D ---------- */
@@ -252,6 +267,10 @@ fieldset { border: 0; min-width: 0; }
 .about-logo { width: 88px; height: auto; flex: none; }
 .about-head .panel-title { font-size: 20px; }
 .about-actions { margin-top: var(--sp-5); }
+.refs-dialog .about-inner { padding-bottom: var(--sp-5); }
+.refs-all { margin: var(--sp-3) 0 0; }
+.refs-all li { margin-bottom: var(--sp-2); }
+.refs-all a { color: var(--navy); }
 
 .only-mobile { display: none; }
 
@@ -326,7 +345,8 @@ fieldset { border: 0; min-width: 0; }
 
   .app { display: block; position: relative; }
   .topbar { position: absolute; top: 0; left: 0; right: 0; z-index: 30; }
-  .topbar-row { padding: 0 var(--sp-3) 0 var(--sp-4); }
+  .topbar-row { padding: 0 var(--sp-3) 0 var(--sp-3); }
+  .topbar-brand .app-name { display: none; }
   .btn-menu {
     display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center;
     min-height: var(--tap); padding: 0 var(--sp-3); max-width: 62%;
