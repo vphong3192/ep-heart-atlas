@@ -9,8 +9,16 @@ export const PROCEDURES = [
   { id: 'cti_flutter', number: 2, name: 'Cuồng nhĩ phụ thuộc CTI', sub: 'Eo tĩnh mạch chủ dưới–van ba lá' },
   { id: 'af', number: 3, name: 'Rung nhĩ (AF)', sub: 'Cô lập tĩnh mạch phổi ± đường mái, eo van hai lá, thành sau' },
   { id: 'ap', number: 4, name: 'Đường phụ (AP)', sub: 'Thành tự do trái, sau vách, thành tự do phải' },
-  { id: 'outflow_pvc', number: 5, name: 'Ngoại tâm thu thất đường ra',
-    sub: 'RVOT, gốc động mạch chủ (xoang vành), AMC, LV summit, bó nhánh trái' }
+  { id: 'pvc_rvot', number: 5, name: 'PVC đường ra thất phải',
+    sub: 'RVOT, xoang Valsalva của ĐM phổi' },
+  { id: 'pvc_aortic_root', number: 6, name: 'PVC xoang Valsalva ĐM chủ',
+    sub: 'LCC, RCC, NCC, tam giác gian lá LCC–RCC' },
+  { id: 'pvc_amc', number: 7, name: 'PVC vùng AMC',
+    sub: 'Màn sợi ĐM chủ–van hai lá, mỏm lỗ trái' },
+  { id: 'pvc_lv_summit', number: 8, name: 'PVC LV summit',
+    sub: 'Dưới thân chung ĐM vành trái, tĩnh mạch tim lớn' },
+  { id: 'pvc_left_fascicular', number: 9, name: 'PVC phân nhánh trái',
+    sub: 'Bó nhánh trái và các phân nhánh, phân biệt với cơ nhú' }
 ];
 
 /* Thư mục nội dung; ghi đè bằng ?content=<đường dẫn> khi thử (vd. tests/fixtures/procedures) */
@@ -54,7 +62,11 @@ export const DANGER_BY_PROC = {
   cti_flutter: ['rca'],
   af:          ['esophagus', 'phrenic_nerve'],
   ap:          ['av_node', 'his_bundle', 'lcx', 'rca'],
-  outflow_pvc: ['left_main', 'lad', 'lcx', 'rca', 'his_bundle']
+  pvc_rvot:    ['left_main', 'lad'],
+  pvc_aortic_root: ['left_main', 'his_bundle', 'av_node'],
+  pvc_amc:     ['lcx'],
+  pvc_lv_summit: ['left_main', 'lad', 'lcx'],
+  pvc_left_fascicular: ['his_bundle', 'av_node']
 };
 
 /* Chế độ làm nổi khi chọn thủ thuật (chủ dự án yêu cầu 2026-12-21): cấu trúc liên quan + vị trí triệt đốt nổi (navy), mọi cấu trúc khác mờ
@@ -68,9 +80,11 @@ export const TARGET_LABELS = {
   cti_flutter:  ['cti', 'ivc', 'tricuspid_annulus', 'eustachian_ridge'],
   af:           ['lspv', 'lipv', 'rspv', 'ripv', 'left_atrium', 'laa'],
   ap:           ['mitral_annulus', 'tricuspid_annulus', 'cs_ostium', 'his_bundle'],
-  outflow_pvc:  ['rvot', 'aortic_root', 'aortomitral_continuity', 'lv_summit'],
   pvc_rvot:     ['rvot', 'pulmonic_annulus', 'aortic_root'],
-  pvc_non_rvot: ['aortic_root', 'aortomitral_continuity', 'lv_summit', 'left_bundle_branch']
+  pvc_aortic_root: ['aortic_cusp_left', 'aortic_cusp_right', 'aortic_cusp_non', 'aortic_root'],
+  pvc_amc:      ['aortomitral_continuity', 'aortic_root', 'mitral_annulus'],
+  pvc_lv_summit: ['lv_summit', 'great_cardiac_vein', 'aortic_root'],
+  pvc_left_fascicular: ['left_bundle_branch', 'his_bundle']
 };
 
 /* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:

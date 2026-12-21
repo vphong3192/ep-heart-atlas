@@ -1,0 +1,39 @@
+{
+  "id": "pvc_left_fascicular",
+  "name": "PVC phân nhánh trái",
+  "status": "draft",
+  "camera": "ap",
+  "highlight": [
+    "rvot",
+    "aortic_root",
+    "aortic_cusp_left",
+    "aortic_cusp_right",
+    "aortic_cusp_non",
+    "aortomitral_continuity",
+    "lv_summit",
+    "left_bundle_branch"
+  ],
+  "overview": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tóm tắt giữ chỗ.",
+  "sites": [
+    {
+      "marker": "site_ovt_left_bundle",
+      "name": "Bó nhánh trái",
+      "title": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] Bó nhánh trái nằm ở vùng mô hình tương ứng",
+      "anatomy": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] giải phẫu giữ chỗ.",
+      "approach": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cách tiếp cận giữ chỗ.",
+      "tips": [
+        {
+          "text": "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tip giữ chỗ.",
+          "source": "kinh nghiệm"
+        }
+      ],
+      "pitfalls": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] cạm bẫy giữ chỗ."
+      ],
+      "atlas": [],
+      "refs": [
+        "[THỬ NGHIỆM D, không phải nội dung chuyên môn] tài liệu giữ chỗ"
+      ]
+    }
+  ]
+}
