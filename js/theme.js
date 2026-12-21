@@ -63,11 +63,12 @@ export const THEME = Object.freeze({
   /* Cấu trúc liên quan của thủ thuật đang chọn: làm nổi bằng navy */
   highlight: Object.freeze({ color: BRAND.navy, opacity: 1.0, roughness: 0.60 }),
 
-  /* Vị trí triệt đốt: đỏ chỉ dành cho site đang chọn; các site còn lại dùng navy */
+  /* Vị trí triệt đốt: đỏ chỉ dành cho site đang chọn. Các site còn lại: chấm TRẮNG viền ink (không dùng navy vì trùng màu cấu trúc
+     được làm nổi), nhỏ hơn site đang chọn. `ghost`: màu bóng mờ khi marker nằm khuất sau mô. (Chủ dự án 2026-12-21: marker quá to, trùng màu.) */
   site: Object.freeze({
     /* halo: viền trắng quanh vị trí đang chọn để luôn nổi nhất trên nền màu */
-    selected: { color: BRAND.red,  radius: 0.012, emissive: BRAND.red, emissiveIntensity: 0.25, halo: BRAND.white, haloScale: 1.45 },
-    other:    { color: BRAND.navy, radius: 0.009, emissive: BRAND.navy, emissiveIntensity: 0.0, halo: null, haloScale: 1 }
+    selected: { color: BRAND.red,   radius: 0.009, emissive: BRAND.red,   emissiveIntensity: 0.25, halo: BRAND.white, haloScale: 1.5, ghost: BRAND.red },
+    other:    { color: BRAND.white, radius: 0.0055, emissive: BRAND.white, emissiveIntensity: 0.0,  halo: BRAND.ink,   haloScale: 1.5, ghost: BRAND.ink }
   }),
 
   /* Cấu trúc nguy hiểm: viền + nhãn rõ (viền màu ink, KHÔNG dùng đỏ), có mục trong chú giải */
