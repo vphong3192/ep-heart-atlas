@@ -7,7 +7,7 @@ description: Nguồn của từng chú giải cấu trúc (chế độ Tổng qu
 
 Chú giải 33 cấu trúc được soạn lại từ **nội dung thủ thuật đã duyệt** (`content/procedures/*.json`, đã `approved`) và chú thích Atlas; mọi số hình Atlas, số liệu và trích dẫn trong file đều đã có sẵn trong các file đó (đã đối chiếu tự động: không có mã hình nào ngoài tập đã dùng, mọi mã `fig_*` có trong `atlas/atlas-index.json`). Không thêm nguồn mới. Chưa đọc lại toàn văn bài báo nào cho đợt này.
 
-- **Trạng thái**: cả file `draft`, chỉ hiện với `?preview=1` cho tới khi anh P duyệt.
+- **Trạng thái**: cả file `approved` (anh P duyệt 2026-12-21), hiện công khai.
 - **Giải phẫu cơ bản không dẫn nguồn riêng**: một số câu mô tả vị trí chung (đường máu về của các buồng, hướng đi của mạch) lấy từ giải phẫu sách giáo khoa, chưa gắn trích dẫn cụ thể. Các câu này được liệt kê ở cột cuối để luồng C hoặc anh P xem [CHƯA KIỂM CHỨNG nguồn trích dẫn].
 - Thuật ngữ theo `content/glossary.md`; không thêm thuật ngữ mới ngoài bảng đó.
 
