@@ -194,3 +194,12 @@ Làm theo danh sách việc của luồng F ở mục trên. Mới: `js/overview
 - Nội dung chỉ dùng lại giải phẫu và trích dẫn đã có trong 9 thủ thuật đã duyệt; không thêm nguồn mới, không có số liệu mới. Một số câu mô tả cơ bản chưa dẫn nguồn riêng, liệt kê trong file ghi chú nguồn.
 - Kiểm tra: `node tests/smoke.mjs` (tim tạm) 101/101 đạt; chụp panel PC và ĐT với `?preview=1&structure=<mã>` hiển thị đúng.
 - **Việc còn mở**: anh P duyệt chuyên môn rồi chuyển `status` sang `approved` (PR riêng); C có thể rà soát bảng nguồn nếu cần.
+
+## Yêu cầu D → F: nhãn chú giải bị chìm khi nằm trên cấu trúc đang làm nổi (2026-12-21, anh P báo trên điện thoại)
+Nhãn "ĐM chủ" (chữ navy, `.stage-label.is-selected`) và đường nối navy nằm đè lên chính cấu trúc đang làm nổi cũng màu navy nên không đọc được (trên điện thoại nhãn đặt phía trên điểm, thường rơi vào thân cấu trúc; trên máy tính nhãn ở lề nên ít gặp hơn nhưng vẫn có thể gặp). Logic 3D (D) chỉ đưa toạ độ, màu và bố cục nhãn do `css/app.css` (F), nên D không sửa. Đề xuất vá (chỉ dùng token trắng sẵn có, không gradient/blur):
+```css
+.stage-label { text-shadow: -1px -1px 0 var(--white), 1px -1px 0 var(--white), -1px 1px 0 var(--white), 1px 1px 0 var(--white), 0 0 3px var(--white), 0 0 3px var(--white); }
+.label-lines { filter: drop-shadow(0 0 1px var(--white)) drop-shadow(0 0 1px var(--white)); }
+```
+Viền trắng quanh chữ và đường nối giữ nguyên màu chữ (ink, navy khi chọn) nên vẫn đọc được trên nền navy lẫn nền nhạt. Điểm chấm đã có nền trắng. Sau khi F sửa, D thêm một mục kiểm thử độ tương phản nhãn nếu anh muốn.
+
