@@ -39,18 +39,23 @@ export function loadAtlas() {
   return atlasPromise;
 }
 
-/** Hình Atlas nguyên vẹn: ảnh + chú thích gốc nguyên văn; chỉ ghi số hình và trang (nguồn đầy đủ ở hộp Giới thiệu). */
-export async function figuresFor(ids) {
+/** Hình Atlas nguyên vẹn: ảnh + chú thích; chỉ ghi số hình và trang (nguồn đầy đủ ở hộp Giới thiệu).
+ *  Chú thích là bản dịch rút gọn của dự án (`caption_vi`, luồng B) khi atlas-index.json có meta.caption_vi_status = "approved"
+ *  (hoặc ở chế độ xem trước ?preview=1): lúc đó CHỈ hiện bản tiếng Việt, không kèm chú thích gốc tiếng Anh và không gắn nhãn
+ *  (chủ dự án 2026-12-21; việc chú thích là bản dịch rút gọn được ghi trong hộp Giới thiệu). Chưa duyệt: hiện chú thích gốc nguyên văn. */
+export async function figuresFor(ids, { preview = false } = {}) {
   if (!ids || !ids.length) return [];
   const atlas = await loadAtlas();
+  const useVi = (!!atlas.meta && atlas.meta.caption_vi_status === 'approved') || preview;
   const figs = [];
   for (const id of ids) {
     const f = atlas.byId.get(id);
     if (!f) { console.warn('[EP] Không có hình Atlas', id); continue; }
     const page = f.pages && f.pages.printed != null ? `, tr. ${f.pages.printed}` : '';
+    const vi = asText(f.caption_vi).trim();
     figs.push({
       src: f.image && f.image.file, alt: f.caption_title || ('Hình ' + f.figure),
-      caption: f.caption_full || f.caption_title || '', source: `Hình ${f.figure}${page}`
+      caption: (useVi && vi) || f.caption_full || f.caption_title || '', source: `Hình ${f.figure}${page}`
     });
   }
   return figs;

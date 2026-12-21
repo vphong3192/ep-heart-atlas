@@ -193,7 +193,7 @@ async function selectSite(markerId) {
   model.selectSite(markerId);
   model.setLabels('danger');
   const proc = PROCEDURES.find((p) => p.id === state.procId);
-  const figures = [...await figuresFor(s.atlas), ...extraFiguresFor(s.extra_figures)];
+  const figures = [...await figuresFor(s.atlas, { preview: PREVIEW }), ...extraFiguresFor(s.extra_figures)];
   if (state.siteId !== markerId) return;                 /* người dùng đã chọn vị trí khác */
   EPUI.showSite({
     kicker: `${proc.name} · ${s.name || labelOf(markerId.replace(/^site_/, ''))}`,
