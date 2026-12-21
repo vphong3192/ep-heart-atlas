@@ -194,3 +194,6 @@ Làm theo danh sách việc của luồng F ở mục trên. Mới: `js/overview
 - Nội dung chỉ dùng lại giải phẫu và trích dẫn đã có trong 9 thủ thuật đã duyệt; không thêm nguồn mới, không có số liệu mới. Một số câu mô tả cơ bản chưa dẫn nguồn riêng, liệt kê trong file ghi chú nguồn.
 - Kiểm tra: `node tests/smoke.mjs` (tim tạm) 101/101 đạt; chụp panel PC và ĐT với `?preview=1&structure=<mã>` hiển thị đúng.
 - **Việc còn mở**: anh P duyệt chuyên môn rồi chuyển `status` sang `approved` (PR riêng); C có thể rà soát bảng nguồn nếu cần.
+
+## Yêu cầu D → F: nhãn chú giải bị chìm khi nằm trên cấu trúc đang làm nổi (2026-12-21) – ĐÃ XỬ LÝ
+Anh P báo trên điện thoại: nhãn "ĐM chủ" (chữ navy) chìm vào cấu trúc đang làm nổi cũng navy. Lỗi nằm ở CSS (`.stage-label`, `.label-lines` trong `css/app.css`, luồng F), D chỉ đưa toạ độ nên đã ghi yêu cầu; luồng F đã vá ở PR #34 (viền trắng quanh chữ và đường nối, chỉ dùng token `--white`). Không còn việc mở.
