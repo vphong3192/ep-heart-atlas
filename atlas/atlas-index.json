@@ -19,7 +19,7 @@
    "attribution_policy": "Ghi nguồn một lần trong phần thông tin/Giới thiệu của app (theo chủ dự án), không cần trên từng hình. Hình vẫn giữ nguyên vẹn, không cắt/chú thích đè/ghép. Trường credit từng hình là dữ liệu dự phòng.",
    "app_credit": "Hình và chú thích giải phẫu: Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology (Anatomical Basis of Cardiac Interventions, Vol 2). Cardiotext Publishing; 2024. Dùng với sự cho phép của tác giả/nhà xuất bản cho mục đích giáo dục. https://cardiotextpublishing.com/electrophysiology-heart-rhythm-mgmt/atlas-of-interventional-electrophysiology"
   },
-  "caption_policy": "caption_title: tiêu đề hình; caption_full: toàn bộ chú giải tiếng Anh nguyên văn từ text layer PDF (giữ nguyên dấu gạch nối cuối dòng như \"cor- onary\" và số chú thích dính sau câu). Không dịch lại và trình bày như chú thích gốc.",
+  "caption_policy": "caption_title: tiêu đề hình; caption_full: toàn bộ chú giải tiếng Anh nguyên văn từ text layer PDF (giữ nguyên dấu gạch nối cuối dòng như \"cor- onary\" và số chú thích dính sau câu). Không dịch lại và trình bày như chú thích gốc. caption_vi: bản dịch RÚT GỌN tiếng Việt do dự án soạn (không dịch nguyên văn, bỏ số chú thích), theo glossary; chủ dự án xác nhận 2026-12-21 đã được tác giả/nhà xuất bản cho phép dịch. Khi hiển thị phải ghi rõ \"bản dịch rút gọn của dự án\" và giữ chú thích gốc tiếng Anh (caption_full). Trạng thái: chờ chủ dự án duyệt.",
   "procedures": {
    "avnrt": "AVNRT – nhịp nhanh vòng vào nút nhĩ thất: triệt đốt đường chậm",
    "cti_flutter": "Cuồng nhĩ phụ thuộc eo tĩnh mạch chủ dưới–van ba lá (CTI)",
@@ -69,7 +69,8 @@
     "ap": 35,
     "outflow_pvc": 65
    }
-  }
+  },
+  "caption_vi_status": "draft"
  },
  "figures": [
   {
@@ -88,6 +89,7 @@
    },
    "view": "AP",
    "caption_full": "The importance of attitudinal views is highlighted by the in-situ anteroposterior view of the heart. The red pins indicate the most anterior and superior margins of the pericardial reflections.1 Note that the aortic root and ascending aorta lie within the pericardial sac, which highlights the anatomic basis for pericardial tamponade from proximal aortic dissection. In this view, both left versus right and base versus apex are foreshortened. The anterior ventricle is the right ventricle.2",
+   "caption_vi": "Tim nhìn thẳng từ phía trước (AP) trong lồng ngực. Gốc ĐM chủ và đoạn đầu ĐM chủ lên nằm trong túi màng ngoài tim, nên bóc tách ĐM chủ đoạn gần có thể gây chèn ép tim cấp. Ở góc nhìn này, trái–phải và đáy–mỏm đều bị ngắn lại; thất nằm phía trước là thất phải. Các kim đỏ đánh dấu bờ trước và trên nhất của chỗ phản chiếu màng ngoài tim.",
    "image": {
     "file": "atlas/images/fig_1-1.jpg",
     "extracted": true,
@@ -121,6 +123,7 @@
    },
    "view": "AP",
    "caption_full": "The importance of attitudinal views is highlighted by the in-situ anteroposterior view of the heart. The red pins indicate the most anterior and superior margins of the pericardial reflections.1 Note that the aortic root and ascending aorta lie within the pericardial sac, which highlights the anatomic basis for pericardial tamponade from proximal aortic dissection. In this view, both left versus right and base versus apex are foreshortened. The anterior ventricle is the right ventricle.2 Part of the anterior and apical regions of the left ventricle can be observed from this direction. Thus, the left ventricle is leftward and posterior to the right ventricle. Mapping and ablation of the left ventricle requires reflecting the heart rightward and superiorly, or with insertion of catheters immediately leftward and posterior. The pulmonary artery is leftward of the aorta as it wraps around the aortic root. This explains the reversed points of auscultation (aortic murmurs from the right sternal border, and pulmonary murmurs from the left sternal border).",
+   "caption_vi": "Tim nhìn thẳng từ phía trước (AP) trong lồng ngực. Gốc ĐM chủ và đoạn đầu ĐM chủ lên nằm trong túi màng ngoài tim, nên bóc tách ĐM chủ đoạn gần có thể gây chèn ép tim cấp. Thất nằm phía trước là thất phải; thất trái chỉ lộ một phần thành trước và vùng mỏm vì nằm lệch trái và ra sau so với thất phải. Muốn lập bản đồ hay triệt đốt thất trái phải đẩy tim sang phải và lên trên, hoặc đưa catheter đi sát phía trái–sau. ĐM phổi nằm bên trái ĐM chủ khi vòng quanh gốc ĐM chủ, nên tiếng thổi của van ĐM chủ nghe rõ ở bờ phải xương ức còn của van ĐM phổi ở bờ trái xương ức.",
    "image": {
     "file": "atlas/images/fig_1-2.jpg",
     "extracted": true,
@@ -154,6 +157,7 @@
    },
    "view": "AP",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheter positions are shown. The cardiac silhouette can be divided into thirds with the center depicting the right ventricle, the right atrium to the right, and the left ventricle to the left.",
+   "caption_vi": "X-quang tim nhìn thẳng (AP), thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và catheter xoang vành ở vị trí chuẩn. Bóng tim chia thành ba phần: giữa là thất phải, bên phải là nhĩ phải, bên trái là thất trái.",
    "image": {
     "file": "atlas/images/fig_1-3.jpg",
     "extracted": true,
@@ -203,6 +207,7 @@
    },
    "view": "AP",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheter positions are shown. The cardiac silhouette can be divided into thirds with the center depicting the right ventricle, the right atrium to the right, and the left ventricle to the left. The left ventricle is represented by the left silhouette border, and the extent depends on the in-situ orientation and rotation of the heart. The tip of the left atrial appendage is seen at the superior left silhouette border adjacent to the pulmonary root/trunk. The right heart border consists entirely of the right atrium, specifically, the right atrial appendage.",
+   "caption_vi": "X-quang tim nhìn thẳng (AP), thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và catheter xoang vành ở vị trí chuẩn. Bóng tim chia thành ba phần: giữa là thất phải, bên phải là nhĩ phải, bên trái là thất trái. Phạm vi thất trái ở bờ trái phụ thuộc hướng và độ xoay của tim. Đỉnh tiểu nhĩ trái nằm ở bờ trái phía trên, cạnh gốc/thân ĐM phổi. Toàn bộ bờ phải bóng tim là nhĩ phải, cụ thể là tiểu nhĩ phải.",
    "image": {
     "file": "atlas/images/fig_1-4.jpg",
     "extracted": true,
@@ -250,6 +255,7 @@
    },
    "view": null,
    "caption_full": "The orientation of the heart within the thoracic cavity is variable. In patients with more clockwise (leftward) rotation, less of the left ventricle may be viewed from the frontal perspective. Conversely, in those with counterclockwise (rightward) rotation, a greater extent of the left ventricle will be represented as the left border of the cardiac silhouette in the frontal view. The 12-lead electrocardiogram will exhibit early precordial transition in counterclockwise rotation, whereas poor R-wave progression is commonly observed with clockwise rotation.",
+   "caption_vi": "Hướng của tim trong lồng ngực thay đổi giữa từng người. Tim xoay thuận chiều kim đồng hồ (sang trái): nhìn thẳng thấy ít thất trái hơn. Tim xoay ngược chiều kim đồng hồ (sang phải): thất trái chiếm nhiều hơn ở bờ trái bóng tim. Trên ECG 12 chuyển đạo, xoay ngược chiều cho chuyển tiếp sớm ở các chuyển đạo trước ngực, còn xoay thuận chiều thường gây sóng R tiến triển kém.",
    "image": {
     "file": "atlas/images/fig_1-5.jpg",
     "extracted": true,
@@ -279,6 +285,7 @@
    },
    "view": null,
    "caption_full": "In the frontal view, V1 and V2 overlie the right atrial appendage and the right ventricular outflow tract, respectively. Thus, they are often referred to as right-sided precordial leads, which gain insights into pulmonary embolism, right ventricular infarction, Brugada syndrome, and arrhythmogenic right ventricular cardiomyopathy. Caudal view shows why left ventricular hypertrophy shows R-wave progression from V3 to V6. The left ventricular outflow tract exhibits an anterior vector given the posterior orientation relative to the right ventricular outflow tract.",
+   "caption_vi": "Nhìn thẳng, V1 nằm trên tiểu nhĩ phải và V2 nằm trên đường ra thất phải (RVOT), nên hai chuyển đạo này gọi là chuyển đạo trước ngực phải; chúng cho thông tin về thuyên tắc phổi, nhồi máu thất phải, hội chứng Brugada và bệnh cơ tim thất phải gây loạn nhịp. Nhìn từ dưới lên giải thích vì sao phì đại thất trái cho sóng R tăng dần từ V3 đến V6. Đường ra thất trái (LVOT) nằm ra sau so với RVOT nên vector hướng ra trước.",
    "image": {
     "file": "atlas/images/fig_1-6.jpg",
     "extracted": true,
@@ -317,6 +324,7 @@
    },
    "view": "RAO",
    "caption_full": "The right anterior oblique view shows a “side profile” of the heart, allowing for differentiation between the atrium and ventricle. The region of the diagonal branch is the right-hand border of the cardiac silhouette. The pulmonary root is located to the right of and superior to the aortic root.3 The region behind the high right ventricular outflow tract may not be the ventricular septum, but the proximal anterior interventricular groove involving the left anterior descending artery.",
+   "caption_vi": "Góc RAO cho hình nhìn nghiêng của tim, giúp phân biệt nhĩ với thất. Bờ phải của bóng tim ứng với vùng nhánh chéo (diagonal). Gốc ĐM phổi nằm bên phải và cao hơn gốc ĐM chủ. Vùng phía sau RVOT cao có thể không phải vách liên thất mà là đoạn gần rãnh liên thất trước, nơi có ĐM xuống trước trái (LAD).",
    "image": {
     "file": "atlas/images/fig_1-7.jpg",
     "extracted": true,
@@ -358,6 +366,7 @@
    },
    "view": "RAO",
    "caption_full": "The right anterior oblique view shows a “side profile” of the heart, allowing for differentiation between the atrium and ventricle. The region of the diagonal branch is the right-hand border of the cardiac silhouette. The pulmonary root is located to the right of and superior to the aortic root.3 The region behind the high right ventricular outflow tract may not be the ventricular septum, but the proximal anterior interventricular groove involving the left anterior descending artery. An overlay of the chamber over right ventriculography shows that the right ventricle and left ventricle directly overlay one another, except for the most right-hand and left-hand left ventricular borders (pink), the right ventricular outflow tract, and the most inferior right ventricular border (blue). Respecting these boundaries is relevant to avoid potential perforation during intra-right ventricular procedures.4 His bundle and right ventricular catheters are elongated. In contrast, the coronary sinus catheter is foreshortened as the course is perpendicular to the right anterior oblique plane.",
+   "caption_vi": "Góc RAO cho hình nhìn nghiêng của tim, giúp phân biệt nhĩ với thất. Bờ phải của bóng tim ứng với vùng nhánh chéo (diagonal). Gốc ĐM phổi nằm bên phải và cao hơn gốc ĐM chủ. Phủ hình thất lên hình chụp thất phải cho thấy thất phải và thất trái chồng gần hoàn toàn lên nhau, trừ hai bờ ngoài cùng của thất trái (màu hồng), RVOT và bờ dưới cùng của thất phải (màu xanh). Cần nhớ các ranh giới này để tránh thủng khi thao tác trong thất phải. Catheter His và catheter thất phải dài ra, còn catheter xoang vành bị ngắn lại vì chạy vuông góc với mặt phẳng RAO.",
    "image": {
     "file": "atlas/images/fig_1-8.jpg",
     "extracted": true,
@@ -399,6 +408,7 @@
    },
    "view": "RAO",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheter positions are shown. The right-hand border of the cardiac silhouette consists of the left ventricle. The left-hand heart border is the right atrial appendage. The right ventricular outflow tract is located to the right of the centrally located aortic root. The right anterior oblique view is the standard view used to insert catheters and pacemaker leads into the right ventricle.",
+   "caption_vi": "X-quang RAO, thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và xoang vành ở vị trí chuẩn. Bờ phải của hình là thất trái, bờ trái là tiểu nhĩ phải. RVOT nằm bên phải gốc ĐM chủ ở giữa. RAO là góc chuẩn để đưa catheter và dây tạo nhịp vào thất phải.",
    "image": {
     "file": "atlas/images/fig_1-9.jpg",
     "extracted": true,
@@ -448,6 +458,7 @@
    },
    "view": "RAO",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheter positions are shown. The right-hand border of the cardiac silhouette consists of the left ventricle. The left-hand heart border is the right atrial appendage. The right ventricular outflow tract is located to the right of the centrally located aortic root. The right anterior oblique view is the standard view used to insert catheters and pacemaker leads into the right ventricle. The location of the right atrioventricular junction can often be approximated by the thick epicardial fat of the right atrioventricular groove surrounding the right coronary artery. It is referred to as the radiolucent band on fluoroscopy.5 Similarly, the coronary sinus orifice location can be estimated on fluoroscopy from the epicardial fat wedging from the inferior crux of the heart toward the central fibrous body. It is the inferior pyramidal space,6 referred to as the inferior (“posterior”) fat pad during fluoroscopy.",
+   "caption_vi": "X-quang RAO, thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và xoang vành ở vị trí chuẩn. Bờ phải của hình là thất trái, bờ trái là tiểu nhĩ phải. RVOT nằm bên phải gốc ĐM chủ ở giữa. RAO là góc chuẩn để đưa catheter và dây tạo nhịp vào thất phải. Có thể ước lượng vòng van ba lá bằng lớp mỡ thượng tâm mạc dày ở rãnh nhĩ thất phải quanh ĐM vành phải (dải sáng trên X-quang). Tương tự, lỗ xoang vành được ước lượng từ nêm mỡ đi từ crux phía dưới về phía thân sợi trung tâm: đó là khoang tháp dưới, trên X-quang gọi là đệm mỡ dưới (\"sau\").",
    "image": {
     "file": "atlas/images/fig_1-10.jpg",
     "extracted": true,
@@ -495,6 +506,7 @@
    },
    "view": "RAO",
    "caption_full": "The coronary sinus catheter represents the divisional plane between the atria and ventricles within the atrioventricular groove. Its proximal part (coronary sinus to proximal great cardiac vein) is generally located on the left atrial side, and its distal side is closer to the ventricular side. Thus, distal electrodes generally record a lower A/V ratio compared to the proximal electrodes with far-field ventricular potential. Importantly, the tricuspid annular plane, demarcated by the right coronary artery, is inferior and apical to the mitral valve annulus.7",
+   "caption_vi": "Catheter xoang vành nằm trên mặt phẳng phân chia nhĩ và thất trong rãnh nhĩ thất. Đoạn gần (từ xoang vành đến đoạn đầu tĩnh mạch tim lớn) thường nằm phía nhĩ trái, đoạn xa gần phía thất hơn, nên điện cực xa thường ghi tỉ lệ A/V thấp hơn điện cực gần và có điện thế thất xa. Lưu ý: mặt phẳng vòng van ba lá (được đánh dấu bằng ĐM vành phải) nằm thấp hơn và gần mỏm hơn vòng van hai lá.",
    "image": {
     "file": "atlas/images/fig_1-11.jpg",
     "extracted": true,
@@ -536,6 +548,7 @@
    },
    "view": "RAO",
    "caption_full": "Noncoronary and right coronary aortic sinuses are separated. The noncoronary aortic sinus is situated inferoposterior to the right and left coronary aortic sinuses. In this view, classical transseptal catheterization was guided by the placement of a pigtail catheter in the noncoronary aortic sinus to avoid aortic puncture, as the fossa ovalis is generally located on the left side of this sinus. The proximal electrodes of the His bundle catheter cross the tricuspid valve annulus adjacent to the interleaflet triangle between the right and noncoronary aortic sinuses.",
+   "caption_vi": "Chụp gốc ĐM chủ ở góc RAO: xoang Valsalva lá không vành tách khỏi xoang lá vành phải. Xoang lá không vành nằm thấp và ra sau so với hai xoang còn lại. Trong chọc xuyên vách kinh điển, catheter pigtail đặt ở xoang lá không vành làm mốc để tránh chọc vào ĐM chủ, vì hố bầu dục thường nằm về phía trái của xoang này. Các điện cực gần của catheter His băng qua vòng van ba lá, cạnh tam giác gian lá giữa xoang lá vành phải và xoang lá không vành.",
    "image": {
     "file": "atlas/images/fig_1-12.jpg",
     "extracted": true,
@@ -578,6 +591,7 @@
    },
    "view": null,
    "caption_full": "The atrioventricular node lies inferior and basal to the membranous septum. The true His bundle signal (yellow arrowheads) is recorded at 5-6, which is at the tricuspid valve annulus, where the ventricular component is slightly larger than the atrial component. Note that 7-8 records a proximal His bundle signal, where the atrial electrogram is slightly larger than 5-6. The right bundle is recorded on electrodes 3-4 and 1-2 (red arrowheads), which are apical and superior to the His bundle and inferior to the right coronary aortic sinus.",
+   "caption_vi": "Tiêu bản trong suốt: vách màng và ghi điện thế His. Nút nhĩ thất nằm dưới và về phía đáy tim so với vách màng. Điện thế His thật (mũi tên vàng) ghi ở cặp điện cực 5-6, ngay vòng van ba lá, nơi thành phần thất hơi lớn hơn thành phần nhĩ. Cặp 7-8 ghi His gần, với thành phần nhĩ lớn hơn cặp 5-6. Nhánh phải được ghi ở cặp 3-4 và 1-2 (mũi tên đỏ), nằm về phía mỏm, cao hơn His và dưới xoang Valsalva lá vành phải.",
    "image": {
     "file": "atlas/images/fig_1-13.jpg",
     "extracted": true,
@@ -619,6 +633,7 @@
    },
    "view": "RAO",
    "caption_full": "The atrioventricular node is located more inferior and basal to the His bundle. The proximal right bundle branch runs superior and anterior to the left bundle. The membranous septum and the interleaflet triangle (yellow) match the transilluminated specimen (Figure 1-13). The moderator band houses the right bundle branch, which runs from the septum to the free wall of the right ventricle. The thickness, length, and origin of the proximal left bundle branch relative to the membranous septum and septal tricuspid leaflet attachment are variable among individuals.",
+   "caption_vi": "Hệ dẫn truyền nhìn ở góc RAO. Nút nhĩ thất nằm thấp hơn và về phía đáy tim hơn His. Đoạn gần nhánh phải chạy phía trên và phía trước nhánh trái. Vách màng và tam giác gian lá (màu vàng) khớp với tiêu bản trong suốt ở hình 1-13. Nhánh phải đi trong dải điều hoà (moderator band), từ vách ra thành tự do thất phải. Độ dày, độ dài và nguồn gốc của đoạn gần nhánh trái so với vách màng và chỗ bám của lá vách van ba lá thay đổi tuỳ người.",
    "image": {
     "file": "atlas/images/fig_1-14.jpg",
     "extracted": true,
@@ -657,6 +672,7 @@
    },
    "view": "LAO",
    "caption_full": "The right and left ventricles are divided by the anterior interventricular groove. The appropriate left anterior oblique view for a given cardiac orientation is found where the left anterior descending artery runs vertically. Only a small portion of the atria appears behind the ventricular silhouette. The pulmonary veins are foreshortened. The aorta is maximally elongated, which makes this view ideal during the retrograde approach to the left ventricle. The superior vena cava resides behind the ascending aorta. Both arterial trunks are in a crisscross relationship.",
+   "caption_vi": "Góc LAO: rãnh liên thất trước chia thất phải và thất trái. Góc LAO phù hợp với từng tim là góc làm LAD chạy thẳng đứng. Chỉ thấy một phần nhỏ của các nhĩ phía sau bóng thất; các TM phổi bị ngắn. ĐM chủ dài ra tối đa, nên đây là góc lý tưởng khi vào thất trái theo đường ngược dòng. TM chủ trên nằm sau ĐM chủ lên; hai thân động mạch lớn bắt chéo nhau.",
    "image": {
     "file": "atlas/images/fig_1-15.jpg",
     "extracted": true,
@@ -696,6 +712,7 @@
    },
    "view": "LAO",
    "caption_full": "The left anterior oblique angulation allows maximal separation of the right and left coronary aortic sinuses in contrast to the right anterior oblique view.8 The noncoronary aortic sinus is the most inferior one. The left main trunk is visualized from the left coronary aortic sinus. The foreshortened His bundle catheter is immediately adjacent to the noncoronary aortic sinus. The distal coronary sinus catheter approaches the left coronary aortic sinus within the great cardiac vein proximal to the anterior interventricular vein.",
+   "caption_vi": "Chụp gốc ĐM chủ ở góc LAO: tách rõ xoang Valsalva lá vành phải và lá vành trái hơn so với góc RAO. Xoang lá không vành nằm thấp nhất. Thân chung ĐM vành trái xuất phát từ xoang lá vành trái. Catheter His (bị ngắn) nằm sát xoang lá không vành. Đoạn xa catheter xoang vành đi trong tĩnh mạch tim lớn, tiến gần xoang lá vành trái, trước chỗ tĩnh mạch liên thất trước đổ vào.",
    "image": {
     "file": "atlas/images/fig_1-16.jpg",
     "extracted": true,
@@ -742,6 +759,7 @@
    },
    "view": "LAO",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheters positions are shown. Only a small apical portion of the atrial appendages can be observed behind each corresponding ventricle. The His bundle catheter is foreshortened, and the coronary sinus catheter is elongated in this view.",
+   "caption_vi": "X-quang LAO, thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và xoang vành ở vị trí chuẩn. Chỉ thấy phần mỏm nhỏ của các tiểu nhĩ phía sau thất tương ứng. Catheter His bị ngắn, catheter xoang vành dài ra.",
    "image": {
     "file": "atlas/images/fig_1-17.jpg",
     "extracted": true,
@@ -789,6 +807,7 @@
    },
    "view": "LAO",
    "caption_full": "The image is created by injection of contrast into the pericardial space. Standard His bundle and coronary sinus catheters positions are shown. Only a small apical portion of the atrial appendages can be observed behind each corresponding ventricle. The His bundle catheter is foreshortened, and the coronary sinus catheter is elongated in this view. The left anterior descending artery and the anterior interventricular vein within the thick anterior interventricular groove is in the center, which divides the right and left heart chambers. Thus, this is the classical angiographic view to assess for ventricular septal defects. The anterior wall of the left ventricle is viewed straight on. The right ventricular outflow tract wraps anterosuperior to the left ventricular outflow tract and left anterior to the aortic root.",
+   "caption_vi": "X-quang LAO, thuốc cản quang bơm vào khoang màng ngoài tim; catheter His và xoang vành ở vị trí chuẩn. Chỉ thấy phần mỏm nhỏ của các tiểu nhĩ phía sau thất tương ứng. Catheter His bị ngắn, catheter xoang vành dài ra. LAD và tĩnh mạch liên thất trước nằm trong rãnh liên thất trước dày ở giữa hình, chia buồng tim phải và trái; vì vậy đây là góc kinh điển để đánh giá thông liên thất. Thành trước thất trái nhìn thẳng. RVOT vòng ra trước–trên LVOT và nằm trước–trái so với gốc ĐM chủ.",
    "image": {
     "file": "atlas/images/fig_1-18.jpg",
     "extracted": true,
@@ -834,6 +853,7 @@
    },
    "view": "LAO",
    "caption_full": "The orientations of the intracardiac structures of the right ventricle are evident with the free wall of the right ventricle removed. The transilluminated membranous septum is foreshortened and tilts toward the right anterior and inferior direction along with the aortic root. The anterior attachments of the right ventricle (Figure 3-9) are immediately adjacent to the left anterior descending artery.",
+   "caption_vi": "Góc LAO, đã bỏ thành tự do thất phải để thấy cấu trúc bên trong thất phải. Vách màng (soi trong suốt) bị ngắn và nghiêng về phía trước–phải và xuống dưới cùng với gốc ĐM chủ. Các chỗ bám phía trước của thất phải (hình 3-9) nằm sát LAD.",
    "image": {
     "file": "atlas/images/fig_1-19.jpg",
     "extracted": true,
@@ -871,6 +891,7 @@
    },
    "view": "LAO",
    "caption_full": "The left anterior oblique view shows the maximally elongated coronary sinus catheter as it enters the cor- onary sinus orifice and wraps around the left atrioventricular junction within the thick left atrioventricular groove. In general, the distal part of the coronary sinus catheter runs closer to the ventricular side of the mitral annulus compared to more atrialized recordings proximally. The His bundle catheter is foreshort- ened and placed next to the inferior margin of the membranous septum (Figure 5-6).",
+   "caption_vi": "Góc LAO cho catheter xoang vành dài tối đa khi vào lỗ xoang vành và vòng quanh chỗ nối nhĩ thất trái trong rãnh nhĩ thất trái dày. Nhìn chung, đoạn xa catheter chạy gần phía thất của vòng van hai lá hơn đoạn gần (ghi nhiều điện thế nhĩ hơn). Catheter His bị ngắn, nằm cạnh bờ dưới vách màng (hình 5-6).",
    "image": {
     "file": "atlas/images/fig_1-20.jpg",
     "extracted": true,
@@ -918,6 +939,7 @@
    },
    "view": "LAO",
    "caption_full": "This cross-sectional left anterior oblique section correlates with the standard basal left ventricular short-axis image. The circumflex artery is seen immediately underneath the left atrial appendage, and the proximal left anterior descending artery is adjacent to the left-adjacent pulmonary sinus.",
+   "caption_vi": "Lát cắt LAO tương ứng với hình trục ngắn chuẩn của thất trái ở mức gần đáy tim. ĐM mũ nằm ngay dưới tiểu nhĩ trái; đoạn đầu LAD nằm cạnh xoang Valsalva trái kề của ĐM phổi.",
    "image": {
     "file": "atlas/images/fig_1-21.jpg",
     "extracted": true,
@@ -963,6 +985,7 @@
    },
    "view": "LAO",
    "caption_full": "This cross-sectional left anterior oblique section correlates with the standard basal left ventricular short-axis image. The circumflex artery is seen immediately underneath the left atrial appendage, and the proximal left anterior descending artery is adjacent to the left-adjacent pulmonary sinus. Note the oblique orientation of the mitral valve orifice7 and the typical feature of how the chordae tendineae from the medial papillary muscle anchor the superior tricuspid leaflet. The right ventricular outflow tract is located superior to the left ventricular outflow tract.5 The structure immediately behind the medial portion of the supraventricular crest is the right coronary aortic sinus.",
+   "caption_vi": "Lát cắt LAO tương ứng với hình trục ngắn chuẩn của thất trái ở mức gần đáy tim. ĐM mũ nằm ngay dưới tiểu nhĩ trái; đoạn đầu LAD nằm cạnh xoang Valsalva trái kề của ĐM phổi. Lưu ý miệng van hai lá nằm chéo, và dây chằng từ cơ nhú giữa bám vào lá trên của van ba lá. RVOT nằm cao hơn LVOT. Cấu trúc ngay sau phần giữa mào trên thất (supraventricular crest) là xoang Valsalva lá vành phải.",
    "image": {
     "file": "atlas/images/fig_1-22.jpg",
     "extracted": true,
@@ -1006,6 +1029,7 @@
    },
    "view": "RAO",
    "caption_full": "Still frame of color-enhanced angiography of the right ventricle to illustrate the borders relative to the right and left anterior oblique views. The left ventricle is the most right-hand border forming the structure in the right anterior oblique view, with the right ventricle within the silhouette.",
+   "caption_vi": "Hình chụp thất phải có tô màu, góc RAO, để thấy bờ của thất phải so với góc RAO và LAO. Trong RAO, thất trái tạo bờ phải ngoài cùng của bóng tim, còn thất phải nằm trong bóng đó.",
    "image": {
     "file": "atlas/images/fig_1-23.jpg",
     "extracted": true,
@@ -1042,6 +1066,7 @@
    },
    "view": "LAO",
    "caption_full": "In the left anterior oblique view, the right ventricular outflow tract, pulmonary root, and pulmonary trunk show a crisscross relationship with the left ventricular outflow tract, aortic root, and ascending aorta. Thus, the right ventricular outflow tract is located anterosuperior to the left ventricular outflow tract and left anterior to the aortic root (Figures 1-7, 1-15). The pulmonary root resides left anterosuperior to the aortic root. The pulmonary trunk is located left of the ascending aorta.",
+   "caption_vi": "Chụp thất phải ở góc LAO: RVOT, gốc và thân ĐM phổi bắt chéo với LVOT, gốc ĐM chủ và ĐM chủ lên. Vì vậy RVOT nằm trước–trên LVOT và ở phía trước–trái gốc ĐM chủ (hình 1-7, 1-15). Gốc ĐM phổi nằm trước–trên và lệch trái so với gốc ĐM chủ; thân ĐM phổi nằm bên trái ĐM chủ lên.",
    "image": {
     "file": "atlas/images/fig_1-24.jpg",
     "extracted": true,
@@ -1080,6 +1105,7 @@
    },
    "view": "RAO",
    "caption_full": "The left anterior descending artery is elongated, with the right coronary artery and left circumflex artery foreshortened. The right sinus node artery is elongated. The diagonal branch demarcates the right-hand border of the contour (Figure 1-7). The relatively horizontal course of the left main trunk and proximal left anterior descending artery skirts the medial wall of the pulmonary root and right ventricular outflow tract, where it creates angulation (yellow arrowhead) to descend vertically and medially relative to the right- hand border of the silhouette.",
+   "caption_vi": "ĐM vành ở góc RAO: LAD dài ra, còn ĐM vành phải và ĐM mũ bị ngắn; thấy rõ ĐM nút xoang phải. Nhánh chéo xác định bờ phải của hình (hình 1-7). Thân chung trái và đoạn đầu LAD chạy gần ngang, đi sát thành trong gốc ĐM phổi và RVOT, rồi gập góc (mũi tên vàng) để đi xuống gần thẳng đứng, nằm trong so với bờ phải của bóng tim.",
    "image": {
     "file": "atlas/images/fig_1-25.jpg",
     "extracted": true,
@@ -1123,6 +1149,7 @@
    },
    "view": "LAO",
    "caption_full": "The right coronary artery and the left circumflex artery are fully elongated, and the left anterior descending artery is foreshortened, running directly down the center toward the point of view. The distance from the aortic root to the angulation in the proximal left anterior descending artery (yellow arrowhead) indicates the location of the pulmonary root and distal right ventricular outflow tract wrapped by the artery.",
+   "caption_vi": "ĐM vành ở góc LAO: ĐM vành phải và ĐM mũ dài ra tối đa, LAD bị ngắn, chạy thẳng về phía người nhìn. Khoảng cách từ gốc ĐM chủ đến chỗ gập góc của đoạn đầu LAD (mũi tên vàng) cho biết vị trí gốc ĐM phổi và phần xa RVOT mà động mạch này vòng quanh.",
    "image": {
     "file": "atlas/images/fig_1-26.jpg",
     "extracted": true,
@@ -1164,6 +1191,7 @@
    },
    "view": null,
    "caption_full": "The sinus node is a complex that sits at the top of the epicardial and basal side of the terminal groove (crista terminalis) just beneath the level of the right atrial appendage and superior vena cava junction.",
+   "caption_vi": "Nút xoang nằm ở đỉnh phía thượng tâm mạc của mào tận (crista terminalis), về phía đáy của rãnh tận, ngay dưới chỗ nối tiểu nhĩ phải với TM chủ trên.",
    "image": {
     "file": "atlas/images/fig_2-1.jpg",
     "extracted": true,
@@ -1198,6 +1226,7 @@
    },
    "view": null,
    "caption_full": "The sinus node is a complex that sits at the top of the epicardial and basal side of the terminal groove (crista terminalis) just beneath the level of the right atrial appendage and superior vena cava junction. Activation map showing the functional location of the sinus node. Response to isoproterenol typically activates the cells within the superior portions of the sinus node, which makes this aspect the most favorable target during sinus node modification. The right phrenic nerve runs immediately adjacent to the terminal groove or lateral sinus venarum. Displacement of the phrenic nerve using an intrapericardial balloon is an epicardial approach to prevent phrenic nerve injury.9",
+   "caption_vi": "Nút xoang nằm ở đỉnh phía thượng tâm mạc của mào tận (crista terminalis), ngay dưới chỗ nối tiểu nhĩ phải với TM chủ trên. Bản đồ hoạt hoá cho thấy vị trí chức năng của nút xoang. Isoproterenol thường kích hoạt các tế bào ở phần trên nút xoang, nên đây là vị trí thuận lợi nhất khi điều chỉnh nút xoang. Thần kinh hoành phải chạy sát mào tận (phần bên của xoang tĩnh mạch). Có thể đẩy thần kinh hoành ra xa bằng bóng trong màng ngoài tim (đường thượng tâm mạc) để tránh tổn thương.",
    "image": {
     "file": "atlas/images/fig_2-2.jpg",
     "extracted": true,
@@ -1232,6 +1261,7 @@
    },
    "view": "LAO",
    "caption_full": "An electroanatomic map of the right atrium is shown with an identical anatomical image. The clockface of the tricuspid valve annulus is often used to describe the location of atrial tachycardias, accessory pathways, and premature ventricular contractions. The His bundle is typically located between 1:00 to 2:00. The activation map shows earliest retrograde atrial activation in the region of the His bundle, consistent with normal AV nodal fast pathway location.",
+   "caption_vi": "Bản đồ giải phẫu điện học nhĩ phải ở góc LAO, kèm hình giải phẫu giống hệt. Mặt đồng hồ trên vòng van ba lá thường dùng để mô tả vị trí nhịp nhanh nhĩ, đường phụ và ngoại tâm thu thất; His thường nằm ở 1–2 giờ. Bản đồ hoạt hoá cho thấy hoạt động nhĩ ngược dòng sớm nhất ở vùng His, phù hợp với vị trí đường nhanh của nút nhĩ thất bình thường.",
    "image": {
     "file": "atlas/images/fig_2-3.jpg",
     "extracted": true,
@@ -1280,6 +1310,7 @@
    },
    "view": "LAO",
    "caption_full": "An electroanatomic map of the right atrium is shown with an identical anatomical image. The clockface of the tricuspid valve annulus is often used to describe the location of atrial tachycardias, accessory pathways, and premature ventricular contractions. The His bundle is typically located between 1:00 to 2:00. The activation map shows earliest retrograde atrial activation in the region of the His bundle, consistent with normal AV nodal fast pathway location. The coronary sinus is typically located between 4:00 to 5:00. The cavotricuspid isthmus is at 6:00. Free- wall arrhythmias are perhaps the most challenging, especially in the region of 8:00 to 10:00, because the operator needs to rotate the catheter counterclockwise and achieve stability, typically requiring a reverse C-shaped catheter profile.",
+   "caption_vi": "Bản đồ giải phẫu điện học nhĩ phải ở góc LAO, kèm hình giải phẫu giống hệt. Mặt đồng hồ trên vòng van ba lá thường dùng để mô tả vị trí nhịp nhanh nhĩ, đường phụ và ngoại tâm thu thất; His thường nằm ở 1–2 giờ. Hoạt hoá nhĩ ngược dòng sớm nhất ở vùng His, phù hợp với vị trí đường nhanh của nút nhĩ thất bình thường. Xoang vành thường ở 4–5 giờ; eo CTI ở 6 giờ. Loạn nhịp ở thành tự do, nhất là vùng 8–10 giờ, là khó nhất vì phải xoay catheter ngược chiều kim đồng hồ và giữ vững, thường cần catheter có dạng chữ C ngược.",
    "image": {
     "file": "atlas/images/fig_2-4.jpg",
     "extracted": true,
@@ -1326,6 +1357,7 @@
    },
    "view": "RAO",
    "caption_full": "Transilluminated right anterior oblique view of the right atrium showing the crista terminalis demarcating the basal margin of the right atrial appendage. The right atrial appendage consists of multiple pectinate muscles radiating from the crista terminalis toward the right atrial vestibule. Note the thin wall of the right atrial appendage in the region between each pectinate muscle.",
+   "caption_vi": "Nhĩ phải nhìn ở góc RAO, mô được soi trong suốt: mào tận (crista terminalis) giới hạn bờ đáy của tiểu nhĩ phải. Tiểu nhĩ phải gồm nhiều cơ lược toả ra từ mào tận về phía tiền đình nhĩ phải. Thành tiểu nhĩ giữa các cơ lược rất mỏng.",
    "image": {
     "file": "atlas/images/fig_2-5.jpg",
     "extracted": true,
@@ -1356,6 +1388,7 @@
    },
    "view": "AP",
    "caption_full": "The crista terminalis demarcates the margin between the right atrial appendage, with multiple pectinate muscles, and the sinus venarum, with a smooth endocardial surface. The pectinate muscles extend the superior, lateral, and inferior part of the right atrium, including the cavotricuspid isthmus.",
+   "caption_vi": "Mào tận (crista terminalis) phân chia tiểu nhĩ phải (có nhiều cơ lược) với xoang tĩnh mạch (mặt nội mạc nhẵn). Các cơ lược trải ra phần trên, phần bên và phần dưới của nhĩ phải, kể cả eo CTI.",
    "image": {
     "file": "atlas/images/fig_2-6.jpg",
     "extracted": true,
@@ -1393,6 +1426,7 @@
    },
    "view": "right_lateral",
    "caption_full": "The axis of the inferior vena cava creates an obtuse angle with the vertical axis of the superior vena cava. The smaller the angle, the more anterior the bias for catheters placed from the inferior approach. This can often challenge transseptal puncture, making it necessary and more difficult to rotate the needle clockwise toward the fossa ovalis to avoid aortic puncture. Recognition of this nonlinear caval relationship is important, and a posterior tilt upon entry into the right atrium can reduce the risk for right atrial appendage perforation.",
+   "caption_vi": "Nhìn nghiêng phải: trục TM chủ dưới hợp với trục thẳng đứng của TM chủ trên một góc tù. Góc này càng nhỏ, catheter đi từ đường dưới càng lệch ra trước. Điều đó làm chọc xuyên vách khó hơn, vì phải xoay kim theo chiều kim đồng hồ về phía hố bầu dục để tránh chọc vào ĐM chủ. Cần nhận ra quan hệ không thẳng hàng giữa hai TM chủ; nghiêng ra sau khi vào nhĩ phải giúp giảm nguy cơ thủng tiểu nhĩ phải.",
    "image": {
     "file": "atlas/images/fig_2-7.jpg",
     "extracted": true,
@@ -1430,6 +1464,7 @@
    },
    "view": null,
    "caption_full": "In this frontal view, the orifice of the inferior vena cava appears en face, in contrast to that of the superior vena cava. The right atrium is incised along the crista terminalis, revealing the thin nature of the right atrial free wall with multiple pectinate muscles. Upon entry into the right atrium, the Eustachian valve appears as a semicircular obstacle that attaches to the septum along the anterior limbus of the fossa ovalis. In cases with a prominent Eustachian valve, cannulation to the coronary sinus from the femoral approach can be challenging.",
+   "caption_vi": "Nhìn thẳng, nhĩ phải được rạch dọc theo mào tận: lỗ TM chủ dưới nhìn trực diện, khác với TM chủ trên. Thành tự do nhĩ phải mỏng, có nhiều cơ lược. Khi vào nhĩ phải, van Eustachian là vật cản hình bán nguyệt bám vào vách dọc bờ trước hố bầu dục. Khi van Eustachian dày, đặt catheter vào xoang vành từ đường đùi có thể khó.",
    "image": {
     "file": "atlas/images/fig_2-8.jpg",
     "extracted": true,
@@ -1477,6 +1512,7 @@
    },
    "view": "AP",
    "caption_full": "The atrial septum, including the floor of the fossa ovalis (primary septum), tilts toward the right anterior and inferior direction. Therefore, even though both the superior and inferior vena cavae are the septal side structures, the inferior vena cava orifice is located medial to the superior vena cava orifice. Thus, an atrial transseptal puncture is far easier from the inferior approach than from the superior approach. This tilting angle of the fossa ovalis shows wide individual variation and is affected by the tilting angle of the ascending aorta. Note the prominent Chiari network.",
+   "caption_vi": "Vách liên nhĩ, kể cả sàn hố bầu dục (vách nguyên phát), nghiêng ra trước–phải và xuống dưới. Dù cả hai TM chủ đều ở phía vách, lỗ TM chủ dưới nằm gần giữa hơn lỗ TM chủ trên, nên chọc xuyên vách từ đường dưới dễ hơn nhiều so với đường trên. Độ nghiêng của hố bầu dục khác nhau nhiều giữa từng người và chịu ảnh hưởng của độ nghiêng ĐM chủ lên. Lưu ý mạng Chiari phát triển rõ.",
    "image": {
     "file": "atlas/images/fig_2-9.jpg",
     "extracted": true,
@@ -1514,6 +1550,7 @@
    },
    "view": null,
    "caption_full": "With lipomatous hypertrophy, the superior limbus can be prominent (upper left). The superior limbus is a bank between the superior vena cava and the fossa ovalis. The floor of the fossa ovalis tilts toward the right atrium, covering the medial orifice of the inferior vena cava. Thus, when viewed from the inferior vena cava orifice (bottom), the fossa ovalis looks like a medial-side roof. When the system is pulled back across the superior limbus, a typical jump-in motion of the system can be observed, the classical sign to confirm the location of the fossa ovalis (upper right).",
+   "caption_vi": "Chọc xuyên vách liên nhĩ. Khi phì đại mỡ vách (lipomatous hypertrophy), bờ trên hố bầu dục (superior limbus) có thể nhô cao; đó là gờ nằm giữa TM chủ trên và hố bầu dục (hình trên trái). Sàn hố bầu dục nghiêng về phía nhĩ phải, che lỗ phía trong của TM chủ dưới; nhìn từ lỗ TM chủ dưới (hình dưới), hố bầu dục giống như \"trần\" phía trong. Khi kéo hệ thống xuống qua bờ trên, hệ thống \"nhảy vào\" hố bầu dục: dấu hiệu kinh điển để xác nhận vị trí hố bầu dục (hình trên phải).",
    "image": {
     "file": "atlas/images/fig_2-10.jpg",
     "extracted": true,
@@ -1550,6 +1587,7 @@
    },
    "view": null,
    "caption_full": "The “home view” of intracardiac echocardiography is achieved with a vertical and straight orientation of the probe within the right atrium. In this position, the probe looks through the tricuspid valve into the right ventricle, with a section of the aortic root that lies posterior to the right ventricular outflow tract. The home view in situ is typically visualized at 90 degrees, rotated clockwise relative to the intrinsic orientation of the heart.10 This home view corresponds to the right anterior oblique sections of the right heart.",
+   "caption_vi": "\"Home view\" của siêu âm trong buồng tim (ICE): đầu dò đặt thẳng đứng trong nhĩ phải, nhìn qua van ba lá vào thất phải, thấy một đoạn gốc ĐM chủ nằm sau RVOT. Trong cơ thể, home view thường ở góc xoay 90°, theo chiều kim đồng hồ so với hướng tự nhiên của tim. Hình này tương ứng lát cắt RAO của tim phải.",
    "image": {
     "file": "atlas/images/fig_2-11.jpg",
     "extracted": true,
@@ -1590,6 +1628,7 @@
    },
    "view": null,
    "caption_full": "A decapolar catheter is withdrawn from the His bundle region (upper left). The catheter is deflected toward the inferior tricuspid valve annulus (upper right). The intracardiac echocardiography probe then is slightly torqued clockwise to expose the coronary sinus orifice. With slight clockwise torque and advancement, the catheter jumps into the coronary sinus (middle left), with visualization of the proximal electrodes 9-10 at the level of the orifice (middle right). The bottom panel is the corresponding endoscopic image.",
+   "caption_vi": "Đặt catheter vào xoang vành từ đường đùi dưới hướng dẫn của ICE. Rút catheter 10 cực khỏi vùng His (trên trái), bẻ về phía vòng van ba lá phía dưới (trên phải), rồi xoay đầu dò ICE nhẹ theo chiều kim đồng hồ để lộ lỗ xoang vành. Xoay nhẹ theo chiều kim đồng hồ và đẩy tới, catheter nhảy vào xoang vành (giữa trái); điện cực gần 9-10 nằm ngang mức lỗ (giữa phải). Hình dưới là ảnh nội soi tương ứng.",
    "image": {
     "file": "atlas/images/fig_2-12.jpg",
     "extracted": true,
@@ -1633,6 +1672,7 @@
    },
    "view": "posterior",
    "caption_full": "This posterior view highlights the nonlinear bicaval relationship and medial location of the inferior vena cava relative to the superior vena cava. The nondescript demarcation between the two chambers consists of the posterior interatrial groove, also referred to as the Waterston’s groove, which is incised for surgical access to the left atrium. This region between the two atria has also significant anatomical relevance for cardioneuroablation as the posterior right atrial ganglionated plexus region lies within the epicardial fat within the Waterston’s groove.11",
+   "caption_vi": "Nhìn từ phía sau: quan hệ không thẳng hàng giữa hai TM chủ, TM chủ dưới nằm gần giữa hơn TM chủ trên. Ranh giới giữa hai nhĩ không rõ nét, là rãnh liên nhĩ sau (rãnh Waterston), nơi phẫu thuật rạch để vào nhĩ trái. Vùng này cũng quan trọng với triệt đốt thần kinh tim (cardioneuroablation): đám rối hạch nhĩ phải sau nằm trong lớp mỡ thượng tâm mạc của rãnh Waterston.",
    "image": {
     "file": "atlas/images/fig_2-13.jpg",
     "extracted": true,
@@ -1673,6 +1713,7 @@
    },
    "view": "posterior",
    "caption_full": "This posterior view highlights the nonlinear bicaval relationship and medial location of the inferior vena cava relative to the superior vena cava. The nondescript demarcation between the two chambers consists of the posterior interatrial groove, also referred to as the Waterston’s groove, which is incised for surgical access to the left atrium. This region between the two atria has also significant anatomical relevance for cardioneuroablation as the posterior right atrial ganglionated plexus region lies within the epicardial fat within the Waterston’s groove.11 The anterior portion of the right superior pulmonary vein lies adjacent to the posterior aspect of the superior vena cava at the posterior interatrial groove. During pulmonary vein isolation, far-field superior vena cava activity may require differential pacing to confirm an entrance block into the antrum of the right superior pulmonary vein. The intercaval bundles are important interatrial connections that may confound the ability to achieve isolation of the right-sided veins in the absence of ablation within the carina.",
+   "caption_vi": "Nhìn từ phía sau: quan hệ không thẳng hàng giữa hai TM chủ, TM chủ dưới nằm gần giữa hơn TM chủ trên. Ranh giới giữa hai nhĩ không rõ nét, là rãnh liên nhĩ sau (rãnh Waterston), nơi phẫu thuật rạch để vào nhĩ trái; đám rối hạch nhĩ phải sau nằm trong lớp mỡ của rãnh này. Phần trước của TM phổi trên phải nằm sát mặt sau TM chủ trên ở rãnh liên nhĩ sau. Khi cô lập TM phổi, điện thế xa của TM chủ trên có thể cần tạo nhịp phân biệt để xác nhận block vào antrum TM phổi trên phải. Các bó liên tĩnh mạch chủ là đường nối liên nhĩ quan trọng, có thể làm khó cô lập các TM bên phải nếu không đốt ở carina.",
    "image": {
     "file": "atlas/images/fig_2-14.jpg",
     "extracted": true,
@@ -1711,6 +1752,7 @@
    },
    "view": null,
    "caption_full": "A halo linear catheter in the right atrium with proximal and distal electrodes on the atrial septum and low lateral wall, respectively, allows for rapid diagnosis of flutter directionality. Coronary sinus activation is typically proximal to distal in common atrial flutter with a circuit around the tricuspid valve annulus. Termination of flutter is observed between low lateral right atrial activation and the proximal coronary sinus with the creation of isthmus block. Splitting of local potentials (arrowheads) is observed on the ablation catheter prior to termination of flutter.",
+   "caption_vi": "Cuồng nhĩ điển hình (ngược chiều kim đồng hồ). Catheter halo trong nhĩ phải, điện cực gần ở vách nhĩ và điện cực xa ở thành bên thấp, giúp chẩn đoán nhanh chiều quay của cuồng nhĩ. Trong cuồng nhĩ thông thường, vòng vào quay quanh vòng van ba lá nên xoang vành được hoạt hoá từ gần đến xa. Cuồng nhĩ ngừng khi tạo được block eo, tức giữa hoạt động thành bên thấp nhĩ phải và xoang vành gần. Trước khi ngừng, điện thế tại catheter đốt bị tách đôi (mũi tên).",
    "image": {
     "file": "atlas/images/fig_2-15.jpg",
     "extracted": true,
@@ -1748,6 +1790,7 @@
    },
    "view": "left_lateral",
    "caption_full": "The topography of the cavotricuspid isthmus is highly variable, with some areas being relatively flat and others having prominent pouches and trabeculations. The medial aspect tends to have more pouches adjacent to the orifice of the coronary sinus, whereas the lateral aspect may have more ridges and trabeculations. In this regard, the use of intracardiac echocardiography may guide the most optimal catheter profile, as the irregularity of the endocardial surface and height of the Eustachian valve are difficult to assess based on fluoroscopy alone.",
+   "caption_vi": "Eo CTI nhìn từ bên trái có địa hình thay đổi nhiều: chỗ khá phẳng, chỗ có túi thừa và bè cơ nổi. Phần giữa (gần lỗ xoang vành) thường có nhiều túi thừa hơn, còn phần bên có nhiều gờ và bè cơ hơn. Vì vậy ICE giúp chọn dạng catheter phù hợp, do độ gồ ghề của nội mạc và độ cao van Eustachian khó đánh giá chỉ bằng X-quang.",
    "image": {
     "file": "atlas/images/fig_2-16.jpg",
     "extracted": true,
@@ -1787,6 +1830,7 @@
    },
    "view": null,
    "caption_full": "Home view on intracardiac echocardiography shows two catheter profiles to achieve cavotricuspid isthmus ablation. With a prominent Eustachian valve, tissue contact is limited by the top of the fulcrum when dragging an ablation catheter back from the tricuspid valve annulus. In such cases, the ablation catheter should be prolapsed with a large curl, with the aid of a steerable sheath for inferior deflection.",
+   "caption_vi": "Home view ICE cho thấy hai dạng catheter để đốt eo CTI. Khi van Eustachian dày, mô tiếp xúc bị hạn chế bởi đỉnh gờ khi kéo catheter đốt từ vòng van ba lá về. Khi đó nên làm catheter gập vòng (prolapse) thành vòng lớn, dùng sheath điều khiển được bẻ xuống dưới.",
    "image": {
     "file": "atlas/images/fig_2-17.jpg",
     "extracted": true,
@@ -1826,6 +1870,7 @@
    },
    "view": null,
    "caption_full": "Home view on intracardiac echocardiography shows two catheter profiles to achieve cavotricuspid isthmus ablation. With a prominent Eustachian valve, tissue contact is limited by the top of the fulcrum when dragging an ablation catheter back from the tricuspid valve annulus. In such cases, the ablation catheter should be prolapsed with a large curl, with the aid of a steerable sheath for inferior deflection. With this approach, the catheter is undeflected to achieve contact with the tissue. The proximity of the right coronary artery12 is important to note during ablation of the cavotricuspid isthmus, as injury and infarction have been reported.13 The presence of epicardial fat, seen with increased echogenicity, and coronary flow are fortuitous barriers to effective ablation of the artery.",
+   "caption_vi": "Home view ICE cho thấy hai dạng catheter để đốt eo CTI. Khi van Eustachian dày, mô tiếp xúc bị hạn chế bởi đỉnh gờ khi kéo catheter đốt từ vòng van ba lá về. Khi đó nên làm catheter gập vòng (prolapse) thành vòng lớn, dùng sheath điều khiển được bẻ xuống dưới; catheter không cần bẻ cong để tiếp xúc mô. Cần lưu ý ĐM vành phải nằm gần eo CTI: y văn vẫn ghi nhận tổn thương và nhồi máu. Lớp mỡ thượng tâm mạc (tăng âm trên ICE) và dòng chảy trong ĐM vành là những yếu tố tình cờ khiến động mạch khó bị tổn thương khi đốt.",
    "image": {
     "file": "atlas/images/fig_2-18.jpg",
     "extracted": true,
@@ -1863,6 +1908,7 @@
    },
    "view": null,
    "caption_full": "The boundaries of the triangle of Koch are 1) the coronary sinus orifice, 2) the septal tricuspid leaflet attachment, and 3) and the tendon of Todaro. The tendon of Todaro is a subendocardial thin fiber strand extending from the Eustachian valve toward the central fibrous body. Removal of the right atrial wall at the floor of the triangle of Koch with epicardial fat wedging from the inferior crux toward the central fibrous body, the inferior pyramidal space,14 exposes the atrioventricular node and its feeding artery within the triangle. Thus, they are epicardial structures.",
+   "caption_vi": "Tam giác Koch có ba cạnh: lỗ xoang vành, chỗ bám của lá vách van ba lá và dây chằng Todaro. Dây chằng Todaro là dải sợi mảnh dưới nội mạc đi từ van Eustachian đến thân sợi trung tâm. Bóc thành nhĩ phải ở sàn tam giác Koch, nơi nêm mỡ thượng tâm mạc (khoang tháp dưới) đi từ crux phía dưới tới thân sợi trung tâm, sẽ lộ nút nhĩ thất và ĐM nuôi nút. Như vậy nút nhĩ thất và ĐM nuôi nút nằm ở phía thượng tâm mạc của sàn tam giác.",
    "image": {
     "file": "atlas/images/fig_2-19.jpg",
     "extracted": true,
@@ -1903,6 +1949,7 @@
    },
    "view": null,
    "caption_full": "The triangle of Koch is not a flat plane, but a curved structure with an apical and medial floor (Figure 2-29). The slow pathway location lies immediately anterior to the coronary sinus orifice, with the most optimal A/V ratio of 1:3-4, preferencing the ventricular side of the right atrial vestibule at the septal isthmus between the coronary sinus orifice and tricuspid valve annulus. The atrioventricular node is located inferior and posterior to the membranous septum. Ablation at or above the level of the roof of the coronary sinus increases the risk of damage to the fast pathway fibers of the atrioventricular nodal region.",
+   "caption_vi": "Tam giác Koch không phẳng mà cong, với sàn nằm về phía mỏm và phía giữa (hình 2-29). Vị trí đường chậm nằm ngay trước lỗ xoang vành, nơi tỉ lệ A/V tối ưu khoảng 1:3–4, nghiêng về phía thất của tiền đình nhĩ phải, ở eo vách giữa lỗ xoang vành và vòng van ba lá. Nút nhĩ thất nằm dưới và sau vách màng. Đốt ở mức trần xoang vành hoặc cao hơn làm tăng nguy cơ tổn thương các sợi đường nhanh ở vùng nút nhĩ thất.",
    "image": {
     "file": "atlas/images/fig_2-20.jpg",
     "extracted": true,
@@ -1948,6 +1995,7 @@
    },
    "view": null,
    "caption_full": "The traditional region of the earliest atrial activation of the retrograde fast pathway during common atrioventricular nodal reentrant tachycardia in the right atrium is immediately posterior to the His bundle. Eccentric left atrial inputs have been described as left-sided slow pathway near the coronary sinus roof (Figure 4-7) in rare cases. The superior (“anterior”), mid, and inferior (“posterior”) regions of the septum are also used to classify accessory pathway locations (Figure 2-23). These subtle anatomic differences can result in significant changes in the electrocardiographic axis and morphology.",
+   "caption_vi": "Trong AVNRT thông thường, vị trí hoạt hoá nhĩ sớm nhất của đường nhanh ngược dòng ở nhĩ phải theo kinh điển nằm ngay sau His. Hiếm khi có đường vào lệch tâm từ nhĩ trái, được mô tả là đường chậm bên trái gần trần xoang vành (hình 4-7). Vách cũng được chia thành vùng trên (\"trước\"), giữa và dưới (\"sau\") để phân loại vị trí đường phụ (hình 2-23); những khác biệt giải phẫu nhỏ này có thể làm thay đổi đáng kể trục và hình dạng ECG.",
    "image": {
     "file": "atlas/images/fig_2-21.jpg",
     "extracted": true,
@@ -1991,6 +2039,7 @@
    },
    "view": null,
    "caption_full": "The traditional region of the earliest atrial activation of the retrograde fast pathway during common atrioventricular nodal reentrant tachycardia in the right atrium is immediately posterior to the His bundle. Eccentric left atrial inputs have been described as left-sided slow pathway near the coronary sinus roof (Figure 4-7) in rare cases. The superior (“anterior”), mid, and inferior (“posterior”) regions of the septum are also used to classify accessory pathway locations (Figure 2-23). These subtle anatomic differences can result in significant changes in the electrocardiographic axis and morphology. With a jump to slow pathway conduction with long RP, the earliest activation demonstrated by high- resolution mapping is anterior to the coronary sinus orifice. This highlights the anatomic description of the slow pathway as an inferoposterior atrioventricular nodal input. These regions of earliest activation represent the atrionodal connections rather than the actual location of the fast and slow pathways. In both activation maps, the earliest site of activation is diffused, which highlights that these regions may be band- like in nature, rather than discrete fibers.",
+   "caption_vi": "Trong AVNRT thông thường, vị trí hoạt hoá nhĩ sớm nhất của đường nhanh ngược dòng ở nhĩ phải theo kinh điển nằm ngay sau His. Hiếm khi có đường vào lệch tâm từ nhĩ trái, được mô tả là đường chậm bên trái gần trần xoang vành (hình 4-7). Vách cũng được chia thành vùng trên (\"trước\"), giữa và dưới (\"sau\") để phân loại vị trí đường phụ (hình 2-23). Khi chuyển sang dẫn truyền đường chậm với RP dài, bản đồ độ phân giải cao cho thấy điểm hoạt hoá sớm nhất nằm trước lỗ xoang vành, phù hợp với mô tả đường chậm là đường vào nút nhĩ thất phía dưới–sau. Các vùng sớm nhất này là chỗ nối nhĩ–nút, không phải vị trí thật của đường nhanh hay đường chậm. Ở cả hai bản đồ, vùng sớm nhất lan toả, gợi ý các vùng này có thể là dải chứ không phải các sợi rời rạc.",
    "image": {
     "file": "atlas/images/fig_2-22.jpg",
     "extracted": true,
@@ -2034,6 +2083,7 @@
    },
    "view": null,
    "caption_full": "Upper panels show attitudinally appropriate terminology to describe the right paraseptal region (right), and their anatomical counterparts (left).15 Given its close proximity to the conduction system, ventricular arrhythmias originating from the para-Hisian region show relatively narrow QRS. Superior paraseptal origin exhibits an inferior axis. It shows a left or indeterminate bundle branch pattern with early V2 transition with inferior lead discordance with lead II R > III R. Inferior paraseptal origin typically exhibits a superior axis.",
+   "caption_vi": "Hình trên: thuật ngữ đúng theo hướng giải phẫu để mô tả vùng cạnh vách phải (bên phải) và phần giải phẫu tương ứng (bên trái). Vì gần hệ dẫn truyền, loạn nhịp thất xuất phát từ vùng cạnh His có QRS tương đối hẹp. Ổ khởi phát ở cạnh vách phía trên cho trục dưới, hình dạng block nhánh trái hoặc không xác định, chuyển tiếp V2 sớm, chuyển đạo II và III ngược hướng với R ở II cao hơn R ở III. Ổ ở cạnh vách phía dưới thường cho trục trên.",
    "image": {
     "file": "atlas/images/fig_2-23.jpg",
     "extracted": true,
@@ -2083,6 +2133,7 @@
    },
    "view": null,
    "caption_full": "Upper panels show attitudinally appropriate terminology to describe the right paraseptal region (right), and their anatomical counterparts (left).15 Given its close proximity to the conduction system, ventricular arrhythmias originating from the para-Hisian region show relatively narrow QRS. Superior paraseptal origin exhibits an inferior axis. It shows a left or indeterminate bundle branch pattern with early V2 transition with inferior lead discordance with lead II R > III R. Inferior paraseptal origin typically exhibits a superior axis. The para-Hisian region is highly relevant for catheter ablation of atrial tachycardias, accessory pathways, and ventricular arrhythmias. As the His bundle penetrates the central fibrous body before giving rise to the left bundle branch, arrhythmias arising posterior to the His bundle can be considered as atrial and those arising anterior as ventricular. Mapping within the aortic root (noncoronary or right coronary aortic sinuses) is an attractive alternative given the close proximity of the aortic root to the para-Hisian region.",
+   "caption_vi": "Hình trên: thuật ngữ đúng theo hướng giải phẫu để mô tả vùng cạnh vách phải (bên phải) và phần giải phẫu tương ứng (bên trái). Vì gần hệ dẫn truyền, loạn nhịp thất xuất phát từ vùng cạnh His có QRS tương đối hẹp. Ổ khởi phát ở cạnh vách phía trên cho trục dưới, hình dạng block nhánh trái hoặc không xác định, chuyển tiếp V2 sớm, chuyển đạo II và III ngược hướng với R ở II cao hơn R ở III. Ổ ở cạnh vách phía dưới thường cho trục trên. Vùng cạnh His rất quan trọng khi đốt nhịp nhanh nhĩ, đường phụ và loạn nhịp thất. His xuyên qua thân sợi trung tâm trước khi cho nhánh trái, nên loạn nhịp xuất phát phía sau His được xem là từ nhĩ, phía trước His là từ thất. Lập bản đồ trong gốc ĐM chủ (xoang lá không vành hoặc lá vành phải) là lựa chọn hấp dẫn vì gốc ĐM chủ rất gần vùng cạnh His.",
    "image": {
     "file": "atlas/images/fig_2-24.jpg",
     "extracted": true,
@@ -2132,6 +2183,7 @@
    },
    "view": null,
    "caption_full": "When mapping arrhythmias in the mid-paraseptal para-Hisian region, this region can be subdivided into six anatomic sections in relation to a near-field His bundle signal (Section 2). The most dangerous section lies inferior and posterior to the His bundle (Section 4), as this indicates the location of the atrioventricular node. In this regard, Sections 5 and 6, which are inferior to the atrioventricular bundle, are the safer regions to ablate. Ablation at Section 3 carries the risk of right bundle branch block (upper right, intracardiac echocardiography).",
+   "caption_vi": "Khi lập bản đồ loạn nhịp ở vùng cạnh His giữa cạnh vách, có thể chia vùng này thành sáu phần theo tín hiệu His gần (phần 2). Phần nguy hiểm nhất nằm dưới và sau His (phần 4), vì là vị trí nút nhĩ thất. Phần 5 và 6 nằm dưới bó nhĩ thất nên an toàn hơn để đốt. Đốt ở phần 3 có nguy cơ block nhánh phải (hình trên phải, ICE).",
    "image": {
     "file": "atlas/images/fig_2-25.jpg",
     "extracted": true,
@@ -2176,6 +2228,7 @@
    },
    "view": null,
    "caption_full": "When mapping arrhythmias in the mid-paraseptal para-Hisian region, this region can be subdivided into six anatomic sections in relation to a near-field His bundle signal (Section 2). The most dangerous section lies inferior and posterior to the His bundle (Section 4), as this indicates the location of the atrioventricular node. In this regard, Sections 5 and 6, which are inferior to the atrioventricular bundle, are the safer regions to ablate. Ablation at Section 3 carries the risk of right bundle branch block (upper right, intracardiac echocardiography). Although ablation at Section 1 is fairly safe, it may injure the atrioventricular node in a case with deep aortic wedging.16 A noncoronary aortic sinus approach can be an effective and safer alternative. Intracardiac echocardiography is shown with an ablation catheter tip in Section 3 on the home view. The fluoroscopic image with aortic root angiography shows the relationship between the right and noncoronary aortic sinuses and His bundle catheter. Gross dissection images show the three-dimensional feature of the triangle of Koch with the atrioventricular node and His bundle exposed.17 (See Figures 2-19 and 5-5.)",
+   "caption_vi": "Khi lập bản đồ loạn nhịp ở vùng cạnh His giữa cạnh vách, có thể chia vùng này thành sáu phần theo tín hiệu His gần (phần 2). Phần nguy hiểm nhất nằm dưới và sau His (phần 4), vì là vị trí nút nhĩ thất. Phần 5 và 6 nằm dưới bó nhĩ thất nên an toàn hơn để đốt. Đốt ở phần 3 có nguy cơ block nhánh phải (hình trên phải, ICE). Đốt ở phần 1 khá an toàn, nhưng vẫn có thể tổn thương nút nhĩ thất nếu catheter nằm sâu trong xoang ĐM chủ. Đi qua xoang lá không vành có thể hiệu quả và an toàn hơn. ICE home view cho thấy đầu catheter đốt ở phần 3. X-quang chụp gốc ĐM chủ cho thấy quan hệ giữa xoang lá vành phải, xoang lá không vành và catheter His. Hình giải phẫu thô cho thấy cấu trúc ba chiều của tam giác Koch với nút nhĩ thất và His được bộc lộ. (Xem hình 2-19 và 5-5.)",
    "image": {
     "file": "atlas/images/fig_2-26.jpg",
     "extracted": true,
@@ -2220,6 +2273,7 @@
    },
    "view": null,
    "caption_full": "The septal tricuspid leaflet can cover the interventricular portion of the membranous septum (Figure 5-9). During permanent pacemaker lead implantation in the His bundle, the septal leaflet may impair fixation (insertion, yellow arrowhead). Higher thresholds may be explained by the thin muscular regions with thick fibrous tissues around the membranous septum and motion on the lead imparted by the septal tricuspid leaflet.",
+   "caption_vi": "Lá vách van ba lá có thể phủ phần liên thất của vách màng (hình 5-9). Khi cấy dây tạo nhịp vĩnh viễn vào bó His, lá vách có thể cản việc cố định dây (mũi tên vàng). Ngưỡng cao hơn có thể do vùng cơ mỏng với mô sợi dày quanh vách màng, và do lá vách làm dây chuyển động.",
    "image": {
     "file": "atlas/images/fig_2-27.jpg",
     "extracted": true,
@@ -2264,6 +2318,7 @@
    },
    "view": null,
    "caption_full": "The septal tricuspid leaflet can cover the interventricular portion of the membranous septum (Figure 5-9). During permanent pacemaker lead implantation in the His bundle, the septal leaflet may impair fixation (insertion, yellow arrowhead). Higher thresholds may be explained by the thin muscular regions with thick fibrous tissues around the membranous septum and motion on the lead imparted by the septal tricuspid leaflet. From the right lateral view after the removal of the right atrium, the atrioventricular nodal artery is seen supplying the atrioventricular node. The penetrating portion of the His bundle within the central fibrous body is located behind the septal attachment of the septal tricuspid leaflet.18 After penetrating toward the crest of the ventricular septum, the His bundle runs along the inferior margin of the membranous septum located beneath the right and noncoronary aortic sinuses.",
+   "caption_vi": "Lá vách van ba lá có thể phủ phần liên thất của vách màng (hình 5-9). Khi cấy dây tạo nhịp vĩnh viễn vào bó His, lá vách có thể cản việc cố định dây (mũi tên vàng). Nhìn nghiêng phải sau khi bỏ nhĩ phải: ĐM nút nhĩ thất nuôi nút nhĩ thất. Đoạn xuyên của His trong thân sợi trung tâm nằm sau chỗ bám của lá vách. Sau khi xuyên về phía đỉnh vách liên thất, His đi dọc bờ dưới vách màng, nằm dưới xoang lá vành phải và xoang lá không vành.",
    "image": {
     "file": "atlas/images/fig_2-28.jpg",
     "extracted": true,
@@ -2308,6 +2363,7 @@
    },
    "view": null,
    "caption_full": "The tricuspid valve annulus lies apically to the mitral valve annulus.7 Because of this offset, the basal inferoseptal left ventricle (inferoseptal process) faces the apical medial right atrium, the apical floor of the triangle of Koch. This region is not the atrioventricular septum, as it is intervened by the epicardial fat of the inferior pyramidal space, including the atrioventricular nodal artery. Thus, this region is referred to as the atrioventricular sandwich. It can be an important vantage point for arrhythmias arising from the inferoseptal process.19",
+   "caption_vi": "Vòng van ba lá nằm gần mỏm hơn vòng van hai lá. Do sự lệch này, phần vách dưới của thất trái về phía đáy tim (mỏm vách dưới) đối diện với phần giữa gần mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất, vì có mỡ thượng tâm mạc của khoang tháp dưới (kể cả ĐM nút nhĩ thất) nằm xen giữa; vì vậy gọi là \"bánh sandwich\" nhĩ thất. Đây có thể là vị trí quan sát quan trọng với loạn nhịp xuất phát từ mỏm vách dưới.",
    "image": {
     "file": "atlas/images/fig_2-29.jpg",
     "extracted": true,
@@ -2353,6 +2409,7 @@
    },
    "view": null,
    "caption_full": "The tricuspid valve annulus lies apically to the mitral valve annulus.7 Because of this offset, the basal inferoseptal left ventricle (inferoseptal process) faces the apical medial right atrium, the apical floor of the triangle of Koch. This region is not the atrioventricular septum, as it is intervened by the epicardial fat of the inferior pyramidal space, including the atrioventricular nodal artery. Thus, this region is referred to as the atrioventricular sandwich. It can be an important vantage point for arrhythmias arising from the inferoseptal process.19 Further, trans-right atrial access to the left ventricle is feasible via the atrioventricular sandwich in cases with double mechanical valves at the atrioventricular sandwich.20 Intracardiac echocardiography is useful to guide the procedure. Either congenital21 or iatrogenic22 Gerbode- type shunt/fistula/defect should be used as the right atrium-left ventricle communication at the atrioventricular portion of the membranous septum, which is the true anatomical atrioventricular septum. Computed tomographic images show the spatial difference between the atrioventricular septum and the sandwich.",
+   "caption_vi": "Vòng van ba lá nằm gần mỏm hơn vòng van hai lá. Do sự lệch này, phần vách dưới của thất trái về phía đáy tim (mỏm vách dưới) đối diện với phần giữa gần mỏm của nhĩ phải, tức sàn phía mỏm của tam giác Koch. Vùng này không phải vách nhĩ thất, vì có mỡ thượng tâm mạc của khoang tháp dưới (kể cả ĐM nút nhĩ thất) nằm xen giữa; vì vậy gọi là \"bánh sandwich\" nhĩ thất. Ở bệnh nhân có hai van cơ học, vẫn có thể vào thất trái từ nhĩ phải qua \"sandwich\" này; ICE giúp hướng dẫn. Nếu có sẵn lỗ thông kiểu Gerbode (bẩm sinh hoặc do can thiệp) ở phần nhĩ thất của vách màng, tức vách nhĩ thất thật sự, thì nên đi qua đó. Hình CT cho thấy khác biệt về không gian giữa vách nhĩ thất và \"sandwich\".",
    "image": {
     "file": "atlas/images/fig_2-30.jpg",
     "extracted": true,
@@ -2396,6 +2453,7 @@
    },
    "view": null,
    "caption_full": "A four-chamber view at the level of the coronary sinus orifice shows the atrioventricular sandwich. Note the sandwiched epicardial fat of the inferior pyramidal space, including the atrioventricular nodal artery (upper right inset). A four-chamber view at the level of the central fibrous body just underneath the noncoronary aortic sinus can indicate the potential location of the atrioventricular node (bottom left inset).",
+   "caption_vi": "Mặt cắt bốn buồng ngang mức lỗ xoang vành cho thấy \"sandwich\" nhĩ thất; lưu ý lớp mỡ thượng tâm mạc của khoang tháp dưới nằm giữa, có ĐM nút nhĩ thất (hình nhỏ phải trên). Mặt cắt bốn buồng ngang mức thân sợi trung tâm, ngay dưới xoang lá không vành, gợi ý vị trí có thể của nút nhĩ thất (hình nhỏ trái dưới).",
    "image": {
     "file": "atlas/images/fig_2-31.jpg",
     "extracted": true,
@@ -2434,6 +2492,7 @@
    },
    "view": null,
    "caption_full": "In a case involving a patient with aortic valve replacement and mitral clip who underwent trans-right atrial access to the left ventricle to ablate the left ventricular arrhythmias, note that the perforation (dotted double-headed arrows, yellow arrowhead) is through the atrioventricular sandwich, involving the apical floor of the triangle of Koch (septal isthmus), inferior pyramidal space, and inferoseptal process.23 Potential injury to the atrioventricular nodal artery, slow pathway, and risk of cardiac tamponade should be considered as this is the procedure partially exiting the heart. Preprocedural image analysis is fundamental.",
+   "caption_vi": "Bệnh nhân đã thay van ĐM chủ và kẹp van hai lá, được vào thất trái qua nhĩ phải để đốt loạn nhịp thất trái. Đường xuyên (mũi tên hai đầu chấm, mũi tên vàng) đi qua \"sandwich\" nhĩ thất, gồm sàn phía mỏm của tam giác Koch (eo vách), khoang tháp dưới và mỏm vách dưới. Cần cân nhắc nguy cơ tổn thương ĐM nút nhĩ thất, đường chậm và chèn ép tim, vì đường này đi ra ngoài tim một phần. Phân tích hình ảnh trước thủ thuật là rất cần thiết.",
    "image": {
     "file": "atlas/images/fig_2-32.jpg",
     "extracted": true,
@@ -2473,6 +2532,7 @@
    },
    "view": null,
    "caption_full": "The crux of the heart is the center, or meeting point, between all four chambers. However, it is not a typical cross due to the offset of the mitral and tricuspid valve annuli. Furthermore, the epicardial fat carrying the atrioventricular nodal artery, referred to as the inferior pyramidal space,6 wedges deeply toward the central fibrous body. Thus, the epicardial fat is sandwiched between the right atrium and the left ventricle.",
+   "caption_vi": "Crux là vùng gặp nhau của bốn buồng tim, nhưng không giống một dấu chữ thập điển hình vì vòng van hai lá và ba lá lệch nhau. Mỡ thượng tâm mạc mang ĐM nút nhĩ thất (khoang tháp dưới) nêm sâu vào thân sợi trung tâm, nên lớp mỡ này nằm giữa nhĩ phải và thất trái.",
    "image": {
     "file": "atlas/images/fig_2-33.jpg",
     "extracted": true,
@@ -2518,6 +2578,7 @@
    },
    "view": null,
    "caption_full": "The crux of the heart is the center, or meeting point, between all four chambers. However, it is not a typical cross due to the offset of the mitral and tricuspid valve annuli. Furthermore, the epicardial fat carrying the atrioventricular nodal artery, referred to as the inferior pyramidal space,6 wedges deeply toward the central fibrous body. Thus, the epicardial fat is sandwiched between the right atrium and the left ventricle. The shared region between the right atrium and left ventricle (red dotted double-headed arrow) is important to understand in the triangle of Koch, inferior pyramidal space, slow pathway modification, ventricular arrhythmias related to the inferoseptal process, and inferior paraseptal accessory pathways.",
+   "caption_vi": "Crux là vùng gặp nhau của bốn buồng tim, nhưng không giống một dấu chữ thập điển hình vì vòng van hai lá và ba lá lệch nhau. Mỡ thượng tâm mạc mang ĐM nút nhĩ thất (khoang tháp dưới) nêm sâu vào thân sợi trung tâm, nên lớp mỡ này nằm giữa nhĩ phải và thất trái. Vùng chung giữa nhĩ phải và thất trái (mũi tên hai đầu chấm đỏ) cần hiểu rõ khi xét tam giác Koch, khoang tháp dưới, điều chỉnh đường chậm, loạn nhịp thất từ mỏm vách dưới và đường phụ cạnh vách dưới.",
    "image": {
     "file": "atlas/images/fig_2-34.jpg",
     "extracted": true,
@@ -2561,6 +2622,7 @@
    },
    "view": null,
    "caption_full": "A four-chamber view at the level of the central fibrous body is achieved by posterior tilt from the basal short-axis view of the aortic valve (Figure 5-18). As this plane involves potential location of the atrioventricular node, basically, the high echogenic area of the central fibrous body is untouchable except for the atrioventricular nodal ablation.",
+   "caption_vi": "Mặt cắt bốn buồng trên ICE, ngang mức thân sợi trung tâm, lấy được bằng cách nghiêng đầu dò ra sau từ mặt cắt trục ngắn đáy van ĐM chủ (hình 5-18). Vì mặt phẳng này chứa vị trí có thể của nút nhĩ thất, vùng tăng âm của thân sợi trung tâm về nguyên tắc là vùng không được chạm tới, trừ khi đốt nút nhĩ thất.",
    "image": {
     "file": "atlas/images/fig_2-35.jpg",
     "extracted": true,
@@ -2598,6 +2660,7 @@
    },
    "view": null,
    "caption_full": "A prominent Eustachian valve can affect catheter and/or lead manipulation (entrapment, entanglement) into the right atrium and ventricle. A fenestrated Eustachian valve is referred to as a Chiari network. This mobile and redundant structure may often appear like a mobile thrombus and can be traced back on intracardiac echocardiography to the junction of the inferior vena cava and right atrium. The most extreme end of the spectrum for a prominent Eustachian valve is called cor triatriatum dexter because it resembles a distinct third atrium on the right side of the heart.",
+   "caption_vi": "Van Eustachian dày có thể cản thao tác catheter hoặc dây điện cực (mắc kẹt, rối) khi vào nhĩ phải và thất phải. Van Eustachian có lỗ thủng gọi là mạng Chiari: cấu trúc di động, thừa, thường trông giống huyết khối di động; trên ICE có thể lần về chỗ nối TM chủ dưới–nhĩ phải. Dạng cực đoan nhất của van Eustachian dày là cor triatriatum dexter, vì giống một nhĩ thứ ba ở bên phải tim.",
    "image": {
     "file": "atlas/images/fig_2-36.jpg",
     "extracted": true,
@@ -2635,6 +2698,7 @@
    },
    "view": null,
    "caption_full": "Dilation of the coronary sinus can be a diagnostic clue of persistent left superior vena cava. In patients without patent right superior vena cava, device implantation often requires placement of leads into the right ventricle through the persistent left superior vena cava and dilated coronary sinus.24 In patients with atrial fibrillation, the persistent left superior vena cava may function as a source of triggers that require electrical isolation.25",
+   "caption_vi": "Xoang vành giãn là gợi ý chẩn đoán TM chủ trên trái tồn tại. Ở bệnh nhân không có TM chủ trên phải thông, cấy thiết bị thường phải đưa dây vào thất phải qua TM chủ trên trái tồn tại và xoang vành giãn. Ở bệnh nhân rung nhĩ, TM chủ trên trái tồn tại có thể là nguồn khởi kích cần được cô lập điện.",
    "image": {
     "file": "atlas/images/fig_2-37.jpg",
     "extracted": true,
@@ -2672,6 +2736,7 @@
    },
    "view": "AP",
    "caption_full": "Frontal view of the heart with emphasis on the right ventricle showing an inverted triangular morphology. The anterior free wall of the right ventricle is removed on the right page. This represents the inflow, outflow, and apical trabeculation regions of the right ventricle with the right coronary artery as the lateral boundary and the left anterior descending artery as the septal boundary.",
+   "caption_vi": "Thất phải nhìn thẳng có hình tam giác ngược. Trang phải đã bỏ thành tự do trước của thất phải, lộ phần đường vào, đường ra và vùng bè cơ ở mỏm; ĐM vành phải là ranh giới bên và LAD là ranh giới phía vách.",
    "image": {
     "file": "atlas/images/fig_3-1.jpg",
     "extracted": true,
@@ -2705,6 +2770,7 @@
    },
    "view": "AP",
    "caption_full": "Frontal view of the heart with emphasis on the right ventricle showing an inverted triangular morphology. The anterior free wall of the right ventricle is removed on the right page. This represents the inflow, outflow, and apical trabeculation regions of the right ventricle with the right coronary artery as the lateral boundary and the left anterior descending artery as the septal boundary. The moderator band is seen originating from the septomarginal trabeculation, carrying the right bundle branch toward the base of the anterior papillary muscle. The three papillary muscle components are visually within the subvalvular view. The medial papillary muscle lies on the basal septomarginal trabeculation where the supraventricular crest merges with it. The medial papillary muscle gives the chordae tendineae to the medial superior tricuspid leaflet. The largest anterior papillary muscle seen here is sectioned, showing only its head. The inferior papillary muscle lies on the inferior aspect of the right ventricle.",
+   "caption_vi": "Thất phải nhìn thẳng có hình tam giác ngược. Trang phải đã bỏ thành tự do trước của thất phải, lộ phần đường vào, đường ra và vùng bè cơ ở mỏm; ĐM vành phải là ranh giới bên và LAD là ranh giới phía vách. Dải điều hoà (moderator band) xuất phát từ bè vách–bờ, mang nhánh phải đến chân cơ nhú trước. Ba cơ nhú thấy rõ ở góc nhìn dưới van. Cơ nhú giữa nằm trên bè vách–bờ về phía đáy tim, nơi mào trên thất hợp vào, và cho dây chằng đến phần giữa của lá trên van ba lá. Cơ nhú trước lớn nhất (ở đây bị cắt ngang, chỉ thấy đầu cơ). Cơ nhú dưới nằm ở mặt dưới thất phải.",
    "image": {
     "file": "atlas/images/fig_3-2.jpg",
     "extracted": true,
@@ -2738,6 +2804,7 @@
    },
    "view": null,
    "caption_full": "Additional intracavitary view highlighting the moderator band is clearly visualized on the septum with extension toward the anterior papillary muscle, as a complex. Three intact papillary muscles are beautifully observed. The anterior papillary muscle gives the chordae tendineae to the commissure between the superior and inferior tricuspid leaflets. This image also highlights the characteristic apical trabeculations of the right ventricle.",
+   "caption_vi": "Hình trong buồng thất phải: dải điều hoà thấy rõ trên vách, kéo tới cơ nhú trước thành một phức hợp. Thấy đủ ba cơ nhú nguyên vẹn. Cơ nhú trước cho dây chằng đến mép van giữa lá trên và lá dưới van ba lá. Hình cũng cho thấy các bè cơ mỏm đặc trưng của thất phải.",
    "image": {
     "file": "atlas/images/fig_3-3.jpg",
     "extracted": true,
@@ -2772,6 +2839,7 @@
    },
    "view": null,
    "caption_full": "Additional intracavitary view highlighting the moderator band is clearly visualized on the septum with extension toward the anterior papillary muscle, as a complex. Three intact papillary muscles are beautifully observed. The anterior papillary muscle gives the chordae tendineae to the commissure between the superior and inferior tricuspid leaflets. This image also highlights the characteristic apical trabeculations of the right ventricle. Correlation with computed tomographic scan and intracardiac echocardiography shows a Y-shaped structure, which is the moderator band-anterior papillary muscle complex at the anterior free wall of the right ventricle.",
+   "caption_vi": "Hình trong buồng thất phải: dải điều hoà thấy rõ trên vách, kéo tới cơ nhú trước thành một phức hợp. Thấy đủ ba cơ nhú nguyên vẹn. Cơ nhú trước cho dây chằng đến mép van giữa lá trên và lá dưới van ba lá. Đối chiếu với CT và ICE thấy một cấu trúc hình chữ Y: đó là phức hợp dải điều hoà–cơ nhú trước ở thành tự do trước của thất phải.",
    "image": {
     "file": "atlas/images/fig_3-4.jpg",
     "extracted": true,
@@ -2804,6 +2872,7 @@
    },
    "view": null,
    "caption_full": "Monomorphic ventricular tachycardia is successfully ablated from the moderator band under intracardiac echocardiography guidance. The electrocardiographic signature of this ventricular arrhythmia is a left bundle branch block with superior axis with delayed or absent precordial transition.26 The lack of R-waves is due to focal activation at the insertion site into the anterior free wall. Increased echogenicity can be confirmed and helps to distinguish the site of origin between the anterior papillary muscle from the moderator band.",
+   "caption_vi": "Nhịp nhanh thất đơn dạng được đốt thành công từ dải điều hoà dưới hướng dẫn ICE. ECG đặc trưng: block nhánh trái, trục trên, chuyển tiếp trước ngực muộn hoặc không có. Thiếu sóng R vì hoạt hoá khu trú từ chỗ bám vào thành tự do trước. Vùng tăng âm trên ICE giúp phân biệt ổ khởi phát ở cơ nhú trước hay ở dải điều hoà.",
    "image": {
     "file": "atlas/images/fig_3-5.jpg",
     "extracted": true,
@@ -2834,6 +2903,7 @@
    },
    "view": null,
    "caption_full": "Coronal section from a posterior view of the heart showing the inflow to the right ventricle (upper left and right). The inferior papillary muscle is seen on the inferior right ventricular wall anchoring the inferior tricuspid leaflet. The anterior papillary muscle is significantly larger with the chordae tendineae suspending the commissure between the superior and inferior tricuspid leaflets. The tricuspid valve often looks more than tricuspid with an accessory leaflet (bottom), or sometimes it looks bicuspid without apparent commissure between the inferior and superior leaflets.",
+   "caption_vi": "Mặt cắt vành nhìn từ phía sau tim, thấy đường vào thất phải (hình trên). Cơ nhú dưới nằm trên thành dưới thất phải, giữ lá dưới van ba lá. Cơ nhú trước lớn hơn nhiều, dây chằng treo mép giữa lá trên và lá dưới. Van ba lá thường trông nhiều hơn ba lá khi có lá phụ (hình dưới), hoặc đôi khi trông như hai lá do không thấy rõ mép giữa lá dưới và lá trên.",
    "image": {
     "file": "atlas/images/fig_3-6.jpg",
     "extracted": true,
@@ -2898,6 +2968,7 @@
    },
    "view": null,
    "caption_full": "The entire noncoronary aortic sinus is anatomically adjacent to the anteromedial wall of both atria (Figure 4-1). Thus, the noncoronary aortic sinus is commonly not related to ventricular arrhythmias. However, abnormal ventricular electrograms in this case were observed in the proximal His bundle electrogram. Lead II/III discordance is suggestive of para-Hisian sites of origin. Ablation from the right coronary aortic sinus failed to terminate this ventricular tachycardia. Termination was achieved from the noncoronary aortic sinus.",
+   "caption_vi": "Toàn bộ xoang Valsalva lá không vành nằm kề thành trước–giữa của cả hai nhĩ (hình 4-1), nên thường không liên quan đến loạn nhịp thất. Tuy nhiên ở ca này thấy điện thế thất bất thường trong điện đồ His gần. Chuyển đạo II và III ngược hướng gợi ý ổ ở vùng cạnh His. Đốt từ xoang lá vành phải không cắt được nhịp nhanh thất, nhưng đốt từ xoang lá không vành thì cắt được.",
    "image": {
     "file": "atlas/images/fig_3-7.jpg",
     "extracted": true,
@@ -2937,6 +3008,7 @@
    },
    "view": null,
    "caption_full": "The entire noncoronary aortic sinus is anatomically adjacent to the anteromedial wall of both atria (Figure 4-1). Thus, the noncoronary aortic sinus is commonly not related to ventricular arrhythmias. However, abnormal ventricular electrograms in this case were observed in the proximal His bundle electrogram. Lead II/III discordance is suggestive of para-Hisian sites of origin. Ablation from the right coronary aortic sinus failed to terminate this ventricular tachycardia. Termination was achieved from the noncoronary aortic sinus. This rare case highlights the relationship of the noncoronary aortic sinus with the tricuspid valve annulus. The most basal part of the posterolateral attachment of the right ventricle (Figure 3-9) demarcates the roof of the membranous septum, dividing it from the interleaflet triangle. This most medial and basal myocardium, in some cases, extends to attach/support the noncoronary aortic sinus,36 as the relative relationship between the tricuspid valve annulus and aortic root is variable.37 This proximity can explain the clinical observation of this rare variant.38",
+   "caption_vi": "Toàn bộ xoang Valsalva lá không vành nằm kề thành trước–giữa của cả hai nhĩ (hình 4-1), nên thường không liên quan đến loạn nhịp thất. Tuy nhiên ở ca này thấy điện thế thất bất thường trong điện đồ His gần. Chuyển đạo II và III ngược hướng gợi ý ổ ở vùng cạnh His. Đốt từ xoang lá vành phải không cắt được nhịp nhanh thất, nhưng đốt từ xoang lá không vành thì cắt được. Ca hiếm này cho thấy quan hệ giữa xoang lá không vành và vòng van ba lá. Phần về phía đáy tim nhất của chỗ bám sau–bên của thất phải (hình 3-9) đánh dấu trần vách màng, ngăn nó với tam giác gian lá. Phần cơ ở vị trí giữa nhất và đáy nhất này đôi khi kéo dài để bám/đỡ xoang lá không vành, vì quan hệ giữa vòng van ba lá và gốc ĐM chủ thay đổi. Sự gần nhau đó giải thích được biến thể hiếm gặp này.",
    "image": {
     "file": "atlas/images/fig_3-8.jpg",
     "extracted": true,
@@ -2974,6 +3046,7 @@
    },
    "view": "AP",
    "caption_full": "Five attachments of the right ventricle to the aorto-ventricular unit (proximal aorta-left ventricle complex) are shown in the white dotted line. In particular, the posterolateral attachment is located anterior to the right coronary aortic sinus. Its most basal part demarcates the superior margin of the membranous septum and can be close to the noncoronary aortic sinus (Figure 3-8). The superior attachment faces toward the septal margin of the summit of the left ventricle (Figure 5-24). The posterior margin is the attachment of the septal tricuspid leaflet.",
+   "caption_vi": "Năm chỗ bám của thất phải vào đơn vị ĐM chủ–thất (đoạn gần ĐM chủ cùng thất trái) được vẽ bằng đường chấm trắng. Chỗ bám sau–bên nằm phía trước xoang lá vành phải; phần về phía đáy tim nhất của nó đánh dấu bờ trên vách màng và có thể gần xoang lá không vành (hình 3-8). Chỗ bám trên hướng về bờ phía vách của LV summit (hình 5-24). Bờ sau là chỗ bám của lá vách van ba lá.",
    "image": {
     "file": "atlas/images/fig_3-9.jpg",
     "extracted": true,
@@ -3012,6 +3085,7 @@
    },
    "view": null,
    "caption_full": "The left adjacent pulmonary sinus is an important vantage point for arrhythmias arising from the septal aspect of the left ventricular summit (Figure 5-38). It is the most inferoposterior sinus among the three pulmonary sinuses. Because the left adjacent pulmonary sinus is in close proximity to the left main trunk and left anterior descending artery skirting the sinus,27 coronary angiography is necessary before performing ablation within this sinus.",
+   "caption_vi": "Xoang Valsalva trái kề của ĐM phổi là vị trí quan sát quan trọng với loạn nhịp xuất phát từ phía vách của LV summit (hình 5-38). Đây là xoang thấp nhất và ra sau nhất trong ba xoang của ĐM phổi. Do xoang này sát thân chung ĐM vành trái, và LAD đi vòng quanh xoang, cần chụp mạch vành trước khi đốt trong xoang.",
    "image": {
     "file": "atlas/images/fig_3-10.jpg",
     "extracted": true,
@@ -3049,6 +3123,7 @@
    },
    "view": null,
    "caption_full": "Compared to the myocardial crescents supporting the aortic root, which is limited at the bottom of the left and right coronary aortic sinuses (Figure 5-27), all three pulmonary sinuses are supported by myocardial crescents (yellow stars) of the free-standing subpulmonary infundibulum. This myocardium of the distal right ventricular outflow tract can be the source of ventricular arrhythmia, which can be ablated from any of these three pulmonary sinuses.28",
+   "caption_vi": "Khác với gốc ĐM chủ, nơi liềm cơ chỉ nằm ở đáy các xoang lá vành trái và phải (hình 5-27), cả ba xoang Valsalva của ĐM phổi đều được đỡ bởi liềm cơ (sao vàng) của phễu dưới van ĐM phổi tự do. Cơ ở phần xa RVOT này có thể là nguồn loạn nhịp thất, và có thể đốt từ bất kỳ xoang nào trong ba xoang.",
    "image": {
     "file": "atlas/images/fig_3-11.jpg",
     "extracted": true,
@@ -3086,6 +3161,7 @@
    },
    "view": null,
    "caption_full": "Ablation can be performed targeting this myocardial crescent extending between the semilunar hinge line and ventriculoarterial junction. A prolapsed reversed U-turn catheter position (“candy cane” approach) was introduced to optimize contact on the myocardial crescent of the pulmonary root.28 Bipolar ablation (bottom) has also been performed with this approach between the bottom of the left adjacent pulmonary sinus (yellow star) and the bottom of the interleaflet triangle (red star) with a retroaortic U-turn approach (Figure 3-14, Figure 5-32).",
+   "caption_vi": "Có thể đốt nhắm vào liềm cơ nằm giữa đường bám bán nguyệt (semilunar hinge line) và chỗ nối thất–động mạch. Catheter gập chữ U ngược (\"candy cane\") được dùng để tăng tiếp xúc với liềm cơ ở gốc ĐM phổi. Cũng đã đốt lưỡng cực theo cách này giữa đáy xoang Valsalva trái kề của ĐM phổi (sao vàng) và đáy tam giác gian lá (sao đỏ), với catheter chữ U đi ngược qua ĐM chủ (hình 3-14, 5-32).",
    "image": {
     "file": "atlas/images/fig_3-12.jpg",
     "extracted": true,
@@ -3125,6 +3201,7 @@
    },
    "view": null,
    "caption_full": "The heart is viewed from the right anterior oblique and cranial direction from the ascending aorta.",
+   "caption_vi": "Bóc tách dần gốc ĐM phổi ở mức chỗ nối thất–động mạch. Tim được nhìn từ góc RAO, hướng về phía đầu, từ phía ĐM chủ lên.",
    "image": {
     "file": "atlas/images/fig_3-13.jpg",
     "extracted": true,
@@ -3163,6 +3240,7 @@
    },
    "view": null,
    "caption_full": "The heart is viewed from the right anterior oblique and cranial direction from the ascending aorta. The pulmonary root is removed at the level of its ventriculoarterial junction. As the junction extends distal to the bottom of semilunar hinge lines of the three pulmonary sinuses,29 the nadir of each sinus (yellow star) can still be observed where it is supported by the encircling free wall of the right ventricular outflow tract (free-standing subpulmonary infundibulum). These are the myocardial crescents and can be the arrhythmogenic focus that can be ablated from the pulmonary root. Note the proximity with aortic margin of the left ventricular summit (red star) supporting the interleaflet triangle (Figure 3-12).",
+   "caption_vi": "Bóc tách dần gốc ĐM phổi ở mức chỗ nối thất–động mạch. Gốc ĐM phổi đã được cắt bỏ ở mức chỗ nối thất–động mạch. Chỗ nối này nằm xa hơn đáy đường bám bán nguyệt của ba xoang, nên đáy mỗi xoang (sao vàng) vẫn thấy được, được đỡ bởi thành tự do của RVOT bao quanh (phễu dưới van ĐM phổi tự do). Đó là các liềm cơ, có thể là ổ khởi phát và đốt được từ gốc ĐM phổi. Lưu ý chỗ này gần bờ phía ĐM chủ của LV summit (sao đỏ), nơi đỡ tam giác gian lá (hình 3-12).",
    "image": {
     "file": "atlas/images/fig_3-14.jpg",
     "extracted": true,
@@ -3201,6 +3279,7 @@
    },
    "view": null,
    "caption_full": "The posterolateral free wall of the right ventricular outflow tract (Figure 5-24) above the posterolateral attachment of the right ventricle (Figure 3-9) is adjacent to the anterior aspect of the right coronary aortic sinus. They are only separated by thin and loose fibrous tissue.",
+   "caption_vi": "Thành tự do sau–bên của RVOT (hình 5-24), nằm trên chỗ bám sau–bên của thất phải (hình 3-9), kề mặt trước xoang lá vành phải; chỉ ngăn cách bằng mô sợi mỏng và lỏng.",
    "image": {
     "file": "atlas/images/fig_3-15.jpg",
     "extracted": true,
@@ -3239,6 +3318,7 @@
    },
    "view": null,
    "caption_full": "The posterolateral free wall of the right ventricular outflow tract (Figure 5-24) above the posterolateral attachment of the right ventricle (Figure 3-9) is adjacent to the anterior aspect of the right coronary aortic sinus. They are only separated by thin and loose fibrous tissue. Short-axis view of the aortic valve with intracardiac echocardiography shows convergent catheter profiles. They are placed in the right coronary aortic sinus and right ventricular outflow tract with the posterolateral free wall of the right ventricular outflow tract sandwiched in between. This anatomy suggests the need for careful mapping of the right ventricular outflow tract in a case with ventricular arrhythmia related to the right coronary aortic sinus. The flipped image (upper left) shows an almost identical image with the left- page photograph.",
+   "caption_vi": "Thành tự do sau–bên của RVOT (hình 5-24), nằm trên chỗ bám sau–bên của thất phải (hình 3-9), kề mặt trước xoang lá vành phải; chỉ ngăn cách bằng mô sợi mỏng và lỏng. Hình ICE trục ngắn van ĐM chủ cho thấy hai catheter hội tụ, một ở xoang lá vành phải, một ở RVOT, kẹp giữa là thành tự do sau–bên của RVOT. Giải phẫu này cho thấy cần lập bản đồ RVOT cẩn thận khi loạn nhịp thất liên quan đến xoang lá vành phải. Hình lật (trên trái) gần giống hệt ảnh ở trang trái.",
    "image": {
     "file": "atlas/images/fig_3-16.jpg",
     "extracted": true,
@@ -3277,6 +3357,7 @@
    },
    "view": null,
    "caption_full": "With the pulmonary trunk cut away, the left main trunk becomes apparent just distal to/or at the level of the sinutubular junction of the pulmonary root. It emerges behind the pulmonary root/trunk and immediately anterior to the orifice of the left atrial appendage.",
+   "caption_vi": "Khi cắt bỏ thân ĐM phổi, thấy thân chung ĐM vành trái ở ngay xa hoặc ngang chỗ nối xoang–ống (sinutubular junction) của gốc ĐM phổi. Nó đi ra sau gốc/thân ĐM phổi và ngay trước lỗ tiểu nhĩ trái.",
    "image": {
     "file": "atlas/images/fig_3-17.jpg",
     "extracted": true,
@@ -3316,6 +3397,7 @@
    },
    "view": null,
    "caption_full": "With the pulmonary trunk cut away, the left main trunk becomes apparent just distal to/or at the level of the sinutubular junction of the pulmonary root. It emerges behind the pulmonary root/trunk and immediately anterior to the orifice of the left atrial appendage. The proximal left anterior descending artery skirts the left adjacent pulmonary sinus.27 Thus, left coronary angiography is strongly recommended before performing ablation within the left adjacent pulmonary sinus.30 In situ, the proximal left coronary artery is covered and protected by the left atrial appendage (Figure 4-2), which may be a secondary function of the left atrial appendage.",
+   "caption_vi": "Khi cắt bỏ thân ĐM phổi, thấy thân chung ĐM vành trái ở ngay xa hoặc ngang chỗ nối xoang–ống (sinutubular junction) của gốc ĐM phổi. Nó đi ra sau gốc/thân ĐM phổi và ngay trước lỗ tiểu nhĩ trái. Đoạn gần LAD đi vòng quanh xoang Valsalva trái kề của ĐM phổi, nên rất nên chụp ĐM vành trái trước khi đốt trong xoang này. Trong cơ thể, đoạn gần ĐM vành trái được tiểu nhĩ trái che phủ và bảo vệ (hình 4-2), có thể là một chức năng phụ của tiểu nhĩ trái.",
    "image": {
     "file": "atlas/images/fig_3-18.jpg",
     "extracted": true,
@@ -3355,6 +3437,7 @@
    },
    "view": null,
    "caption_full": "In the right (left page) and left (right page) anterior oblique view images, the ablation catheter is placed at the medial free wall of the right ventricular outflow tract. This region, often referred to as the “septal” or “anteroseptal,” is not the septum but the thin free wall that abuts the left anterior descending artery.",
+   "caption_vi": "Catheter đốt đặt ở thành tự do giữa của RVOT, trên hình RAO (trang trái) và LAO (trang phải). Vùng này thường gọi là \"vách\" hay \"trước vách\" nhưng thật ra không phải vách mà là thành tự do mỏng, tựa sát LAD.",
    "image": {
     "file": "atlas/images/fig_3-19.jpg",
     "extracted": true,
@@ -3393,6 +3476,7 @@
    },
    "view": null,
    "caption_full": "In the right (left page) and left (right page) anterior oblique view images, the ablation catheter is placed at the medial free wall of the right ventricular outflow tract. This region, often referred to as the “septal” or “anteroseptal,” is not the septum but the thin free wall that abuts the left anterior descending artery. This is one of the common sites of right ventricular perforation. Not limited to the outflow tract, this medial free wall near the anterior attachment of the right ventricle (Figure 3-9) is related to perforation and inadvertent injury of the left anterior descending artery.31",
+   "caption_vi": "Catheter đốt đặt ở thành tự do giữa của RVOT, trên hình RAO (trang trái) và LAO (trang phải). Vùng này thường gọi là \"vách\" hay \"trước vách\" nhưng thật ra không phải vách mà là thành tự do mỏng, tựa sát LAD. Đây là một trong những vị trí thường gây thủng thất phải. Không chỉ ở đường ra, thành tự do giữa gần chỗ bám trước của thất phải (hình 3-9) cũng liên quan đến thủng thất và tổn thương LAD ngoài ý muốn.",
    "image": {
     "file": "atlas/images/fig_3-20.jpg",
     "extracted": true,
@@ -3431,6 +3515,7 @@
    },
    "view": null,
    "caption_full": "The basal superior intraseptal region is a challenging region for ablation of ventricular arrhythmias.32 Typically, patients with mid-myocardial scar may require deeper lesions. The septal perforating veins and arteries provide anatomical vantage points for the intramural portions of the septum.33 Ethanol injection may be a method to deliver chemical ablation into the mid-myocardial regions.34",
+   "caption_vi": "Vùng vách liên thất phía trên, nằm sâu trong vách ở gần đáy tim, là vùng khó đốt loạn nhịp thất. Bệnh nhân có sẹo giữa thành cơ thường cần tổn thương sâu hơn. Các TM và ĐM xuyên vách là mốc giải phẫu để tiếp cận phần trong thành của vách. Tiêm cồn có thể là cách gây tổn thương hoá học vào vùng giữa thành cơ.",
    "image": {
     "file": "atlas/images/fig_3-21.jpg",
     "extracted": true,
@@ -3468,6 +3553,7 @@
    },
    "view": null,
    "caption_full": "The basal superior intraseptal region is a challenging region for ablation of ventricular arrhythmias.32 Typically, patients with mid-myocardial scar may require deeper lesions. The septal perforating veins and arteries provide anatomical vantage points for the intramural portions of the septum.33 Ethanol injection may be a method to deliver chemical ablation into the mid-myocardial regions.34 Understanding the dense distribution of these multiple septal branches running deeply inside the ventricular septum also has clinical implications for left bundle branch pacing. Ventricular septal hematoma has been reported as a rare complication of the procedure.35 Those cases imply that the number of attempts to screw an active fixation lead into the ventricular septum should be minimized as much as possible, or the superior half of the ventricular septum may be better to avoid.",
+   "caption_vi": "Vùng vách liên thất phía trên, nằm sâu trong vách ở gần đáy tim, là vùng khó đốt loạn nhịp thất. Bệnh nhân có sẹo giữa thành cơ thường cần tổn thương sâu hơn. Các TM và ĐM xuyên vách là mốc giải phẫu để tiếp cận phần trong thành của vách. Tiêm cồn có thể là cách gây tổn thương hoá học vào vùng giữa thành cơ. Hiểu mạng lưới dày các nhánh xuyên vách chạy sâu trong vách liên thất cũng có ý nghĩa với tạo nhịp nhánh trái: tụ máu vách liên thất đã được báo cáo như một biến chứng hiếm. Vì vậy nên hạn chế tối đa số lần vặn dây điện cực cố định chủ động vào vách, hoặc tránh nửa trên của vách.",
    "image": {
     "file": "atlas/images/fig_3-22.jpg",
     "extracted": true,
@@ -3503,6 +3589,7 @@
    },
    "view": null,
    "caption_full": "Transillumination revealed the thin free wall of the right ventricle.4 The apex of the left ventricle is physiologically thin as also revealed by transillumination (yellow arrowheads).39",
+   "caption_vi": "Soi trong suốt cho thấy thành tự do mỏng của thất phải. Mỏm thất trái về mặt sinh lý cũng mỏng, thấy được khi soi trong suốt (mũi tên vàng).",
    "image": {
     "file": "atlas/images/fig_3-23.jpg",
     "extracted": true,
@@ -3538,6 +3625,7 @@
    },
    "view": null,
    "caption_full": "The tricuspid valve is viewed from the right atrium (upper left). The light source in the left ventricular outflow tract reveals the location of the atrioventricular portion of the membranous septum (transilluminated in the upper right) at the commissure between the superior and septal tricuspid leaflets. This is where the His bundle catheter is fixed. Further advance into the right ventricle shows the moderator band, anterior papillary muscle, and apical trabeculations. External light source enhances the thin right ventricular free wall.",
+   "caption_vi": "Hình nội soi thất phải. Van ba lá nhìn từ nhĩ phải (trên trái). Nguồn sáng đặt trong LVOT làm lộ phần nhĩ thất của vách màng (trên phải), nằm ở mép giữa lá trên và lá vách van ba lá, đúng vị trí cố định catheter His. Đi tiếp vào thất phải thấy dải điều hoà, cơ nhú trước và các bè cơ mỏm. Nguồn sáng bên ngoài làm nổi bật thành tự do mỏng của thất phải.",
    "image": {
     "file": "atlas/images/fig_3-24.jpg",
     "extracted": true,
@@ -3577,6 +3665,7 @@
    },
    "view": null,
    "caption_full": "The V2 lead located exactly in front of the right ventricular outflow tract is immediately behind precordial lead V2. V3 lies in the interventricular region, which is why outflow tract arrhythmias with V3 transition may represent right or left outflow tract origins.",
+   "caption_vi": "Điện cực V2 nằm ngay phía trước RVOT, sát phía sau vị trí V2 trên thành ngực. V3 nằm ở vùng giữa hai thất, nên loạn nhịp đường ra có chuyển tiếp ở V3 có thể xuất phát từ đường ra thất phải hoặc trái.",
    "image": {
     "file": "atlas/images/fig_3-25.jpg",
     "extracted": true,
@@ -3615,6 +3704,7 @@
    },
    "view": null,
    "caption_full": "The V2 lead located exactly in front of the right ventricular outflow tract is immediately behind precordial lead V2. V3 lies in the interventricular region, which is why outflow tract arrhythmias with V3 transition may represent right or left outflow tract origins. The right ventricular outflow tract has six segments. The septal part is located inferoposterior to the right ventricular outflow tract, as the left ventricular outflow tract resides inferoposterior to the right ventricular outflow tract, being overridden in a crisscross fashion. The subpulmonary part is the encircling free wall, which enables the Ross procedure.40 Understanding the anatomical relationship between each lead position relative to the right ventricular outflow tract is fundamental to understand the QRS morphology of the ventricular arrhythmias originating from each segment.",
+   "caption_vi": "Điện cực V2 nằm ngay phía trước RVOT, sát phía sau vị trí V2 trên thành ngực. V3 nằm ở vùng giữa hai thất, nên loạn nhịp đường ra có chuyển tiếp ở V3 có thể xuất phát từ đường ra thất phải hoặc trái. RVOT có sáu phần. Phần vách nằm dưới–sau RVOT, vì LVOT nằm dưới–sau RVOT và bắt chéo với nó. Phần dưới van ĐM phổi là thành tự do bao quanh, cho phép làm phẫu thuật Ross. Hiểu quan hệ giải phẫu giữa từng vị trí điện cực và RVOT là nền tảng để hiểu hình dạng QRS của loạn nhịp thất xuất phát từ mỗi phần.",
    "image": {
     "file": "atlas/images/fig_3-26.jpg",
     "extracted": true,
@@ -3653,6 +3743,7 @@
    },
    "view": null,
    "caption_full": "V2 lead is located in front of the right ventricular outflow tract, and the left ventricular outflow tract is located inferoposterior to the right ventricular outflow tract. Thus, an anterior vector is created from the left ventricular outflow tract, which creates larger R-wave initial amplitudes in V1 and V2. Conversely, a posterior vector is created from the right ventricular outflow tract, which creates predominantly negative S-waves in V1 and V2.",
+   "caption_vi": "V2 nằm phía trước RVOT, còn LVOT nằm dưới–sau RVOT. Vì vậy LVOT tạo vector hướng ra trước, cho sóng R đầu lớn hơn ở V1 và V2; ngược lại RVOT tạo vector hướng ra sau, cho sóng S âm chiếm ưu thế ở V1 và V2.",
    "image": {
     "file": "atlas/images/fig_3-27.jpg",
     "extracted": true,
@@ -3692,6 +3783,7 @@
    },
    "view": null,
    "caption_full": "V2 lead is located in front of the right ventricular outflow tract, and the left ventricular outflow tract is located inferoposterior to the right ventricular outflow tract. Thus, an anterior vector is created from the left ventricular outflow tract, which creates larger R-wave initial amplitudes in V1 and V2. Conversely, a posterior vector is created from the right ventricular outflow tract, which creates predominantly negative S-waves in V1 and V2. The right lateral view of the sagittal section is useful to understand the structural relationship behind the V2 lead. Note the progressive change observed in the V1–V3 electrodes from the anterior to posterior direction with the transitional zone moving from V3/4 to earlier, while the limb leads show minimal changes. It is surprising how the QRS morphology dramatically changes in such a limited area from the septal margin (green) to the mitral margin (blue) of the ventricular summit.",
+   "caption_vi": "V2 nằm phía trước RVOT, còn LVOT nằm dưới–sau RVOT. Vì vậy LVOT tạo vector hướng ra trước, cho sóng R đầu lớn hơn ở V1 và V2; ngược lại RVOT tạo vector hướng ra sau, cho sóng S âm chiếm ưu thế ở V1 và V2. Lát cắt dọc nhìn nghiêng phải giúp hiểu cấu trúc phía sau điện cực V2. Từ trước ra sau, V1–V3 thay đổi dần, vùng chuyển tiếp dời từ V3/V4 về sớm hơn, trong khi các chuyển đạo chi thay đổi rất ít. Đáng ngạc nhiên là hình dạng QRS đổi rất nhiều trong một vùng nhỏ, từ bờ vách (xanh lá) đến bờ van hai lá (xanh dương) của LV summit.",
    "image": {
     "file": "atlas/images/fig_3-28.jpg",
     "extracted": true,
@@ -3729,6 +3821,7 @@
    },
    "view": null,
    "caption_full": "A linear mapping catheter and ablation catheter are placed on the anteromedial right ventricular outflow tract and left coronary aortic sinus, respectively (upper left). The right ventricular outflow tract is located leftward and anterior to the aortic root, facing the right coronary aortic sinuses. The interleaflet triangle between the left and right adjacent pulmonary sinuses covers the interleaflet triangle between the right and left coronary aortic sinuses. The adjacent left pulmonary sinus faces the left ventricular summit.",
+   "caption_vi": "Catheter lập bản đồ dạng đường và catheter đốt lần lượt đặt ở phần trước–giữa của RVOT và xoang lá vành trái (trên trái). RVOT nằm bên trái và phía trước gốc ĐM chủ, hướng về xoang lá vành phải. Tam giác gian lá giữa xoang Valsalva trái kề và phải kề của ĐM phổi phủ lên tam giác gian lá giữa xoang lá vành phải và lá vành trái. Xoang Valsalva trái kề của ĐM phổi đối diện LV summit.",
    "image": {
     "file": "atlas/images/fig_3-29.jpg",
     "extracted": true,
@@ -3775,6 +3868,7 @@
    },
    "view": "cranial",
    "caption_full": "The anterior portion of the right superior pulmonary vein abuts the posteromedial aspect of the superior vena cava. The right phrenic nerve descends close to this region. During pulmonary vein isolation, far-field signals of the superior vena cava can be seen in the right superior pulmonary vein, and differential pacing can be used to confirm isolation. Atrial tachycardias that arise from the right superior pulmonary vein may appear to have the earliest right-sided activation from the medial aspect of the superior vena cava, which requires left-sided mapping to confirm.",
+   "caption_vi": "Nhìn từ phía đầu. Phần trước của TM phổi trên phải kề mặt sau–giữa của TM chủ trên; thần kinh hoành phải đi xuống gần vùng này. Khi cô lập TM phổi, có thể thấy điện thế xa của TM chủ trên trong TM phổi trên phải, và có thể dùng tạo nhịp phân biệt để xác nhận đã cô lập. Nhịp nhanh nhĩ xuất phát từ TM phổi trên phải có thể cho hoạt hoá nhĩ phải sớm nhất ở mặt giữa TM chủ trên, cần lập bản đồ nhĩ trái để xác nhận.",
    "image": {
     "file": "atlas/images/fig_4-1.jpg",
     "extracted": true,
@@ -3812,6 +3906,7 @@
    },
    "view": null,
    "caption_full": "The relationship between the left atrial appendage, left ventricular summit, and left coronary artery is highlighted. The compartment surrounded by the left adjacent pulmonary sinus anteriorly, pulmonary trunk superiorly, left atrial anterior wall posteriorly, left atrial appendage laterally, and the left ventricular summit inferiorly is referred to as the left coronary fossa, filled with the epicardial fat surrounding the left coronary artery. Understanding the structural relationship is fundamental for any procedures targeting this three-dimensional area.",
+   "caption_vi": "Quan hệ giữa tiểu nhĩ trái, LV summit và ĐM vành trái. Khoang giới hạn phía trước bởi xoang Valsalva trái kề của ĐM phổi, phía trên bởi thân ĐM phổi, phía sau bởi thành trước nhĩ trái, phía bên bởi tiểu nhĩ trái và phía dưới bởi LV summit gọi là hố vành trái, chứa lớp mỡ thượng tâm mạc quanh ĐM vành trái. Hiểu quan hệ cấu trúc này là nền tảng cho mọi thủ thuật nhắm vào vùng ba chiều này.",
    "image": {
     "file": "atlas/images/fig_4-2.jpg",
     "extracted": true,
@@ -3854,6 +3949,7 @@
    },
    "view": null,
    "caption_full": "The majority of Dr. McAlpine’s dissections are photographed after thoroughly removing the epicardial fat. This is one of the rare images where the epicardial fat is preserved within the left coronary fossa. This section, corresponding to the apical two-chamber image, highlights the thickness of epicardial fat between the left atrial appendage and left ventricular summit, which is nearly as thick as the left ventricular wall. This observation implies the limited yield of a percutaneous epicardial approach (Figure 5-26). Corresponding regional anatomy on transesophageal echocardiography is shown (upper).",
+   "caption_vi": "Hầu hết tiêu bản của Dr. McAlpine được chụp sau khi bóc sạch mỡ thượng tâm mạc; đây là một trong số ít hình còn giữ mỡ trong hố vành trái. Lát cắt này tương ứng hình hai buồng mỏm, cho thấy lớp mỡ thượng tâm mạc giữa tiểu nhĩ trái và LV summit dày gần bằng thành thất trái. Điều này gợi ý hiệu quả hạn chế của tiếp cận thượng tâm mạc qua da (hình 5-26). Phần trên là giải phẫu tương ứng trên siêu âm thực quản.",
    "image": {
     "file": "atlas/images/fig_4-3.jpg",
     "extracted": true,
@@ -3894,6 +3990,7 @@
    },
    "view": null,
    "caption_full": "The left atrial appendage orifice is located anterior to the left superior pulmonary vein and resides at 10:00–11:00 of the mitral valve annulus. The left atrial ridge is more prominent at the superior portion than inferior portion. Multiple small diverticula exist below the left atrial appendage orifice, in the mitral isthmus area. The mitral valve opens in an oblique fashion with the superolateral commissure close to the left atrial appendage orifice. The flap valve/atrial septal pouch resides superior to the primary septum (transilluminated), which is related to a patent foramen ovale.",
+   "caption_vi": "Hình nội soi nhĩ trái. Lỗ tiểu nhĩ trái nằm trước TM phổi trên trái, ở vị trí 10–11 giờ trên vòng van hai lá. Gờ nhĩ trái nổi rõ hơn ở phần trên so với phần dưới. Có nhiều túi thừa nhỏ dưới lỗ tiểu nhĩ trái, ở vùng eo van hai lá. Van hai lá mở chéo, mép trên–bên gần lỗ tiểu nhĩ trái. Nếp van/túi vách liên nhĩ nằm trên vách nguyên phát (được soi trong suốt), liên quan đến lỗ bầu dục tồn tại.",
    "image": {
     "file": "atlas/images/fig_4-4.jpg",
     "extracted": true,
@@ -3933,6 +4030,7 @@
    },
    "view": null,
    "caption_full": "The orientation of the septopulmonary bundle, Bachmann’s bundle, intercaval bundle and pectinate muscles within the left atrial appendage, and the fold between the left atrial appendage and the left pulmonary veins (left atrial ridge) are highlighted as the thicker regions compared to the transilluminated area. These structures can render endocardial ablation nontransmural (Figure 4-17).",
+   "caption_vi": "Hướng đi của bó vách–phổi, bó Bachmann, bó liên tĩnh mạch chủ, các cơ lược trong tiểu nhĩ trái và nếp giữa tiểu nhĩ trái với các TM phổi trái (gờ nhĩ trái) được thể hiện là những vùng dày hơn so với vùng được soi trong suốt. Những cấu trúc này có thể làm tổn thương đốt từ nội mạc không xuyên thành (hình 4-17).",
    "image": {
     "file": "atlas/images/fig_4-5.jpg",
     "extracted": true,
@@ -3970,6 +4068,7 @@
    },
    "view": null,
    "caption_full": "The inferior paraseptal (“posteroseptal”) region of the left atrium is an important ablation target for accessory pathways. Fluoroscopic images are shown of two approaches: coronary sinus approach (red triangle) and transseptal supravalvular approach with a tight curl (yellow triangle). Ablation of the roof of the coronary sinus carries a higher risk of damage to the fast pathway. When ablation is performed from within the coronary sinus, coronary angiography is necessary to prevent injury to the inferolateral (“posterolateral”) branch of the right coronary artery.",
+   "caption_vi": "Vùng cạnh vách phía dưới (\"sau vách\") của nhĩ trái là vị trí đốt quan trọng của đường phụ. Hình X-quang cho hai đường tiếp cận: qua xoang vành (tam giác đỏ) và xuyên vách, trên van, với catheter cuộn chặt (tam giác vàng). Đốt ở trần xoang vành có nguy cơ tổn thương đường nhanh cao hơn. Khi đốt từ trong xoang vành, cần chụp ĐM vành để tránh làm tổn thương nhánh dưới–bên (\"sau–bên\") của ĐM vành phải.",
    "image": {
     "file": "atlas/images/fig_4-6.jpg",
     "extracted": true,
@@ -4013,6 +4112,7 @@
    },
    "view": null,
    "caption_full": "Aside from inferior paraseptal accessory pathways, ablation of the left-sided slow pathway is conducted from this paraseptal region of the mitral vestibule. Given that the mitral annular plane is basal to the tricuspid plane, larger ventricular electrogram components may be necessary, as the basal left ventricle faces the floor of the triangle of Koch (Figure 2-26). This region is also referred to as the posteromedial left atrial ganglionated plexus region,11 which is a target of cardioneuroablation for atrioventricular nodal functional bradycardia.",
+   "caption_vi": "Ngoài đường phụ cạnh vách phía dưới, điều chỉnh đường chậm bên trái cũng thực hiện từ vùng cạnh vách này của tiền đình van hai lá. Vì mặt phẳng vòng van hai lá nằm về phía đáy tim hơn mặt phẳng van ba lá, có thể cần thành phần điện thế thất lớn hơn, vì thất trái về phía đáy tim đối diện sàn tam giác Koch (hình 2-26). Vùng này còn gọi là vùng đám rối hạch nhĩ trái sau trong, là đích của triệt đốt thần kinh tim (cardioneuroablation) cho nhịp chậm chức năng nút nhĩ thất.",
    "image": {
     "file": "atlas/images/fig_4-7.jpg",
     "extracted": true,
@@ -4056,6 +4156,7 @@
    },
    "view": null,
    "caption_full": "Aside from inferior paraseptal accessory pathways, ablation of the left-sided slow pathway is conducted from this paraseptal region of the mitral vestibule. Given that the mitral annular plane is basal to the tricuspid plane, larger ventricular electrogram components may be necessary, as the basal left ventricle faces the floor of the triangle of Koch (Figure 2-26). This region is also referred to as the posteromedial left atrial ganglionated plexus region,11 which is a target of cardioneuroablation for atrioventricular nodal functional bradycardia. Potential location of the right-sided and left-sided slow pathways, corresponding to the right and left inferior nodal extensions, are illustrated with green arrows. The coronary sinus, located just basal to the right coronary artery, is removed. Note the proximity to the atrioventricular nodal artery ascending behind the floor of the triangle of Koch toward the atrioventricular node. The left slow pathway is likely to be related with the roof of the coronary sinus and the inferomedial free wall of the left atrium facing the inferior pyramidal space.",
+   "caption_vi": "Ngoài đường phụ cạnh vách phía dưới, điều chỉnh đường chậm bên trái cũng thực hiện từ vùng cạnh vách này của tiền đình van hai lá. Vì mặt phẳng vòng van hai lá nằm về phía đáy tim hơn mặt phẳng van ba lá, có thể cần thành phần điện thế thất lớn hơn (hình 2-26). Vùng này còn gọi là vùng đám rối hạch nhĩ trái sau trong, là đích của triệt đốt thần kinh tim cho nhịp chậm chức năng nút nhĩ thất. Mũi tên xanh lá cho thấy vị trí có thể của đường chậm bên phải và bên trái, ứng với các phần kéo dài dưới nút bên phải và bên trái. Đã bỏ xoang vành, vốn nằm ngay về phía đáy tim của ĐM vành phải. Lưu ý ĐM nút nhĩ thất đi lên sau sàn tam giác Koch về phía nút nhĩ thất. Đường chậm bên trái có thể liên quan đến trần xoang vành và thành tự do dưới–giữa nhĩ trái đối diện khoang tháp dưới.",
    "image": {
     "file": "atlas/images/fig_4-8.jpg",
     "extracted": true,
@@ -4099,6 +4200,7 @@
    },
    "view": null,
    "caption_full": "The left atrial ridge, also referred to as the warfarin (Coumadin) ridge, is relevant to pulmonary vein isolation as catheter stability is less optimal. Ablation is often performed on the pulmonary venous side and appendage side of the ridge to achieve transmurality. From an epicardial perspective, this region is a deep fold, with the vein of Marshall (left atrial oblique vein, Figure 4-12) coursing from the coronary sinus in this fold. Left atrial appendage isolation requires extensive ablation along the ridge.",
+   "caption_vi": "Gờ nhĩ trái, còn gọi là gờ warfarin (Coumadin), quan trọng khi cô lập TM phổi vì catheter khó giữ vững ở đây. Thường đốt ở phía TM phổi và phía tiểu nhĩ của gờ để đạt tổn thương xuyên thành. Nhìn từ phía thượng tâm mạc, đây là một nếp sâu, trong đó tĩnh mạch Marshall (TM chéo nhĩ trái, hình 4-12) đi từ xoang vành. Cô lập tiểu nhĩ trái cần đốt rộng dọc gờ.",
    "image": {
     "file": "atlas/images/fig_4-9.jpg",
     "extracted": true,
@@ -4140,6 +4242,7 @@
    },
    "view": null,
    "caption_full": "The left atrial ridge, also referred to as the warfarin (Coumadin) ridge, is relevant to pulmonary vein isolation as catheter stability is less optimal. Ablation is often performed on the pulmonary venous side and appendage side of the ridge to achieve transmurality. From an epicardial perspective, this region is a deep fold, with the vein of Marshall (left atrial oblique vein, Figure 4-12) coursing from the coronary sinus in this fold. Left atrial appendage isolation requires extensive ablation along the ridge. The classical inferior mitral line at the mitral isthmus is shown (dotted yellow line) extending from the left inferior pulmonary vein to the mitral valve annulus. Intracardiac echocardiography visualizes the ridge with the probe placed at the low right ventricular outflow tract, with clockwise rotation from the basal left ventricular view just prior to visualizing the short-axis view of the aortic valve.",
+   "caption_vi": "Gờ nhĩ trái, còn gọi là gờ warfarin (Coumadin), quan trọng khi cô lập TM phổi vì catheter khó giữ vững ở đây. Thường đốt ở phía TM phổi và phía tiểu nhĩ của gờ để đạt tổn thương xuyên thành. Nhìn từ phía thượng tâm mạc, đây là một nếp sâu, trong đó tĩnh mạch Marshall (TM chéo nhĩ trái, hình 4-12) đi từ xoang vành. Cô lập tiểu nhĩ trái cần đốt rộng dọc gờ. Đường eo van hai lá dưới kinh điển (đường chấm vàng) đi từ TM phổi dưới trái đến vòng van hai lá. ICE thấy được gờ khi đặt đầu dò ở RVOT thấp, xoay theo chiều kim đồng hồ từ mặt cắt thất trái gần đáy tim, ngay trước khi thấy mặt cắt trục ngắn van ĐM chủ.",
    "image": {
     "file": "atlas/images/fig_4-10.jpg",
     "extracted": true,
@@ -4181,6 +4284,7 @@
    },
    "view": null,
    "caption_full": "Case example of an epicardial bridge along the ridge between the left atrial appendage and left pulmonary veins, involving the vein of Marshall. Endocardial mapping shows a large activation gap in the region of the prior inferior mitral line. The earliest breakthrough is at the roof after counterclockwise rotation toward the mitral line (gray). The entire activation gap is recorded within the epicardial fold, corresponding to the ridge, with a decapolar catheter. Entrainment from the epicardial sulcus overlying the vein of Marshall confirms participation in the circuit.",
+   "caption_vi": "Ví dụ cầu thượng tâm mạc dọc gờ giữa tiểu nhĩ trái và các TM phổi trái, liên quan tĩnh mạch Marshall. Bản đồ nội mạc cho thấy khoảng trống hoạt hoá lớn ở vùng đường eo van hai lá đã đốt trước đó. Điểm đột phá sớm nhất ở trần sau khi xoay ngược chiều kim đồng hồ về phía đường eo van hai lá (màu xám). Toàn bộ khoảng trống hoạt hoá được ghi trong nếp thượng tâm mạc, ứng với gờ, bằng catheter 10 cực. Dẫn truyền kéo dài (entrainment) từ rãnh thượng tâm mạc phủ trên tĩnh mạch Marshall xác nhận đoạn này tham gia vòng vào.",
    "image": {
     "file": "atlas/images/fig_4-11.jpg",
     "extracted": true,
@@ -4221,6 +4325,7 @@
    },
    "view": null,
    "caption_full": "Case example of an epicardial bridge along the ridge between the left atrial appendage and left pulmonary veins, involving the vein of Marshall. Endocardial mapping shows a large activation gap in the region of the prior inferior mitral line. The earliest breakthrough is at the roof after counterclockwise rotation toward the mitral line (gray). The entire activation gap is recorded within the epicardial fold, corresponding to the ridge, with a decapolar catheter. Entrainment from the epicardial sulcus overlying the vein of Marshall confirms participation in the circuit. The photographs show a typical and thin vein of Marshall running obliquely on the lateral aspect of the left atrium from the fold between the left atrial appendage and the left pulmonary vein toward the coronary sinus. The superior part is a generally dead-end at the level of the left superior pulmonary vein. The vestigial fold is also referred to as the ligament of Marshall.41 Multiple epicardial fibers (Marshall bundle) as well as sympathetic nerve fibers have been confirmed along this vein,42 which can work as the epicardial conduction during pulmonary vein isolation.43",
+   "caption_vi": "Ví dụ cầu thượng tâm mạc dọc gờ giữa tiểu nhĩ trái và các TM phổi trái, liên quan tĩnh mạch Marshall. Bản đồ nội mạc cho thấy khoảng trống hoạt hoá lớn ở vùng đường eo van hai lá đã đốt trước đó. Toàn bộ khoảng trống hoạt hoá được ghi trong nếp thượng tâm mạc, ứng với gờ. Dẫn truyền kéo dài từ rãnh thượng tâm mạc phủ trên tĩnh mạch Marshall xác nhận đoạn này tham gia vòng vào. Hình giải phẫu cho thấy tĩnh mạch Marshall điển hình, mảnh, chạy chéo ở mặt bên nhĩ trái từ nếp giữa tiểu nhĩ trái và TM phổi trái về phía xoang vành; phần trên thường tận cùng ở mức TM phổi trên trái. Nếp tiêu biến này còn gọi là dây chằng Marshall. Dọc tĩnh mạch có nhiều sợi cơ thượng tâm mạc (bó Marshall) và sợi thần kinh giao cảm, có thể là đường dẫn truyền thượng tâm mạc khi cô lập TM phổi.",
    "image": {
     "file": "atlas/images/fig_4-12.jpg",
     "extracted": true,
@@ -4261,6 +4366,7 @@
    },
    "view": null,
    "caption_full": "Complex three-dimensional layers of the atrial myofibers are illustrated. The Bachmann’s bundle starts from the precaval bundle and runs across the anterosuperior interatrial groove and anterior wall of the left atrium prior to splitting down both sides of the left atrial appendage, into the ridge and toward the mitral valve annulus. The fibers that continue into the ridge is the area of the vein of Marshall. The thinnest region beneath the Bachmann’s bundle is immediately posterior to the aortic root, referred to as the unprotected area.",
+   "caption_vi": "Các lớp sợi cơ nhĩ ba chiều phức tạp. Bó Bachmann bắt đầu từ bó trước TM chủ, chạy qua rãnh liên nhĩ trước–trên và thành trước nhĩ trái, rồi tách ra hai bên tiểu nhĩ trái, đi vào gờ và về phía vòng van hai lá. Các sợi tiếp tục vào gờ nằm ở vùng tĩnh mạch Marshall. Vùng mỏng nhất bên dưới bó Bachmann nằm ngay sau gốc ĐM chủ, gọi là vùng không được bảo vệ (unprotected area).",
    "image": {
     "file": "atlas/images/fig_4-13.jpg",
     "extracted": true,
@@ -4300,6 +4406,7 @@
    },
    "view": null,
    "caption_full": "Complex three-dimensional layers of the atrial myofibers are illustrated. The Bachmann’s bundle starts from the precaval bundle and runs across the anterosuperior interatrial groove and anterior wall of the left atrium prior to splitting down both sides of the left atrial appendage, into the ridge and toward the mitral valve annulus. The fibers that continue into the ridge is the area of the vein of Marshall. The thinnest region beneath the Bachmann’s bundle is immediately posterior to the aortic root, referred to as the unprotected area. It is likely that nonuniform thickness of the atrial wall (Figure 4-5) contributes to low%–voltage regions using a fixed-amplitude cutoff with contact mapping. Regardless of the location of an anterior mitral line, the Bachmann’s bundle region must be transected transmurally, which confounds the ability to block. Note that the thicker portion of Bachmann’s bundle is in closer proximity to the interatrial groove and right superior pulmonary vein relative to the mitral valve annulus.",
+   "caption_vi": "Các lớp sợi cơ nhĩ ba chiều phức tạp. Bó Bachmann bắt đầu từ bó trước TM chủ, chạy qua rãnh liên nhĩ trước–trên và thành trước nhĩ trái, rồi tách ra hai bên tiểu nhĩ trái, đi vào gờ và về phía vòng van hai lá. Vùng mỏng nhất bên dưới bó Bachmann nằm ngay sau gốc ĐM chủ (vùng không được bảo vệ). Độ dày thành nhĩ không đồng đều (hình 4-5) có thể góp phần tạo vùng điện thế thấp khi dùng ngưỡng biên độ cố định trong lập bản đồ tiếp xúc. Dù đường eo van hai lá trước đặt ở đâu, vẫn phải đốt xuyên thành vùng bó Bachmann, và điều này gây khó khi cần đạt block. Phần dày hơn của bó Bachmann gần rãnh liên nhĩ và TM phổi trên phải hơn so với vòng van hai lá.",
    "image": {
     "file": "atlas/images/fig_4-14.jpg",
     "extracted": true,
@@ -4337,6 +4444,7 @@
    },
    "view": null,
    "caption_full": "Incomplete transmurality of an attempted anterior mitral line (white dotted line) results in biatrial flutter during counterclockwise mitral annular flutter. All anterior mitral lines require transmural transection across the Bachmann’s region. Bachmann’s bundle serves as an epicardial bridge, and the hallmark of this insertion is early focal activation anterior to the superior vena cava in the right atrium. The right atrium, which is typically an outer loop in mitral flutter, becomes an obligatory part of the reentrant loop.",
+   "caption_vi": "Đường eo van hai lá trước không xuyên thành hoàn toàn (đường chấm trắng) gây cuồng nhĩ hai nhĩ khi cuồng nhĩ vòng van hai lá ngược chiều kim đồng hồ. Mọi đường eo van hai lá trước đều phải xuyên thành qua vùng bó Bachmann. Bó Bachmann là cầu thượng tâm mạc; dấu hiệu đặc trưng của lối vào này là hoạt hoá khu trú sớm phía trước TM chủ trên ở nhĩ phải. Nhĩ phải, thường chỉ là vòng ngoài trong cuồng nhĩ van hai lá, trở thành một phần bắt buộc của vòng vào.",
    "image": {
     "file": "atlas/images/fig_4-15.jpg",
     "extracted": true,
@@ -4373,6 +4481,7 @@
    },
    "view": null,
    "caption_full": "Although transmural transection across the Bachmann’s bundle is required to complete anterior mitral line, approximately 40%–50% of the cases may have sinus node arteries originating from the left circumflex artery.44 They run directly on the Bachmann’s bundle, after coursing either anterior or posterior to the left atrial appendage orifice. Thus, preprocedural evaluation of these arteries is mandatory before attempting transmural transection of the Bachmann’s bundle. Note the posterior sinus node artery runs within a fold corresponding to the left atrial ridge.",
+   "caption_vi": "Dù phải đốt xuyên thành qua bó Bachmann để hoàn thành đường eo van hai lá trước, khoảng 40–50% trường hợp có ĐM nút xoang xuất phát từ ĐM mũ. Các ĐM này chạy ngay trên bó Bachmann, sau khi đi trước hoặc sau lỗ tiểu nhĩ trái. Vì vậy bắt buộc đánh giá các ĐM này trước thủ thuật trước khi đốt xuyên thành bó Bachmann. Lưu ý ĐM nút xoang sau chạy trong nếp tương ứng gờ nhĩ trái.",
    "image": {
     "file": "atlas/images/fig_4-16.jpg",
     "extracted": true,
@@ -4410,6 +4519,7 @@
    },
    "view": null,
    "caption_full": "The septopulmonary bundle consists of epicardial fibers that originate from the septum and drape over the left atrial dome toward the vestibule. These epicardial fibers impair the ability to isolate the posterior wall with a box lesion set. The hallmark of epicardial bridging via the septopulmonary bundle fibers is focal activation within the center of a box lesion set. Direct epicardial mapping45 confirms epicardial activation through the septopulmonary bundle and endocardial breakthrough within the previous box lesion set.46",
+   "caption_vi": "Bó vách–phổi gồm các sợi thượng tâm mạc xuất phát từ vách và phủ qua trần nhĩ trái về phía tiền đình. Các sợi này cản việc cô lập thành sau bằng hộp tổn thương. Dấu hiệu đặc trưng của cầu thượng tâm mạc qua bó vách–phổi là hoạt hoá khu trú ngay giữa hộp tổn thương. Lập bản đồ thượng tâm mạc trực tiếp xác nhận hoạt hoá thượng tâm mạc qua bó vách–phổi và điểm đột phá nội mạc trong hộp tổn thương đã đốt trước đó.",
    "image": {
     "file": "atlas/images/fig_4-17.jpg",
     "extracted": true,
@@ -4446,6 +4556,7 @@
    },
    "view": null,
    "caption_full": "The noncoronary aortic sinus is clinically considered an atrial structure as it shares a relationship with both the right and left atrial anterior medial free wall (exception, Figure 3-8). Thus, it represents an anatomic vantage point for the anteroseptal aspects of the right and left atria, including the para-Hisian region above the membranous septum (superior paraseptal, Figure 2-23). Fluoroscopic images (bottom) captured during aortic angiography exclusively show the noncoronary aortic sinus in relation to the His bundle catheter. The ablation catheter is placed on Section 3 (Figure 2-25).",
+   "caption_vi": "Về lâm sàng, xoang Valsalva lá không vành được xem như cấu trúc của nhĩ, vì kề cả thành trước–giữa nhĩ phải lẫn nhĩ trái (ngoại lệ ở hình 3-8). Do đó đây là vị trí quan sát giải phẫu cho các phần trước–vách của cả hai nhĩ, kể cả vùng cạnh His trên vách màng (cạnh vách phía trên, hình 2-23). Hình X-quang chụp ĐM chủ (dưới) chỉ thấy xoang lá không vành trong quan hệ với catheter His. Catheter đốt đặt ở phần 3 (hình 2-25).",
    "image": {
     "file": "atlas/images/fig_4-18.jpg",
     "extracted": true,
@@ -4492,6 +4603,7 @@
    },
    "view": null,
    "caption_full": "Activation map shows the earliest activation of an atrial tachycardia at the His bundle region. Retrograde aortic mapping shows that the noncoronary aortic sinus is immediately adjacent to both the right- and left-sided para-Hisian regions. Thus, the noncoronary aortic sinus provides a vantage point to both anteroseptal aspects of the right and left atria. Early activation at the para-Hisian region may represent a site of origin that is from the atrial tissue adjacent to the noncoronary aortic sinus or the anteromedial wall of the left atrium.",
+   "caption_vi": "Bản đồ hoạt hoá cho thấy nhịp nhanh nhĩ hoạt hoá sớm nhất ở vùng His. Lập bản đồ ngược dòng qua ĐM chủ cho thấy xoang lá không vành sát cả vùng cạnh His bên phải lẫn bên trái, nên là vị trí quan sát cả hai phần trước–vách của nhĩ phải và nhĩ trái. Hoạt hoá sớm ở vùng cạnh His có thể là ổ nằm ở mô nhĩ cạnh xoang lá không vành hoặc ở thành trước–giữa nhĩ trái.",
    "image": {
     "file": "atlas/images/fig_4-19.jpg",
     "extracted": true,
@@ -4529,6 +4641,7 @@
    },
    "view": null,
    "caption_full": "Progressive three-chamber mapping is shown. The initial interpretation suggests right atrial activation is the earliest activation immediately inferior to the His bundle. As the risk of heart block is high, mapping in the left atrium may reveal earlier activation, as seen in this case. With the inclusion of the aortic root, the noncoronary aortic sinus timing is the same (–34 ms) as seen within the anteromedial left atrium. This indicates accessibility from two potential vantage points. In this case, successful elimination was achieved from the left atrium.",
+   "caption_vi": "Lập bản đồ ba buồng từng bước. Ban đầu, hoạt hoá nhĩ phải sớm nhất ở ngay dưới His. Vì nguy cơ block nhĩ thất cao, lập bản đồ nhĩ trái có thể thấy hoạt hoá sớm hơn, như ở ca này. Khi thêm gốc ĐM chủ, thời điểm ở xoang lá không vành bằng thời điểm ở thành trước–giữa nhĩ trái (−34 ms), tức có thể tiếp cận từ hai vị trí. Ca này đốt thành công từ nhĩ trái.",
    "image": {
     "file": "atlas/images/fig_4-20.jpg",
     "extracted": true,
@@ -4565,6 +4678,7 @@
    },
    "view": null,
    "caption_full": "The atrial tachycardia focus (yellow star) was the anterior left atrium adjacent to the noncoronary aortic sinus. A grid catheter within the anterior left atrium is in immediate proximity to the aortic root, where the ablation catheter is placed within the noncoronary aortic sinus (upper). A mirrored anatomical image is shown (left) to enhance the better intracardiac echocardiography interpretation. Initial ablation from the noncoronary aortic sinus failed to eliminate the arrhythmia, but ablation from the anterior left atrium suppressed the focus (bottom).",
+   "caption_vi": "Ổ nhịp nhanh nhĩ (sao vàng) nằm ở thành trước nhĩ trái, kề xoang lá không vành. Catheter lưới trong nhĩ trái trước nằm sát gốc ĐM chủ, nơi đặt catheter đốt trong xoang lá không vành (trên). Hình giải phẫu lật gương (trái) giúp đọc ICE dễ hơn. Đốt ban đầu từ xoang lá không vành không loại bỏ được loạn nhịp, nhưng đốt từ nhĩ trái trước làm ổ ngừng hoạt động (dưới).",
    "image": {
     "file": "atlas/images/fig_4-21.jpg",
     "extracted": true,
@@ -4603,6 +4717,7 @@
    },
    "view": "left_lateral",
    "caption_full": "The anterior and inferior wall of the heart corresponds to the sternocostal and diaphragmatic surfaces, respectively. The left anterior descending artery represents the anterior septal boundary of the left ventricle. Behind the boundary, the medial free wall of the right ventricle can be observed. Compared to the ascending aorta, the pulmonary trunk tilts significantly toward the posterior direction. The proximal left coronary artery and the left ventricular summit as its floor cannot be visualized, as they are covered by the left atrial appendage adjacent to the pulmonary trunk.",
+   "caption_vi": "Thành trước và thành dưới của tim ứng với mặt ức–sườn và mặt hoành. LAD là ranh giới trước–vách của thất trái; phía sau ranh giới này thấy thành tự do giữa của thất phải. So với ĐM chủ lên, thân ĐM phổi nghiêng ra sau rõ rệt. Đoạn gần ĐM vành trái và LV summit (nằm dưới ĐM này) không thấy được vì bị tiểu nhĩ trái, nằm cạnh thân ĐM phổi, che phủ.",
    "image": {
     "file": "atlas/images/fig_5-1.jpg",
     "extracted": true,
@@ -4641,6 +4756,7 @@
    },
    "view": null,
    "caption_full": "The left ventricular summit represents the highest point of the left ventricle under the proximal left coronary artery. The left coronary aortic sinus is supported by a beak-shaped myocardium, a thin portion at the aortic margin of the left ventricular summit. The membranous septum tilts toward the right atrium along with the tilting of the proximal aorta. This creates an angle between the crest of the ventricular septum. This angle or dimple (arrows) corresponds to the location of the atrioventricular bundle. An identical section of cardiac magnetic resonance imaging is shown.",
+   "caption_vi": "LV summit là điểm cao nhất của thất trái, nằm dưới đoạn gần ĐM vành trái. Xoang Valsalva lá vành trái được đỡ bởi phần cơ hình mỏ chim, là phần mỏng ở bờ ĐM chủ của LV summit. Vách màng nghiêng về phía nhĩ phải cùng với độ nghiêng của ĐM chủ gần, tạo một góc với đỉnh vách liên thất; góc hay chỗ lõm này (mũi tên) tương ứng vị trí của bó nhĩ thất. Kèm theo là lát cắt MRI tim tương ứng.",
    "image": {
     "file": "atlas/images/fig_5-2.jpg",
     "extracted": true,
@@ -4680,6 +4796,7 @@
    },
    "view": null,
    "caption_full": "Septal surface of the left ventricle has no papillary muscle, which allows a ventricular transseptal approach from the right ventricle to the left ventricle.47 Both superolateral and inferomedial papillary muscles do not belong to the ventricular septum, but they are free-wall structures. Specifically, the superolateral and inferomedial papillary muscles are generally located anterolateral and inferior segments of the left ventricle. Thus, the inferolateral segments are the area between the papillary muscles.",
+   "caption_vi": "Mặt vách của thất trái không có cơ nhú, nên có thể đi từ thất phải sang thất trái qua vách liên thất. Hai cơ nhú trên–bên và dưới–giữa không thuộc vách mà là cấu trúc của thành tự do, nằm ở đoạn trước–bên và đoạn dưới của thất trái. Vì vậy các đoạn dưới–bên là vùng nằm giữa hai cơ nhú.",
    "image": {
     "file": "atlas/images/fig_5-3.jpg",
     "extracted": true,
@@ -4713,6 +4830,7 @@
    },
    "view": null,
    "caption_full": "Septal surface of the left ventricle has no papillary muscle, which allows a ventricular transseptal approach from the right ventricle to the left ventricle.47 Both superolateral and inferomedial papillary muscles do not belong to the ventricular septum, but they are free-wall structures. Specifically, the superolateral and inferomedial papillary muscles are generally located anterolateral and inferior segments of the left ventricle. Thus, the inferolateral segments are the area between the papillary muscles. However, in approximately 30%–40% of cases, the intermediate accessory papillary muscle exists between these major papillary muscles, giving the chordae tendineae to the central chordae-free zone of either mitral leaflet.48 The inferoseptal process is the basal inferoseptal segment, which is actually the free wall facing the anteromedial free wall of the right atrium, intervened by the inferior pyramidal space. In other words, the inferoseptal process faces the floor of the triangle of Koch (Figure 2-26).",
+   "caption_vi": "Mặt vách của thất trái không có cơ nhú, nên có thể đi từ thất phải sang thất trái qua vách liên thất. Hai cơ nhú trên–bên và dưới–giữa không thuộc vách mà là cấu trúc của thành tự do, nằm ở đoạn trước–bên và đoạn dưới của thất trái. Khoảng 30–40% người có thêm cơ nhú phụ trung gian giữa hai cơ nhú chính, cho dây chằng đến vùng giữa không có dây chằng của một trong hai lá van hai lá. Mỏm vách dưới là đoạn vách dưới về phía đáy tim; thực chất đó là thành tự do đối diện thành trước–giữa nhĩ phải, ngăn cách bởi khoang tháp dưới. Nói cách khác, mỏm vách dưới đối diện sàn tam giác Koch (hình 2-26).",
    "image": {
     "file": "atlas/images/fig_5-4.jpg",
     "extracted": true,
@@ -4744,6 +4862,7 @@
    },
    "view": null,
    "caption_full": "Tawara’s classic illustration of the atrioventricular bundle49 is replicated with a digital overlay of the multiple histological sections (Masson-Trichrome) to understand three-dimensionality of his finding in the context of the whole heart.18 The atrioventricular bundle is colored yellow. The atrioventricular node lies on the right-side central fibrous body, which is penetrated by the His bundle. The proximal origin of the left bundle branch can be appreciated, the width of the branching portion is prominent. The right bundle branch runs beneath the medial papillary muscle.",
+   "caption_vi": "Hình minh hoạ kinh điển của Tawara về bó nhĩ thất được tái hiện bằng cách phủ số hoá nhiều lát cắt mô học (nhuộm Masson-Trichrome) để thấy cấu trúc ba chiều trong toàn bộ quả tim. Bó nhĩ thất tô màu vàng. Nút nhĩ thất nằm ở phía phải của thân sợi trung tâm, nơi His xuyên qua. Thấy được nguyên uỷ đoạn gần nhánh trái, phần phân nhánh rất rộng. Nhánh phải đi dưới cơ nhú giữa.",
    "image": {
     "file": "atlas/images/fig_5-5.jpg",
     "extracted": true,
@@ -4781,6 +4900,7 @@
    },
    "view": null,
    "caption_full": "The membranous septum (transilluminated) is located at the commissure between the superior and septal tricuspid leaflets. It tilts toward the right atrium along with the tilting of the proximal aorta. This creates an angle between the crest of the ventricular septum. This angle or dimple corresponds to the location of the atrioventricular bundle. His bundle catheter placed exactly at this region along the inferior margin of the membranous septum can record the His and proximal right bundle branch signals (Figure 1-13).",
+   "caption_vi": "Vách màng (soi trong suốt) nằm ở mép giữa lá trên và lá vách van ba lá, nghiêng về phía nhĩ phải cùng với độ nghiêng của ĐM chủ gần, tạo một góc với đỉnh vách liên thất. Góc hay chỗ lõm này tương ứng vị trí bó nhĩ thất. Catheter His đặt đúng chỗ này, dọc bờ dưới vách màng, ghi được điện thế His và nhánh phải đoạn gần (hình 1-13).",
    "image": {
     "file": "atlas/images/fig_5-6.jpg",
     "extracted": true,
@@ -4818,6 +4938,7 @@
    },
    "view": null,
    "caption_full": "The atrioventricular conduction system illustrated on the opened heart by Tawara,49 is digitally replicated on the nondistorted heart viewed from the left posterior oblique direction.50 During intraseptal lead implantation for physiological pacing, the orientation and arborized nature of the left conduction is best appreciated in this left lateral anatomic orientation. After penetration of the right ventricular endocardium, the tip of the pacing lead is advanced in close proximity to the LV septal endocardium. The “anterior” and “posterior” fascicles are oriented superiorly and inferiorly, respectively. Distal left conduction system pacing can yield inferior, indeterminate, and superior electrocardiographic axes depending on which fascicle is captured.",
+   "caption_vi": "Hình Tawara vẽ trên tim đã mở được tái hiện số hoá trên tim không biến dạng, nhìn từ hướng chếch sau trái. Khi cấy dây vào vách để tạo nhịp sinh lý, hướng đi và dạng phân nhánh của hệ dẫn truyền trái thấy rõ nhất ở hướng nhìn nghiêng trái này. Sau khi xuyên nội mạc thất phải, đầu dây tiến sát nội mạc vách phía thất trái. Các phân nhánh \"trước\" và \"sau\" hướng lần lượt lên trên và xuống dưới. Tạo nhịp hệ dẫn truyền trái đoạn xa cho trục ECG dưới, không xác định hoặc trên, tuỳ phân nhánh được dẫn.",
    "image": {
     "file": "atlas/images/fig_5-7.jpg",
     "extracted": true,
@@ -4854,6 +4975,7 @@
    },
    "view": null,
    "caption_full": "The trifascicular nature of the conduction system is shown with high-density mapping of the left ventricle, with attention to the conduction system signals recorded in the basal septum. There are three broad regions of activation, which are traced with Purkinje potentials that precede the QRS onset. These are consistent with the superior, septal, and inferior fascicles.",
+   "caption_vi": "Bản đồ mật độ cao của thất trái cho thấy hệ dẫn truyền gồm ba phân nhánh, qua các tín hiệu hệ dẫn truyền ghi ở vách về phía đáy tim. Có ba vùng hoạt hoá rộng, được vẽ theo điện thế Purkinje xuất hiện trước khởi đầu QRS, phù hợp với phân nhánh trên, vách và dưới.",
    "image": {
     "file": "atlas/images/fig_5-8.jpg",
     "extracted": true,
@@ -4886,6 +5008,7 @@
    },
    "view": null,
    "caption_full": "The His bundle region is predictably at the level of the septal tricuspid valve annulus at the membranous septum between the junction of the noncoronary and right coronary aortic sinuses. This provides a limited anatomic target zone for lead fixation. In contrast, the left bundle branch area, and fascicular divisions are arborized and provide a wide target zone for lead fixation into the left ventricular endocardial side of the ventricular septum. Consider the course of the septal branches (Figure 3-22).",
+   "caption_vi": "Vùng bó His nằm ổn định ở mức vòng van ba lá phía vách, tại vách màng, giữa chỗ nối xoang lá không vành và xoang lá vành phải. Vì vậy vùng đích để cố định dây rất hẹp. Ngược lại, vùng nhánh trái và các phân nhánh toả rộng, nên vùng đích để cố định dây vào nội mạc thất trái của vách rộng hơn. Cần tính đến đường đi của các nhánh xuyên vách (hình 3-22).",
    "image": {
     "file": "atlas/images/fig_5-9.jpg",
     "extracted": true,
@@ -4919,6 +5042,7 @@
    },
    "view": null,
    "caption_full": "The His bundle region is predictably at the level of the septal tricuspid valve annulus at the membranous septum between the junction of the noncoronary and right coronary aortic sinuses. This provides a limited anatomic target zone for lead fixation. In contrast, the left bundle branch area, and fascicular divisions are arborized and provide a wide target zone for lead fixation into the left ventricular endocardial side of the ventricular septum. Consider the course of the septal branches (Figure 3-22). As the His bundle pacing is performed at the commissure, there is a minimal risk of fixing the septal tricuspid leaflet and inducing lead-related exacerbation of tricuspid regurgitation.23 As the ventricular septum is a convex-shaped structure, perpendicular placement of the lead targeting the septal and inferior fascicle is technically easier within the inferoseptal segment than targeting the superior fascicle distributing within the anteroseptal segment.",
+   "caption_vi": "Vùng bó His nằm ổn định ở mức vòng van ba lá phía vách, tại vách màng, giữa chỗ nối xoang lá không vành và xoang lá vành phải. Vì vậy vùng đích để cố định dây rất hẹp. Ngược lại, vùng nhánh trái và các phân nhánh toả rộng, nên vùng đích để cố định dây vào nội mạc thất trái của vách rộng hơn. Cần tính đến đường đi của các nhánh xuyên vách (hình 3-22). Tạo nhịp His thực hiện ở mép van nên ít nguy cơ dây cố định vào lá vách van ba lá làm hở van ba lá nặng hơn. Vì vách liên thất lồi, đặt dây vuông góc nhắm vào phân nhánh vách và dưới ở đoạn vách dưới dễ hơn nhắm phân nhánh trên ở đoạn vách trước.",
    "image": {
     "file": "atlas/images/fig_5-10.jpg",
     "extracted": true,
@@ -4950,6 +5074,7 @@
    },
    "view": null,
    "caption_full": "The crux of the heart represents the inferior intersection between all four chambers (Figure 2-34), corresponding to the epicardial side of the inferoseptal process.51 The ventricular arrhythmias from this epicardial area show indeterminate bundle branch morphology with abrupt R-wave transition from V1 to V2 with a left superior axis.52 The posteromedial left atrial ganglionated plexus (Figure 2-13) located in this region around the coronary sinus orifice11 is a target for neuromodulation in patients with vagally mediated atrioventricular block.",
+   "caption_vi": "Crux là điểm giao phía dưới của bốn buồng tim (hình 2-34), ứng với phía thượng tâm mạc của mỏm vách dưới. Loạn nhịp thất từ vùng thượng tâm mạc này có hình dạng block nhánh không xác định, chuyển tiếp sóng R đột ngột từ V1 sang V2 và trục trên trái. Đám rối hạch nhĩ trái sau trong (hình 2-13) ở vùng quanh lỗ xoang vành là đích điều biến thần kinh cho block nhĩ thất do cường phế vị.",
    "image": {
     "file": "atlas/images/fig_5-11.jpg",
     "extracted": true,
@@ -4991,6 +5116,7 @@
    },
    "view": null,
    "caption_full": "Isthmuses that run parallel to the mitral valve annulus can be paired with opposite QRS morphology53 that emerges from the superolateral annulus (R-wave concordance with inferior axis—yellow star) and the inferoseptal annulus (R-wave concordance with left superior axis—white star). Both retrograde and antegrade U-turn approaches can access the subvalvular annulus, and optimal catheter location can be confirmed with intracardiac echocardiography. The inferoseptal annulus corresponds to the endocardial side of the inferoseptal process.19, 23, 51, 54",
+   "caption_vi": "Các eo chạy song song với vòng van hai lá có thể cho từng cặp hình dạng QRS ngược nhau: xuất phát từ vòng trên–bên (R đồng hướng, trục dưới; sao vàng) và từ vòng dưới–vách (R đồng hướng, trục trên trái; sao trắng). Cả đường ngược dòng lẫn đường chữ U xuôi dòng đều tiếp cận được vòng van phía dưới van, và có thể xác nhận vị trí catheter tối ưu bằng ICE. Vòng dưới–vách ứng với phía nội mạc của mỏm vách dưới.",
    "image": {
     "file": "atlas/images/fig_5-12.jpg",
     "extracted": true,
@@ -5029,6 +5155,7 @@
    },
    "view": null,
    "caption_full": "The superolateral (“anterolateral”) and inferomedial (“posteromedial”) papillary muscles are important sites of ventricular arrhythmias,55, 56 namely premature ventricular contractions, and less commonly monomorphic ventricular tachycardia. They have opposite QRS polarities along the axis of lead III as shown by the triangulation shown on the coronal section of the left ventricle cut at the papillary muscle level. An inferomedial site of origin (white star) yields a superior axis with lead III S > lead II S, and a superolateral site of origin (yellow star) yields an inferior axis with lead III R > lead II R. There is an important overlap between fascicular ventricular arrhythmia with papillary muscle arrhythmias.57 In general, wider QRS and atypical right bundle branch block patterns are suggestive of papillary muscle origin.",
+   "caption_vi": "Cơ nhú trên–bên (\"trước–bên\") và dưới–giữa (\"sau–giữa\") là những vị trí quan trọng của loạn nhịp thất, chủ yếu là ngoại tâm thu thất và ít gặp hơn là nhịp nhanh thất đơn dạng. Hai nơi này cho cực QRS ngược nhau theo trục chuyển đạo III, như thấy trên lát cắt vành thất trái ngang mức cơ nhú. Ổ dưới–giữa (sao trắng) cho trục trên với S ở III lớn hơn S ở II; ổ trên–bên (sao vàng) cho trục dưới với R ở III lớn hơn R ở II. Loạn nhịp thất từ hệ phân nhánh và từ cơ nhú có phần chồng lấp đáng kể. Nhìn chung, QRS rộng hơn và dạng block nhánh phải không điển hình gợi ý nguồn từ cơ nhú.",
    "image": {
     "file": "atlas/images/fig_5-13.jpg",
     "extracted": true,
@@ -5061,6 +5188,7 @@
    },
    "view": null,
    "caption_full": "The superolateral (“anterolateral”) and inferomedial (“posteromedial”) papillary muscles are important sites of ventricular arrhythmias,55, 56 namely premature ventricular contractions, and less commonly monomorphic ventricular tachycardia. They have opposite QRS polarities along the axis of lead III as shown by the triangulation shown on the coronal section of the left ventricle cut at the papillary muscle level. An inferomedial site of origin (white star) yields a superior axis with lead III S > lead II S, and a superolateral site of origin (yellow star) yields an inferior axis with lead III R > lead II R. There is an important overlap between fascicular ventricular arrhythmia with papillary muscle arrhythmias.57 In general, wider QRS and atypical right bundle branch block patterns are suggestive of papillary muscle origin. The base of the papillary muscle must be differentiated from the tip of the papillary muscle with the use of intracardiac echocardiography during mapping. It greatly facilitates the ability to map and record around the entire papillary muscle as well as monitor lesion formation during radiofrequency energy delivery. After anterior flexion into the right ventricle, clockwise rotation visualizes the inferoseptal papillary muscle first after the ventricular septum. With additional clockwise movement, a more superior portion of the left ventricle is seen with the emergence of the superolateral papillary muscle.",
+   "caption_vi": "Cơ nhú trên–bên (\"trước–bên\") và dưới–giữa (\"sau–giữa\") là những vị trí quan trọng của loạn nhịp thất, chủ yếu là ngoại tâm thu thất và ít gặp hơn là nhịp nhanh thất đơn dạng. Hai nơi này cho cực QRS ngược nhau theo trục chuyển đạo III. Ổ dưới–giữa (sao trắng) cho trục trên với S ở III lớn hơn S ở II; ổ trên–bên (sao vàng) cho trục dưới với R ở III lớn hơn R ở II. Nhìn chung, QRS rộng hơn và dạng block nhánh phải không điển hình gợi ý nguồn từ cơ nhú. Khi lập bản đồ cần phân biệt chân cơ nhú với đỉnh cơ nhú bằng ICE; ICE giúp lập bản đồ và ghi quanh toàn bộ cơ nhú, đồng thời theo dõi tổn thương trong lúc đốt tần số radio. Sau khi gập ra trước vào thất phải, xoay theo chiều kim đồng hồ sẽ thấy cơ nhú dưới–vách trước, ngay sau vách liên thất; xoay thêm sẽ thấy phần cao hơn của thất trái với cơ nhú trên–bên xuất hiện.",
    "image": {
     "file": "atlas/images/fig_5-14.jpg",
     "extracted": true,
@@ -5091,6 +5219,7 @@
    },
    "view": null,
    "caption_full": "With a retroaortic approach, the catheter directs toward the base of the inferomedial papillary muscle, corresponding to the mid-inferolateral wall of the left ventricle. This is because of the physiological aortic- to-left ventricular axial angulation. With a transseptal approach, the catheter runs along the superolateral papillary muscle. Appreciating this anatomical relationship is important to select optimal approaches for simple and effective mapping and ablation of each papillary muscle as a complicated left ventricular manipulation has a risk of entrapment/entanglement.",
+   "caption_vi": "Đi ngược qua ĐM chủ, catheter hướng về chân cơ nhú dưới–giữa, ứng với thành dưới–bên đoạn giữa của thất trái, do góc nghiêng sinh lý giữa trục ĐM chủ và thất trái. Đi xuyên vách, catheter chạy dọc cơ nhú trên–bên. Hiểu quan hệ giải phẫu này giúp chọn đường tiếp cận đơn giản, hiệu quả để lập bản đồ và đốt từng cơ nhú, vì thao tác phức tạp trong thất trái có nguy cơ mắc kẹt hoặc vướng catheter.",
    "image": {
     "file": "atlas/images/fig_5-15.jpg",
     "extracted": true,
@@ -5121,6 +5250,7 @@
    },
    "view": null,
    "caption_full": "The papillary muscles, chordae tendineae, and multi-layered fine trabeculations are important intracavitary structures that impede catheter manipulation. Catheters may become entrapped by or entangled with these structures (arrowheads), especially during U-turned and torqued approach. Importantly, additional torquing and forced retraction may worsen the entanglement. The most optimal method is the careful advancement with counter torquing followed by an attempt to straighten the catheter while advancing a long sheath into the left ventricle, akin to a lead extraction.",
+   "caption_vi": "Cơ nhú, dây chằng và nhiều lớp bè cơ nhỏ là những cấu trúc trong buồng cản trở thao tác catheter. Catheter có thể bị kẹt hoặc vướng vào chúng (mũi tên), nhất là khi đi theo đường chữ U và xoay mạnh. Xoay thêm và kéo mạnh có thể làm vướng nặng hơn. Cách xử trí tốt nhất là đẩy tới từ từ kèm xoay ngược chiều, rồi cố làm thẳng catheter trong lúc đẩy sheath dài vào thất trái, tương tự khi rút dây điện cực.",
    "image": {
     "file": "atlas/images/fig_5-16.jpg",
     "extracted": true,
@@ -5151,6 +5281,7 @@
    },
    "view": null,
    "caption_full": "The superolateral papillary muscle in these images appears as multiple heads with separate bands of chordal attachments. Visualization on intracardiac echocardiography is achieved with clockwise rotation from the more inferiorly located inferomedial papillary muscle. Transseptal access readily provides access to this region, and counterclockwise rotation of the sheath is useful to navigate the left ventricle toward the apical and septal aspects of the left ventricle.",
+   "caption_vi": "Cơ nhú trên–bên trong các hình này có nhiều đầu, mỗi đầu có dải dây chằng riêng. Trên ICE, thấy được cơ nhú này bằng cách xoay theo chiều kim đồng hồ từ cơ nhú dưới–giữa nằm thấp hơn. Đường xuyên vách vào vùng này dễ; xoay sheath ngược chiều kim đồng hồ giúp đi về phía mỏm và vách của thất trái.",
    "image": {
     "file": "atlas/images/fig_5-17.jpg",
     "extracted": true,
@@ -5180,6 +5311,7 @@
    },
    "view": null,
    "caption_full": "This view can be achieved by advancing the probe into the right ventricle with clockwise torque until the aortic valve is seen in short-axis view. From this position, a posterior tilt brings the heart into view of the septum below the aortic valve. This view is optimal to assess septal substrate as the routine left ventricular views from the right ventricle are too close to the septum. Biventricular mapping or bipolar ablation can be optimized in this view to visualize both right and left sides of the septum (Figure 5-20).",
+   "caption_vi": "Mặt cắt này lấy được khi đưa đầu dò vào thất phải, xoay theo chiều kim đồng hồ đến khi thấy van ĐM chủ trục ngắn; từ đó nghiêng ra sau sẽ thấy vách ngay dưới van ĐM chủ. Đây là mặt cắt tối ưu để đánh giá cơ chất ở vách, vì các mặt cắt thất trái thông thường từ thất phải quá sát vách. Có thể tối ưu lập bản đồ hai thất hoặc đốt lưỡng cực trên mặt cắt này nhờ thấy cả hai phía của vách (hình 5-20).",
    "image": {
     "file": "atlas/images/fig_5-18.jpg",
     "extracted": true,
@@ -5210,6 +5342,7 @@
    },
    "view": null,
    "caption_full": "Examination of explanted heart after cardiac transplantation in a patient with multiple prior ablations on the left-sided ventricular septum shows that the radiofrequency lesions incompletely penetrate the septum and mid-myocardium. The nontransmural nature of radiofrequency lesions highlights the difficulty in addressing septal substrates, particularly those with mid-myocardial fibrosis, which is common in genetic cardiomyopathies. Bottom panel shows mid-myocardial interstitial fibrosis.",
+   "caption_vi": "Tim lấy ra khi ghép tim, ở bệnh nhân đã đốt nhiều lần ở vách liên thất phía thất trái, cho thấy các tổn thương tần số radio chỉ xuyên không hoàn toàn qua vách và lớp giữa thành cơ. Điều này cho thấy khó điều trị cơ chất ở vách, nhất là xơ hoá giữa thành cơ, thường gặp trong bệnh cơ tim di truyền. Hình dưới là xơ kẽ giữa thành cơ.",
    "image": {
     "file": "atlas/images/fig_5-19.jpg",
     "extracted": true,
@@ -5239,6 +5372,7 @@
    },
    "view": null,
    "caption_full": "A sandwich mapping approach of the septum can be visualized using intracardiac echocardiography. Increased echogenicity (arrowheads) may indicate mid-septal substrate. In these images, a grid catheter is placed via transseptal approach on the left-sided ventricular septum, and the ablation catheter is parallel to the right-sided ventricular septum. Lesion formation during radiofrequency application can be monitored by increased echogenicity but results in incomplete penetration across the ventricular septum.",
+   "caption_vi": "Có thể lập bản đồ vách theo kiểu \"sandwich\" bằng ICE. Vùng tăng âm (mũi tên) có thể là cơ chất ở giữa vách. Trong các hình này, catheter lưới đặt xuyên vách ở phía thất trái của vách, catheter đốt nằm song song ở phía thất phải. Có thể theo dõi tổn thương trong lúc đốt RF qua tăng âm, nhưng tổn thương vẫn không xuyên hết vách liên thất.",
    "image": {
     "file": "atlas/images/fig_5-20.jpg",
     "extracted": true,
@@ -5268,6 +5402,7 @@
    },
    "view": null,
    "caption_full": "In contrast to the right ventricle, the atrioventricular and semilunar arterial valves are not separated by the ventricular muscle but connected with the fibrous curtain of the aortomitral continuity. Thus, when the mitral-aortic valve complex is removed without removing the ventricular myocardium, an intact single orifice (white dotted line) can be observed at the base of the left ventricle, referred to as the left ventricular ostium. The left ventricular summit and inferoseptal process are located superior and inferoseptal to the left ventricular ostium, respectively.",
+   "caption_vi": "Khác với thất phải, ở thất trái van nhĩ thất và van động mạch không bị cơ thất ngăn cách mà nối nhau bằng tấm sợi của vùng liên tục ĐM chủ–van hai lá. Vì vậy, khi bỏ phức hợp van hai lá–ĐM chủ mà không bỏ cơ thất, ở đáy thất trái thấy một lỗ duy nhất nguyên vẹn (đường chấm trắng), gọi là lỗ thất trái. LV summit nằm phía trên, còn mỏm vách dưới nằm phía dưới–vách so với lỗ thất trái.",
    "image": {
     "file": "atlas/images/fig_5-21.jpg",
     "extracted": true,
@@ -5305,6 +5440,7 @@
    },
    "view": null,
    "caption_full": "The heart is viewed from the cranial direction. Progressive dissection demonstrates the summit of the left ventricle and its four margins.58 The septal margin corresponds to the superior attachment of the right ventricle, facing to the posterior free wall of the infundibulum. The aortic margin faces the left coronary aortic sinus and the interleaflet triangle between the right and left coronary aortic sinuses. The mitral margin faces the mitral valve annulus. No anatomical counterpart is found at the lateral margin.",
+   "caption_vi": "Tim nhìn từ phía đầu. Bóc tách dần cho thấy LV summit và bốn bờ của nó. Bờ vách ứng với chỗ bám trên của thất phải, đối diện thành tự do sau của phễu. Bờ ĐM chủ đối diện xoang lá vành trái và tam giác gian lá giữa xoang lá vành phải và lá vành trái. Bờ van hai lá đối diện vòng van hai lá. Bờ bên không có cấu trúc giải phẫu tương ứng.",
    "image": {
     "file": "atlas/images/fig_5-22.jpg",
     "extracted": true,
@@ -5345,6 +5481,7 @@
    },
    "view": null,
    "caption_full": "The heart is viewed from the right anterior oblique and cranial direction from the ascending aorta.",
+   "caption_vi": "Bóc tách dần gốc ĐM phổi ở mức phễu dưới van ĐM phổi. Tim nhìn từ góc RAO, hướng về phía đầu, từ phía ĐM chủ lên.",
    "image": {
     "file": "atlas/images/fig_5-23.jpg",
     "extracted": true,
@@ -5383,6 +5520,7 @@
    },
    "view": null,
    "caption_full": "The heart is viewed from the right anterior oblique and cranial direction from the ascending aorta. The pulmonary root is removed at the level of the subpulmonary infundibulum (distal right ventricular outflow tract). The relationship between the free-standing subpulmonary infundibulum and the summit of the left ventricle is readily appreciated. Also, six segments of the right ventricular outflow tract (Figure 3-26) are recognized. Comprehensive topographic understanding of each margin and segment is important to understand electrocardiography and to select an appropriate approach to ablate ventricular arrhythmias originating from these most complicated regions.",
+   "caption_vi": "Bóc tách dần gốc ĐM phổi ở mức phễu dưới van ĐM phổi. Gốc ĐM phổi được cắt bỏ ở mức phễu dưới van (phần xa của RVOT). Thấy rõ quan hệ giữa phễu dưới van ĐM phổi tự do và LV summit, cũng như sáu phần của RVOT (hình 3-26). Hiểu đầy đủ địa hình từng bờ và từng phần là quan trọng để đọc ECG và chọn đường tiếp cận phù hợp khi đốt loạn nhịp thất xuất phát từ những vùng phức tạp nhất này.",
    "image": {
     "file": "atlas/images/fig_5-24.jpg",
     "extracted": true,
@@ -5419,6 +5557,7 @@
    },
    "view": null,
    "caption_full": "The “inaccessible” area59 is identical to the arteriovenous triangle created by the proximal left anterior descending artery, left circumflex artery, and the anterior interventricular vein, and only the part of the left ventricular summit. This region is only accessible through direct surgical or percutaneous epicardial approaches. Simultaneous coronary angiography and coronary sinus venography (upper right) illustrate the arteriovenous triangle. The arteriovenous relationship is markedly variable (bottom panels).",
+   "caption_vi": "Vùng \"không tiếp cận được\" chính là tam giác động–tĩnh mạch, tạo bởi đoạn gần LAD, ĐM mũ và tĩnh mạch liên thất trước, và chỉ là một phần của LV summit. Vùng này chỉ tiếp cận được bằng phẫu thuật trực tiếp hoặc đường thượng tâm mạc qua da. Chụp ĐM vành và chụp tĩnh mạch xoang vành đồng thời (trên phải) minh hoạ tam giác này. Quan hệ động–tĩnh mạch thay đổi rất nhiều giữa từng người (hình dưới).",
    "image": {
     "file": "atlas/images/fig_5-25.jpg",
     "extracted": true,
@@ -5457,6 +5596,7 @@
    },
    "view": null,
    "caption_full": "The compartment filled with thick epicardial fat is referred to as the left coronary fossa (Figure 4-2) between the left atrial appendage and the left ventricular summit. It involves the proximal left coronary artery, great cardiac vein, and anterior interventricular vein. The thickness of the fat and the relative location of the coronary vessels within the fat are variable (bottom panels). This indicates the utility and feasibility of preprocedural evaluation of coronary vessels using cardiac computed tomography. Note the beak-shaped appearance of the myocardium supporting the left coronary aortic sinus.",
+   "caption_vi": "Khoang chứa mỡ thượng tâm mạc dày, nằm giữa tiểu nhĩ trái và LV summit, gọi là hố vành trái (hình 4-2). Khoang này chứa đoạn gần ĐM vành trái, tĩnh mạch tim lớn và tĩnh mạch liên thất trước. Độ dày lớp mỡ và vị trí tương đối của các mạch vành trong lớp mỡ khác nhau giữa từng người (hình dưới), nên nên đánh giá mạch vành bằng CT tim trước thủ thuật. Lưu ý phần cơ hình mỏ chim đỡ xoang lá vành trái.",
    "image": {
     "file": "atlas/images/fig_5-26.jpg",
     "extracted": true,
@@ -5495,6 +5635,7 @@
    },
    "view": null,
    "caption_full": "The ventriculoarterial junction represents the left ventricular ostium supporting the aortic root. The right coronary aortic sinus and the anterior half of the left coronary aortic sinus are directly supported (yellow stars, myocardial crescents), whereas the ventriculoarterial junction is located distal to the semilunar hinge line of each leaflet. However, it is located proximal to the interleaflet triangle, supporting its subvalvular base.60 The ventriculoarterial junction supporting the left coronary aortic sinus and interleaflet triangle corresponds to the aortic margin of the left ventricular summit (Figure 5-28).",
+   "caption_vi": "Chỗ nối thất–động mạch chính là lỗ thất trái đỡ gốc ĐM chủ. Xoang lá vành phải và nửa trước xoang lá vành trái được cơ đỡ trực tiếp (sao vàng, liềm cơ), vì chỗ nối thất–động mạch nằm xa hơn đường bám bán nguyệt của từng lá van. Tuy nhiên, chỗ nối này nằm gần hơn tam giác gian lá, tức đỡ phần đáy dưới van của tam giác. Đoạn chỗ nối đỡ xoang lá vành trái và tam giác gian lá ứng với bờ ĐM chủ của LV summit (hình 5-28).",
    "image": {
     "file": "atlas/images/fig_5-27.jpg",
     "extracted": true,
@@ -5533,6 +5674,7 @@
    },
    "view": null,
    "caption_full": "There are three interleaflet triangles in the aortic root. Only the one between the right and left coronary aortic sinuses is supported by the ventricular muscle of the left ventricular ostium, corresponding to the ventriculoarterial junction/aortic margin of the left ventricular summit. As the interleaflet triangle is the subvalvular structure, and only the base of the triangle is supported by the myocardium, a subvalvular approach is necessary to target a ventricular arrhythmia related to this region.60",
+   "caption_vi": "Gốc ĐM chủ có ba tam giác gian lá. Chỉ tam giác giữa xoang lá vành phải và lá vành trái được cơ thất của lỗ thất trái đỡ, ứng với chỗ nối thất–động mạch và bờ ĐM chủ của LV summit. Vì tam giác gian lá là cấu trúc dưới van, và chỉ phần đáy tam giác có cơ đỡ, nên cần tiếp cận từ dưới van để đốt loạn nhịp thất liên quan vùng này.",
    "image": {
     "file": "atlas/images/fig_5-28.jpg",
     "extracted": true,
@@ -5570,6 +5712,7 @@
    },
    "view": null,
    "caption_full": "Left ventricular summit arrhythmias arise immediately under the left main trunk. Mapping performed around this area can be achieved through multiple vantage points. In this fluoroscopic image, the catheters are mapping the region around the left main trunk: 1) left coronary aortic sinus through a retrograde approach; 2) epicardial left ventricle through percutaneous subxiphoid access; and 3) the junction between the great cardiac vein and anterior interventricular vein through the coronary sinus.",
+   "caption_vi": "Loạn nhịp LV summit xuất phát ngay dưới thân chung ĐM vành trái. Có thể lập bản đồ quanh vùng này từ nhiều vị trí quan sát. Trên hình X-quang, các catheter lập bản đồ quanh thân chung ĐM vành trái: 1) xoang lá vành trái qua đường ngược dòng; 2) thượng tâm mạc thất trái qua đường dưới mũi ức qua da; 3) chỗ nối tĩnh mạch tim lớn–tĩnh mạch liên thất trước qua xoang vành.",
    "image": {
     "file": "atlas/images/fig_5-29.jpg",
     "extracted": true,
@@ -5608,6 +5751,7 @@
    },
    "view": null,
    "caption_full": "Fluoroscopic images show mapping around the interleaflet triangle between the right and left coronary aortic sinuses. The interleaflet is adjacent to the interleaflet triangle between the right and left adjacent pulmonary sinus. A retroaortic catheter and a sigmoid-shaped antegrade catheter placed at the pulmonary root confirm proximity of both interleaflet triangles.",
+   "caption_vi": "Hình X-quang lập bản đồ quanh tam giác gian lá giữa xoang lá vành phải và lá vành trái. Tam giác này kề tam giác gian lá giữa xoang Valsalva phải kề và trái kề của ĐM phổi. Catheter ngược dòng qua ĐM chủ và catheter hình chữ S đi xuôi dòng đặt ở gốc ĐM phổi xác nhận hai tam giác gian lá nằm sát nhau.",
    "image": {
     "file": "atlas/images/fig_5-30.jpg",
     "extracted": true,
@@ -5645,6 +5789,7 @@
    },
    "view": null,
    "caption_full": "Intramural focus is defined by broad activation, earliest activation <30 ms, and equal timing from endocardial and epicardial recordings. The earliest activation is –21 ms from the epicardium through the anterior interventricular vein and –23 ms from the base of the interleaflet triangle. Both electrograms are far-field in nature, indicating an earlier site within the mid-myocardial planes. Endocardial ablation eliminated the arrhythmia after 14 ms, also supporting an intramural origin. Note the abrupt V3 transition.61",
+   "caption_vi": "Ổ trong thành cơ (intramural) được xác định bởi hoạt hoá rộng, thời điểm sớm nhất <30 ms và thời điểm ghi ở nội mạc và thượng tâm mạc như nhau. Thời điểm sớm nhất là −21 ms từ thượng tâm mạc qua tĩnh mạch liên thất trước và −23 ms từ đáy tam giác gian lá. Cả hai điện đồ đều là điện thế xa, cho thấy ổ nằm ở lớp sâu hơn giữa thành cơ. Đốt từ nội mạc cắt được loạn nhịp, cũng ủng hộ nguồn trong thành cơ. Lưu ý chuyển tiếp V3 đột ngột.",
    "image": {
     "file": "atlas/images/fig_5-31.jpg",
     "extracted": true,
@@ -5681,6 +5826,7 @@
    },
    "view": null,
    "caption_full": "Long-axis views of the catheter profile via transseptal approach show that the catheter is at the level of the ventriculoarterial junction. Short-axis view confirms the interleaflet location (middle panels). The upper panels show the retroaortic U-turn approach. The bottom panels show ex-vivo application of the radiofrequency energy to the base of the interleaflet triangle with partially transmural effect confirmed by histology. A characteristic W or notch pattern in V1 is a signature electrocardiographic characteristic with abrupt V3 transition.61",
+   "caption_vi": "Hình trục dọc cho thấy catheter đi xuyên vách nằm ở mức chỗ nối thất–động mạch; hình trục ngắn xác nhận vị trí gian lá (hàng giữa). Hàng trên là đường chữ U ngược qua ĐM chủ. Hàng dưới là thử đốt RF ngoài cơ thể ở đáy tam giác gian lá, tổn thương xuyên thành một phần, được xác nhận bằng mô học. Dấu hiệu ECG đặc trưng là dạng W hoặc khuyết ở V1 kèm chuyển tiếp V3 đột ngột.",
    "image": {
     "file": "atlas/images/fig_5-32.jpg",
     "extracted": true,
@@ -5719,6 +5865,7 @@
    },
    "view": null,
    "caption_full": "There are four common vantage points: 1) retrograde approach in the left coronary aortic sinus to ablate the myocardial crescent (Figure 5-27); 2) retrograde subvalvular approach with small “hockey stick” curl or modified small U-turn approach to target the region just beneath the leaflet; 3) retrograde subvalvular approach with large “prolapse” curl to target endocardial aspect of the left ventricular summit; and 4) epicardial approach via the coronary venous system.",
+   "caption_vi": "Bốn hướng tiếp cận loạn nhịp LV summit: 1) ngược dòng vào xoang lá vành trái để đốt liềm cơ (hình 5-27); 2) ngược dòng dưới van với đường cong nhỏ \"gậy khúc côn cầu\" hoặc chữ U nhỏ biến đổi, nhắm vùng ngay dưới lá van; 3) ngược dòng dưới van với vòng gập (prolapse) lớn, nhắm phía nội mạc của LV summit; 4) thượng tâm mạc qua hệ tĩnh mạch vành.",
    "image": {
     "file": "atlas/images/fig_5-33.jpg",
     "extracted": true,
@@ -5758,6 +5905,7 @@
    },
    "view": null,
    "caption_full": "There are four common vantage points: 1) retrograde approach in the left coronary aortic sinus to ablate the myocardial crescent (Figure 5-27); 2) retrograde subvalvular approach with small “hockey stick” curl or modified small U-turn approach to target the region just beneath the leaflet; 3) retrograde subvalvular approach with large “prolapse” curl to target endocardial aspect of the left ventricular summit; and 4) epicardial approach via the coronary venous system. Upper panels show a retrograde subvalvular approach with short “hockey stick” curls. Middle panels show a retrograde subvalvular approach with a small U-turn curve to target the area immediately beneath the hinge line of the left coronary aortic leaflet. The bottom panels show a larger prolapse curl to reach the corresponding endocardial aspect of the left ventricular summit.",
+   "caption_vi": "Bốn hướng tiếp cận loạn nhịp LV summit: 1) ngược dòng vào xoang lá vành trái để đốt liềm cơ (hình 5-27); 2) ngược dòng dưới van với đường cong nhỏ \"gậy khúc côn cầu\" hoặc chữ U nhỏ biến đổi, nhắm vùng ngay dưới lá van; 3) ngược dòng dưới van với vòng gập (prolapse) lớn, nhắm phía nội mạc của LV summit; 4) thượng tâm mạc qua hệ tĩnh mạch vành. Hàng trên: ngược dòng dưới van với đường cong \"gậy khúc côn cầu\" ngắn. Hàng giữa: ngược dòng dưới van với đường cong chữ U nhỏ, nhắm vùng ngay dưới đường bám của lá vành trái. Hàng dưới: vòng gập lớn để tới phần nội mạc tương ứng của LV summit.",
    "image": {
     "file": "atlas/images/fig_5-34.jpg",
     "extracted": true,
@@ -5795,6 +5943,7 @@
    },
    "view": null,
    "caption_full": "The use of intracardiac echocardiography is highlighted in this case, which had a prior failed ablation targeting the aortic margin of the left ventricular summit. Increased echogenicity indicates the previous ablation lesion, which left a gap between the leaflet hinge line. A retrogradely advanced prolapsed catheter is placed in parallel to the myocardium. Ablation from this vantage point eliminated the ventricular arrhythmia (site 1). Additional ablation was performed from the left coronary aortic sinus to reinforce the ablation effect (site 2).",
+   "caption_vi": "Ca này cho thấy vai trò của ICE; trước đó đã đốt thất bại ở bờ ĐM chủ của LV summit. Vùng tăng âm là tổn thương đốt trước đó, để lại khoảng hở so với đường bám lá van. Catheter gập vòng đi ngược dòng được đặt song song với cơ tim; đốt từ vị trí này cắt được loạn nhịp (vị trí 1). Đốt thêm từ xoang lá vành trái để củng cố hiệu quả (vị trí 2).",
    "image": {
     "file": "atlas/images/fig_5-35.jpg",
     "extracted": true,
@@ -5831,6 +5980,7 @@
    },
    "view": null,
    "caption_full": "Beak-shaped sectional area involving the summit is divided into six segments. The true left ventricular summit is sites 5 and 6. Endocardial approaches that are immediately under the left coronary aortic sinus are ideal for sites 1 and 2, with the need to contact the myocardium below the leaflet. Sites 3 and 4 represent intramural sites of origin, where the left coronary aortic sinus provides the optimal vantage point into site 3. Site 4 is often the most difficult to eliminate as it is equidistant from the aforementioned vantage points (Figure 5-31).",
+   "caption_vi": "Vùng cắt hình mỏ chim chứa LV summit được chia thành sáu đoạn. LV summit thật sự là vị trí 5 và 6. Vị trí 1 và 2 lý tưởng với tiếp cận nội mạc ngay dưới xoang lá vành trái, cần tiếp xúc cơ dưới lá van. Vị trí 3 và 4 là ổ trong thành cơ; xoang lá vành trái là vị trí quan sát tối ưu cho vị trí 3. Vị trí 4 thường khó loại bỏ nhất vì cách đều các vị trí quan sát trên (hình 5-31).",
    "image": {
     "file": "atlas/images/fig_5-36.jpg",
     "extracted": true,
@@ -5866,6 +6016,7 @@
    },
    "view": null,
    "caption_full": "Supravalvular far-field ventricular potential mapping (upper) is feasible to estimate the focus without inducing ventricular arrhythmias.62 As the epicardial surface of the basal left ventricle faces the left atrial vestibule, intervened by the left atrioventricular groove, supravalvular ablation can work to ablate ventricular arrhythmia.63 Retroaortic subvalvular (middle) and transseptal subvalvular (bottom) approaches are also demonstrated. Before supravalvular ablation, coronary angiography is necessary to confirm the left circumflex artery course.",
+   "caption_vi": "Lập bản đồ điện thế thất xa trên van (trên) cho phép ước lượng ổ mà không cần gây loạn nhịp thất. Vì mặt thượng tâm mạc của thất trái về phía đáy tim đối diện tiền đình nhĩ trái, ngăn cách bởi rãnh nhĩ thất trái, đốt trên van có thể xử lý được loạn nhịp thất. Hình giữa là đường dưới van ngược dòng qua ĐM chủ, hình dưới là đường dưới van xuyên vách. Trước khi đốt trên van, cần chụp ĐM vành xác nhận đường đi của ĐM mũ.",
    "image": {
     "file": "atlas/images/fig_5-37.jpg",
     "extracted": true,
@@ -5903,6 +6054,7 @@
    },
    "view": null,
    "caption_full": "The superior attachment of the right ventricle, posterior free wall of the right ventricle (white star), and left adjacent pulmonary sinus (Figure 5-24, Figure 5-28) are vantage points for the septal margin of the left ventricular summit (black star).",
+   "caption_vi": "Chỗ bám trên của thất phải, thành tự do sau của thất phải (sao trắng) và xoang Valsalva trái kề của ĐM phổi (hình 5-24, 5-28) là các vị trí quan sát bờ vách của LV summit (sao đen).",
    "image": {
     "file": "atlas/images/fig_5-38.jpg",
     "extracted": true,
@@ -5940,6 +6092,7 @@
    },
    "view": null,
    "caption_full": "The angle created between the septal and mitral margins of the left ventricular summit is referred to as the left ostial process, which is also the location of the left fibrous trigone on the endocardial side. This region was referred to as the “aortomitral continuity” in the field of electrophysiology.64 However, the aortomitral continuity is the fibrous region extending at the base of the anterior mitral leaflet without myocardial connection. An endoscopic image identical to the intracardiac echocardiography image shows a U-turn ablation of this region (bottom).",
+   "caption_vi": "Góc giữa bờ vách và bờ van hai lá của LV summit gọi là mỏm lỗ trái (left ostial process), cũng là vị trí của trụ sợi trái (left fibrous trigone) ở phía nội mạc. Trong điện sinh lý, vùng này từng được gọi là \"vùng liên tục ĐM chủ–van hai lá\". Tuy nhiên vùng liên tục ĐM chủ–van hai lá là vùng sợi ở chân lá trước van hai lá, không có liên tục cơ. Hình nội soi giống hệt hình ICE cho thấy đốt bằng đường chữ U ở vùng này (dưới).",
    "image": {
     "file": "atlas/images/fig_5-39.jpg",
     "extracted": true,
@@ -5976,6 +6129,7 @@
    },
    "view": null,
    "caption_full": "The junction between the great cardiac vein and anterior interventricular vein, with a diagnostic catheter within, is shown. The epicardium is covered by adipose tissue and the left anterior descending artery is not directly visualized without further dissection (upper). The left atrial appendage is ligated to visualize the coronary vessels. After dissection, four quadrants demarcated by the anterior interventricular vein and high lateral branch are visualized (colored stars within the bottom panel).",
+   "caption_vi": "Hình nội soi robot: chỗ nối tĩnh mạch tim lớn–tĩnh mạch liên thất trước, có catheter chẩn đoán trong lòng tĩnh mạch. Mặt thượng tâm mạc phủ mô mỡ nên chưa thấy trực tiếp LAD nếu chưa bóc tách thêm (trên). Đã thắt tiểu nhĩ trái để thấy mạch vành. Sau bóc tách, thấy bốn góc phần tư ngăn bởi tĩnh mạch liên thất trước và nhánh bên cao (các sao màu ở hình dưới).",
    "image": {
     "file": "atlas/images/fig_5-40.jpg",
     "extracted": true,
@@ -6013,6 +6167,7 @@
    },
    "view": null,
    "caption_full": "The right coronary aortic sinus is the most anterior sinus of the aortic root. It shares the basal septal myocardium with the septal right ventricular outflow tract beneath the ventriculoarterial junction. Above the junction, the posterolateral free wall of the right ventricular outflow tract covers the right coronary aortic sinus. Ventricular arrhythmias originating from the myocardial crescent typically show a left bundle branch block morphology with a transition zone around V3.",
+   "caption_vi": "Xoang Valsalva lá vành phải là xoang nằm trước nhất của gốc ĐM chủ. Xoang này chung cơ vách ở đáy tim với phần vách của RVOT, dưới chỗ nối thất–động mạch. Phía trên chỗ nối, thành tự do sau–bên của RVOT phủ lên xoang lá vành phải. Loạn nhịp thất xuất phát từ liềm cơ thường có dạng block nhánh trái với vùng chuyển tiếp quanh V3.",
    "image": {
     "file": "atlas/images/fig_5-41.jpg",
     "extracted": true,
@@ -6050,6 +6205,7 @@
    },
    "view": null,
    "caption_full": "Left ventricular summit arrhythmia shows marked QRS variations even within this confined area. Anatomical understanding is the key to estimating the focus of a given arrhythmia. As it gets closer to the V1 and V2, the septal side may yield left bundle branch block QRS morphologies with abrupt V3 transition,61 whereas the mitral side typically shows R-wave concordance with wider QRS width. Note the identical deflections recorded in the limb leads. As the focus is lateral to the left coronary aortic sinus, generally II R < III R, and aVL Q > aVR Q.",
+   "caption_vi": "Loạn nhịp LV summit có QRS thay đổi rất nhiều dù chỉ trong một vùng nhỏ. Hiểu giải phẫu là chìa khoá để ước lượng ổ khởi phát. Càng gần V1 và V2, phía vách có thể cho dạng block nhánh trái với chuyển tiếp V3 đột ngột, còn phía van hai lá thường cho R đồng hướng với QRS rộng hơn. Lưu ý các chuyển đạo chi gần như giống nhau. Khi ổ nằm bên ngoài xoang lá vành trái, thường R ở II nhỏ hơn R ở III và Q ở aVL lớn hơn Q ở aVR.",
    "image": {
     "file": "atlas/images/fig_5-42.jpg",
     "extracted": true,

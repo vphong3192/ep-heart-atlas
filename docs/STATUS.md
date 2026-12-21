@@ -207,3 +207,9 @@ Theo yêu cầu anh P: màn hình home bỏ dòng Khoa/Bệnh viện (dự án c
 - Nút `#btn-start` và `#btn-about-splash` đã bỏ; `tests/` chỉ dùng `?splash=0` nên không ảnh hưởng.
 
 **Cập nhật 2026-12-21 (F, PR menu v2)**: theo anh P, menu home đổi thành MỘT nút "Menu" navy, bấm mới thả danh sách 4 mục (bản đầu hiện cả 4 ô ngay). Thêm `?v=20261221b` vào hai liên kết CSS trong `index.html` để trình duyệt/PWA trên điện thoại không giữ `app.css` cũ (ảnh anh P chụp cho thấy các ô hiện như nút mặc định vì CSS cũ). Khi sửa CSS lần sau, đổi số `v`.
+
+## Luồng B – dịch rút gọn chú thích Atlas, trường `caption_vi` (2026-12-21, chờ chủ dự án duyệt)
+- Chủ dự án xác nhận đã xin phép tác giả cho cả việc dịch (ghi đè giới hạn "không dịch chú thích" ở mục 9 hướng dẫn dự án). Yêu cầu: dịch **rút gọn**, dễ hiểu cho fellow mới, không dịch nguyên văn.
+- `atlas/atlas-index.json` (file của luồng A, thêm theo yêu cầu của điều phối): mỗi hình có thêm `caption_vi` ngay sau `caption_full`; `caption_full` tiếng Anh giữ nguyên. 155/155 hình (98 hình đang được nội dung dùng). `meta.caption_vi_status = "draft"`.
+- File duyệt: `duyet-noi-dung/atlas-caption-vi.md` trong thư mục dự án (bảng 155 hình, danh sách thuật ngữ mới [CẦN DUYỆT], 1 điểm nghi lỗi in ở hình 5-31).
+- **Yêu cầu cho luồng D/F (hiển thị)**: `js/content.js` `figuresFor()` hiện chỉ trả `caption_full`. Cần thêm `caption_vi` vào đối tượng hình và hiển thị bản tiếng Việt kèm nhãn "Bản dịch rút gọn của dự án" (không trình bày như chú thích gốc), chú thích gốc tiếng Anh vẫn hiện (có thể thu gọn). Kiểu chữ/nhãn do F đặt trong `css/`. Chỉ nên bật khi chủ dự án chuyển `caption_vi_status` sang `approved`.
