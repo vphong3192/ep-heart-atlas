@@ -516,6 +516,9 @@
       if (i.side === 'above') { x = Math.max(8, Math.min(W - i.w - 8, i.l.px - i.w / 2)); y = Math.max(minY, i.l.py - 96); x1 = i.l.px; y1 = y + i.h + 2; }
       else { y = i.y; x = i.side === 'left' ? M : W - M - i.w; x1 = i.side === 'left' ? x + i.w + GAP : x - GAP; y1 = y + 10; }
       i.n.style.left = x + 'px'; i.n.style.top = y + 'px';
+      var halo = document.createElementNS(SVGNS, 'path');   /* viền trắng dưới đường nối: đọc được cả khi đè lên cấu trúc navy (path, không phải line, để không lẫn khi đếm đường nối) */
+      halo.setAttribute('d', 'M' + x1 + ' ' + y1 + 'L' + i.l.px + ' ' + i.l.py); halo.setAttribute('class', 'halo');
+      labelSvg.appendChild(halo);
       var ln = document.createElementNS(SVGNS, 'line');
       ln.setAttribute('x1', x1); ln.setAttribute('y1', y1); ln.setAttribute('x2', i.l.px); ln.setAttribute('y2', i.l.py);
       var dot = document.createElementNS(SVGNS, 'circle');

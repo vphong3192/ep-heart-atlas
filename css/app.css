@@ -269,9 +269,12 @@ fieldset { border: 0; min-width: 0; }
 .label-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .label-lines line { stroke: var(--ink); stroke-width: 1; }
 .label-lines circle { fill: var(--white); stroke: var(--ink); stroke-width: 1.5; }
+.label-lines path.halo { fill: none; stroke: var(--white); stroke-width: 4; }
 .label-lines line.is-selected { stroke: var(--navy); stroke-width: 1.5; }
 .label-lines circle.is-selected { stroke: var(--navy); stroke-width: 2; }
 .stage-label { position: absolute; max-width: 132px; color: var(--ink); font-size: var(--fs-small); line-height: 1.25; }
+/* Viền trắng mảnh quanh chữ nhãn (không phải bóng đổ): nhãn navy vẫn đọc được khi nằm đè lên cấu trúc navy đang làm nổi */
+.stage-label { text-shadow: -1px -1px 0 var(--white), 1px -1px 0 var(--white), -1px 1px 0 var(--white), 1px 1px 0 var(--white), 0 0 3px var(--white), 0 0 3px var(--white); }
 .stage-label small { display: block; font-size: var(--fs-small); font-weight: 400; }
 .stage-label.is-selected { color: var(--navy); font-size: var(--fs-caption); font-weight: 700; }
 .stage-label.is-selected small { color: var(--ink); }
