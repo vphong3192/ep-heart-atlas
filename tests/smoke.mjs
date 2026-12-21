@@ -300,6 +300,41 @@ for (const dev of ['PC', 'ĐT']) {
   ok(T + 'console không lỗi/cảnh báo', errs.length === 0, errs.slice(0, 3).join(' | '));
   await ctx.close();
 }
+
+/* ============ Bản dịch rút gọn chú thích Atlas (caption_vi): chỉ hiện khi approved (hoặc xem trước, ghi "bản nháp") ============ */
+{
+  const urlReal = base + '/index.html?splash=0&model=' + MODEL + '&procedure=avnrt&site=site_avnrt_slow';
+  const noteOf = async (page) => page.evaluate(() => [...document.querySelectorAll('#site-figures .atlas-note')].map((n) => n.textContent));
+  const run = async (label, url, approve, mobile) => {
+    const ctx = await browser.newContext(mobile ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } });
+    const page = await ctx.newPage(); const errs = [];
+    page.on('console', (m) => { const t = m.text(); if ((m.type() === 'error' || m.type() === 'warning') && !/GL Driver|GPU stall/.test(t)) errs.push(t); });
+    if (approve) await page.route('**/atlas/atlas-index.json', async (r) => { const j = await (await r.fetch()).json(); j.meta.caption_vi_status = 'approved'; await r.fulfill({ json: j }); });
+    await page.goto(url, { waitUntil: 'load' });
+    await page.waitForFunction(() => document.documentElement.dataset.sceneReady === 'true', null, { timeout: 30000 });
+    await page.waitForSelector('#site-figures figure', { timeout: 15000 }).catch(() => {});
+    await settle(page, 600);
+    return { ctx, page, errs, notes: await noteOf(page), orig: await page.locator('#site-figures .atlas-orig:not(.atlas-note)').count() };
+  };
+  let r = await run('chưa duyệt', urlReal, false, false);
+  ok('Chú thích Atlas: atlas-index chưa approved → không hiện bản dịch, vẫn hiện chú thích gốc', r.notes.length === 0 && r.orig > 0, `${r.orig} chú thích gốc`); await r.ctx.close();
+  r = await run('xem trước', urlReal + '&preview=1', false, false);
+  ok('Chú thích Atlas: ?preview=1 chưa duyệt → hiện bản dịch có nhãn "bản nháp"', r.notes.length > 0 && r.notes.every((t) => t.startsWith('Bản dịch rút gọn của dự án (bản nháp): ')), r.notes[0] && r.notes[0].slice(0, 90)); await r.ctx.close();
+  for (const mobile of [false, true]) {
+    r = await run('approved', urlReal, true, mobile);
+    const lay = await r.page.evaluate(() => { const f = document.querySelector('#site-figures figure'), o = f.querySelector('.atlas-orig:not(.atlas-note)'), n = f.querySelector('.atlas-note'), img = f.querySelector('img');
+      return { order: !!(o && n && (o.compareDocumentPosition(n) & Node.DOCUMENT_POSITION_FOLLOWING)), img: img ? img.naturalWidth > 0 : null, w: n ? n.getBoundingClientRect().width : 0, vw: window.innerWidth }; });
+    ok(`${mobile ? 'ĐT' : 'PC'} Chú thích Atlas: approved → bản dịch rút gọn có nhãn dự án, nằm sau chú thích gốc, hình nguyên vẹn`,
+      r.notes.length > 0 && r.notes.every((t) => t.startsWith('Bản dịch rút gọn của dự án: ') && !/nháp/.test(t)) && lay.order && lay.img !== false && lay.w <= lay.vw && r.orig > 0, `${r.notes.length} hình, ${r.notes[0] && r.notes[0].length} ký tự`);
+    if (mobile) {
+      await r.page.evaluate(() => document.querySelector('#panel').dataset.sheet !== 'full' && document.querySelector('#panel-handle').click());
+      await settle(r.page, 500); await r.page.evaluate(() => { const n = document.querySelector('#site-figures .atlas-note'); n.scrollIntoView({ block: 'center' }); }); await settle(r.page, 300);
+      await r.page.screenshot({ path: `${shots}/d-mb-chu-thich-viet.png` });
+    } else await r.page.locator('#site-figures figure').first().screenshot({ path: `${shots}/d-pc-chu-thich-viet.png` }).catch(() => {});
+    ok(`${mobile ? 'ĐT' : 'PC'} Chú thích Atlas: console không lỗi/cảnh báo`, r.errs.length === 0, r.errs.slice(0, 2).join(' | '));
+    await r.ctx.close();
+  }
+}
 await browser.close();
 
 const w = Math.max(...results.map((r) => r.name.length));
