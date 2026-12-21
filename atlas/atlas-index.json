@@ -19,7 +19,7 @@
    "attribution_policy": "Ghi nguồn một lần trong phần thông tin/Giới thiệu của app (theo chủ dự án), không cần trên từng hình. Hình vẫn giữ nguyên vẹn, không cắt/chú thích đè/ghép. Trường credit từng hình là dữ liệu dự phòng.",
    "app_credit": "Hình và chú thích giải phẫu: Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology (Anatomical Basis of Cardiac Interventions, Vol 2). Cardiotext Publishing; 2024. Dùng với sự cho phép của tác giả/nhà xuất bản cho mục đích giáo dục. https://cardiotextpublishing.com/electrophysiology-heart-rhythm-mgmt/atlas-of-interventional-electrophysiology"
   },
-  "caption_policy": "caption_title: tiêu đề hình; caption_full: toàn bộ chú giải tiếng Anh nguyên văn từ text layer PDF (giữ nguyên dấu gạch nối cuối dòng như \"cor- onary\" và số chú thích dính sau câu). Không dịch lại và trình bày như chú thích gốc. caption_vi: bản dịch RÚT GỌN tiếng Việt do dự án soạn (không dịch nguyên văn, bỏ số chú thích), theo glossary; chủ dự án xác nhận 2026-12-21 đã được tác giả/nhà xuất bản cho phép dịch. Khi hiển thị phải ghi rõ \"bản dịch rút gọn của dự án\" và giữ chú thích gốc tiếng Anh (caption_full). Trạng thái: chờ chủ dự án duyệt.",
+  "caption_policy": "caption_title: tiêu đề hình; caption_full: toàn bộ chú giải tiếng Anh nguyên văn từ text layer PDF (giữ nguyên dấu gạch nối cuối dòng như \"cor- onary\" và số chú thích dính sau câu). Không dịch lại và trình bày như chú thích gốc. caption_vi: bản dịch RÚT GỌN tiếng Việt do dự án soạn (không dịch nguyên văn, bỏ số chú thích), theo glossary; chủ dự án xác nhận 2026-12-21 đã được tác giả/nhà xuất bản cho phép dịch. Khi hiển thị phải ghi rõ \"bản dịch rút gọn của dự án\" và giữ chú thích gốc tiếng Anh (caption_full). Trạng thái: chủ dự án duyệt 2026-12-21.",
   "procedures": {
    "avnrt": "AVNRT – nhịp nhanh vòng vào nút nhĩ thất: triệt đốt đường chậm",
    "cti_flutter": "Cuồng nhĩ phụ thuộc eo tĩnh mạch chủ dưới–van ba lá (CTI)",
@@ -70,7 +70,7 @@
     "outflow_pvc": 65
    }
   },
-  "caption_vi_status": "draft"
+  "caption_vi_status": "approved"
  },
  "figures": [
   {

@@ -210,9 +210,9 @@ Theo yêu cầu anh P: màn hình home bỏ dòng Khoa/Bệnh viện (dự án c
 
 ## Luồng B – dịch rút gọn chú thích Atlas, trường `caption_vi` (2026-12-21, chờ chủ dự án duyệt)
 - Chủ dự án xác nhận đã xin phép tác giả cho cả việc dịch (ghi đè giới hạn "không dịch chú thích" ở mục 9 hướng dẫn dự án). Yêu cầu: dịch **rút gọn**, dễ hiểu cho fellow mới, không dịch nguyên văn.
-- `atlas/atlas-index.json` (file của luồng A, thêm theo yêu cầu của điều phối): mỗi hình có thêm `caption_vi` ngay sau `caption_full`; `caption_full` tiếng Anh giữ nguyên. 155/155 hình (98 hình đang được nội dung dùng). `meta.caption_vi_status = "draft"`.
+- `atlas/atlas-index.json` (file của luồng A, thêm theo yêu cầu của điều phối): mỗi hình có thêm `caption_vi` ngay sau `caption_full`; `caption_full` tiếng Anh giữ nguyên. 155/155 hình (98 hình đang được nội dung dùng). `meta.caption_vi_status = "approved"` (chủ dự án duyệt 2026-12-21).
 - File duyệt: `duyet-noi-dung/atlas-caption-vi.md` trong thư mục dự án (bảng 155 hình, danh sách thuật ngữ mới [CẦN DUYỆT], 1 điểm nghi lỗi in ở hình 5-31).
-- **Yêu cầu cho luồng D/F (hiển thị)**: `js/content.js` `figuresFor()` hiện chỉ trả `caption_full`. Cần thêm `caption_vi` vào đối tượng hình và hiển thị bản tiếng Việt kèm nhãn "Bản dịch rút gọn của dự án" (không trình bày như chú thích gốc), chú thích gốc tiếng Anh vẫn hiện (có thể thu gọn). Kiểu chữ/nhãn do F đặt trong `css/`. Chỉ nên bật khi chủ dự án chuyển `caption_vi_status` sang `approved`.
+- **Yêu cầu cho luồng D/F (hiển thị)**: `js/content.js` `figuresFor()` hiện chỉ trả `caption_full`. Cần thêm `caption_vi` vào đối tượng hình và hiển thị bản tiếng Việt kèm nhãn "Bản dịch rút gọn của dự án" (không trình bày như chú thích gốc), chú thích gốc tiếng Anh vẫn hiện (có thể thu gọn). Kiểu chữ/nhãn do F đặt trong `css/`. Đã `approved`, được phép bật hiển thị.
 
 ## Luồng D – hiển thị `caption_vi` (2026-12-21, nhánh xếp chồng PR #37 của B; sửa theo anh P)
 Xử lý yêu cầu D/F ở mục "Luồng B – dịch rút gọn chú thích Atlas". Theo anh P: khi bản dịch được bật thì **chỉ hiện bản tiếng Việt**, bỏ chú thích gốc tiếng Anh và bỏ nhãn "Bản dịch rút gọn của dự án"; việc chú thích là bản dịch rút gọn được ghi trong hộp Giới thiệu. `figuresFor()` (`js/content.js`) trả `caption` = `caption_vi` (kiểu `.atlas-orig` sẵn có, không cần CSS mới), dòng "Hình x-y, tr. z" giữ nguyên, ảnh nguyên vẹn.
