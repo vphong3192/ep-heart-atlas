@@ -47,7 +47,7 @@
 </section>
 
 <!-- ============ Ứng dụng ============ -->
-<div id="app" class="app" hidden>
+<div id="app" class="app" data-mode="overview" data-sheet="collapsed" hidden>
 
   <header id="topbar" class="topbar">
     <div class="topbar-row">
@@ -55,7 +55,7 @@
       <button id="btn-menu" class="btn btn-menu" type="button"
               aria-expanded="false" aria-controls="procedure-nav">
         <span class="btn-menu-label">Thủ thuật</span>
-        <span id="menu-current" class="btn-menu-current">chưa chọn</span>
+        <span id="menu-current" class="btn-menu-current">Tổng quan</span>
       </button>
     </div>
     <div class="brand-rule" aria-hidden="true"><i></i><i></i></div>
@@ -63,6 +63,13 @@
 
   <!-- Thanh chọn thủ thuật: cột trái (máy tính) / menu thả xuống (điện thoại). Dạng mục lục sách, căn trái. -->
   <nav id="procedure-nav" class="procedure-nav" aria-label="Danh sách thủ thuật">
+    <h2 class="nav-label">Tổng quan</h2>
+    <ol id="overview-list" class="toc toc-overview">
+      <li><button id="btn-overview" class="toc-item" type="button" aria-current="true">
+        <span class="toc-num" aria-hidden="true"></span>
+        <span class="toc-text"><span class="toc-name">Giải phẫu tim</span>
+        <span class="toc-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
+    </ol>
     <h2 class="nav-label">Thủ thuật</h2>
     <ol id="procedure-list" class="toc">
       <li><button class="toc-item" type="button" data-procedure="avnrt">
@@ -116,6 +123,9 @@
       <p id="viewport-placeholder" class="viewport-placeholder">Khung 3D (chờ luồng D gắn scene Three.js)</p>
       <p id="view-state" class="view-state" aria-live="polite">Góc chiếu: —</p>
 
+      <!-- Chế độ Tổng quan: nhãn nối vào cấu trúc (chú thích trực tiếp, không khung). D chỉ đưa toạ độ chiếu qua EPUI.setStageLabels. -->
+      <div id="label-layer" class="label-layer" aria-hidden="true"><svg id="label-lines" class="label-lines"></svg></div>
+
       <!-- Thanh công cụ nổi trên khung 3D -->
       <div id="toolbar" class="toolbar" role="toolbar" aria-label="Công cụ khung 3D">
         <div id="toolbar-views" class="tool-group" role="group" aria-label="Góc chiếu">
@@ -131,6 +141,33 @@
           <button id="btn-cut" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-cut">Mặt cắt</button>
           <button id="btn-layers" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-layers">Lớp</button>
           <button id="btn-legend" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
+        </div>
+      </div>
+
+      <!-- Chế độ Tổng quan: mặt cắt dựng sẵn, mở nhĩ phải, bóc lớp. Nằm cuối khung 3D (điện thoại: ngay trên bảng trượt). -->
+      <div id="toolbar-overview" class="tool-overview" role="group" aria-label="Công cụ tổng quan" data-cut="none">
+        <div class="ov-row ov-row-cut">
+          <span class="ov-lab">Mặt cắt</span>
+          <div class="ov-chips" role="group" aria-label="Mặt cắt dựng sẵn">
+            <button class="btn btn-tool" type="button" data-ov-cut="four-chamber" aria-pressed="false">Bốn buồng</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="short-axis" aria-pressed="false">Trục ngắn</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="transseptal" aria-pressed="false">Qua vách liên nhĩ</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="cti" aria-pressed="false">Dọc qua CTI</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="aortic-root" aria-pressed="false">Gốc ĐM chủ</button>
+          </div>
+        </div>
+        <div class="ov-row ov-row-open">
+          <span class="ov-lab">Mở và bóc</span>
+          <button id="btn-ov-door" class="btn btn-tool" type="button" aria-pressed="false" disabled>Mở nhĩ phải</button>
+          <span class="ov-peel" role="group" aria-label="Bóc lớp">
+            <button id="btn-peel-back" class="btn btn-tool" type="button" aria-label="Trả lại một lớp" disabled>‹</button>
+            <span id="peel-steps" class="peel-steps" role="img" aria-label="Chưa bóc lớp"></span>
+            <button id="btn-peel-next" class="btn btn-tool" type="button" disabled>Bóc lớp ›</button>
+          </span>
+          <label class="ov-slider-wrap only-desktop"><span class="visually-hidden">Vị trí mặt cắt</span>
+            <input id="ov-cut-slider" class="ov-slider" type="range" min="0" max="100" value="50" disabled></label>
+          <button id="btn-layers-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="popover-layers">Lớp</button>
+          <button id="btn-legend-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
         </div>
       </div>
 
@@ -189,9 +226,32 @@
     <div id="panel-body" class="panel-body" tabindex="-1">
 
       <!-- Trạng thái 0: chưa chọn thủ thuật -->
-      <section id="panel-empty" class="panel-state">
+      <section id="panel-empty" class="panel-state" hidden>
         <h2 class="panel-title">Chọn một thủ thuật để xem vị trí triệt đốt trên mô hình tim</h2>
         <p class="panel-text">Camera sẽ xoay về góc chiếu phù hợp, cấu trúc liên quan được làm nổi bật và các vị trí triệt đốt thường gặp hiện lên mô hình.</p>
+      </section>
+
+      <!-- Trạng thái Tổng quan (mặc định): chọn cấu trúc, mặt cắt/bóc lớp ở khung 3D (render bằng EPUI.showOverview, renderStructures) -->
+      <section id="panel-overview" class="panel-state">
+        <p class="panel-kicker" id="ov-kicker">Tổng quan · Tim nguyên vẹn</p>
+        <h2 class="panel-title" id="ov-title" tabindex="-1">Chọn một cấu trúc trên mô hình hoặc trong danh sách để xem tên, vị trí và liên quan thủ thuật</h2>
+        <p class="panel-text" id="ov-text">Dùng mặt cắt dựng sẵn, bóc lớp hoặc mở thành tự do nhĩ phải để nhìn vào bên trong tim.</p>
+        <label class="slider only-mobile" id="ov-cut-slider-m-wrap"><span class="slider-label">Vị trí mặt cắt</span>
+          <input id="ov-cut-slider-m" type="range" min="0" max="100" value="50" disabled></label>
+        <h3 class="panel-label">Chọn cấu trúc</h3>
+        <div id="ov-groups" class="struct-groups"></div>
+      </section>
+
+      <!-- Trạng thái cấu trúc: chú giải của cấu trúc đã chọn (EPUI.showStructure) -->
+      <section id="panel-structure" class="panel-state" hidden>
+        <button id="btn-back-overview" class="link-btn back-btn" type="button">‹ Quay lại tổng quan</button>
+        <p class="panel-kicker" id="st-kicker"></p>
+        <h2 class="panel-title" id="st-title" tabindex="-1"></h2>
+        <p class="panel-text" id="st-text"></p>
+        <div id="st-related-wrap"><h3 class="panel-label">Liên quan thủ thuật</h3>
+          <ul id="st-related" class="rel-list"></ul></div>
+        <div id="st-danger-wrap"><h3 class="panel-label">Cấu trúc nguy hiểm lân cận</h3>
+          <p class="panel-text" id="st-danger"></p></div>
       </section>
 
       <!-- Trạng thái 1: một thủ thuật (render bằng EPUI.showProcedure) -->
@@ -292,6 +352,14 @@
     emit('select-procedure', { id: b.dataset.procedure });
   });
 
+  /* ---------- Chế độ Tổng quan (mặc định): mục đầu thanh trái ---------- */
+  var btnOverview = $('#btn-overview');
+  btnOverview.addEventListener('click', function () {
+    EPUI.showOverview();
+    setMenu(false);
+    emit('overview');
+  });
+
   /* ---------- Góc chiếu / camera ---------- */
   $('#toolbar-views').addEventListener('click', function (e) {
     var b = e.target.closest('[data-view]'); if (!b) return;
@@ -310,8 +378,11 @@
   var pops = [
     { btn: $('#btn-cut'), pop: $('#popover-cut') },
     { btn: $('#btn-layers'), pop: $('#popover-layers') },
-    { btn: $('#btn-legend'), pop: $('#legend') }
+    { btn: $('#btn-legend'), pop: $('#legend') },
+    { btn: $('#btn-layers-ov'), pop: $('#popover-layers') },     /* nút trong thanh Tổng quan (máy tính) */
+    { btn: $('#btn-legend-ov'), pop: $('#legend') }
   ];
+  function setExpanded(pop, on) { pops.forEach(function (p) { if (p.pop === pop) p.btn.setAttribute('aria-expanded', String(on)); }); }
   function closePops(except) {
     pops.forEach(function (p) {
       if (p.pop === except) return;
@@ -327,7 +398,7 @@
       closePops(open ? p.pop : null);
       p.pop.classList.toggle('is-open', open);
       if (p.pop.id !== 'legend') p.pop.hidden = !open;
-      p.btn.setAttribute('aria-expanded', String(open));
+      setExpanded(p.pop, open);
     });
   });
   document.addEventListener('click', function (e) {
@@ -347,12 +418,117 @@
     if (e.target.id === 'cut-free') emit('cut-free', { on: e.target.checked });
   });
   $('#cut-slider').addEventListener('input', function (e) { emit('cut-offset', { value: e.target.value / 100 }); });
-  $('#ra-door').addEventListener('change', function (e) { emit('door', { open: e.target.checked }); });
+  $('#ra-door').addEventListener('change', function (e) { btnOvDoor.setAttribute('aria-pressed', String(e.target.checked)); emit('door', { open: e.target.checked }); });
+
+  /* ---------- Tổng quan: mặt cắt dựng sẵn, mở nhĩ phải, bóc lớp ----------
+     Chip mặt cắt dùng lại cùng sự kiện ep:cut / ep:cut-offset / ep:door của bảng Mặt cắt, nên D không cần xử lý thêm;
+     D gọi EPUI.setCut / setDoor / setPeel để giao diện khớp lại khi cảnh đổi. Bóc lớp: ep:peel {step}. */
+  var ovBar = $('#toolbar-overview'), ovSliders = [$('#ov-cut-slider'), $('#ov-cut-slider-m')];
+  var peel = { step: 0, steps: 4, label: '' };
+  function pressChips(preset) {
+    $$('[data-ov-cut]', ovBar).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.ovCut === preset)); });
+    ovBar.dataset.cut = preset && preset !== 'none' ? 'on' : 'none';
+    var on = ovBar.dataset.cut === 'on' && $('#viewport').dataset.ready === 'true';
+    ovSliders.forEach(function (sl) { sl.disabled = !on; });
+  }
+  $('.ov-chips', ovBar).addEventListener('click', function (e) {
+    var b = e.target.closest('[data-ov-cut]'); if (!b) return;
+    var preset = b.getAttribute('aria-pressed') === 'true' ? 'none' : b.dataset.ovCut;   /* bấm lại chip đang bật = bỏ cắt */
+    var radio = $('input[name="cut"][value="' + preset + '"]');
+    radio.checked = true;
+    radio.dispatchEvent(new Event('change', { bubbles: true }));
+    pressChips(preset);
+    ovSliders.forEach(function (sl) { sl.value = 50; });
+  });
+  ovSliders.forEach(function (sl) {
+    sl.addEventListener('input', function () {
+      ovSliders.forEach(function (o) { o.value = sl.value; }); $('#cut-slider').value = sl.value;
+      emit('cut-offset', { value: sl.value / 100 });
+    });
+  });
+  var btnOvDoor = $('#btn-ov-door');
+  btnOvDoor.addEventListener('click', function () {
+    var open = btnOvDoor.getAttribute('aria-pressed') !== 'true';
+    btnOvDoor.setAttribute('aria-pressed', String(open)); $('#ra-door').checked = open;
+    emit('door', { open: open });
+  });
+  function drawPeel() {
+    var box = $('#peel-steps'); clear(box);
+    for (var i = 0; i < peel.steps; i++) box.appendChild(el('i', i < peel.step ? 'on' : ''));
+    box.setAttribute('aria-label', peel.step ? 'Đã bóc ' + peel.step + ' trên ' + peel.steps + ' lớp' + (peel.label ? ': ' + peel.label : '') : 'Chưa bóc lớp');
+    var ready = $('#viewport').dataset.ready === 'true';
+    $('#btn-peel-back').disabled = !ready || peel.step <= 0;
+    $('#btn-peel-next').disabled = !ready || peel.step >= peel.steps;
+  }
+  function stepPeel(d) {
+    peel.step = Math.max(0, Math.min(peel.steps, peel.step + d)); peel.label = '';
+    drawPeel(); emit('peel', { step: peel.step, steps: peel.steps });
+  }
+  $('#btn-peel-back').addEventListener('click', function () { stepPeel(-1); });
+  $('#btn-peel-next').addEventListener('click', function () { stepPeel(1); });
+  drawPeel();
+  $('#ov-groups').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-structure]'); if (!b) return;
+    emit('select-structure', { id: b.dataset.structure });
+  });
+  $('#btn-back-overview').addEventListener('click', function () { showState('panel-overview'); setStructureActive(null); emit('back-to-overview'); });
+  $('#st-related').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-goto-procedure]'); if (!b) return;
+    var t = $('[data-procedure="' + b.dataset.gotoProcedure + '"]', procList); if (t) t.click();
+  });
+  function setStructureActive(id) {
+    $$('[data-structure]', $('#ov-groups')).forEach(function (b) { if (b.dataset.structure === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  }
+  /* ---------- Chế độ (Tổng quan | thủ thuật) ---------- */
+  function setMode(m) {
+    app.dataset.mode = m;
+    if (m === 'overview') {
+      btnOverview.setAttribute('aria-current', 'true');
+      $$('[data-procedure]', procList).forEach(function (b) { b.removeAttribute('aria-current'); });
+      $('#menu-current').textContent = 'Tổng quan';
+    } else btnOverview.removeAttribute('aria-current');
+    setStageLabels([]);
+  }
+
+  /* ---------- Nhãn nối vào cấu trúc (Tổng quan) ---------- */
+  var labelLayer = $('#label-layer'), labelSvg = $('#label-lines'), SVGNS = 'http://www.w3.org/2000/svg';
+  function setStageLabels(list) {
+    $$('.stage-label', labelLayer).forEach(function (n) { n.remove(); }); clear(labelSvg);
+    if (!list || !list.length) return;
+    var W = labelLayer.clientWidth, H = labelLayer.clientHeight, M = 12, GAP = 4, mobile = !mqDesktop.matches;
+    var vpTop = labelLayer.getBoundingClientRect().top, minY = 8;
+    if (mobile) { var t = $('#toolbar-actions'); if (t) minY = Math.max(minY, t.getBoundingClientRect().bottom - vpTop + 26); }
+    var items = list.map(function (l) {
+      var n = el('div', 'stage-label' + (l.selected ? ' is-selected' : ''));
+      n.appendChild(document.createTextNode(l.text));
+      if (l.sub && !mobile) n.appendChild(el('small', null, l.sub));
+      labelLayer.appendChild(n);
+      var side = (mobile && l.selected) ? 'above' : (l.side || (l.px < W / 2 ? 'left' : 'right'));
+      return { l: l, n: n, side: side, w: n.offsetWidth, h: n.offsetHeight };
+    });
+    /* Xếp dọc từng bên để nhãn không chồng nhau */
+    ['left', 'right'].forEach(function (sd) {
+      var col = items.filter(function (i) { return i.side === sd; }).sort(function (a, b) { return a.l.py - b.l.py; }), prev = -1e9;
+      col.forEach(function (i) { var y = Math.max(minY, Math.min(H - i.h - 8, i.l.py - i.h / 2)); if (y < prev + GAP) y = prev + GAP; i.y = y; prev = y + i.h; });
+    });
+    items.forEach(function (i) {
+      var x, y, x1, y1;
+      if (i.side === 'above') { x = Math.max(8, Math.min(W - i.w - 8, i.l.px - i.w / 2)); y = Math.max(minY, i.l.py - 96); x1 = i.l.px; y1 = y + i.h + 2; }
+      else { y = i.y; x = i.side === 'left' ? M : W - M - i.w; x1 = i.side === 'left' ? x + i.w + GAP : x - GAP; y1 = y + 10; }
+      i.n.style.left = x + 'px'; i.n.style.top = y + 'px';
+      var ln = document.createElementNS(SVGNS, 'line');
+      ln.setAttribute('x1', x1); ln.setAttribute('y1', y1); ln.setAttribute('x2', i.l.px); ln.setAttribute('y2', i.l.py);
+      var dot = document.createElementNS(SVGNS, 'circle');
+      dot.setAttribute('cx', i.l.px); dot.setAttribute('cy', i.l.py); dot.setAttribute('r', i.l.selected ? 4 : 3);
+      if (i.l.selected) { ln.setAttribute('class', 'is-selected'); dot.setAttribute('class', 'is-selected'); }
+      labelSvg.appendChild(ln); labelSvg.appendChild(dot);
+    });
+  }
 
   /* ---------- Bảng nội dung: ba nấc trên điện thoại ---------- */
   var panel = $('#panel'), handle = $('#panel-handle');
   var steps = ['collapsed', 'half', 'full'];
-  function setSheet(s) { panel.dataset.sheet = s; emit('sheet', { state: s }); }
+  function setSheet(s) { panel.dataset.sheet = s; app.dataset.sheet = s; emit('sheet', { state: s }); }
   var drag = null;
   handle.addEventListener('pointerdown', function (e) { drag = { y: e.clientY, moved: false }; handle.setPointerCapture(e.pointerId); });
   handle.addEventListener('pointermove', function (e) { if (drag && Math.abs(e.clientY - drag.y) > 8) drag.moved = true; });
@@ -370,7 +546,7 @@
   function clear(el) { while (el.firstChild) el.removeChild(el.firstChild); }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
   function showState(id) {
-    ['panel-empty', 'panel-procedure', 'panel-site'].forEach(function (s) { $('#' + s).hidden = (s !== id); });
+    ['panel-empty', 'panel-overview', 'panel-structure', 'panel-procedure', 'panel-site'].forEach(function (s) { $('#' + s).hidden = (s !== id); });
     $('#panel-body').scrollTop = 0;
   }
   function renderList(ol, items, attr, activeId) {
@@ -405,13 +581,67 @@
     /* items: [{id, name, sub, number?, draft?}] – thay danh sách mặc định trong HTML */
     renderProcedureList: function (items, activeId) { renderList(procList, items, 'procedure', activeId); },
     selectProcedureItem: function (id) {
+      if (app.dataset.mode !== 'procedure') { app.dataset.mode = 'procedure'; btnOverview.removeAttribute('aria-current'); setStageLabels([]); }
       $$('[data-procedure]', procList).forEach(function (b) {
         if (b.dataset.procedure === id) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current');
       });
       var b = $('[data-procedure="' + id + '"]', procList);
       if (b) $('#menu-current').textContent = $('.toc-name', b).textContent;
     },
-    showEmpty: function () { showState('panel-empty'); },
+    /* Mặc định của app là Tổng quan; "chưa chọn thủ thuật" = Tổng quan */
+    showEmpty: function () { EPUI.showOverview(); },
+    /* Tổng quan: panel chọn cấu trúc. Không tham số: đưa giao diện về trạng thái Tổng quan ban đầu. opts: {kicker, title, text} tuỳ chọn */
+    showOverview: function (o) {
+      o = o || {};
+      if (o.kicker) $('#ov-kicker').textContent = o.kicker;
+      if (o.title) $('#ov-title').textContent = o.title;
+      if (o.text) $('#ov-text').textContent = o.text;
+      setMode('overview'); setStructureActive(null); showState('panel-overview');
+    },
+    /* groups: [{name, items:[{id, name}]}], activeId tuỳ chọn. id = tên mesh hoặc mã nhóm do D quy ước */
+    renderStructures: function (groups, activeId) {
+      var box = $('#ov-groups'); clear(box);
+      (groups || []).forEach(function (g) {
+        var sec = el('div', 'struct-group'); sec.appendChild(el('h4', 'struct-name', g.name));
+        var row = el('div', 'struct-links');
+        (g.items || []).forEach(function (it) {
+          var b = el('button', 'struct-link', it.name); b.type = 'button'; b.dataset.structure = it.id;
+          if (it.id === activeId) b.setAttribute('aria-current', 'true'); row.appendChild(b);
+        });
+        sec.appendChild(row); box.appendChild(sec);
+      });
+    },
+    /* s: {kicker, title (câu khẳng định), text, related:[{id,name,sub}], danger}  (related/danger rỗng thì ẩn mục) */
+    showStructure: function (s) {
+      setMode('overview');
+      $('#st-kicker').textContent = s.kicker || '';
+      $('#st-title').textContent = s.title || '';
+      $('#st-text').textContent = s.text || '';
+      var rel = $('#st-related'); clear(rel);
+      (s.related || []).forEach(function (r) {
+        var li = el('li'), b = el('button', 'rel-link'); b.type = 'button'; b.dataset.gotoProcedure = r.id;
+        b.appendChild(el('b', null, r.name)); if (r.sub) b.appendChild(document.createTextNode(' · ' + r.sub)); li.appendChild(b); rel.appendChild(li);
+      });
+      $('#st-related-wrap').hidden = !(s.related && s.related.length);
+      $('#st-danger').textContent = s.danger || ''; $('#st-danger-wrap').hidden = !s.danger;
+      if (s.id) setStructureActive(s.id);
+      showState('panel-structure');
+      if (panel.dataset.sheet === 'collapsed' && !mqDesktop.matches) { /* nấc thu gọn đã hiện tiêu đề 2 dòng: giữ nguyên để tim còn lớn */ }
+    },
+    /* Nhãn nối vào cấu trúc trên khung 3D: [{id, text, sub?, px, py, selected?, side?}], px/py = điểm chiếu (px CSS, gốc ở góc trên trái #viewport) */
+    setStageLabels: setStageLabels,
+    /* Đồng bộ chip mặt cắt, thanh trượt, nút mở nhĩ phải, bước bóc lớp khi D (hoặc luồng khác) đổi cảnh */
+    setCut: function (preset, offset) {
+      pressChips(preset || 'none');
+      if (offset != null) { ovSliders.forEach(function (sl) { sl.value = Math.round(offset * 100); }); }
+    },
+    setDoor: function (open) { btnOvDoor.setAttribute('aria-pressed', String(!!open)); $('#ra-door').checked = !!open; },
+    /* info: {step, steps?, label?}: label = tên bước hiện tại, đọc cho trình đọc màn hình */
+    setPeel: function (info) {
+      if (info.steps != null) peel.steps = info.steps;
+      peel.step = info.step || 0; peel.label = info.label || ''; drawPeel();
+    },
+    setMode: setMode,
     /* proc: {kicker, title, overview, sites:[{id,name,sub}]} */
     showProcedure: function (p) {
       $('#proc-kicker').textContent = p.kicker || '';
@@ -454,6 +684,7 @@
       $('#viewport-placeholder').hidden = !!on;
       $('#cut-slider').disabled = !on || ($('input[name="cut"]:checked').value === 'none');
       $('#cut-free').disabled = !on; $('#ra-door').disabled = !on;
+      btnOvDoor.disabled = !on; pressChips(ovBar.dataset.cut === 'on' ? ($('input[name="cut"]:checked') || {}).value : 'none'); drawPeel();
     }
   };
   $('#layer-list').addEventListener('input', function (e) {
