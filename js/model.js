@@ -335,28 +335,48 @@ function createModel(stage, built) {
   }
   stage.onSettle(updateOcclusion);
 
-  /* Nhãn giữ cỡ chữ ổn định trên màn hình (~LABEL_PX px chiều cao khung nhãn) ở mọi mức zoom, máy tính và điện thoại */
-  const LABEL_PX = 24, cam = stage.camera, ctl = stage.controls;
+  /* Nhãn giữ cỡ chữ ổn định trên màn hình (~LABEL_PX px chiều cao khung nhãn) ở mọi mức zoom.
+     Điện thoại (khung 3D hẹp): nhãn nhỏ hơn một chút, hơi trong, tối đa LABELS_MAX_PHONE nhãn (ưu tiên nhãn gần vị trí đang chọn)
+     và nhãn dạt ra ngoài khối tim (mép nhãn chạm điểm neo) để không phủ lên giải phẫu. */
+  const LABEL_PX_DESKTOP = 24, LABEL_PX_PHONE = 21, PHONE_W = 600, LABELS_MAX_PHONE = 3, PHONE_OPACITY = 0.86;
+  const cam = stage.camera, ctl = stage.controls, heartC = new THREE.Vector3();
   let lastK = 0;
   stage.onFrame(() => {
     if (!labels.length) return false;
-    const hpx = stage.renderer.domElement.clientHeight || 1;
+    const hpx = stage.renderer.domElement.clientHeight || 1, wpx = stage.renderer.domElement.clientWidth || 1;
+    const phone = wpx < PHONE_W, LABEL_PX = phone ? LABEL_PX_PHONE : LABEL_PX_DESKTOP;
     const k = cam.position.distanceTo(ctl.target) * 2 * Math.tan(THREE.MathUtils.degToRad(cam.fov) / 2) / hpx * LABEL_PX;
     let changed = false;
     if (Math.abs(k - lastK) >= 1e-3) { lastK = k; changed = true; for (const l of labels) l.scale.set(k * l.userData.aspect, k, 1); }
-    /* Nhãn không được che vị trí đang chọn: nhãn nào có khung chồng lên marker đỏ (trên màn hình) thì tạm ẩn */
-    /* Nhãn không che vị trí đang chọn và không chồng lên nhau: xét lần lượt (thứ tự tạo = ưu tiên), nhãn nào có khung
-       chồng lên marker đỏ hoặc lên nhãn đã đặt (trên màn hình) thì tạm ẩn. */
+    /* Nhãn không được che vị trí đang chọn và không chồng lên nhau: xét lần lượt (thứ tự tạo = ưu tiên; trên điện thoại ưu tiên
+       nhãn gần vị trí đang chọn), nhãn nào có khung chồng lên marker đỏ hoặc lên nhãn đã đặt (trên màn hình) thì tạm ẩn. */
     const sp = selectedSite ? api.sitePosition(selectedSite).project(cam) : null;
-    const wpx = stage.renderer.domElement.clientWidth || 1, placed = [], PAD = 4;
+    const hc = heartC.copy(centre0).applyMatrix4(group.matrixWorld).project(cam);
+    const placed = [], PAD = 4;
     if (sp) placed.push({ x: sp.x * wpx / 2, y: sp.y * hpx / 2, w: 36, h: 36 });
-    for (const l of labels) {
+    const anchor = (l) => l.position.clone().applyMatrix4(group.matrixWorld).project(cam);
+    const order = phone && sp
+      ? labels.map((l) => { const q = anchor(l); return [l, Math.hypot((q.x - sp.x) * wpx, (q.y - sp.y) * hpx)]; }).sort((u, v) => u[1] - v[1]).map((u) => u[0])
+      : labels;
+    let shown = 0;
+    for (const l of order) {
       let show = !!l.userData.want;
+      const op = phone ? PHONE_OPACITY : 1;
+      if (l.material.opacity !== op) { l.material.opacity = op; changed = true; }
       if (show) {
-        const q = l.position.clone().applyMatrix4(group.matrixWorld).project(cam);
-        const r = { x: q.x * wpx / 2, y: q.y * hpx / 2, w: LABEL_PX * l.userData.aspect, h: LABEL_PX };
-        show = q.z < 1 && !placed.some((o) => Math.abs(o.x - r.x) * 2 < o.w + r.w + PAD && Math.abs(o.y - r.y) * 2 < o.h + r.h + PAD);
-        if (show) placed.push(r);
+        const q = anchor(l), w = LABEL_PX * l.userData.aspect;
+        /* phone: dạt ra phía ngoài tim so với tâm tim trên màn hình */
+        let side = phone ? (q.x >= hc.x ? 1 : -1) : 0;
+        /* nếu nhãn tràn ra ngoài mép khung thì đổi sang phía còn lại */
+        const fits = (sd) => Math.abs(q.x * wpx / 2 + sd * 1.1 * w) <= wpx / 2 - 2;
+        if (side && !fits(side) && fits(-side)) side = -side;
+        const clipped = side && !fits(side);
+        const cx = side ? 0.5 - side * 0.58 : 0.5;
+        if (l.center.x !== cx) { l.center.set(cx, 0.5); changed = true; }
+        const r = { x: q.x * wpx / 2 + side * w / 2, y: q.y * hpx / 2, w, h: LABEL_PX };
+        show = q.z < 1 && !clipped && !(phone && shown >= LABELS_MAX_PHONE)
+          && !placed.some((o) => Math.abs(o.x - r.x) * 2 < o.w + r.w + PAD && Math.abs(o.y - r.y) * 2 < o.h + r.h + PAD);
+        if (show) { placed.push(r); shown++; }
       }
       if (l.visible !== show) { l.visible = show; changed = true; }
     }
