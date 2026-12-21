@@ -8,7 +8,7 @@ Xem nhanh giao diện với dữ liệu giữ chỗ: chạy server tĩnh rồi m
 ## 1. Nguyên tắc
 
 - Nhận diện HMU tối giản + assertion–evidence (Alley): nền trắng, không gradient, không hoạ tiết, không bóng đổ, không kính mờ, bo góc ≤ 6 px, căn trái (chỉ màn hình mở đầu căn giữa).
-- **Logo: dùng logo app** (`assets/brand/logo_app.png`: tim + điện tâm đồ + ống thông, do chủ dự án cung cấp 2026-12-21), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Tên Khoa/Bệnh viện giữ dạng chữ. Không dùng logo Bệnh viện (dự án riêng của Khoa); `logo_khoa.png` không còn được tham chiếu.
+- **Logo: dùng logo app** (`assets/brand/logo_app.png`: tim + điện tâm đồ + ống thông, do chủ dự án cung cấp 2026-12-21), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Không ghi tên Khoa/Bệnh viện ở màn hình mở đầu (dự án cá nhân của chủ dự án, 2026-12-21); tên tác giả và Khoa chỉ nằm trong hộp "Thông tin app". Không dùng logo Bệnh viện (dự án riêng của Khoa); `logo_khoa.png` không còn được tham chiếu.
 - **Icon cài ra màn hình chính**: `manifest.webmanifest` (standalone, theme navy, nền trắng, đường dẫn tương đối cho GitHub Pages), `assets/brand/` gồm `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` (180), `icon-192/512.png`, `icon-maskable-192/512.png` (logo thu về ~58% để nằm trong vùng an toàn). Tỉ lệ (2026-12-21, anh P: vòng tim hơi bé): icon `any` và apple-touch-icon để vòng tim rộng ~90% cạnh; icon `maskable` vừa trong vùng an toàn của Android (hình tròn đường kính 80%, vòng tim rộng ~71%). Dựng lại từ `logo_app.png` bằng cách cắt sát nét rồi đặt giữa nền trắng.
 - Màu **chỉ** lấy từ `css/tokens.css`. Màu vật liệu 3D **chỉ** lấy từ `js/theme.js`.
 - Ngoại lệ có chủ đích (chủ dự án chọn bảng màu **lai** cho tim 3D, 2026-12-20): giải phẫu 3D tô màu như mô hình giảng dạy (động mạch đỏ gạch trầm, tĩnh mạch xanh, cơ tim hồng). Điều này thay cho "3D tông trung tính nhạt" ở mục 6 ban đầu. Giao diện 2D (HTML) không đổi.
@@ -55,7 +55,10 @@ Thanh trái 288 px dạng mục lục sách (số thứ tự, tên đậm, mô t
 - Kéo xoay mặt cắt tự do **không** có trên điện thoại (`.only-desktop`).
 
 ## 4. Màn hình mở đầu (`#splash`)
-Căn giữa, theo slide tiêu đề: logo app (nhỏ) → **EP HEART ATLAS 3D** (viết hoa, navy, đậm) → vạch đỏ ngắn → câu mô tả → tên Khoa/Bệnh viện (chữ xám, không logo) → nút **Bắt đầu** (navy) → ghi chú "mô hình minh họa giản lược" → liên kết Giới thiệu. Dải xanh + đỏ ở chân màn hình. Bỏ qua bằng `?splash=0` (dùng khi phát triển).
+Căn giữa, theo slide tiêu đề: logo app (nhỏ) → **EP HEART ATLAS 3D** (viết hoa, navy, đậm) → vạch đỏ ngắn → câu mô tả → **menu chính** (`.home-menu`, dạng mục lục căn trái, rộng tối đa 440 px, đường kẻ mảnh, mỗi dòng cao ≥ 44 px, tên đậm navy + mô tả xám + dấu ›) → ghi chú "mô hình minh họa giản lược". Không có dòng Khoa/Bệnh viện, không có nút "Bắt đầu". Dải xanh + đỏ ở chân màn hình. Bỏ qua bằng `?splash=0` (dùng khi phát triển).
+Bốn mục menu (id → việc làm): `#home-overview` "Mô hình tim chung" → vào app ở chế độ Tổng quan (`ep:start` + `ep:overview`); `#home-procedures` "Thủ thuật triệt đốt" → vào app, điện thoại mở sẵn menu thủ thuật, máy tính đưa tiêu điểm vào danh sách thủ thuật; `#home-refs` "Tài liệu tham khảo" → hộp `#refs-dialog`; `#home-about` "Thông tin app" → hộp `#about`.
+Trong app: luôn có nút **‹ Trang chính** (`#btn-home`) ở đầu thanh trên cùng, ở mọi chế độ (Tổng quan, thủ thuật, vị trí, mặt cắt) trên máy tính và điện thoại (điện thoại ẩn chữ tên app để nhường chỗ); bấm vào là về màn hình menu chính và phát `ep:home`. Mở app luôn vào màn hình menu chính trước (trừ `?splash=0`/`?ui-demo` dùng khi phát triển); chân thanh trái có hai liên kết `#btn-refs` "Tài liệu tham khảo" và `#btn-about` "Thông tin app".
+Hộp `#refs-dialog`: danh sách gộp mọi `refs[]` của các thủ thuật trong `manifest.json` (chỉ nội dung `approved`, thêm `draft` khi `?preview=1`; bỏ trùng; sắp theo tên tác giả); các hình Atlas gộp thành một mục sách; liên kết PubMed (PMID) hoặc DOI. Giao diện dùng chung kiểu với hộp Giới thiệu.
 
 ## 5. Thành phần và trạng thái
 

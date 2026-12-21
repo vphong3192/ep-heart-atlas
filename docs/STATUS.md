@@ -197,3 +197,11 @@ Làm theo danh sách việc của luồng F ở mục trên. Mới: `js/overview
 
 ## Yêu cầu D → F: nhãn chú giải bị chìm khi nằm trên cấu trúc đang làm nổi (2026-12-21) – ĐÃ XỬ LÝ
 Anh P báo trên điện thoại: nhãn "ĐM chủ" (chữ navy) chìm vào cấu trúc đang làm nổi cũng navy. Lỗi nằm ở CSS (`.stage-label`, `.label-lines` trong `css/app.css`, luồng F), D chỉ đưa toạ độ nên đã ghi yêu cầu; luồng F đã vá ở PR #34 (viền trắng quanh chữ và đường nối, chỉ dùng token `--white`). Không còn việc mở.
+
+
+## Luồng F – menu màn hình mở đầu, bỏ dòng Khoa (2026-12-21)
+Theo yêu cầu anh P: màn hình home bỏ dòng Khoa/Bệnh viện (dự án cá nhân); thay nút "Bắt đầu" bằng menu 4 mục (Mô hình tim chung, Thủ thuật triệt đốt, Tài liệu tham khảo, Thông tin app); Giới thiệu ghi "BS Đặng Việt Phong, Khoa Rối loạn nhịp và Điện sinh lý tim".
+- Đổi ở khung HTML + khối SHELL của `index.html`, `css/app.css`, `docs/ui-spec.md` mục 1 và 4. Không đổi file của D.
+- **Không cần D làm gì thêm**: menu chỉ gọi lại `startApp()`, `EPUI.showOverview()` và phát `ep:start`, `ep:overview` đã có. Sự kiện mới `ep:home` (về màn hình menu chính) hiện chưa ai bắt; app 3D giữ nguyên trạng thái, vào lại bằng menu.
+- Hộp "Tài liệu tham khảo" tự đọc `content/procedures/manifest.json` và từng `<id>.json` (chỉ đọc, `textContent`); không có file tổng hợp mới.
+- Nút `#btn-start` và `#btn-about-splash` đã bỏ; `tests/` chỉ dùng `?splash=0` nên không ảnh hưởng.
