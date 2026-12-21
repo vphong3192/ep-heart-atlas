@@ -187,3 +187,10 @@ Làm theo danh sách việc của luồng F ở mục trên. Mới: `js/overview
 - **Chủ dự án duyệt**: (1) 4 bước bóc lớp và tên bước; (2) nhóm cấu trúc và tên ngắn trong danh sách; (3) có giữ nhãn các buồng tim kèm khi chọn van/hệ dẫn truyền/mốc không; (4) camera tự bay khi chọn cấu trúc.
 - Marker vị trí triệt đốt không hiện ở Tổng quan (đúng thiết kế); chưa có chọn nhiều cấu trúc cùng lúc.
 
+
+## Luồng B – chú giải 33 cấu trúc chế độ Tổng quan (2026-12-21, nhánh xếp chồng PR #30)
+- Mới: `content/structures.json` (33 mã khớp `js/structures.js`, `"status": "draft"`: chỉ hiện với `?preview=1`), `docs/structures-ghi-chu-nguon.md` (nguồn từng chú giải), và `"structures": true` trong `content/procedures/manifest.json` để app nạp file (trả lời mục "Việc còn mở – B" của luồng D ở trên; panel không còn dòng "đang được soạn" khi xem trước).
+- Schema đúng đề xuất của D: `title` (câu khẳng định ≤ 120 ký tự), `text` (một đoạn), `danger` (tuỳ chọn). Không dùng `kicker`.
+- Nội dung chỉ dùng lại giải phẫu và trích dẫn đã có trong 9 thủ thuật đã duyệt; không thêm nguồn mới, không có số liệu mới. Một số câu mô tả cơ bản chưa dẫn nguồn riêng, liệt kê trong file ghi chú nguồn.
+- Kiểm tra: `node tests/smoke.mjs` (tim tạm) 101/101 đạt; chụp panel PC và ĐT với `?preview=1&structure=<mã>` hiển thị đúng.
+- **Việc còn mở**: anh P duyệt chuyên môn rồi chuyển `status` sang `approved` (PR riêng); C có thể rà soát bảng nguồn nếu cần.

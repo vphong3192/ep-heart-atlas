@@ -1,0 +1,170 @@
+{
+  "_ghi_chu": "Chú giải 33 cấu trúc của chế độ Tổng quan (luồng B). Mã khớp js/structures.js. Trường 'status' mỗi mục kế thừa từ mức file.",
+  "status": "draft",
+  "structures": {
+    "ra": {
+      "title": "Nhĩ phải nhận máu từ hai TM chủ và xoang vành, và chứa các mốc của đường chậm và eo CTI",
+      "text": "Nhĩ phải (RA) nhận máu về từ TM chủ trên, TM chủ dưới và xoang vành, rồi đổ xuống thất phải qua van ba lá. Mào tận chia buồng thành phần thành trơn ở phía sau, nơi các tĩnh mạch đổ vào, và phần có bè cơ ở phía trước, trong đó tiểu nhĩ phải là phần nhô ra. Tam giác Koch, eo CTI và hố bầu dục đều nằm ở phần thấp và phần vách của buồng này, nên đây là buồng của AVNRT và cuồng nhĩ điển hình (Saoudi 2001).",
+      "danger": "Nút nhĩ thất và bó His nằm ở vách nhĩ phải, trong và quanh tam giác Koch. RCA đi trong rãnh nhĩ thất phải, còn thần kinh hoành phải đi sát mặt ngoài SVC và nhĩ phải (Tzeis 2024, mục 3.9)."
+    },
+    "la": {
+      "title": "Nhĩ trái nằm ở phía sau tim, nhận bốn TM phổi ở mặt sau và có tiểu nhĩ trái nhô ra phía trước–trái",
+      "text": "Nhĩ trái (LA) nhận bốn TM phổi ở mặt sau rồi đổ xuống thất trái qua van hai lá. Phần lớn buồng là thành sau nhẵn nằm giữa các TM phổi, mỏng khoảng 2 mm (Tzeis 2024, mục 3.1). Tiểu nhĩ trái (LAA) là phần có bè cơ nhô ra phía trước–trái; lỗ LAA nằm ở khoảng 10–11 giờ trên vòng van hai lá (Atlas, Hình 4-4). Về phía vách liên nhĩ, hố bầu dục là đường vào nhĩ trái từ nhĩ phải (Tzeis 2024, mục 3.3).",
+      "danger": "Thực quản đi dọc mặt sau nhĩ trái với đường đi thay đổi. Thần kinh hoành trái chạy ở mặt ngoài màng ngoài tim cạnh LAA, còn ĐM mũ đi ngay dưới LAA (Tzeis 2024, mục 3.9, 3.10; Atlas, Hình 1-21)."
+    },
+    "rv": {
+      "title": "Thất phải nằm ở phía trước nhất của tim, và đường ra của nó (RVOT) bắt chéo gốc ĐM chủ ở phía trước–trái",
+      "text": "Thất phải (RV) nhận máu từ nhĩ phải qua van ba lá và tống lên ĐM phổi. Đường ra thất phải (RVOT) quấn lên trên, ra trước và sang trái phía trên gốc ĐM chủ; trên LAO, RVOT và thân ĐM phổi bắt chéo với đường ra thất trái và ĐM chủ lên (Atlas, Hình 1-24). Đoạn gần của RVOT áp vào xoang Valsalva lá vành phải (RCC), chỉ cách một lớp mô sợi mỏng, lỏng (Atlas, Hình 3-15; Cheung 2019).",
+      "danger": "Thành tự do giữa của RVOT mỏng và kề LAD (Atlas, Hình 3-19, 3-20). RCA nằm trong rãnh nhĩ thất phải, sát vòng van ba lá."
+    },
+    "lv": {
+      "title": "Thất trái có thành dày nhất; đường vào và đường ra của nó nằm cạnh nhau, nối bằng màn sợi AMC",
+      "text": "Thất trái (LV) nhận máu từ nhĩ trái qua van hai lá và tống vào ĐM chủ qua van ĐM chủ. Hai van này nối nhau bằng màn sợi, nên khi tháo cả hai van sẽ thấy một lỗ liền là lỗ ra thất trái (Atlas, Hình 5-21). Điểm cao nhất của thất trái là LV summit, nằm dưới đoạn gần của ĐM vành trái (Hình 5-2). Mặt vách không có cơ nhú; cơ nhú trên–bên và dưới–giữa là cấu trúc thành tự do (Hình 5-3, 5-4).",
+      "danger": "ĐM vành trái (thân chung, LAD, ĐM mũ) nằm trong lớp mỡ thượng tâm mạc sát LV summit (Atlas, Hình 4-3; Yamada 2010). Bó nhánh trái đi ở mặt nội mạc của vách (Atlas, Hình 5-7)."
+    },
+    "tv": {
+      "title": "Vòng van ba lá nằm về phía mỏm hơn vòng van hai lá, và được dùng như mặt đồng hồ để xác định vị trí",
+      "text": "Van ba lá ngăn nhĩ phải với thất phải. Trên LAO, vòng van được mô tả như mặt đồng hồ: bó His ở khoảng 1–2 giờ, lỗ xoang vành ở 4–5 giờ, eo CTI ở 6 giờ và thành tự do ở khoảng 8–10 giờ (Atlas, Hình 2-3, 2-4). Vòng van ba lá nằm về phía mỏm hơn vòng van hai lá (Atlas, Hình 1-11), nên ở vùng gần vách, nhĩ phải đối diện với thất trái chứ không phải thất phải.",
+      "danger": "RCA đi trong rãnh nhĩ thất phải sát vòng van, trong lớp mỡ thượng tâm mạc dày (Atlas, Hình 1-10). Nút nhĩ thất nằm trong tam giác Koch ở vùng vách, còn bó His ở khoảng 1–2 giờ trên vòng van (Atlas, Hình 2-3)."
+    },
+    "mv": {
+      "title": "Vòng van hai lá nằm về phía đáy tim hơn vòng van ba lá, và xoang vành đi ôm quanh phía sau–trái của nó",
+      "text": "Van hai lá ngăn nhĩ trái với thất trái. Vòng van nằm về phía đáy tim hơn vòng van ba lá (Atlas, Hình 1-11). Lỗ LAA nằm ở khoảng 10–11 giờ, và mép van phía trên–ngoài nằm gần lỗ này (Hình 4-4). Lá trước van hai lá liên tục với van ĐM chủ qua màn sợi AMC (Hình 5-21). Xoang vành nằm trong rãnh nhĩ thất trái, ôm quanh chỗ nối nhĩ thất trái nên đánh dấu mặt phẳng vòng van (Hình 1-11, 1-20).",
+      "danger": "ĐM mũ và tĩnh mạch tim lớn đi trong rãnh nhĩ thất trái sát vòng van. Trong 50 tim bình thường, ĐM mũ nằm trực tiếp trên mặt ngoài eo van hai lá ở 12% và chen giữa xoang vành–tĩnh mạch tim lớn với eo ở 20% (Randhawa 2016)."
+    },
+    "av": {
+      "title": "Van ĐM chủ có ba xoang Valsalva: lá vành trái và lá vành phải mang hai ĐM vành, lá không vành kề hai nhĩ",
+      "text": "Van ĐM chủ nằm ở trung tâm tim, giữa đường ra thất trái và ĐM chủ lên. Ba lá van tựa trên ba xoang Valsalva: xoang lá vành trái (LCC) và lá vành phải (RCC) là nơi xuất phát hai ĐM vành, xoang lá không vành (NCC) không có ĐM vành. NCC tiếp giáp thành trước–trong của cả hai nhĩ nên được xem là cấu trúc kề nhĩ (Atlas, Hình 4-18, 4-19). RCC nằm trước nhất, sát thành sau–bên của RVOT (Hình 3-15).",
+      "danger": "Thân chung ĐM vành trái nằm ngay trên lá van LCC (Atlas, Hình 1-16). Bó His chạy dọc bờ dưới vách màng, ngay dưới RCC và NCC (Atlas, Hình 2-28)."
+    },
+    "pv": {
+      "title": "Van ĐM phổi nằm ở phía trước–trên và trái van ĐM chủ, và cả ba xoang Valsalva của ĐM phổi đều có cơ nâng đỡ",
+      "text": "Van ĐM phổi ngăn RVOT với thân ĐM phổi. Trên LAO, RVOT, gốc ĐM phổi và thân ĐM phổi bắt chéo với đường ra thất trái, gốc ĐM chủ và ĐM chủ lên (Atlas, Hình 1-24). Cả ba xoang Valsalva của ĐM phổi được nâng đỡ bởi liềm cơ của phễu dưới van phổi, nên đều có thể là ổ khởi phát ngoại tâm thu thất (Hình 3-11).",
+      "danger": "Xoang Valsalva trái kề của ĐM phổi nằm sát thân chung ĐM vành trái và LAD (Atlas, Hình 3-10, 3-18)."
+    },
+    "ao": {
+      "title": "Gốc ĐM chủ nằm ở trung tâm tim, tiếp xúc với RVOT ở phía trước và với hai nhĩ ở phía sau",
+      "text": "Gốc ĐM chủ chứa ba xoang Valsalva và các lá van, rồi nối với ĐM chủ lên và quai ĐM chủ. Phía trước gốc là RVOT; xoang lá không vành (NCC) tiếp giáp thành trước–trong của cả hai nhĩ (Atlas, Hình 1-24, 4-18). Hai ĐM vành xuất phát từ gốc ĐM chủ, ở xoang lá vành trái và lá vành phải.",
+      "danger": "Thân chung ĐM vành trái nằm ngay trên lá LCC (Atlas, Hình 1-16). Bó His chạy ngay dưới RCC và NCC (Atlas, Hình 2-28)."
+    },
+    "pa": {
+      "title": "Thân ĐM phổi nằm ở phía trước–trên và trái gốc ĐM chủ, và xoang Valsalva trái kề của nó đối diện LV summit",
+      "text": "Thân ĐM phổi tiếp nối RVOT qua van ĐM phổi rồi chia nhánh đi tới hai phổi. Nó bắt chéo với gốc ĐM chủ khi nhìn trên LAO (Atlas, Hình 1-24). Xoang Valsalva trái kề của ĐM phổi là xoang nằm sau–dưới nhất trong ba xoang, là điểm tiếp cận cho ổ khởi phát ở phía vách của LV summit (Atlas, Hình 3-10, 5-38).",
+      "danger": "Thân chung ĐM vành trái xuất hiện ngay sau gốc ĐM phổi, và đoạn gần LAD ôm sát xoang Valsalva trái kề của ĐM phổi (Atlas, Hình 3-17, 3-18)."
+    },
+    "svc": {
+      "title": "TM chủ trên đổ vào phần trên nhĩ phải, áp sát TM phổi trên phải và thần kinh hoành phải",
+      "text": "TM chủ trên (SVC) đổ máu về phần trên của nhĩ phải. Mặt sau–trong của SVC áp vào phần trước của TM phổi trên phải (RSPV) ở rãnh liên nhĩ sau (Atlas, Hình 4-1, 2-14). Lỗ đổ vào của SVC cùng mào tận và vòng van ba lá là các giới hạn của vòng vào cuồng nhĩ điển hình (Saoudi 2001).",
+      "danger": "Thần kinh hoành phải đi xuống từ mặt bên SVC. Trên 19 xác, thần kinh cách SVC tối thiểu 0,3 ± 0,5 mm (Sánchez-Quintana 2005; Tzeis 2024, mục 3.9)."
+    },
+    "ivc": {
+      "title": "TM chủ dưới đổ vào phần thấp nhĩ phải, và bờ trước của lỗ đổ vào là một đầu của eo CTI",
+      "text": "TM chủ dưới (IVC) đổ máu về phần thấp của nhĩ phải. Eo CTI là vùng thấp của nhĩ phải nằm giữa vòng van ba lá và IVC, là đoạn bắt buộc của vòng vào cuồng nhĩ điển hình (Cosio 1993). Gờ Eustachian nằm ở bờ trước lỗ IVC; khi van Eustachian dày và cao thì vùng eo khó tiếp cận hơn. Mạng Chiari (van Eustachian có lỗ) di động và có thể giống huyết khối trên siêu âm trong buồng tim (Atlas, Hình 2-36).",
+      "danger": "RCA nằm sát eo CTI (Atlas, Hình 2-18)."
+    },
+    "pvs": {
+      "title": "Bốn TM phổi đổ vào mặt sau nhĩ trái, và AF thường được khởi kích từ các ổ ngoại vị bên trong chúng",
+      "text": "TM phổi trên trái (LSPV), dưới trái (LIPV), trên phải (RSPV) và dưới phải (RIPV) đổ vào mặt sau nhĩ trái; các TM phổi dưới đổ vào ở phía sau–dưới so với các TM phổi trên (Tzeis 2024, mục 3.1). Bao cơ (myocardial sleeve) kéo dài vào TM phổi khoảng 2–3 cm kể từ chỗ nối với nhĩ trái, dài nhất ở các TM phổi trên trái. AF thường được khởi kích từ các ổ ngoại vị bên trong TM phổi (Tzeis 2024, mục 3.1, 8.1.1). Giữa LAA và các TM phổi bên trái là gờ nhĩ trái (gờ warfarin) (Atlas, Hình 4-4).",
+      "danger": "Thực quản thường nằm gần các TM phổi bên trái hơn bên phải (Tzeis 2024, mục 3.10). Thần kinh hoành phải đi sát RSPV và SVC; thần kinh hoành trái đi ở mặt ngoài cạnh LAA (Tzeis 2024, mục 3.9)."
+    },
+    "cs": {
+      "title": "Xoang vành đi trong rãnh nhĩ thất trái rồi đổ vào nhĩ phải, nên là mốc của cả hai vòng van",
+      "text": "Xoang vành (CS) nằm trong rãnh nhĩ thất trái, ôm quanh chỗ nối nhĩ thất trái rồi đổ vào nhĩ phải qua lỗ xoang vành (Atlas, Hình 1-11, 1-20). CS có lớp cơ riêng, cách nhĩ trái bằng mỡ và chỉ nối thưa với nhĩ trái qua các dải cơ (Tzeis 2024, mục 3.5). Tĩnh mạch Marshall chạy trong nếp gấp từ gờ nhĩ trái xuống CS (Atlas, Hình 4-12).",
+      "danger": "Đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Atlas, Hình 2-20). Khi đốt từ trong xoang vành, nhánh sau–bên của RCA nằm sát vị trí đốt (Atlas, Hình 4-6); ĐM mũ và CS nằm gần nhất ở đường LIPV–vòng van hai lá (Cismaru 2015)."
+    },
+    "gcv": {
+      "title": "Tĩnh mạch tim lớn đi trong rãnh nhĩ thất trái rồi nối với xoang vành, và chia LV summit thành hai phần",
+      "text": "Tĩnh mạch tim lớn (GCV) đi trong rãnh nhĩ thất trái rồi tiếp nối với xoang vành. Khoảng cách từ tĩnh mạch tới van hai lá thay đổi từ 17 đến 51 mm trên 20 tim, nên GCV không phải mốc chính xác của mức van hai lá (Becker 2004). Ở LV summit, GCV chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
+      "danger": "GCV đi cùng ĐM mũ và LAD ở vùng LV summit; tam giác tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước là vùng chỉ đến được bằng phẫu thuật hoặc từ thượng tâm mạc (Atlas, Hình 5-25)."
+    },
+    "left_main": {
+      "title": "Thân chung ĐM vành trái xuất phát từ xoang lá vành trái, đi ra sau gốc ĐM phổi và nằm ngay trên LV summit",
+      "text": "Thân chung ĐM vành trái xuất phát từ xoang Valsalva lá vành trái, đi ra phía sau gốc ĐM phổi và ngay trước lỗ tiểu nhĩ trái rồi chia thành LAD và ĐM mũ (Atlas, Hình 1-16, 3-17). LV summit nằm ngay dưới thân chung (Hình 5-29). Đoạn gần LAD ôm sát xoang Valsalva trái kề của ĐM phổi (Hình 3-18).",
+      "danger": "Thân chung nằm ngay trên lá LCC, sát xoang Valsalva trái kề của ĐM phổi và LV summit; Atlas nêu cần chụp mạch vành để xác định đường đi của nó và LAD trước khi đốt trong xoang Valsalva của ĐM phổi (Atlas, Hình 3-10, 3-18)."
+    },
+    "lad": {
+      "title": "LAD đi trong rãnh liên thất trước, và đoạn gần ôm sát xoang Valsalva trái kề của ĐM phổi và thành tự do RVOT",
+      "text": "LAD đi trong rãnh liên thất trước. Đoạn gần của LAD ôm sát xoang Valsalva trái kề của ĐM phổi (Atlas, Hình 3-17, 3-18). Thành tự do giữa của RVOT, thường gọi nhầm là 'vách trước', là thành mỏng tiếp giáp LAD (Hình 3-19, 3-20). Về mặt thượng tâm mạc, đỉnh tam giác LV summit nằm tại chỗ chia LAD và ĐM mũ (Cheung 2019).",
+      "danger": "Tại vị trí vách trước của RVOT, LAD nằm khoảng 2–3 cm dưới van ĐM phổi theo siêu âm trong buồng tim và bản đồ 3D (Benhayon 2017, báo cáo hai ca). Thành tự do giữa của RVOT mỏng và kề LAD (Atlas, Hình 3-20)."
+    },
+    "lcx": {
+      "title": "ĐM mũ đi trong rãnh nhĩ thất trái ngay dưới tiểu nhĩ trái, và nằm sát cả eo van hai lá lẫn rìa van hai lá của LV summit",
+      "text": "ĐM mũ (LCx) đi trong rãnh nhĩ thất trái, ngay dưới tiểu nhĩ trái (Atlas, Hình 1-21). Ở LV summit, ĐM mũ nằm gần rìa van hai lá (Hình 5-37) và gắn với tam giác thượng tâm mạc của LV summit: đỉnh tam giác tại chỗ chia LAD và ĐM mũ, đáy là cung tới ĐM mũ (Cheung 2019). Ở eo van hai lá, ĐM mũ nằm gần nhất ở đường LIPV–vòng van hai lá (Cismaru 2015).",
+      "danger": "Trong 50 tim bình thường, ĐM mũ nằm trực tiếp trên mặt ngoài eo van hai lá ở 12% và chen giữa xoang vành–tĩnh mạch tim lớn với eo ở 20% (Randhawa 2016). Trên siêu âm trong buồng tim từ xoang vành của 30 bệnh nhân, ĐM mũ thấy được ở 25 bệnh nhân, cách thành nhĩ trái trung vị 3,3 mm (0,7–19,6 mm) (West 2008)."
+    },
+    "rca": {
+      "title": "RCA đi trong rãnh nhĩ thất phải, sát vòng van ba lá và nằm cạnh eo CTI",
+      "text": "RCA đi trong rãnh nhĩ thất phải, bao quanh bởi lớp mỡ thượng tâm mạc dày hiện trên X-quang như một dải sáng (Atlas, Hình 1-10). Mặt phẳng vòng van ba lá được RCA đánh dấu, nằm về phía mỏm hơn vòng van hai lá (Hình 1-11). Eo CTI nằm sát RCA; lớp mỡ và dòng máu trong lòng mạch có thể hạn chế năng lượng truyền tới thành mạch nhưng chỉ là rào cản tình cờ, không chắc chắn (Hình 2-18).",
+      "danger": "Trong tổng quan hệ thống 61 ca tổn thương mạch vành do triệt đốt, RCA là vị trí tổn thương ở hơn hai phần ba số ca; đây là số ca được báo cáo, không phải tỷ lệ biến chứng (Pothineni 2019). Khi đốt từ trong xoang vành, nhánh sau–bên của RCA nằm sát vị trí đốt (Atlas, Hình 4-6)."
+    },
+    "av_node": {
+      "title": "Nút nhĩ thất nằm ở phía nhĩ phải của thân sợi trung tâm, dưới và sau vách màng, trong tam giác Koch",
+      "text": "Nút nhĩ thất nằm trên thân sợi trung tâm, phía nhĩ phải, ở dưới và về phía đáy của vách màng (Atlas, Hình 1-13, 5-5). Khi bóc bỏ thành nhĩ phải ở sàn tam giác Koch thì lộ ra nút và động mạch nuôi nút, nên Atlas xem cả hai là cấu trúc thượng tâm mạc. Động mạch nuôi nút đi trong lớp mỡ thượng tâm mạc của khoang tháp dưới, tức vùng mỡ ở phía dưới, nơi các buồng tim giao nhau (Hình 2-19).",
+      "danger": "Nút nhĩ thất là cấu trúc cần tránh nhất ở vùng này. Đoạn 4 của vùng cạnh His, nằm dưới và sau bó His, chứa nút nhĩ thất nên là đoạn nguy hiểm nhất (Atlas, Hình 2-25); đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Hình 2-20)."
+    },
+    "his": {
+      "title": "Bó His xuyên qua thân sợi trung tâm và chạy dọc bờ dưới vách màng, ngay dưới xoang lá vành phải và lá không vành",
+      "text": "Bó His xuyên qua thân sợi trung tâm, nằm sau chỗ bám vách của lá vách van ba lá rồi chạy dọc bờ dưới vách màng, ngay dưới RCC và NCC (Atlas, Hình 2-28). Trên vòng van ba lá, bó His nằm ở khoảng 1–2 giờ (Hình 2-3). Rối loạn nhịp xuất phát từ phía sau His được xem là của nhĩ, từ phía trước His là của thất (Hình 2-24). Bó nhánh trái tách từ bó His ngay dưới vách màng (Hình 2-24, 5-6).",
+      "danger": "Vùng cạnh His chia thành sáu đoạn quanh điện thế His: đoạn 4, nằm dưới và sau His, chứa nút nhĩ thất nên nguy hiểm nhất; đoạn 3 có nguy cơ block nhánh phải (Atlas, Hình 2-25, 2-26)."
+    },
+    "lbb": {
+      "title": "Bó nhánh trái tách từ bó His ngay dưới vách màng, rồi chia dạng cây ở mặt nội mạc thất trái của vách",
+      "text": "Bó nhánh trái tách từ bó His ngay dưới vách màng rồi chia dạng cây thành các phân nhánh: phân nhánh 'trước' hướng lên trên, phân nhánh 'sau' hướng xuống dưới (Atlas, Hình 5-6, 5-7). Mặt vách của thất trái không có cơ nhú (Hình 5-3). Độ dày, độ dài và nguồn gốc của bó nhánh trái thay đổi giữa người, nên không dựa vào vị trí 'chuẩn' (Hình 1-14).",
+      "danger": "Nút nhĩ thất và bó His nằm gần gốc bó nhánh trái (Atlas, Hình 2-24, 5-6)."
+    },
+    "koch": {
+      "title": "Tam giác Koch giới hạn bởi lỗ xoang vành, lá vách van ba lá và dây chằng Todaro, và chứa nút nhĩ thất",
+      "text": "Tam giác Koch có ba cạnh: lỗ xoang vành, chỗ bám của lá vách van ba lá và dây chằng Todaro, là dải sợi dưới nội mạc đi từ van Eustachian tới thân sợi trung tâm. Tam giác này không phẳng mà cong. Đường chậm của AVNRT nằm ở eo vách của tam giác, ngay trước lỗ xoang vành. Sàn tam giác không phải vách nhĩ thất thuần tuý: giữa nhĩ phải và thất trái là lớp mỡ thượng tâm mạc của khoang tháp dưới; Atlas gọi vùng này là 'bánh sandwich' nhĩ thất (Atlas, Hình 2-29).",
+      "danger": "Nút nhĩ thất nằm dưới và sau vách màng, bó His xuyên qua thân sợi trung tâm (Atlas, Hình 5-5). Động mạch nuôi nút đi trong lớp mỡ của khoang tháp dưới. Đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh (Hình 2-20)."
+    },
+    "cti": {
+      "title": "Eo CTI là vùng thấp của nhĩ phải giữa vòng van ba lá và TM chủ dưới, có hình thái rất thay đổi",
+      "text": "Eo CTI nằm giữa vòng van ba lá và TM chủ dưới, là đoạn bắt buộc của vòng vào cuồng nhĩ điển hình (Cosio 1993). Hình thái eo rất thay đổi: có thể tương đối phẳng, hoặc có túi thừa, hoặc có nhiều bè cơ. Phần trong, gần lỗ xoang vành, hay gặp túi thừa hơn; phần ngoài hay gặp gờ và bè cơ hơn. Van Eustachian dày và cao làm vùng eo khó tiếp cận.",
+      "danger": "RCA nằm sát eo; lớp mỡ thượng tâm mạc và dòng máu có thể hạn chế năng lượng truyền tới thành mạch nhưng chỉ là rào cản tình cờ, y văn vẫn ghi nhận tổn thương RCA (Atlas, Hình 2-18)."
+    },
+    "eustachian": {
+      "title": "Gờ Eustachian nằm ở bờ trước lỗ TM chủ dưới, và dây chằng Todaro đi từ đây tới thân sợi trung tâm",
+      "text": "Gờ Eustachian là phần còn lại của van Eustachian ở bờ trước lỗ TM chủ dưới. Từ van Eustachian, dây chằng Todaro, một dải sợi dưới nội mạc, đi tới thân sợi trung tâm và tạo nên một cạnh của tam giác Koch. Van Eustachian có thể dày và cao, làm vùng eo CTI khó tiếp cận; khi van có lỗ thì gọi là mạng Chiari, di động và có thể giống huyết khối trên siêu âm trong buồng tim (Atlas, Hình 2-36)."
+    },
+    "crista": {
+      "title": "Mào tận là gờ cơ chia nhĩ phải thành phần thành trơn và phần có bè cơ, và là một giới hạn của cuồng nhĩ điển hình",
+      "text": "Mào tận là gờ cơ nằm ở thành bên nhĩ phải, ngăn phần thành trơn nơi các tĩnh mạch đổ vào với phần có bè cơ của tiểu nhĩ. Cuồng nhĩ điển hình là vòng vào lớn ở nhĩ phải, giới hạn bởi vòng van ba lá, mào tận và lỗ đổ vào của các tĩnh mạch chủ (Saoudi 2001).",
+      "danger": "Thần kinh hoành phải đi xuống từ mặt bên SVC, vòng ra sau nhĩ phải và thường bắt chéo mào tận (Tzeis 2024, mục 3.9)."
+    },
+    "fossa": {
+      "title": "Hố bầu dục là phần mỏng nhất của vách liên nhĩ, nên là đường vào nhĩ trái; vùng vách phía trên nó chứa mỡ ngoài tim",
+      "text": "Hố bầu dục nằm ở vách liên nhĩ và là phần mỏng nhất của vách; đường vào nhĩ trái đi qua đây (Tzeis 2024, mục 3.3). Vùng vách phía trên hố bầu dục là nếp gấp thành nhĩ giữa SVC và các TM phổi bên phải, chứa mỡ ngoài tim.",
+      "danger": "Chọc nhầm vùng phía trên hố bầu dục có thể gây bóc tách vách, tụ máu thành nhĩ hoặc tràn máu màng tim (Tzeis 2024, mục 3.3)."
+    },
+    "ias": {
+      "title": "Vách liên nhĩ ngăn hai nhĩ; hố bầu dục là phần mỏng nhất, còn vùng phía trên nó là nếp gấp thành nhĩ chứa mỡ",
+      "text": "Vách liên nhĩ nằm giữa nhĩ phải và nhĩ trái. Hố bầu dục là phần mỏng nhất của vách và là đường vào nhĩ trái; vùng phía trên hố là nếp gấp thành nhĩ giữa SVC và các TM phổi bên phải, chứa mỡ ngoài tim (Tzeis 2024, mục 3.3). Ở mặt sau, ranh giới giữa hai nhĩ là rãnh liên nhĩ sau (rãnh Waterston), và các bó liên TM chủ là đường nối cơ giữa hai nhĩ (Atlas, Hình 2-13, 2-14).",
+      "danger": "Vùng phía trên hố bầu dục chứa mỡ ngoài tim; chọc nhầm vùng này có thể gây bóc tách vách, tụ máu thành nhĩ hoặc tràn máu màng tim (Tzeis 2024, mục 3.3)."
+    },
+    "cs_ostium": {
+      "title": "Lỗ xoang vành nằm ở khoảng 4–5 giờ trên vòng van ba lá và là một cạnh của tam giác Koch",
+      "text": "Lỗ xoang vành là chỗ xoang vành đổ vào nhĩ phải, nằm ở khoảng 4–5 giờ trên mặt đồng hồ vòng van ba lá (Atlas, Hình 2-4). Lỗ là một cạnh của tam giác Koch; đường chậm của AVNRT nằm ngay trước lỗ. Ở phía nhĩ trái, vùng tiền đình van hai lá cạnh lỗ xoang vành là nơi gặp đường phụ sau vách trái và đường chậm bên trái (Hình 4-6, 4-7).",
+      "danger": "Đốt ở hoặc trên trần xoang vành làm tăng nguy cơ tổn thương sợi đường nhanh; khi đốt từ trong xoang vành, nhánh sau–bên của RCA nằm sát (Atlas, Hình 2-20, 4-6)."
+    },
+    "amc": {
+      "title": "AMC là màn sợi nối van hai lá với van ĐM chủ và không có cơ tim, nên VA gọi là từ AMC thường xuất phát từ cơ kế cận",
+      "text": "Van hai lá và van ĐM chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi, gọi là vùng liên tục ĐM chủ–van hai lá (AMC) (Atlas, Hình 5-21). Góc giữa rìa vách và rìa van hai lá của LV summit gọi là mỏm lỗ trái, tương ứng tam giác sợi trái ở phía nội mạc; vùng này trước đây gọi là AMC nhưng AMC thật chỉ là vùng sợi ở gốc lá trước van hai lá (Hình 5-39). Lá van không vành tạo phần chính của vùng này (Cheung 2019).",
+      "danger": "ĐM mũ nằm gần rìa van hai lá của LV summit (Atlas, Hình 5-37), và tĩnh mạch tim lớn cũng đi ở vùng này (Cheung 2019)."
+    },
+    "lv_summit": {
+      "title": "LV summit là điểm cao nhất của thất trái, nằm ngay dưới thân chung ĐM vành trái và bị tĩnh mạch tim lớn chia đôi",
+      "text": "LV summit là điểm cao nhất của thất trái, dưới đoạn gần của ĐM vành trái (Atlas, Hình 5-2). Về mặt thượng tâm mạc, đây là vùng hình tam giác: đỉnh tại chỗ chia LAD và ĐM mũ, đáy là cung từ nhánh vách đầu tiên của LAD tới ĐM mũ (Cheung 2019). Vùng có bốn rìa: rìa vách, rìa ĐM chủ đối diện LCC và tam giác gian lá LCC–RCC, rìa van hai lá đối diện vòng van, và rìa bên không có cấu trúc đối ứng (Atlas, Hình 5-22). Tĩnh mạch tim lớn chia vùng này thành phần dưới tiếp cận được và phần trên không tiếp cận (Yamada 2010).",
+      "danger": "Mỡ thượng tâm mạc ở hố vành trái dày gần bằng thành thất trái (Atlas, Hình 4-3). Thân chung, LAD và ĐM mũ nằm sát LV summit; tam giác tạo bởi LAD gần, ĐM mũ và tĩnh mạch liên thất trước là vùng chỉ đến được bằng phẫu thuật hoặc từ thượng tâm mạc (Atlas, Hình 5-25)."
+    },
+    "esophagus": {
+      "title": "Thực quản đi dọc mặt sau nhĩ trái với đường đi thay đổi, và chỉ cách nội mạc nhĩ trái một lớp mô mỏng",
+      "text": "Thực quản đi dọc mặt sau nhĩ trái, đường đi thay đổi giữa người. Trên CT của 50 bệnh nhân AF, đoạn thực quản tiếp xúc nhĩ trái dài trung bình 58 ± 14 mm, rộng 13 ± 6 mm; thành sau nhĩ trái dày 2,2 ± 0,9 mm và thành trước thực quản dày 3,6 ± 1,7 mm (Lemola 2004). Giữa hai thành có lớp mỡ ở 98% bệnh nhân nhưng thường không liên tục (Lemola 2004). Trên xác, thành thực quản cách nội mạc nhĩ trái dưới 5 mm ở 40% mẫu (Sánchez-Quintana 2005).",
+      "danger": "Dò nhĩ–thực quản hiếm gặp nhưng tỷ lệ tử vong cao: 0,025% bệnh nhân của sổ bộ POTTER-AF (553 729 thủ thuật) (Tzeis 2024, mục 11.3.1). Đám rối thần kinh phế vị ở mặt trước thực quản và các ĐM thực quản nằm trong lớp mô mỡ–sợi sau nhĩ trái (Sánchez-Quintana 2005)."
+    },
+    "phrenic": {
+      "title": "Thần kinh hoành phải đi sát SVC và TM phổi trên phải, còn thần kinh hoành trái đi ở mặt ngoài cạnh tiểu nhĩ trái",
+      "text": "Thần kinh hoành phải đi xuống từ mặt bên SVC, qua giữa hai nhĩ dọc phần trước–vách của RSPV, rồi vòng ra sau nhĩ phải và thường bắt chéo mào tận (Tzeis 2024, mục 3.9). Trên 19 xác, thần kinh cách SVC tối thiểu 0,3 ± 0,5 mm và cách RSPV tối thiểu 2,1 ± 0,4 mm; thành trước RSPV cách thần kinh dưới 2 mm ở 32% mẫu (Sánchez-Quintana 2005). Thần kinh hoành trái chạy ở mặt ngoài màng ngoài tim cạnh LAA.",
+      "danger": "Tổn thương thần kinh hoành gặp nhiều nhất khi cô lập RSPV, đặc biệt với bóng áp lạnh (Tzeis 2024, mục 3.9). Khoảng cách từ nội mạc gần các TM phổi tới thần kinh trái thường trên 7–10 mm nên tổn thương hiếm gặp khi tạo tổn thương từ nội mạc (Tzeis 2024, mục 3.9)."
+    }
+  }
+}
