@@ -163,3 +163,13 @@ Quy ước trường JSON: `content/README.md`; kiểm tra: `python3 -I content/
 - AP: số liệu khớp nguồn; 3 mục cần sửa diễn đạt (P16, P22, P24). bài Shivkumar 2025 (hình crux): chủ dự án xác nhận truy cập mở, dùng kèm ghi nguồn; C không tìm thấy trên PubMed, B4 đối chiếu PDF gốc; chú thích gốc của hình cần là nguyên văn tiếng Anh, tách khỏi phần giải thích.
 - **D**: xác nhận app đọc `extra_figures`, `name` và `camera` theo vị trí (trường ngoài schema mục 8).
 - Chuyển `approved` chỉ khi chủ dự án xác nhận.
+
+## Luồng F – chế độ Tổng quan (2026-12-21, chủ dự án chốt phương án B) – cần luồng D nối logic 3D
+F đã dựng khung giao diện (HTML/CSS/EPUI, xem `docs/ui-spec.md` mục 11, thử bằng `?ui-demo=overview|structure|overview-cut|overview-door`). Chip mặt cắt, thanh trượt, nút mở nhĩ phải dùng lại `ep:cut`, `ep:cut-offset`, `ep:door` nên đã chạy với D hiện có. **Việc của D** (`js/*.js`, không sửa file F):
+1. Nghe `ep:overview`: trả cảnh về nguyên vẹn (bỏ làm nổi/mờ, bỏ mặt cắt, đóng cửa nhĩ phải, về góc AP), gọi `EPUI.setCut('none')`, `EPUI.setDoor(false)`, `EPUI.setPeel({step: 0})`, `EPUI.setStageLabels([])`. Khi app mở xong cũng vào trạng thái này (nay là mặc định), gọi `EPUI.renderStructures(nhóm, null)` với nhóm: Buồng tim, Van tim, Mạch lớn, Mạch vành, Hệ dẫn truyền, Mốc nhĩ phải (mockup `/mnt/project-files/f-overview/`). `selectProcedure` hiện đã gọi `EPUI.selectProcedureItem` nên giao diện tự sang chế độ thủ thuật.
+2. Chọn cấu trúc: nghe `ep:select-structure {id}` và bấm trực tiếp trên mô hình (raycast mesh, như `pickSite`) → làm nổi navy, làm mờ phần còn lại (cơ chế `setHighlight` + `setFocusDim`), gọi `EPUI.showStructure({...})` và `EPUI.setStageLabels` (chiếu tâm mesh ra toạ độ CSS của `#viewport`; nhãn nguy hiểm/thủ thuật chỉ hiện ở chế độ thủ thuật). Nghe `ep:back-to-overview` để bỏ làm nổi. Gom mesh theo cấu trúc (vd. "Van hai lá" = `mitral_annulus` + `mitral_leaflet`; tên mesh/marker theo `docs/mesh-names.md`).
+3. Bóc lớp: nghe `ep:peel {step, steps}`, ẩn/hiện mesh theo bước và gọi `EPUI.setPeel({step, steps, label})`. Đề xuất 4 bước (CẦN DUYỆT với chủ dự án): 1 bỏ mạch lớn và tiểu nhĩ, 2 bỏ thành tự do nhĩ phải, 3 bỏ hai nhĩ (nhìn từ trên thấy các vòng van), 4 chỉ van và hệ dẫn truyền.
+4. Khung nhìn tim ở chế độ Tổng quan phải chừa đáy cho `#toolbar-overview` (máy tính cao ~80 px, điện thoại ~52 px phía trên bảng trượt) để không che mỏm tim; `updateInset` hiện chỉ tính cho điện thoại.
+5. Gọi `EPUI.setCut(preset, offset)` và `EPUI.setDoor(open)` mỗi khi D tự đổi mặt cắt/cửa (vd. `syncCutUI`), để chip/nút khớp.
+6. Nội dung chú giải từng cấu trúc (tên, vị trí, thủ thuật liên quan, cấu trúc nguy hiểm) cần luồng B soạn (câu khẳng định, nguồn) và chủ dự án duyệt; chưa có. Đề xuất `content/structures.json` (luồng B).
+

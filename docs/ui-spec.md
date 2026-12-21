@@ -183,3 +183,17 @@ Mesh tên lạ rơi vào nhóm/vai trò `other`. E/D thêm tên mesh mới bằn
 
 ## 10. Tự kiểm tra của F (ghi tại PR)
 Màu chỉ từ tokens (không còn mã hex/rgba trong `app.css` và `index.html`); không gradient/bóng đổ/blur; bo góc ≤ 6 px; tương phản AA (quét tự động chữ hiện ra ở cả 2 khung nhìn); vùng bấm ≥ 44 px trên điện thoại; logo chỉ ở màn hình mở đầu và Giới thiệu; đỏ ≤ 1 điểm nhấn mỗi màn hình ngoài các dấu hiệu thương hiệu; console không lỗi.
+
+## 11. Chế độ Tổng quan (chủ dự án chốt phương án B, 2026-12-21)
+
+Mặc định khi mở app và khi chưa chọn thủ thuật. `#app[data-mode="overview"|"procedure"]` (và `data-sheet` giống `#panel`) quyết định phần giao diện nào hiện. Mockup: `/mnt/project-files/f-overview/` (thư mục dự án).
+
+**Bố cục**: thanh trái có mục **Tổng quan · Giải phẫu tim** (`#btn-overview`, đang chọn mặc định) trên danh sách thủ thuật. Khung 3D có `#toolbar-overview` ở cuối: hàng "Mặt cắt" (5 chip `[data-ov-cut]`, bấm lại để bỏ cắt) và hàng "Mở và bóc" (`#btn-ov-door` mở cửa nhĩ phải, bóc lớp `#btn-peel-back` / `#peel-steps` / `#btn-peel-next`, thanh trượt `#ov-cut-slider`, Lớp, Chú giải). Máy tính: nút Mặt cắt/Lớp/Chú giải cũ ẩn ở chế độ này. Điện thoại: một hàng chip cuộn ngang đặt ngay trên bảng trượt (theo `data-sheet`, ẩn ở nấc toàn màn hình), Lớp/Chú giải ở hàng nút phía trên, thanh trượt mặt cắt nằm trong panel (`#ov-cut-slider-m`, `.only-mobile`).
+
+**Chọn cấu trúc**: bấm trên mô hình 3D hoặc trong danh sách nhóm ở panel (`#ov-groups`, `button[data-structure]`) → cấu trúc sáng navy, phần còn lại mờ (D, theo cơ chế làm nổi sẵn có), panel chuyển `#panel-structure`: tiêu đề là câu khẳng định, giải thích ngắn, "Liên quan thủ thuật" (bấm để vào thủ thuật), "Cấu trúc nguy hiểm lân cận". Nhãn nối vào cấu trúc là chú thích trực tiếp, không khung (`#label-layer`): `EPUI.setStageLabels` nhận điểm chiếu từ D và tự xếp nhãn ra lề trái/phải (điện thoại: nhãn của cấu trúc đang chọn nằm phía trên điểm), xếp dọc để không chồng nhau. Đỏ không dùng ở chế độ này.
+
+**Sự kiện mới** (ngoài `ep:cut`, `ep:cut-offset`, `ep:door`, `ep:layer` dùng lại nguyên): `ep:overview {}` (về Tổng quan, D trả cảnh về nguyên vẹn), `ep:select-structure {id}`, `ep:back-to-overview {}`, `ep:peel {step, steps}` (bước bóc lớp, 0 = nguyên vẹn).
+
+**EPUI mới**: `showOverview({kicker?, title?, text?})` · `renderStructures([{name, items:[{id, name}]}], activeId?)` · `showStructure({id, kicker, title, text, related:[{id /*mã thủ thuật*/, name, sub?}], danger?})` · `setStageLabels([{id, text, sub?, px, py, selected?, side?}])` (px, py: toạ độ CSS trong `#viewport`; gọi lại sau mỗi lần camera dừng; truyền `[]` để xoá) · `setCut(preset, offset?)` · `setDoor(open)` · `setPeel({step, steps?, label?})` · `setMode('overview'|'procedure')`. `showEmpty()` nay đồng nghĩa `showOverview()`. `selectProcedureItem(id)` tự chuyển sang chế độ thủ thuật.
+
+Xem thử: `?ui-demo=overview | structure | overview-cut | overview-door` (nội dung giữ chỗ, nhãn dùng toạ độ giả).

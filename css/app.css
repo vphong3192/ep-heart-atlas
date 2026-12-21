@@ -255,6 +255,63 @@ fieldset { border: 0; min-width: 0; }
 
 .only-mobile { display: none; }
 
+
+/* ==========================================================================
+   Chế độ Tổng quan (mặc định khi chưa chọn thủ thuật): công cụ cắt/mở/bóc lớp ở cuối khung 3D,
+   nhãn nối thẳng vào cấu trúc, panel hiện chú giải. #app[data-mode="overview"|"procedure"].
+   ========================================================================== */
+.toc-overview { margin-bottom: var(--sp-5); }
+.app[data-mode="procedure"] .tool-overview,
+.app[data-mode="procedure"] .label-layer { display: none; }
+.app[data-mode="overview"] #toolbar-tools { display: none; }
+
+.label-layer { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.label-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.label-lines line { stroke: var(--ink); stroke-width: 1; }
+.label-lines circle { fill: var(--white); stroke: var(--ink); stroke-width: 1.5; }
+.label-lines line.is-selected { stroke: var(--navy); stroke-width: 1.5; }
+.label-lines circle.is-selected { stroke: var(--navy); stroke-width: 2; }
+.stage-label { position: absolute; max-width: 132px; color: var(--ink); font-size: var(--fs-small); line-height: 1.25; }
+.stage-label small { display: block; font-size: var(--fs-small); font-weight: 400; }
+.stage-label.is-selected { color: var(--navy); font-size: var(--fs-caption); font-weight: 700; }
+.stage-label.is-selected small { color: var(--ink); }
+
+.tool-overview {
+  position: absolute; z-index: 4; left: var(--sp-3); right: var(--sp-3); bottom: var(--sp-3);
+  display: flex; flex-direction: column; gap: var(--sp-2); pointer-events: none;
+}
+.tool-overview > * { pointer-events: auto; }
+.ov-row { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; }
+.ov-lab { flex: none; width: 70px; color: var(--ink); font-size: var(--fs-small); font-weight: 700; line-height: 1.2; }
+.ov-chips { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
+.ov-peel { display: inline-flex; align-items: center; gap: var(--sp-1); }
+.peel-steps { display: inline-flex; gap: 2px; padding: 0 var(--sp-1); }
+.peel-steps i { display: block; width: 26px; height: 6px; background: var(--light); }
+.peel-steps i.on { background: var(--navy); }
+.ov-slider-wrap { flex: 1 1 90px; min-width: 90px; max-width: 160px; }
+.tool-overview .btn:disabled, .tool-overview input:disabled { opacity: .45; cursor: default; }
+/* Popover/chú giải nằm trên thanh Tổng quan hai hàng */
+.app[data-mode="overview"] .popover-layers,
+.app[data-mode="overview"] .legend { bottom: calc(var(--sp-3) + 2 * var(--tap-pc) + 2 * var(--sp-2)); }
+
+/* Panel Tổng quan: danh sách cấu trúc theo nhóm, dạng mục lục (chữ gạch chân, không thẻ/badge) */
+.struct-group { margin-bottom: var(--sp-3); }
+.struct-name { margin: 0 0 2px; color: var(--gray); font-size: var(--fs-small); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.struct-links { display: flex; flex-wrap: wrap; column-gap: var(--sp-3); }
+.struct-link {
+  background: none; border: 0; border-bottom: 2px solid transparent; padding: 6px 0; min-height: var(--tap-pc);
+  color: var(--navy); font-size: var(--fs-caption); text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.struct-link:hover { text-decoration-thickness: 2px; }
+.struct-link[aria-current="true"] { font-weight: 700; text-decoration: none; border-bottom-color: var(--navy); }
+.rel-list { margin: 0 0 var(--sp-4); }
+.rel-link {
+  display: block; width: 100%; padding: var(--sp-2) 0; background: none; border: 0; border-bottom: var(--line) solid var(--light);
+  color: var(--ink); font-size: var(--fs-caption); text-align: left; cursor: pointer; min-height: var(--tap-pc);
+}
+.rel-link b { color: var(--navy); }
+.rel-link:hover b { text-decoration: underline; }
+
 /* ==========================================================================
    Điện thoại (< 900 px): khung 3D toàn màn hình, menu thủ thuật phía trên,
    panel trượt từ dưới lên 3 nấc (thu gọn / nửa / toàn màn hình)
@@ -339,6 +396,27 @@ fieldset { border: 0; min-width: 0; }
   .splash-logo { width: 128px; }
   .splash-sub { font-size: 16px; }
   .about-head { flex-direction: column; }
+
+  /* Tổng quan trên điện thoại: một hàng chip cuộn ngang ngay trên bảng trượt; Lớp/Chú giải ở hàng nút phía trên */
+  .app[data-mode="overview"] #toolbar-tools { display: flex; }
+  .app[data-mode="overview"] #btn-cut { display: none; }
+  .tool-overview {
+    left: 0; right: 0; bottom: calc(var(--sheet-collapsed) + var(--sp-2)); padding: 0 var(--sp-2);
+    flex-direction: row; overflow-x: auto; gap: var(--sp-1); -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    transition: bottom var(--t-sheet) ease;
+  }
+  .tool-overview::-webkit-scrollbar { display: none; }
+  .ov-row, .ov-chips { display: contents; }
+  .ov-lab { display: none; }
+  .tool-overview .btn { flex: none; }
+  .ov-peel { flex: none; }
+  .app[data-mode="overview"][data-sheet="half"] .tool-overview { bottom: calc(var(--sheet-half) + var(--sp-2)); }
+  .app[data-mode="overview"][data-sheet="full"] .tool-overview { display: none; }
+  .app[data-mode="overview"] .popover-layers, .app[data-mode="overview"] .legend { bottom: auto; }
+  #ov-cut-slider-m-wrap { display: block; }
+  .struct-link { min-height: var(--tap); display: inline-flex; align-items: center; }
+  .rel-link { min-height: var(--tap); }
+  .stage-label { max-width: 112px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
