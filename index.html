@@ -15,8 +15,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="EP Heart Atlas">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/tokens.css?v=20261221b">
+  <link rel="stylesheet" href="css/app.css?v=20261221b">
   <!-- Luồng D: Three.js đóng gói sẵn trong js/vendor (không bước build, chạy offline) -->
   <script type="importmap">
   { "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
@@ -39,23 +39,27 @@
     <span class="brand-mark" aria-hidden="true"></span>
     <p class="splash-sub">Giải phẫu tim ứng dụng cho thủ thuật triệt đốt, dành cho fellow điện sinh lý</p>
     <nav class="home-menu" aria-label="Menu chính">
-      <ul class="home-list">
-        <li><button id="home-overview" class="home-item" type="button">
+      <button id="btn-home-menu" class="btn btn-primary btn-lg home-menu-btn" type="button"
+              aria-expanded="false" aria-controls="home-list" aria-haspopup="true">
+        <span class="burger" aria-hidden="true"></span><span>Menu</span>
+      </button>
+      <ul id="home-list" class="home-list" role="menu" hidden>
+        <li role="none"><button id="home-overview" class="home-item" type="button" role="menuitem">
+          <span class="home-num" aria-hidden="true">1</span>
           <span class="home-text"><span class="home-name">Mô hình tim chung</span>
-          <span class="home-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span>
-          <span class="home-go" aria-hidden="true">›</span></button></li>
-        <li><button id="home-procedures" class="home-item" type="button">
+          <span class="home-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
+        <li role="none"><button id="home-procedures" class="home-item" type="button" role="menuitem">
+          <span class="home-num" aria-hidden="true">2</span>
           <span class="home-text"><span class="home-name">Thủ thuật triệt đốt</span>
-          <span class="home-sub">AVNRT, cuồng nhĩ CTI, rung nhĩ, đường phụ, PVC: góc chiếu và vị trí đốt</span></span>
-          <span class="home-go" aria-hidden="true">›</span></button></li>
-        <li><button id="home-refs" class="home-item" type="button">
+          <span class="home-sub">AVNRT, cuồng nhĩ CTI, rung nhĩ, đường phụ, PVC</span></span></button></li>
+        <li role="none"><button id="home-refs" class="home-item" type="button" role="menuitem">
+          <span class="home-num" aria-hidden="true">3</span>
           <span class="home-text"><span class="home-name">Tài liệu tham khảo</span>
-          <span class="home-sub">Danh sách bài báo và sách dùng trong nội dung</span></span>
-          <span class="home-go" aria-hidden="true">›</span></button></li>
-        <li><button id="home-about" class="home-item" type="button">
+          <span class="home-sub">Danh sách bài báo và sách dùng trong nội dung</span></span></button></li>
+        <li role="none"><button id="home-about" class="home-item" type="button" role="menuitem">
+          <span class="home-num" aria-hidden="true">4</span>
           <span class="home-text"><span class="home-name">Thông tin app</span>
-          <span class="home-sub">Tác giả, nguồn hình Atlas, lưu ý sử dụng</span></span>
-          <span class="home-go" aria-hidden="true">›</span></button></li>
+          <span class="home-sub">Tác giả, nguồn hình Atlas, lưu ý sử dụng</span></span></button></li>
       </ul>
     </nav>
     <p class="splash-note">Mô hình tim là minh họa giản lược, đúng quan hệ không gian giữa các cấu trúc, không thay thế hướng dẫn lâm sàng.</p>
@@ -406,15 +410,21 @@
   $('#btn-refs').addEventListener('click', openRefs);
 
   /* Menu chính (màn hình mở đầu) và nút về trang chính */
-  $('#home-overview').addEventListener('click', function () { startApp(); EPUI.showOverview(); emit('overview'); });
+  $('#home-overview').addEventListener('click', function () { setHomeMenu(false); startApp(); EPUI.showOverview(); emit('overview'); });
   $('#home-procedures').addEventListener('click', function () {
-    startApp();
+    setHomeMenu(false); startApp();
     if (!mqDesktop.matches) setTimeout(function () { setMenu(true); }, 0); else { var f = $('#procedure-list [data-procedure]'); if (f) f.focus(); }
   });
-  $('#home-refs').addEventListener('click', openRefs);
-  $('#home-about').addEventListener('click', openAbout);
+  $('#home-refs').addEventListener('click', function () { setHomeMenu(false); openRefs(); });
+  $('#home-about').addEventListener('click', function () { setHomeMenu(false); openAbout(); });
+  /* Nút Menu duy nhất ở màn hình mở đầu: bấm mới thả danh sách 4 mục; Esc, bấm ra ngoài hoặc chọn mục thì đóng */
+  var homeBtn = $('#btn-home-menu'), homeList = $('#home-list');
+  function setHomeMenu(open) { homeList.hidden = !open; homeBtn.setAttribute('aria-expanded', String(open)); }
+  homeBtn.addEventListener('click', function () { setHomeMenu(homeList.hidden); if (!homeList.hidden) $('.home-item', homeList).focus(); });
+  document.addEventListener('click', function (e) { if (!homeList.hidden && !e.target.closest('.home-menu')) setHomeMenu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !homeList.hidden) { setHomeMenu(false); homeBtn.focus(); } });
   $('#btn-home').addEventListener('click', function () {
-    app.hidden = true; splash.hidden = false; document.body.classList.remove('in-app'); setMenu(false);
+    app.hidden = true; splash.hidden = false; document.body.classList.remove('in-app'); setMenu(false); setHomeMenu(false);
     emit('home');
   });
   if (params.get('preview') === '1') $('#preview-flag').hidden = false;
