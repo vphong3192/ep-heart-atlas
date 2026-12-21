@@ -76,3 +76,15 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Crux of the heart | vùng gặp nhau của bốn buồng tim (crux); không phải một điểm giao duy nhất | chủ dự án duyệt 2026-12-20; theo Shivkumar 2025 |
 | Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | chủ dự án duyệt 2026-12-20 |
 | Anteroseptal (AP) | trước vách (Atlas gọi là vùng cạnh vách phía trên, superior paraseptal) | |
+| Left fibrous trigone | trụ sợi trái | chủ dự án duyệt 2026-12-21 (chú thích Atlas) |
+| Supraventricular crest | mào trên thất | chủ dự án duyệt 2026-12-21 |
+| Septomarginal trabeculation | bè vách–bờ | chủ dự án duyệt 2026-12-21 |
+| Moderator band | dải điều hoà | chủ dự án duyệt 2026-12-21 |
+| Intermediate accessory papillary muscle | cơ nhú phụ trung gian | chủ dự án duyệt 2026-12-21 |
+| Subpulmonary infundibulum | phễu dưới van ĐM phổi | chủ dự án duyệt 2026-12-21 |
+| Unprotected area (sau gốc ĐM chủ) | vùng không được bảo vệ | chủ dự án duyệt 2026-12-21 |
+| Ventriculoarterial junction | chỗ nối thất–động mạch | chủ dự án duyệt 2026-12-21 |
+| Semilunar hinge line | đường bám bán nguyệt | chủ dự án duyệt 2026-12-21 |
+| Precaval bundle | bó trước TM chủ | chủ dự án duyệt 2026-12-21 |
+| Inferior / anterior mitral line | đường eo van hai lá dưới / trước | chủ dự án duyệt 2026-12-21 |
+| Left ventricular ostium | lỗ thất trái | chủ dự án duyệt 2026-12-21 |
