@@ -205,3 +205,10 @@
 | Điện thoại | outflow_pvc | site_ovt_left_bundle: marker trong khung hình, không bị che | đạt |  |
 | Điện thoại | outflow_pvc | site_ovt_left_bundle: 11 hình Atlas + 0 hình khác tải được, có dòng nguồn | đạt | 11 hình |
 | Điện thoại | - | console không lỗi/cảnh báo của app | đạt |  |
+
+## Chạy lại trên main (2026-12-20, sau PR #22, commit 7ac2d43)
+- Môi trường: `main` nguyên bản (không gộp nhánh thử), `manifest.json` gồm cả 5 mã, `models/heart.glb`, server tĩnh `python3 -m http.server 8765`.
+- `node tests/e2e-all.mjs`: **188/188 đạt** (182 mục của bản v1 + 6 mục do `ap` thêm vị trí và hình ngoài Atlas khi gộp vào `main`), máy tính 1440×900 và điện thoại 390×844, cả 5 thủ thuật, mọi vị trí. Không mục nào hỏng.
+- `node tests/smoke.mjs`: 50/50 (GLB); `MODEL=proc node tests/smoke.mjs`: 50/50 (tim tạm).
+- Mở `index.html?splash=0` không có `?preview=1`: cả 5 thủ thuật hiện trong danh sách (máy tính và điện thoại). Console điện thoại sạch; trên máy tính chỉ có thông báo hiệu năng của trình điều khiển WebGL phần mềm (`GPU stall due to ReadPixels`) khi chạy headless, không phải lỗi của app.
+- Server tĩnh không ghi 404 nào trong lượt chạy.

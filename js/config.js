@@ -46,7 +46,10 @@ export const CUTS = {
   'four-chamber': { n: new THREE.Vector3(-0.16, -0.78, -0.57).normalize(), p: new THREE.Vector3(-0.55, -0.6, -0.2), range: 7, label: 'Bốn buồng' },
   'short-axis':   { n: new THREE.Vector3(0.505, -0.778, 0.375).normalize(), p: new THREE.Vector3(2.4, -1.9, 0.2), range: 8, label: 'Trục ngắn' },
   'transseptal':  { n: new THREE.Vector3(0.75, 0.0, -0.66).normalize(), p: new THREE.Vector3(-1.7, 0.8, -1.6), range: 7, label: 'Qua vách liên nhĩ' },
-  'cti':          { n: new THREE.Vector3(1, 0, 0), p: new THREE.Vector3(-3.1, 0, 0), range: 6, label: 'Dọc qua CTI' }
+  'cti':          { n: new THREE.Vector3(1, 0, 0), p: new THREE.Vector3(-3.1, 0, 0), range: 6, label: 'Dọc qua CTI' },
+  /* Ngang qua các xoang Valsalva, nhìn từ trên xuống: thấy trọn ba xoang ĐM chủ, RVOT, xoang ĐM phổi, AMC cùng một mặt phẳng.
+     snap: khi chọn một vị trí triệt đốt, mặt phẳng tự dịch để đi qua vị trí đó (marker nằm trên mặt cắt, không lơ lửng, không chìm). */
+  'aortic-root':  { n: new THREE.Vector3(0, -0.94, -0.33).normalize(), p: new THREE.Vector3(0, 1.55, 0.4), range: 5, label: 'Ngang gốc ĐM chủ', snap: true }
 };
 
 /* Cấu trúc lân cận ngoài tim: ẩn mặc định, chỉ hiện khi thủ thuật đang chọn cần cảnh báo (hoặc người dùng bật ở Lớp) */
@@ -64,6 +67,24 @@ export const DANGER_BY_PROC = {
   pvc_amc:     ['lcx'],
   pvc_lv_summit: ['left_main', 'lad', 'lcx'],
   pvc_left_fascicular: ['his_bundle', 'av_node']
+};
+
+/* Chế độ làm nổi khi chọn thủ thuật (chủ dự án yêu cầu 2026-12-21): cấu trúc liên quan + vị trí triệt đốt nổi (navy), mọi cấu trúc khác mờ
+   (THEME.dim.opacity); FOCUS_DIM_CUT: sàn độ mờ khi đang có mặt cắt để vẫn đọc được mặt cắt (cao hơn thì ít mờ hơn). */
+export const FOCUS_DIM_CUT = 0.4;
+
+/* Nhãn ở khung nhìn ban đầu của thủ thuật (chưa chọn vị trí): chú thích cấu trúc đốt/tiếp cận, theo thứ tự ưu tiên
+   (điện thoại chỉ hiện vài nhãn đầu). Chọn một vị trí thì nhãn chuyển sang cấu trúc nguy hiểm lân cận. */
+export const TARGET_LABELS = {
+  avnrt:        ['koch_triangle', 'cs_ostium', 'tricuspid_annulus', 'his_bundle'],
+  cti_flutter:  ['cti', 'ivc', 'tricuspid_annulus', 'eustachian_ridge'],
+  af:           ['lspv', 'lipv', 'rspv', 'ripv', 'left_atrium', 'laa'],
+  ap:           ['mitral_annulus', 'tricuspid_annulus', 'cs_ostium', 'his_bundle'],
+  pvc_rvot:     ['rvot', 'pulmonic_annulus', 'aortic_root'],
+  pvc_aortic_root: ['aortic_cusp_left', 'aortic_cusp_right', 'aortic_cusp_non', 'aortic_root'],
+  pvc_amc:      ['aortomitral_continuity', 'aortic_root', 'mitral_annulus'],
+  pvc_lv_summit: ['lv_summit', 'great_cardiac_vein', 'aortic_root'],
+  pvc_left_fascicular: ['left_bundle_branch', 'his_bundle']
 };
 
 /* Ánh sáng và độ bóng khớp bản mẫu chủ dự án đã duyệt (luồng E, models/preview). Chỉ là cường độ/độ nhám, không có màu:
