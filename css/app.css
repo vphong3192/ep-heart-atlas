@@ -75,7 +75,7 @@ fieldset { border: 0; min-width: 0; }
   text-align: center; background: var(--white);
 }
 .splash-inner { max-width: 620px; display: flex; flex-direction: column; align-items: center; }
-.splash-logo { width: 132px; height: auto; margin-bottom: var(--sp-5); }
+.splash-logo { width: 168px; height: auto; margin-bottom: var(--sp-5); }
 .splash-title {
   margin: 0; color: var(--navy); font-size: var(--fs-h1); line-height: 1.15;
   font-weight: 700; letter-spacing: .02em; text-transform: uppercase;
@@ -249,7 +249,7 @@ fieldset { border: 0; min-width: 0; }
 .about::backdrop { background: color-mix(in srgb, var(--ink) 45%, transparent); }
 .about-inner { margin: 0; padding: var(--sp-5); }
 .about-head { display: flex; gap: var(--sp-4); align-items: flex-start; }
-.about-logo { width: 76px; height: auto; flex: none; }
+.about-logo { width: 88px; height: auto; flex: none; }
 .about-head .panel-title { font-size: 20px; }
 .about-actions { margin-top: var(--sp-5); }
 
@@ -336,7 +336,7 @@ fieldset { border: 0; min-width: 0; }
   .panel-title::before { margin-bottom: var(--sp-2); }
 
   .atlas-source a { display: flex; align-items: center; min-height: var(--tap); }
-  .splash-logo { width: 104px; }
+  .splash-logo { width: 128px; }
   .splash-sub { font-size: 16px; }
   .about-head { flex-direction: column; }
 }

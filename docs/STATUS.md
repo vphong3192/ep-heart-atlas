@@ -15,7 +15,7 @@ Cập nhật lần cuối: 2026-12-20 (luồng D thêm mục D; mục F do luồ
 ## Luồng F – giao diện
 | Hạng mục | Trạng thái |
 |---|---|
-| `assets/brand/logo_khoa.png` | xong (chỉ logo Khoa, theo yêu cầu chủ dự án) |
+| `assets/brand/logo_app.png` + bộ icon + `manifest.webmanifest` | xong (logo app mới thay logo Khoa, 2026-12-21; `logo_khoa.png` còn trong repo nhưng không dùng) |
 | `css/tokens.css`, `css/app.css` | xong, chủ dự án duyệt sơ bộ 2026-12-20 (chưa merge) |
 | `js/theme.js` | xong (màu 3D theo tên mesh) |
 | `index.html` (màn hình mở đầu, thanh thủ thuật, khung 3D, thanh công cụ, panel, Giới thiệu) | xong |
