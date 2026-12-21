@@ -204,7 +204,7 @@ function createModel(stage, built) {
       k.root.visible = activeSites.has(n) && !(sites[n].userData.hidden);
       k.ball.scale.setScalar(r); k.ghost.scale.setScalar(r * (sel ? 1.0 : 0.85)); k.hit.scale.setScalar(Math.max(r * 1.8, 0.85 / (k.root.getWorldScale(wscale).x || 1)));
       k.mat.color.setHex(spec.color); k.mat.emissive.setHex(spec.emissive); k.mat.emissiveIntensity = spec.emissiveIntensity;
-      k.ghostMat.color.setHex(spec.color); k.ghostMat.opacity = sel ? 0.4 : 0.16;
+      k.ghostMat.color.setHex(spec.ghost != null ? spec.ghost : spec.color); k.ghostMat.opacity = sel ? 0.4 : 0.3;
       /* Viền trắng quanh vị trí đang chọn (THEME.site.selected.halo) */
       k.halo.visible = spec.halo != null;
       if (k.halo.visible) { k.haloMat.color.setHex(spec.halo); k.halo.scale.setScalar(r * (spec.haloScale || 1.45)); }
