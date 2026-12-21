@@ -8,7 +8,8 @@ Xem nhanh giao diện với dữ liệu giữ chỗ: chạy server tĩnh rồi m
 ## 1. Nguyên tắc
 
 - Nhận diện HMU tối giản + assertion–evidence (Alley): nền trắng, không gradient, không hoạ tiết, không bóng đổ, không kính mờ, bo góc ≤ 6 px, căn trái (chỉ màn hình mở đầu căn giữa).
-- **Logo: chỉ dùng logo Khoa** (`assets/brand/logo_khoa.png`), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Không dùng logo Bệnh viện (đây là dự án riêng của Khoa, theo yêu cầu của chủ dự án; điều chỉnh so với mục 6 của project instructions).
+- **Logo: dùng logo app** (`assets/brand/logo_app.png`: tim + điện tâm đồ + ống thông, do chủ dự án cung cấp 2026-12-21), chỉ ở màn hình mở đầu và hộp "Giới thiệu". Tên Khoa/Bệnh viện giữ dạng chữ. Không dùng logo Bệnh viện (dự án riêng của Khoa); `logo_khoa.png` không còn được tham chiếu.
+- **Icon cài ra màn hình chính**: `manifest.webmanifest` (standalone, theme navy, nền trắng, đường dẫn tương đối cho GitHub Pages), `assets/brand/` gồm `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` (180), `icon-192/512.png`, `icon-maskable-192/512.png` (logo thu về ~58% để nằm trong vùng an toàn).
 - Màu **chỉ** lấy từ `css/tokens.css`. Màu vật liệu 3D **chỉ** lấy từ `js/theme.js`.
 - Ngoại lệ có chủ đích (chủ dự án chọn bảng màu **lai** cho tim 3D, 2026-12-20): giải phẫu 3D tô màu như mô hình giảng dạy (động mạch đỏ gạch trầm, tĩnh mạch xanh, cơ tim hồng). Điều này thay cho "3D tông trung tính nhạt" ở mục 6 ban đầu. Giao diện 2D (HTML) không đổi.
 - Đỏ (`--red`): dải thương hiệu, vạch đỏ ngắn trên tiêu đề panel, và **một** điểm nhấn mỗi màn hình (vị trí triệt đốt đang chọn trên 3D). Không dùng đỏ cho nút, cảnh báo hay trạng thái khác.
@@ -54,7 +55,7 @@ Thanh trái 288 px dạng mục lục sách (số thứ tự, tên đậm, mô t
 - Kéo xoay mặt cắt tự do **không** có trên điện thoại (`.only-desktop`).
 
 ## 4. Màn hình mở đầu (`#splash`)
-Căn giữa, theo slide tiêu đề: logo Khoa (nhỏ) → **EP HEART ATLAS 3D** (viết hoa, navy, đậm) → vạch đỏ ngắn → câu mô tả → tên Khoa/Bệnh viện (chữ xám, không logo) → nút **Bắt đầu** (navy) → ghi chú "mô hình minh họa giản lược" → liên kết Giới thiệu. Dải xanh + đỏ ở chân màn hình. Bỏ qua bằng `?splash=0` (dùng khi phát triển).
+Căn giữa, theo slide tiêu đề: logo app (nhỏ) → **EP HEART ATLAS 3D** (viết hoa, navy, đậm) → vạch đỏ ngắn → câu mô tả → tên Khoa/Bệnh viện (chữ xám, không logo) → nút **Bắt đầu** (navy) → ghi chú "mô hình minh họa giản lược" → liên kết Giới thiệu. Dải xanh + đỏ ở chân màn hình. Bỏ qua bằng `?splash=0` (dùng khi phát triển).
 
 ## 5. Thành phần và trạng thái
 
