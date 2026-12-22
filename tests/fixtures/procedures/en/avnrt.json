@@ -1,0 +1,23 @@
+{
+ "_note": "Bản phủ tiếng Anh thử cho tests/i18n-e2e.mjs. Không phải nội dung thật.",
+ "id": "avnrt",
+ "status": "approved",
+ "name": "AVNRT (TEST EN)",
+ "overview": "[D TEST, not clinical content] English overview placeholder.",
+ "sites": [
+  {
+   "marker": "site_avnrt_slow",
+   "title": "[D TEST, not clinical content] English site title placeholder",
+   "anatomy": "[D TEST, not clinical content] English anatomy placeholder.",
+   "tips": [
+    {
+     "text": "[D TEST, not clinical content] English tip placeholder."
+    }
+   ],
+   "pitfalls": [
+    "[D TEST, not clinical content] English pitfall placeholder."
+   ],
+   "name": "[D TEST] English site name placeholder"
+  }
+ ]
+}

@@ -8,7 +8,7 @@ import { THEME, specFor, roleOf, siteSpec, DANGER_LABELS, hex } from './theme.js
 import { buildHeart, HEART_CENTER } from './heart-proc.js';
 import { MODEL_URL, MARKER_SCALE, MODEL_SIZE, NEIGHBOURS, DANGER_BY_PROC, LOOK, CUTS, FOCUS_DIM_CUT } from './config.js';
 import { viewCentre, deriveCuts } from './anchors.js';
-import { labelOf } from './labels-vi.js';
+import { labelOf, dangerLabel } from './labels-vi.js';
 
 const roleFor = roleOf;
 
@@ -16,7 +16,8 @@ const roleFor = roleOf;
 const OPEN_ROLES = new Set(['landmark', 'valve', 'septum']);
 
 /* Nhãn 3D cho cấu trúc nguy hiểm: [mesh, vị trí neo (hoặc hàm), nhãn] */
-const LABEL_TEXT = (n) => DANGER_LABELS[n] || labelOf(n);
+const LABEL_TEXT = (n) => dangerLabel(n, DANGER_LABELS);
+const T = (vi) => (window.EPI18N ? window.EPI18N.t(vi) : vi);
 
 const specOf = (name, state) => specFor(name, state);
 
@@ -44,7 +45,8 @@ function outlineMaterial() {
   });
 }
 
-function labelSprite(text, fontFamily) {
+/* Vẽ chữ nhãn ra canvas → texture. Tách riêng để đổi ngôn ngữ chỉ cần vẽ lại texture (model.relabel) */
+function labelTexture(text, fontFamily) {
   const t = THEME.danger.label, scale = 3;
   const c = document.createElement('canvas'), g = c.getContext('2d');
   const font = `700 ${14 * scale}px ${fontFamily}`;
@@ -56,8 +58,13 @@ function labelSprite(text, fontFamily) {
   g.strokeStyle = hex(t.border); g.lineWidth = 2 * scale; g.strokeRect(scale, scale, w - 2 * scale, h - 2 * scale);
   g.fillStyle = hex(t.text); g.fillText(text, 7 * scale, h / 2 + scale / 2);
   const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
+  return { tex, aspect: w / h };
+}
+/* textFn: hàm trả chữ nhãn theo ngôn ngữ hiện tại (gọi lại khi đổi ngôn ngữ) */
+function labelSprite(textFn, fontFamily) {
+  const { tex, aspect } = labelTexture(textFn(), fontFamily);
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false, depthWrite: false, transparent: true }));
-  s.userData.aspect = w / h; s.scale.set(0.45 * w / h, 0.45, 1); s.renderOrder = 990;   /* nhãn luôn nổi trên cùng: chỉ hiện cho cấu trúc của thủ thuật đang chọn */
+  s.userData.aspect = aspect; s.userData.textFn = textFn; s.scale.set(0.45 * aspect, 0.45, 1); s.renderOrder = 990;   /* nhãn luôn nổi trên cùng: chỉ hiện cho cấu trúc của thủ thuật đang chọn */
   return s;
 }
 
@@ -153,28 +160,28 @@ function createModel(stage, built) {
   }
 
   /* Nhãn cho cấu trúc nguy hiểm */
-  const addLabel = (mesh, text, pos) => {
-    const s = labelSprite(text, font); s.position.copy(pos); s.userData.mesh = mesh; s.name = 'label_' + mesh;
+  const addLabel = (mesh, textFn, pos) => {
+    const s = labelSprite(textFn, font); s.position.copy(pos); s.userData.mesh = mesh; s.name = 'label_' + mesh;
     group.add(s); labels.push(s);
   };
   const centre = (n) => new THREE.Box3().setFromObject(meshes[n]).getCenter(new THREE.Vector3());
   const topOf = (n, up = 0.9) => { const b = new THREE.Box3().setFromObject(meshes[n]); return new THREE.Vector3((b.min.x + b.max.x) / 2, b.max.y + up, (b.min.z + b.max.z) / 2); };
-  if (meshes.av_node) addLabel('av_node', LABEL_TEXT('av_node'), centre('av_node').add(new THREE.Vector3(-0.9, 1.5, 1.4)));
-  if (meshes.his_bundle) addLabel('his_bundle', LABEL_TEXT('his_bundle'), centre('his_bundle').add(new THREE.Vector3(1.6, -1.5, 1.5)));
+  if (meshes.av_node) addLabel('av_node', () => LABEL_TEXT('av_node'), centre('av_node').add(new THREE.Vector3(-0.9, 1.5, 1.4)));
+  if (meshes.his_bundle) addLabel('his_bundle', () => LABEL_TEXT('his_bundle'), centre('his_bundle').add(new THREE.Vector3(1.6, -1.5, 1.5)));
   /* Nhãn thực quản đặt ngang trên nhĩ trái (không đè lên nhĩ trái khi nhìn từ phía sau) */
   if (meshes.esophagus) {
     const e = centre('esophagus'), laTop = meshes.left_atrium ? new THREE.Box3().setFromObject(meshes.left_atrium).max.y : e.y;
-    addLabel('esophagus', LABEL_TEXT('esophagus'), new THREE.Vector3(e.x, laTop + 1.6, e.z - 0.6));
+    addLabel('esophagus', () => LABEL_TEXT('esophagus'), new THREE.Vector3(e.x, laTop + 1.6, e.z - 0.6));
   }
   if (meshes.phrenic_nerve) {
     const b = new THREE.Box3().setFromObject(meshes.phrenic_nerve), cz = (b.min.z + b.max.z) / 2, yy = b.min.y + (b.max.y - b.min.y) * 0.8;
-    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (P)', new THREE.Vector3(b.min.x - 1.0, yy, cz));
-    addLabel('phrenic_nerve', LABEL_TEXT('phrenic_nerve') + ' (T)', new THREE.Vector3(b.max.x + 1.0, yy - 1.2, cz));
+    addLabel('phrenic_nerve', () => LABEL_TEXT('phrenic_nerve') + ' ' + T('(P)'), new THREE.Vector3(b.min.x - 1.0, yy, cz));
+    addLabel('phrenic_nerve', () => LABEL_TEXT('phrenic_nerve') + ' ' + T('(T)'), new THREE.Vector3(b.max.x + 1.0, yy - 1.2, cz));
   }
   for (const n of ['rca', 'lad', 'lcx', 'left_main']) if (meshes[n]) {
     const mid = meshes[n].geometry.attributes.position; const i = Math.floor(mid.count / 2);
     const p = new THREE.Vector3().fromBufferAttribute(mid, i).add(new THREE.Vector3(0, 0.7, 0.9));
-    addLabel(n, LABEL_TEXT(n), p);
+    addLabel(n, () => LABEL_TEXT(n), p);
   }
 
   /* Marker vị trí triệt đốt */
@@ -278,12 +285,20 @@ function createModel(stage, built) {
       if (list) {
         targetSet = new Set(list.filter((n) => meshes[n]));
         for (const n of targetSet) if (!labels.some((l) => l.userData.mesh === n)) {
-          const sp = labelSprite(LABEL_TEXT(n), font); sp.position.copy(centre(n)); sp.userData.mesh = n; sp.userData.targetOnly = true; sp.name = 'label_' + n;
+          const sp = labelSprite(() => LABEL_TEXT(n), font); sp.position.copy(centre(n)); sp.userData.mesh = n; sp.userData.targetOnly = true; sp.name = 'label_' + n;
           group.add(sp); labels.push(sp); lastK = 0;
         }
         labels.forEach((l) => { l.userData.rank = [...targetSet].indexOf(l.userData.mesh); });
       }
       paintAll();
+    },
+    /** Vẽ lại chữ mọi nhãn 3D theo ngôn ngữ hiện tại (gọi khi đổi ngôn ngữ) */
+    relabel() {
+      for (const l of labels) {
+        const { tex, aspect } = labelTexture(l.userData.textFn(), font);
+        l.material.map.dispose(); l.material.map = tex; l.material.needsUpdate = true; l.userData.aspect = aspect;
+      }
+      lastK = 0; stage.requestRender();
     },
     /** Làm nổi (navy) danh sách cấu trúc; phần còn lại làm mờ. null: bỏ nhấn mạnh. */
     setHighlight(list) {

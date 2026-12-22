@@ -224,6 +224,17 @@ Xử lý yêu cầu D/F ở mục "Luồng B – dịch rút gọn chú thích A
 ## Luồng F – ghi chú bản dịch rút gọn trong hộp Thông tin app (2026-12-21, nhánh xếp chồng PR #38)
 Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`". Hộp Thông tin app, mục "Hình giải phẫu thật", thêm ngay sau câu "Hình được hiển thị nguyên vẹn…": "Chú thích dưới mỗi hình là bản dịch rút gọn của dự án (đã được tác giả cho phép), không phải bản dịch nguyên văn; chú thích gốc tiếng Anh có trong sách." [CẦN DUYỆT câu chữ]. Cụm "đã được tác giả cho phép" của câu mẫu đã được giữ: anh P xác nhận (2026-12-21) đã xin phép cả việc dịch, với yêu cầu dịch rút gọn cho dễ hiểu với fellow mới. Khi B chuyển `caption_vi_status` sang `approved`, câu này đã sẵn sàng.
 
+## Luồng D – song ngữ Việt/Anh (2026-12-22)
+| Hạng mục | Trạng thái |
+|---|---|
+| Nút **VI \| EN** góc trên trái màn hình chính (`#lang-vi`, `#lang-en`, `.lang-toggle` trong `css/app.css`); mặc định tiếng Việt; nhớ lựa chọn (`localStorage` `ep-lang`); `?lang=en\|vi` | xong |
+| Chữ giao diện (HTML tĩnh, panel, thanh công cụ, menu, Thông tin app, Tài liệu, thông báo lỗi), tên thủ thuật/cấu trúc/bước bóc lớp, tên cấu trúc 3D, nhãn nguy hiểm | xong: `js/i18n.js`, `js/i18n-en.js`, `js/labels-en.js`; khóa dịch là chuỗi tiếng Việt, thiếu thì hiện tiếng Việt |
+| Chú thích hình Atlas: tiếng Anh = chú thích gốc nguyên văn (`caption_full`), nguồn "Figure x, p. y"; tiếng Việt như cũ | xong |
+| Nội dung chuyên môn bản Anh: file phủ `content/procedures/en/<id>.json`, `content/en/structures.json`, khai báo trong `manifest.json` → `"en"`; chưa có file nào thật (chờ luồng B), ghép theo `marker`/`id`/thứ tự, thiếu thì hiện tiếng Việt, `draft` chỉ hiện `?preview=1` | cơ chế xong, đã thử bằng fixture; quy ước ở `docs/i18n.md`, kiểm tra bằng `python3 -I content/tools/validate_en.py` |
+| Kiểm thử | `node tests/check-i18n.mjs` (độ phủ), `node tests/i18n-e2e.mjs` (51/51, máy tính + điện thoại), `tests/smoke.mjs` tiếng Việt 107/107 |
+
+**Yêu cầu cho luồng B**: dịch nội dung theo `docs/i18n.md` mục 2 (bản phủ, mỗi thủ thuật một PR riêng như thường lệ). **Việc dành cho F (đã sửa tại D theo đề nghị của điều phối)**: thêm `.lang-toggle` vào `css/app.css`, bọc chữ legend/Thông tin app bằng `<span data-i18n>`, thêm `data-i18n`/`data-i18n-attr` khắp `index.html`, đổi link CSS sang `?v=20261222a`.
+
 ## Luồng D – đếm lượt truy cập bằng GoatCounter (2026-12-22, chờ chủ dự án duyệt)
 - Trang thống kê: https://thitavipho.goatcounter.com/ (mã `thitavipho`). Mã nằm ở `js/analytics.js` (hằng `ENDPOINT`); nạp tách rời từ `js/app.js` bằng `import()` nên bị chặn/mất mạng thì app vẫn chạy, không lỗi.
 - Lượt xem trang: đếm tự động khi nạp (đường dẫn không kèm chuỗi truy vấn). Sự kiện (mỗi mục một lần cho mỗi lượt mở trang): `tong-quan`, `thu-thuat/<id>`, `vi-tri/<marker>`, `cau-truc/<id>`. Trong GoatCounter cần tick "Events" ở các dòng này nếu hiện lẫn với trang (nhóm Event nằm ở mục riêng của bảng thống kê).

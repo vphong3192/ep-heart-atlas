@@ -1,0 +1,12 @@
+{
+ "_note": "Bản phủ tiếng Anh DRAFT: chỉ dùng khi ?preview=1",
+ "id": "cti_flutter",
+ "status": "draft",
+ "name": "CTI flutter (TEST EN, draft)",
+ "sites": [
+  {
+   "marker": "site_flutter_cti",
+   "title": "[D TEST] English draft title"
+  }
+ ]
+}
