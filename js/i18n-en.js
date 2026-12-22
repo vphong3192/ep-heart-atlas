@@ -132,6 +132,9 @@ EPI18N.add('en', {
   'Hình và chú thích giải phẫu thật được trích từ Tung R, Mori S, Shivkumar K.': 'The real anatomic figures and captions are taken from Tung R, Mori S, Shivkumar K.',
   'Cardiotext Publishing; 2024, dùng với sự cho phép cho mục đích giáo dục. Hình được hiển thị nguyên vẹn, không cắt và không vẽ thêm lên ảnh. Chú thích dưới mỗi hình là bản dịch rút gọn của dự án (đã được tác giả cho phép), không phải bản dịch nguyên văn; chú thích gốc tiếng Anh có trong sách.':
     'Cardiotext Publishing; 2024, used with permission for educational purposes. Figures are shown intact, without cropping or anything drawn over them. In English mode the caption under each figure is the original caption from the book; in Vietnamese mode it is the project\'s shortened Vietnamese translation (permitted by the authors), not a literal translation.',
+  'Thống kê truy cập': 'Usage statistics',
+  'App đếm số lượt truy cập và các thủ thuật, vị trí, cấu trúc được mở, để biết nội dung nào được dùng nhiều. Dùng GoatCounter: không cookie, không theo dõi cá nhân.':
+    'The app counts visits and which procedures, sites and structures are opened, to see which content is used most. It uses GoatCounter: no cookies, no tracking of individuals.',
   'Lưu ý sử dụng': 'Notes on use',
   'Nội dung dùng cho đào tạo, không thay thế guideline hay đánh giá lâm sàng từng người bệnh. Nội dung chưa được duyệt hiển thị ở chế độ bản nháp chỉ khi bật xem trước.':
     'The content is for training. It does not replace guidelines or the clinical assessment of an individual patient. Content that has not been reviewed is shown as a draft only when preview is switched on.',

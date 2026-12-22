@@ -121,6 +121,21 @@ for (const dev of [
   await ctx.close();
 }
 
+/* Hình ngoài Atlas (extra_figures): bản phủ en ghi đè note và credit; link https trong credit vẫn tách ra */
+{
+  const { ctx, page, errs } = await open({ viewport: { width: 1440, height: 900 } }, `${base}/index.html?lang=en&splash=0&model=${MODEL}`);
+  const r = await page.evaluate(async () => {
+    const m = await import('/js/content.js');
+    const base = { id: 'x', sites: [{ marker: 'm1', extra_figures: [{ id: 'f1', file: 'content/figures/a.jpg', credit: 'Nguồn: Amara-Yad Project. https://example.org/a', note_vi: 'Ghi chú Việt' }] }] };
+    const ov = { sites: [{ marker: 'm1', extra_figures: [{ id: 'f1', note: 'English note', credit: 'Source: Amara-Yad Project. https://example.org/a' }] }] };
+    const keep = m.extraFiguresFor(m.mergeProcedure(base, {}).sites[0].extra_figures)[0];
+    const en = m.extraFiguresFor(m.mergeProcedure(base, ov).sites[0].extra_figures)[0];
+    return { keep: [keep.source, keep.note], en: [en.source, en.note, en.link] };
+  });
+  ok('extra_figures: bản phủ en ghi đè credit + note, giữ link; không có bản phủ thì giữ tiếng Việt', r.en[0] === 'Source: Amara-Yad Project.' && r.en[1] === 'English note' && r.en[2] === 'https://example.org/a' && r.keep[0] === 'Nguồn: Amara-Yad Project.' && r.keep[1] === 'Ghi chú Việt', JSON.stringify(r));
+  ok('extra_figures: console sạch', errs.length === 0, errs.join(' ; '));
+  await ctx.close();
+}
 /* ?lang=en mở thẳng; nội dung thật chưa có bản Anh → tiếng Việt, giao diện vẫn tiếng Anh; không 404 */
 {
   const { ctx, page, errs } = await open({ viewport: { width: 1440, height: 900 } }, `${base}/index.html?lang=en&splash=0&model=${MODEL}&procedure=avnrt&site=site_avnrt_slow`);

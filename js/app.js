@@ -334,5 +334,8 @@ function wire() {
   }, (ndc) => { stage.domElement.style.cursor = (inOverview() ? overview.hover(ndc) : model.pickSite(ndc)) ? 'pointer' : ''; });
 }
 
+/* Đếm lượt truy cập (GoatCounter, js/analytics.js). Nạp tách rời: lỗi hay bị chặn thì app vẫn chạy bình thường. */
+import('./analytics.js').then((m) => m.initAnalytics()).catch(() => {});
+
 if (!window.EPUI) console.error('[EP] Thiếu window.EPUI: khối SHELL của index.html chưa chạy.');
 boot().catch((e) => { fail(T('Không khởi tạo được cảnh 3D:') + ' ' + e.message); });
