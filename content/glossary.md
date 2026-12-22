@@ -31,7 +31,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Myocardial crescent | liềm cơ | [CẦN DUYỆT] |
 | Left ventricular (LV) summit | đỉnh thất trái (LV summit) | giữ "LV summit" trong câu; [CẦN DUYỆT] |
 | Aortomitral continuity (AMC) | vùng liên tục ĐM chủ–van hai lá (AMC) | theo mục 7; Atlas ghi đây là màn sợi, không có cơ [CẦN DUYỆT] |
-| Left ostial process | mỏm lỗ trái | [CẦN DUYỆT] |
+| Left ostial process | giữ tên gốc "left ostial process", lần đầu kèm "tạm dịch: mỏm lỗ trái" và giải thích; không đưa vào tiêu đề | chủ dự án chốt 2026-12-22 (chưa có cách dịch thống nhất) |
 | Left coronary fossa | hố vành trái | [CẦN DUYỆT] |
 | Pulmonary sinus (of Valsalva); left adjacent pulmonary sinus | xoang Valsalva của ĐM phổi; xoang Valsalva trái kề của ĐM phổi | chủ dự án chốt 2026-12-20: dùng đầy đủ, không rút gọn thành "xoang phổi" |
 | Arteriovenous triangle | tam giác động–tĩnh mạch | [CẦN DUYỆT] |
@@ -76,7 +76,7 @@ Thuật ngữ đánh dấu [CẦN DUYỆT] là bản dịch do luồng B đề x
 | Crux of the heart | vùng gặp nhau của bốn buồng tim (crux); không phải một điểm giao duy nhất | chủ dự án duyệt 2026-12-20; theo Shivkumar 2025 |
 | Coronary sinus myocardial coat / middle cardiac vein | lớp áo cơ xoang vành / tĩnh mạch tim giữa | chủ dự án duyệt 2026-12-20 |
 | Anteroseptal (AP) | trước vách (Atlas gọi là vùng cạnh vách phía trên, superior paraseptal) | |
-| Left fibrous trigone | trụ sợi trái | chủ dự án duyệt 2026-12-21 (chú thích Atlas) |
+| Left fibrous trigone | tam giác sợi trái (lần đầu kèm tên gốc) | chủ dự án chốt 2026-12-22; thay "trụ sợi trái" |
 | Supraventricular crest | mào trên thất | chủ dự án duyệt 2026-12-21 |
 | Septomarginal trabeculation | bè vách–bờ | chủ dự án duyệt 2026-12-21 |
 | Moderator band | dải điều hoà | chủ dự án duyệt 2026-12-21 |

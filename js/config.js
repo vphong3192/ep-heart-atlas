@@ -14,7 +14,7 @@ export const PROCEDURES = [
   { id: 'pvc_aortic_root', number: 6, name: 'PVC xoang Valsalva ĐM chủ',
     sub: 'LCC, RCC, NCC, tam giác gian lá LCC–RCC' },
   { id: 'pvc_amc', number: 7, name: 'PVC vùng AMC',
-    sub: 'Màn sợi ĐM chủ–van hai lá, mỏm lỗ trái' },
+    sub: 'Màn sợi ĐM chủ–van hai lá' },
   { id: 'pvc_lv_summit', number: 8, name: 'PVC LV summit',
     sub: 'Dưới thân chung ĐM vành trái, tĩnh mạch tim lớn' },
   { id: 'pvc_left_fascicular', number: 9, name: 'PVC phân nhánh trái',

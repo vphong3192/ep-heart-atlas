@@ -1,6 +1,6 @@
 {
   "id": "pvc_amc",
-  "name": "PVC vùng AMC – giải phẫu màn sợi ĐM chủ–van hai lá và mỏm lỗ trái",
+  "name": "PVC vùng AMC – giải phẫu màn sợi ĐM chủ–van hai lá",
   "status": "approved",
   "camera": {
     "view": "lao45"
@@ -15,12 +15,12 @@
     "lcx"
   ],
   "cut": "aortic-root",
-  "overview": "Van hai lá và van ĐM chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi, gọi là vùng liên tục ĐM chủ–van hai lá (aortomitral continuity, AMC) (Atlas, Hình 5-21). AMC thật không có cơ tim, nên ngoại tâm thu thất (PVC) hoặc nhịp nhanh thất (VT) gọi là từ AMC nhiều khả năng xuất phát từ cơ kế cận, gồm mỏm lỗ trái (Hình 5-39). ĐM mũ nằm gần rìa van hai lá của LV summit (Hình 5-37), và tĩnh mạch tim lớn cũng đi ở vùng này (Cheung 2019).",
+  "overview": "Van hai lá và van ĐM chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi, gọi là vùng liên tục ĐM chủ–van hai lá (aortomitral continuity, AMC) (Atlas, Hình 5-21). AMC thật không có cơ tim. Hai thuật ngữ dưới đây chưa có cách dịch tiếng Việt thống nhất nên giữ tên gốc: left ostial process (tạm dịch: mỏm lỗ trái) là góc giữa rìa vách và rìa van hai lá của LV summit; left fibrous trigone (tam giác sợi trái) là cấu trúc sợi nằm đúng vị trí đó ở phía nội mạc (Hình 5-39). Vì AMC thật không có cơ, ngoại tâm thu thất (PVC) hoặc nhịp nhanh thất (VT) gọi là từ AMC nhiều khả năng xuất phát từ cơ kế cận, như left ostial process. ĐM mũ nằm gần rìa van hai lá của LV summit (Hình 5-37), và tĩnh mạch tim lớn cũng đi ở vùng này (Cheung 2019).",
   "sites": [
     {
       "marker": "site_ovt_amc",
-      "title": "AMC thật là màn sợi không có cơ tim, nên VA gọi là từ vùng này nhiều khả năng xuất phát từ cơ kế cận (mỏm lỗ trái)",
-      "anatomy": "Van hai lá và van động mạch chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi aortomitral continuity (AMC); khi tháo cả hai van sẽ thấy một lỗ liền, là lỗ ra thất trái, với LV summit nằm phía trên và inferoseptal process nằm phía dưới–vách (Atlas, Hình 5-21). Góc giữa rìa vách và rìa van hai lá của LV summit gọi là mỏm lỗ trái (left ostial process), tương ứng tam giác sợi trái ở phía nội mạc; vùng này trong điện sinh lý trước đây gọi là AMC, nhưng AMC thật là vùng sợi ở gốc lá trước van hai lá, không có liên tục cơ (Hình 5-39). Vùng AMC được nâng đỡ bởi một vùng cơ hình tam giác, là nơi có VA vô căn và VA liên quan sẹo (Cheung 2019). Theo Atlas, phía rìa van hai lá, ECG thường có R đồng pha (concordance) với QRS rộng hơn (Hình 5-42).",
+      "title": "AMC thật là màn sợi không có cơ tim, nên VA gọi là từ vùng này nhiều khả năng xuất phát từ cơ kế cận",
+      "anatomy": "Van hai lá và van động mạch chủ không bị cơ thất ngăn cách mà nối nhau bằng màn sợi aortomitral continuity (AMC); khi tháo cả hai van sẽ thấy một lỗ liền, là lỗ ra thất trái, với LV summit nằm phía trên và inferoseptal process nằm phía dưới–vách (Atlas, Hình 5-21). Góc giữa rìa vách và rìa van hai lá của LV summit gọi là left ostial process (tạm dịch: mỏm lỗ trái); ở phía nội mạc, vị trí này là tam giác sợi trái (left fibrous trigone); vùng này trong điện sinh lý trước đây gọi là AMC, nhưng AMC thật là vùng sợi ở gốc lá trước van hai lá, không có liên tục cơ (Hình 5-39). Vùng AMC được nâng đỡ bởi một vùng cơ hình tam giác, là nơi có VA vô căn và VA liên quan sẹo (Cheung 2019). Theo Atlas, phía rìa van hai lá, ECG thường có R đồng pha (concordance) với QRS rộng hơn (Hình 5-42).",
       "approach": "Từ dưới lá van (ngược dòng hoặc xuyên vách) hoặc từ phía trên van hai lá (Atlas, Hình 5-37, 5-39).",
       "tips": [
         {
@@ -39,7 +39,7 @@
         }
       ],
       "pitfalls": [
-        "Thuật ngữ AMC dễ gây nhầm: vùng sợi không có cơ, nên VA gọi là từ AMC nhiều khả năng xuất phát từ cơ kế cận (mỏm lỗ trái) chứ không từ chính vùng sợi (Atlas, Hình 5-39).",
+        "Thuật ngữ AMC dễ gây nhầm: vùng sợi không có cơ, nên VA gọi là từ AMC nhiều khả năng xuất phát từ cơ kế cận (như left ostial process) chứ không từ chính vùng sợi (Atlas, Hình 5-39).",
         "ĐM mũ nằm gần rìa van hai lá của LV summit (Atlas, Hình 5-37); tĩnh mạch tim lớn cũng đi ở vùng này (Cheung 2019)."
       ],
       "atlas": [
