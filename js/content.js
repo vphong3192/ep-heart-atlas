@@ -50,7 +50,7 @@ export async function loadProcedures(dir = CONTENT_DIR, preview = false, lang = 
 /* ---------- Bản tiếng Anh: phủ lên nội dung gốc (docs/i18n.md) ----------
    Bản phủ chỉ chứa các trường đã dịch; thiếu trường/phần tử nào thì giữ tiếng Việt của bản gốc.
    Vị trí ghép theo `marker`; tips/pitfalls ghép theo thứ tự và phải cùng số phần tử (lệch thì giữ tiếng Việt cả mảng, ghi cảnh báo);
-   refs ghép theo `id` (chỉ trường citation); extra_figures ghép theo `id` (trường `note`, `alt`). */
+   refs ghép theo `id` (chỉ trường citation); extra_figures ghép theo `id` (trường `note`, `credit`, `alt`). */
 function mergeTip(base, ov) {
   const text = typeof ov === 'string' ? ov : (ov && ov.text);
   if (!isStr(text)) return base;
@@ -72,7 +72,7 @@ function mergeSite(s, o, procId) {
   if (Array.isArray(o.extra_figures) && Array.isArray(s.extra_figures)) {
     r.extra_figures = s.extra_figures.map((x) => {
       const e = x && x.id != null ? o.extra_figures.find((y) => y && y.id === x.id) : null; if (!e) return x;
-      return { ...x, ...(isStr(e.note) ? { note_display: e.note } : {}), ...(isStr(e.alt) ? { alt: e.alt } : {}) };
+      return { ...x, ...(isStr(e.note) ? { note_display: e.note } : {}), ...(isStr(e.credit) ? { credit_display: e.credit } : {}), ...(isStr(e.alt) ? { alt: e.alt } : {}) };
     });
   }
   return r;
@@ -129,7 +129,7 @@ export function extraFiguresFor(list) {
     const file = typeof f.file === 'string' ? f.file.trim() : '';
     if (!/^[\w][\w./-]*\.(jpe?g|png|webp|gif|svg)$/i.test(file) || file.includes('..')) { console.warn('[EP] extra_figures: đường dẫn không hợp lệ', f.file); continue; }
     if (!f.credit) { console.warn('[EP] extra_figures: thiếu credit (nguồn), bỏ qua hình', file); continue; }
-    let credit = asText(f.credit), link = null;
+    let credit = asText(f.credit_display || f.credit), link = null;
     const m = credit.match(/https:\/\/\S+?(?=[\s)]|[.,;](?:\s|$)|$)/);
     if (m) { link = m[0]; credit = (credit.slice(0, m.index) + credit.slice(m.index + m[0].length)).replace(/\s+([.,;])/g, '$1').replace(/\s{2,}/g, ' ').replace(/[.,;]\s*[.,;]/g, '.').trim(); }
     /* Chú thích gốc (nguyên văn của nguồn) hiển thị như chú thích Atlas; note_vi là giải thích của dự án, tách riêng */

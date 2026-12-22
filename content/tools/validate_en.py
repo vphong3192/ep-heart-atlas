@@ -67,6 +67,12 @@ for pid in files:
         fids = {r.get('id') for r in s.get('extra_figures', []) if isinstance(r, dict)}
         for r in o.get('extra_figures', []):
             if r.get('id') not in fids: err(f'{where}: extra_figures id "{r.get("id")}" không có trong bản gốc')
+            for k in r:
+                if k not in ('id', 'note', 'credit', 'alt') and not k.startswith('_'): warn(f'{where} extra_figures[{r.get("id")}]: trường "{k}" không được app đọc')
+            for k in ('note', 'credit', 'alt'):
+                if k in r: vi_leak(f'{where} extra_figures[{r.get("id")}] {k}', r[k])
+        for r in s.get('extra_figures', []):
+            if isinstance(r, dict) and r.get('id') not in {x.get('id') for x in o.get('extra_figures', [])}: warn(f'{where}: extra_figures "{r.get("id")}" chưa có bản tiếng Anh (note/credit hiện tiếng Việt)')
         for k in ('title', 'anatomy', 'approach'):
             if k in s and k not in o: warn(f'{where}: chưa dịch {k} (app hiện tiếng Việt)')
         for k in ('tips', 'pitfalls'):
