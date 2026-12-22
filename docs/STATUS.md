@@ -238,6 +238,6 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 ## Luồng B – bản tiếng Anh của nội dung (2026-12-22, nhánh xếp chồng PR #43 của D, chờ chủ dự án duyệt)
 - Đã dịch 9 thủ thuật (`content/procedures/en/*.json`) và 33 chú giải cấu trúc (`content/en/structures.json`), khai báo ở `manifest.json` → `"en"`. Tất cả `"status": "draft"` (chỉ `?preview=1`); `python3 -I content/tools/validate_en.py` không lỗi.
 - Ghi chú dịch, các chỗ tiếng Việt mơ hồ cần anh P xác nhận: `docs/i18n-en-ghi-chu.md`.
-- **Yêu cầu cho luồng D**: thêm `extra_figures[].credit` vào các trường dịch được của bản phủ (hình crux ở `ap` còn tiếng Việt ở phần ghi nguồn).
+- D đã hỗ trợ `extra_figures[].credit` ở bản phủ (PR #43); bản Anh của credit hình crux đã thêm ở `ap`.
 - Sau khi anh P duyệt: đổi `status` sang `approved` trong từng file `en/` (PR riêng).
 

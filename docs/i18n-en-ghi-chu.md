@@ -23,5 +23,5 @@ Phạm vi: 9 thủ thuật (`avnrt`, `cti_flutter`, `af`, `ap`, `pvc_rvot`, `pvc
 7. **`ap` / `site_ap_left_free_wall`**: "mép van phía trên–ngoài" dịch "superolateral edge of the valve".
 8. **`af`**: "gờ trước LIPV" dịch "the ridge in front of the LIPV"; "đường chéo của thực quản" dịch "oblique course of the esophagus".
 
-## Việc còn lại cho luồng D
-- Trường `credit` của `extra_figures` (hình crux Amara Yad ở `ap`) còn tiếng Việt ("Hình 1", "Dùng với mục đích đào tạo…") vì bản phủ chưa có trường `credit` (chỉ có `note`, `alt`). Đề nghị D thêm `extra_figures[].credit` vào danh sách trường dịch được; B sẽ bổ sung bản Anh khi có.
+## Ghi nguồn hình ngoài Atlas
+D đã hỗ trợ trường `extra_figures[].credit` ở bản phủ (PR #43); bản Anh đã thêm cho hình crux (Amara Yad) ở `ap`.
