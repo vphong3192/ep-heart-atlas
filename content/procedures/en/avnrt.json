@@ -1,0 +1,69 @@
+{
+ "id": "avnrt",
+ "status": "approved",
+ "name": "AVNRT – atrioventricular nodal reentrant tachycardia: slow pathway ablation",
+ "overview": "Atrioventricular nodal reentrant tachycardia (AVNRT) is the most common form of supraventricular tachycardia (Jackman 1992); its circuit involves the fast and slow pathways of the AV node. The slow pathway lies in the septal isthmus of the triangle of Koch, just anterior to the coronary sinus (CS) ostium, while the AV node and His bundle lie superior and anterior within the triangle. Knowing these landmarks is the basis for understanding why slow pathway ablation preserves normal AV conduction.",
+ "sites": [
+  {
+   "marker": "site_avnrt_slow",
+   "title": "The slow pathway lies just anterior to the CS ostium, on the septal isthmus between the ostium and the tricuspid annulus",
+   "anatomy": "The triangle of Koch has three borders: the coronary sinus (CS) ostium, the attachment of the septal leaflet of the tricuspid valve, and the tendon of Todaro (a subendocardial fibrous band running from the Eustachian valve to the central fibrous body). The triangle is not flat but curved, with an apical floor and a medial floor. The AV node lies inferior and posterior to the membranous septum. When the right atrial wall over the floor of the triangle of Koch is removed, the node and the AV nodal artery are exposed, so the Atlas regards both as epicardial structures (lying outside the atrial wall). The AV nodal artery runs in the epicardial fat of the inferior pyramidal space (the epicardial fat region at the inferior crossing of the chambers), passing from the inferior junction of the heart toward the central fibrous body (Atlas, Figure 2-19). The earliest atrial activation during conduction over the slow pathway lies anterior to the CS ostium. This means the atrionodal input is band-like rather than a single discrete fiber; it is the atrionodal connection, not yet the true location of the slow pathway. By traditional description, in typical AVNRT the earliest atrial activation of the fast pathway (during retrograde conduction) is in the right atrium, just posterior to the His bundle. On pathology, a right posterior extension of the AV node was found in 20/21 hearts, averaging 4.4 mm in length (SD 2.0), and in 16/20 of these hearts the extension reached the level of the CS ostium; the authors hypothesized that this portion is related to the slow pathway.",
+   "approach": "The target lies in the right atrium, on the septal isthmus between the CS ostium and the tricuspid annulus, toward the ventricular side of the right atrial vestibule.",
+   "tips": [
+    "Step 1: use the ablation catheter itself to locate the His position, in both RAO 30° and LAO 30°. Mark the His position with a fluoroscopic landmark (such as the highest point of the bend of the ventricular catheter when it is placed in the right ventricular apex, RVA) or on the 3D map.",
+    "Step 2: from the His position, flex the catheter slightly, then withdraw it gradually inferiorly and posteriorly to find the slow pathway.",
+    "Aim for electrograms with an A/V ratio of about 1:3–4 on the septal isthmus just anterior to the CS ostium, toward the ventricular side of the right atrial vestibule."
+   ],
+   "pitfalls": [
+    "The AV node lies inferior and posterior to the membranous septum, and the His bundle penetrates the central fibrous body (Atlas, Figure 5-5), so the ablation target must be clearly distinguished from the region of the node and His bundle.",
+    "Ablating at or above the roof of the coronary sinus increases the risk of injuring fast pathway fibers (Atlas, Figure 2-20).",
+    "The floor of the triangle of Koch is not purely AV septum: between the right atrium and the left ventricle lies the epicardial fat of the inferior pyramidal space, which contains the AV nodal artery. The Atlas calls this region the AV 'sandwich' (Figure 2-29)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-2-19",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-19 (p. 52)."
+    },
+    {
+     "id": "atlas-2-20",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-20 (p. 53)."
+    },
+    {
+     "id": "atlas-2-22",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figures 2-21 and 2-22 (pp. 54–55)."
+    },
+    {
+     "id": "atlas-2-29",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-29 (p. 62)."
+    },
+    {
+     "id": "atlas-5-5",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-5 (p. 138)."
+    }
+   ]
+  },
+  {
+   "marker": "site_avnrt_left_slow",
+   "title": "The rare left-sided slow pathway is ablated from the paraseptal region of the mitral vestibule",
+   "anatomy": "The left-sided slow pathway is an eccentric left atrial input. It is rare and lies near the roof of the coronary sinus. The mitral annulus sits more basally than the tricuspid annulus, so the basal part of the left ventricle faces the floor of the triangle of Koch.",
+   "approach": "Ablate from the paraseptal region of the mitral vestibule (left atrium), which faces the floor of the triangle of Koch across the more basally positioned plane of the mitral annulus (Atlas, Figure 4-7).",
+   "tips": [
+    "Attempt the left septal side only when right-sided ablation fails; the ablation site is usually the posteroseptal mitral annulus."
+   ],
+   "pitfalls": [
+    "Left-sided ablation is rarely needed, only after right-sided ablation has failed: 9/587 patients (1.5%) in Kilic 2005 (one of whom also failed at the left septum) and 5/154 (3.2%) in Narayanan 2021, both single-center series.",
+    "This region overlaps the posteromedial left atrial ganglionated plexus, the target of cardioneuroablation for functional AV nodal bradycardia (Atlas, Figure 4-7)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-4-7",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figures 4-7 and 4-8 (pp. 116–117)."
+    },
+    {
+     "id": "atlas-2-21",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-21 (p. 54)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,1 @@
-{"procedures": ["avnrt", "cti_flutter", "af", "pvc_rvot", "pvc_aortic_root", "pvc_amc", "pvc_lv_summit", "pvc_left_fascicular", "ap"], "structures": true, "en": {"procedures": [], "structures": false}}
+{"procedures": ["avnrt", "cti_flutter", "af", "pvc_rvot", "pvc_aortic_root", "pvc_amc", "pvc_lv_summit", "pvc_left_fascicular", "ap"], "structures": true, "en": {"procedures": ["af", "ap", "avnrt", "cti_flutter", "pvc_amc", "pvc_aortic_root", "pvc_left_fascicular", "pvc_lv_summit", "pvc_rvot"], "structures": true}}

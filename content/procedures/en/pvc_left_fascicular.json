@@ -1,0 +1,33 @@
+{
+ "id": "pvc_left_fascicular",
+ "status": "approved",
+ "name": "Left fascicular PVCs – anatomy of the left bundle branch and its fascicles",
+ "overview": "Some PVCs arise from the left fascicular system, which originates from the Purkinje network on the endocardial surface of the left ventricular septum. The left bundle branch leaves the His bundle just below the membranous septum and then arborizes into anterior and posterior fascicles (Atlas, Figures 5-6, 5-7). In the series of 648 patients with idiopathic PVCs by Zhang 2019, 27 cases (4.2%) had a source in the left fascicular system, with a relatively narrow QRS and a right bundle branch block pattern. Fascicular PVCs overlap considerably with papillary muscle PVCs (Figure 5-13).",
+ "sites": [
+  {
+   "marker": "site_ovt_left_bundle",
+   "title": "Left fascicular PVCs arise from the Purkinje network of the left septum and are easily mistaken for papillary PVCs",
+   "anatomy": "The left bundle branch arborizes on the left ventricular endocardial surface of the septum: the 'anterior' fascicle heads superiorly, and the 'posterior' fascicle heads inferiorly (Atlas, Figure 5-7). High-density mapping shows three activation regions corresponding to the superior, septal and inferior fascicles, with Purkinje potentials preceding the QRS (Figure 5-8). A broad target region can be inferred from the tree-like structure; Figure 5-9 discusses the region for conduction system pacing lead placement, not an ablation region. The septal surface of the left ventricle has no papillary muscle; the superolateral and inferomedial papillary muscles are free-wall structures (Figures 5-3, 5-4). The left bundle branch leaves the His bundle just below the membranous septum (Figures 2-24, 5-6); the thickness, length and origin of the left bundle branch vary between individuals (Figure 1-14). In the series of 648 patients with idiopathic PVCs, 27 cases (4.2%) had a source in the left fascicular system: 15 anterior fascicle, 7 posterior fascicle, 2 middle fascicle, 3 left bundle branch trunk; all had a relatively narrow QRS (mean 117.4 ms) and a right bundle branch block pattern (Zhang 2019). According to the Atlas, fascicular PVCs overlap considerably with papillary muscle PVCs, and a wide QRS with an atypical right bundle branch block pattern suggests a papillary muscle (Figure 5-13).",
+   "approach": "From the endocardial surface of the left ventricular septum: from the right ventricle across the septum (a ventricular transseptal approach; the septal surface has no papillary muscle) or retrogradely across the aortic valve (Atlas, Figures 5-3, 5-15).",
+   "tips": [
+    "A Purkinje potential preceding the QRS, recorded at the basal left ventricular septum, is a landmark for identifying the conduction system (the Atlas describes physiologic activation).",
+    "Among 27 fascicular PVCs, the anterior fascicle accounted for 15 cases; the earliest fascicular potential preceded the QRS by a mean of 32.7 ms.",
+    "According to the Atlas, a wide QRS with an atypical right bundle branch block pattern suggests a papillary muscle source rather than a fascicular one."
+   ],
+   "pitfalls": [
+    "The left bundle branch, fascicles and membranous septum vary between individuals: do not rely on a 'standard' position (Atlas, Figure 1-14).",
+    "The His bundle penetrates the central fibrous body and then gives off the left bundle branch; the AV node and His bundle lie close to the origin of the bundle branch (Atlas, Figures 2-24, 5-6)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-8",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-8 (p. 141)."
+    },
+    {
+     "id": "atlas-5-13",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-13 (p. 146)."
+    }
+   ]
+  }
+ ]
+}

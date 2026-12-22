@@ -1,0 +1,97 @@
+{
+ "id": "pvc_aortic_root",
+ "status": "approved",
+ "name": "PVCs from the aortic sinuses of Valsalva – anatomy of the LCC, RCC, NCC and the LCC–RCC interleaflet triangle",
+ "overview": "Premature ventricular contractions (PVCs) with an inferior axis (positive R in II, III, aVF) can arise from the aortic root, which comprises the three sinuses of Valsalva (left coronary cusp – LCC, right coronary cusp – RCC, non-coronary cusp – NCC) and the interleaflet triangle between the LCC and RCC. The RCC and the anterior half of the LCC are directly supported by a myocardial crescent, whereas the NCC rarely has muscle (Atlas, Figure 5-27; Cheung 2019). The LCC lies just below the left main coronary artery; the NCC is adjacent to both atria and the para-Hisian region. In the series of 265 patients with idiopathic inferior-axis PVC/VT by Yamada 2008, 44 cases were ablated within or below the aortic sinuses of Valsalva, mostly at the LCC and RCC and only 1 at the NCC. The RVOT lies anterior and to the left of the aortic root, and the two outflow tracts cross each other, so their ECGs can look alike (Atlas, Figures 1-24, 3-27): compare with the entry on PVCs from the right ventricular outflow tract.",
+ "sites": [
+  {
+   "marker": "site_ovt_lcc",
+   "title": "The left coronary cusp (LCC) rests on the aortic edge of the LV summit, just below the left main coronary artery",
+   "anatomy": "The LAO view separates the right and left coronary cusps well, and the left main coronary artery is clearly seen arising from the LCC (Atlas, Figure 1-16). The RCC and the anterior half of the LCC are directly supported by the myocardial crescent; the ventriculoarterial junction lies farther away than the semilunar hinge line of the leaflets (Figure 5-27). The muscle supporting the LCC is thin and beak-shaped, at the aortic edge of the LV summit (Figures 5-2, 5-26). The left leaflet, resting on the LCC, forms the lateral attachment of the aorta to the LVOT: the anterior part of the leaflet contacts LVOT muscle, while the posterior part adjoins the left fibrous trigone and the AMC region, so there is less muscle in the LCC than in the RCC. In the anatomic study of 604 hearts cited by Cheung 2019, ventricular tissue extended above the leaflet attachment by a maximum average of 1.5 mm (SD 0.5) at the LCC versus 2.8 mm (1.2) at the RCC. In the series of 265 patients with idiopathic inferior-axis PVC/VT, 44 cases (16.6%) were ablated within or below the aortic sinuses of Valsalva: LCC 24 cases (54.5%), RCC 14 (31.8%), LCC–RCC junction 5 (11.4%), NCC 1 (2.3%) (Yamada 2008).",
+   "approach": "From the LCC, approach retrogradely across the aortic valve (Atlas, Figure 5-29).",
+   "tips": [
+    "Use LAO to separate the LCC from the RCC when identifying the sinus.",
+    "A greater maximal R-wave amplitude in the inferior leads and a larger R-wave ratio in II/III favor the LCC over the RCC.",
+    "In 5 cases with LCC sources, the origin lay on average 12.2 mm (range 7.3–16.1) below the orifice of the left main coronary artery."
+   ],
+   "pitfalls": [
+    "The left main coronary artery lies directly above the LCC leaflet (Atlas, Figures 1-16, 5-29; Ouyang 2002).",
+    "Intramural sources (segments 3–4 of the six-segment model): the LCC is the best access point for segment 3, whereas segment 4 is equidistant from the access points (Atlas, Figure 5-36)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-1-16",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-16 (p. 21)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ovt_rcc",
+   "title": "The right coronary cusp (RCC) is the most anterior sinus and shares basal septal muscle with the septal RVOT",
+   "anatomy": "The RCC is the most anterior sinus of the aortic root; it shares basal septal muscle with the septal RVOT below the ventriculoarterial junction, while above the junction the posterolateral free wall of the RVOT overlies the RCC (Atlas, Figure 5-41). The two components are separated by only a thin, loose layer of fibrous tissue; short-axis ICE shows the catheters in the RCC and the RVOT converging, with the posterolateral RVOT wall sandwiched between them (Figures 3-15, 3-16). PVCs from the myocardial crescent often show a left bundle branch block pattern with transition around V3 (Figure 5-41). The right bundle branch can be recorded below the RCC (Figure 1-13). The right leaflet, resting on the RCC, forms the anterior attachment of the aorta to the LVOT; myocardial crescents form at the base of the sinus because the semilunar hinge line lies deeper than the ventriculoarterial junction, and the RCC contains more muscle than the LCC (Cheung 2019).",
+   "approach": "From the RCC (retrograde across the aortic valve); the posterolateral wall of the RVOT lies directly in front of the RCC (Atlas, Figures 3-15, 3-16).",
+   "tips": [
+    "A PVC with a left bundle branch block pattern and transition around V3 suggests a source in the myocardial crescent, such as the RCC or the adjacent segment of the RVOT.",
+    "Short-axis ICE confirms the relationship of the RCC to the posterolateral wall of the RVOT."
+   ],
+   "pitfalls": [
+    "Sources in the RCC or posterolateral RVOT are hard to separate because the two walls are separated only by loose tissue (Atlas, Figures 3-15, 3-16).",
+    "The right bundle branch can be recorded below the RCC, and the para-Hisian region lies nearby (Atlas, Figure 1-13)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-41",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-41 (p. 174)."
+    },
+    {
+     "id": "atlas-3-16",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-16 (p. 93)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ovt_ncc",
+   "title": "The non-coronary cusp (NCC) adjoins both atria and the para-Hisian region, so it gives access to para-Hisian sources",
+   "anatomy": "The NCC is considered an atria-adjacent structure because it contacts the anteromedial walls of both the right and left atria; it is an access point for the para-Hisian region above the membranous septum (Atlas, Figure 4-18). The non-coronary leaflet forms the main part of the AMC region; the right border of this region belongs to the central fibrous body, which includes the membranous septum at the floor of the interleaflet triangle between the right and non-coronary leaflets, and the His bundle penetrates the atrioventricular part of the membranous septum to the crest of the muscular septum (Cheung 2019). The non-coronary leaflet is rarely supported by muscle; usually only the septal, anterior and anterolateral regions of the LVOT below the leaflets are muscular (Cheung 2019). A rare exception is the muscular basal part of the posterolateral attachment of the right ventricle, adjacent to the apex of the membranous septum, which can extend to support the NCC; the relationship between the tricuspid annulus and the aortic root varies between individuals (Figures 3-8, 3-9). In the series of 265 patients with idiopathic PVC/VT, an NCC source accounted for only 1 of 44 cases ablated in the sinuses of Valsalva (2.3%) (Yamada 2008).",
+   "approach": "From the NCC, close to the para-Hisian region; aortography shows the NCC relative to the His catheter (Atlas, Figure 4-18).",
+   "tips": [
+    "In an illustrative case from the Atlas, an abnormal ventricular potential on the His electrogram and discordant leads II/III suggested a para-Hisian source, including an NCC source.",
+    "The R-wave ratio in II/III is smallest and the atrial/ventricular amplitude ratio of the electrogram is largest at the NCC compared with the other sinuses (based on very few cases: 1 NCC case in the series)."
+   ],
+   "pitfalls": [
+    "In the para-Hisian region, the AV node lies posteroinferior to the His bundle (the most dangerous area), and there is a risk of right bundle branch block in the area adjacent to the His bundle (Atlas, Figure 2-25).",
+    "The NCC is rarely the source of ventricular PVCs: the RCC and adjacent atrial sources must be excluded (Atlas, Figures 3-7, 3-8)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-3-7",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-7 (p. 84)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ovt_lcc_rcc_commissure",
+   "title": "The LCC–RCC interleaflet triangle is subvalvular, with muscle only at its floor, so VAs here are approached from below",
+   "anatomy": "The aortic root has three interleaflet triangles, but only the one between the LCC and RCC is supported by muscle of the left ventricular outlet; this muscle is the aortic edge of the LV summit (Atlas, Figure 5-28). Because it is a subvalvular structure with muscle only at its floor, VAs related to this region need to be approached from below the leaflets (Figure 5-28). Above it, the interleaflet triangle between the left adjacent and right adjacent pulmonary sinuses of Valsalva overlies the LCC–RCC interleaflet triangle (Figures 3-29, 5-30). The LCC–RCC junction accounted for 5/44 cases ablated in the sinuses of Valsalva (11.4%) in the Yamada 2008 series. According to Cheung 2019, VAs at the LCC–RCC junction most likely arise from tissue at the level of the ventriculoarterial junction, just below the floor of the interleaflet triangle; naming the source by sinus can be arbitrary, depending on whether mapping is done from above or below the leaflets.",
+   "approach": "From below the leaflets, at the floor of the interleaflet triangle (Atlas, Figure 5-32); above it lies the interleaflet triangle of the pulmonary root (Figure 5-30).",
+   "tips": [
+    "Catheters in the aortic root and in the pulmonary root confirm that the two interleaflet triangles lie close together.",
+    "A W-shaped or notched pattern in V1 with an abrupt V3 transition suggests a VA from the floor of the interleaflet triangle; an abrupt V3 transition is a better predictor than the W pattern in V1."
+   ],
+   "pitfalls": [
+    "Intramural sources: broad activation, earliest activation of less than 30 ms, and equal timing between endocardium and epicardium; the electrograms are far-field (Atlas, Figure 5-31).",
+    "The interleaflet triangle lies close to the left main coronary artery and the left adjacent pulmonary sinus of Valsalva (Atlas, Figures 3-10, 5-29)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-30",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-30 (p. 163)."
+    },
+    {
+     "id": "atlas-5-32",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-32 (p. 165)."
+    }
+   ]
+  }
+ ]
+}

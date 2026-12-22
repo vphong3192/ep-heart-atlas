@@ -235,6 +235,12 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 
 **Yêu cầu cho luồng B**: dịch nội dung theo `docs/i18n.md` mục 2 (bản phủ, mỗi thủ thuật một PR riêng như thường lệ). **Việc dành cho F (đã sửa tại D theo đề nghị của điều phối)**: thêm `.lang-toggle` vào `css/app.css`, bọc chữ legend/Thông tin app bằng `<span data-i18n>`, thêm `data-i18n`/`data-i18n-attr` khắp `index.html`, đổi link CSS sang `?v=20261222a`.
 
+## Luồng B – bản tiếng Anh của nội dung (2026-12-22, PR #44, anh P duyệt và cho xuất bản 2026-12-22)
+- Đã dịch 9 thủ thuật (`content/procedures/en/*.json`) và 33 chú giải cấu trúc (`content/en/structures.json`), khai báo ở `manifest.json` → `"en"`. Tất cả `"status": "draft"` (chỉ `?preview=1`); `python3 -I content/tools/validate_en.py` không lỗi.
+- Ghi chú dịch, các chỗ tiếng Việt mơ hồ cần anh P xác nhận: `docs/i18n-en-ghi-chu.md`.
+- D đã hỗ trợ `extra_figures[].credit` ở bản phủ (PR #43); bản Anh của credit hình crux đã thêm ở `ap`.
+- Anh P đã duyệt: tất cả file `en/` và `content/en/structures.json` ở `"status": "approved"`, hiện công khai khi bật tiếng Anh.
+
 ## Luồng D – đếm lượt truy cập bằng GoatCounter (2026-12-22, chờ chủ dự án duyệt)
 - Trang thống kê: https://thitavipho.goatcounter.com/ (mã `thitavipho`). Mã nằm ở `js/analytics.js` (hằng `ENDPOINT`); nạp tách rời từ `js/app.js` bằng `import()` nên bị chặn/mất mạng thì app vẫn chạy, không lỗi.
 - Lượt xem trang: đếm tự động khi nạp (đường dẫn không kèm chuỗi truy vấn). Sự kiện (mỗi mục một lần cho mỗi lượt mở trang): `tong-quan`, `thu-thuat/<id>`, `vi-tri/<marker>`, `cau-truc/<id>`. Trong GoatCounter cần tick "Events" ở các dòng này nếu hiện lẫn với trang (nhóm Event nằm ở mục riêng của bảng thống kê).
