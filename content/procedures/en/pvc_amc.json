@@ -1,0 +1,28 @@
+{
+ "id": "pvc_amc",
+ "status": "draft",
+ "name": "PVCs from the AMC region – anatomy of the aortomitral fibrous curtain",
+ "overview": "The mitral and aortic valves are not separated by ventricular muscle but joined by a fibrous curtain, the aortomitral continuity (AMC) (Atlas, Figure 5-21). True AMC contains no myocardium. Two structures matter here: the left ostial process is the angle between the septal edge and the mitral edge of the LV summit, and the left fibrous trigone is the fibrous structure at the same location on the endocardial side (Figure 5-39). Because true AMC has no muscle, premature ventricular contractions (PVCs) or ventricular tachycardia (VT) attributed to the AMC most likely arise from adjacent myocardium, such as the left ostial process. The circumflex artery lies near the mitral edge of the LV summit (Figure 5-37), and the great cardiac vein also runs through this region (Cheung 2019).",
+ "sites": [
+  {
+   "marker": "site_ovt_amc",
+   "title": "True AMC is a fibrous curtain without myocardium, so VAs attributed to it likely arise from adjacent muscle",
+   "anatomy": "The mitral and aortic valves are not separated by ventricular muscle but joined by the fibrous aortomitral continuity (AMC) curtain. When both valves are removed, a single continuous opening is seen, the left ventricular ostium, with the LV summit above and the inferoseptal process inferior and septal (Atlas, Figure 5-21). The angle between the septal edge and the mitral edge of the LV summit is called the left ostial process; on the endocardial side, this position is the left fibrous trigone. In earlier electrophysiology literature this region was called AMC, but true AMC is the fibrous region at the base of the anterior mitral leaflet and has no muscular continuity (Figure 5-39). The AMC region is supported by a triangular area of muscle, where idiopathic ventricular arrhythmias (VAs) and scar-related VAs occur (Cheung 2019). According to the Atlas, on the mitral edge side the ECG often shows R-wave concordance with a wider QRS (Figure 5-42).",
+   "approach": "From below the leaflets (retrograde or transseptal) or from above the mitral valve (Atlas, Figures 5-37, 5-39).",
+   "tips": [
+    "Far-field ventricular potentials recorded above the mitral valve help estimate a source at the mitral edge of the LV summit.",
+    "In a group of difficult-to-ablate cases that were eventually ablated by approaching from the opposite side (22 of 39 cases), the source was often within the LVOT wall, between the LCC, the AMC and the epicardium."
+   ],
+   "pitfalls": [
+    "The term AMC is easily misleading: the region is fibrous and without muscle, so VAs attributed to AMC most likely arise from adjacent muscle (such as the left ostial process) rather than from the fibrous region itself (Atlas, Figure 5-39).",
+    "The circumflex artery lies near the mitral edge of the LV summit (Atlas, Figure 5-37); the great cardiac vein also runs through this region (Cheung 2019)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-37",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-37 (p. 170)."
+    }
+   ]
+  }
+ ]
+}

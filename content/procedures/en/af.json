@@ -1,0 +1,272 @@
+{
+ "id": "af",
+ "status": "draft",
+ "name": "Atrial fibrillation – left atrial anatomy for pulmonary vein isolation, roof line, posterior wall and mitral isthmus",
+ "overview": "Atrial fibrillation (AF) is commonly triggered by ectopic foci within the pulmonary veins (PVs), so pulmonary vein isolation (PVI) is the mandatory component of every AF ablation procedure (Tzeis 2024, sections 3.1 and 8.1.1). The roof line, left atrial posterior wall and mitral isthmus are additional lines whose value in AF ablation has not been firmly established (Tzeis 2024, sections 8.2.2 and 8.2.5). Most target regions lie on the posterior aspect of the left atrium, so the model defaults to a view from behind; the access route to the left atrium crosses the fossa ovalis, the thinnest part of the interatrial septum (Tzeis 2024, section 3.3). Left atrial wall thickness varies from about 2 mm at the posterior wall to 8 mm at the ridge between the left superior pulmonary vein and the left atrial appendage (measured anatomically; on CT measuring only the muscle layer, left atrial thickness ranges from about 0.5 to 3.5 mm, Beinart 2011). The esophagus and phrenic nerve lie close to the ablation lines, so the content focuses on these anatomic relationships (Tzeis 2024, sections 3.1, 3.9, 3.10).",
+ "sites": [
+  {
+   "marker": "site_af_lspv_antrum",
+   "name": "Left superior PV (LSPV)",
+   "title": "The ridge between the LAA and the left superior pulmonary vein is up to 8 mm thick, far thicker than the posterior wall",
+   "anatomy": "The left superior pulmonary vein (LSPV) enters the superoposterior left atrium, just behind the orifice of the left atrial appendage (LAA); the LAA orifice lies at the 10–11 o'clock position of the mitral annulus (Atlas, Figure 4-4). Between the LAA and the left-sided PVs is a fold called the left atrial ridge (also known as the warfarin ridge), more prominent superiorly than inferiorly (Figures 4-4, 4-9). Atrial wall thickness around the PVs varies from about 2 mm at the posterior wall to 8 mm at this ridge (Tzeis 2024, section 3.1). The myocardial sleeve extends into the PVs about 2–3 cm from the junction with the left atrium, longest in the left superior PV (Tzeis 2024, section 3.1; Ho 1999). Viewed from the outside, the ridge is a deep fold; the vein of Marshall runs within this fold from the coronary sinus up to the level of the LSPV, accompanied by the muscle bundle of Marshall and nerve fibers (Atlas, Figures 4-9, 4-12). More than half of the epicardial connections of the PVs lie at the left-sided PVs and pass through the ligament of Marshall (Tzeis 2024, section 3.2).",
+   "approach": "From the right atrium across the fossa ovalis into the left atrium; the superior PVs enter the superoposterior left atrium (Tzeis 2024, section 3.1).",
+   "tips": [
+    "The left atrial ridge is a region unfavorable for catheter contact around the left-sided PVs. A thickness varying from 2 to 8 mm around the PVs is one of the difficulties in achieving durable PV isolation.",
+    "Intracardiac echocardiography (ICE) shows the ridge when the probe is placed in the low RVOT and rotated clockwise from the view of the base of the left ventricle, just before the short axis of the aortic valve comes into view."
+   ],
+   "pitfalls": [
+    "Epicardial bridges across the ridge, including the bundle of Marshall, can conduct impulses into the left-sided PVs even when the endocardium has been injured, causing incomplete block (Atlas, Figure 4-12).",
+    "The posterior sinoatrial nodal artery runs within the fold corresponding to the left atrial ridge (Atlas, Figure 4-16).",
+    "The left phrenic nerve runs on the outer surface of the pericardium near the LAA. The distance from the endocardium near the PVs to the nerve is usually more than 7–10 mm, so injury is uncommon when lesions are made from the endocardium (Tzeis 2024, section 3.9).",
+    "The esophagus is usually closer to the left-sided PVs than to the right-sided ones, but its course varies (Tzeis 2024, section 3.10)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-4",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-4 (p. 113)."
+    },
+    {
+     "id": "atlas-4-9",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-9 (p. 118)."
+    },
+    {
+     "id": "atlas-4-10",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-10 (p. 119)."
+    },
+    {
+     "id": "atlas-4-12",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-12 (p. 121)."
+    },
+    {
+     "id": "atlas-4-16",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-16 (p. 125)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_lipv_antrum",
+   "name": "Left inferior PV (LIPV)",
+   "title": "The left inferior pulmonary vein starts the mitral isthmus and lies close to the esophagus",
+   "anatomy": "The left inferior pulmonary vein (LIPV) enters the left atrium posteroinferior to the LSPV (Tzeis 2024, section 3.1). From the LIPV orifice, the mitral isthmus runs to the mitral annulus; this is the classic 'inferior mitral line' (Atlas, Figure 4-10). The ligament of Marshall attaches to the left atrial free wall at the level of the LIPV (Tzeis 2024, section 3.2), and a ganglionated plexus lies at the posterolateral wall near the LIPV (Tzeis 2024, section 3.7). The esophagus often runs parallel to and close to the left-sided PVs: on CT of 50 AF patients, the esophagus lay 10 ± 6 mm from the left PV ostia in 56% of patients (Lemola 2004). The two left PVs can drain through a common trunk; the frequency depends on the definition of a common trunk, and it was found in 8% of AF patients when the trunk was 1.5 cm or longer in a series of 428 patients with CT (Kaseno 2008).",
+   "approach": "From the right atrium across the fossa ovalis into the left atrium; the LIPV enters lower and more posteriorly than the LSPV (Tzeis 2024, section 3.1).",
+   "tips": [
+    "The vein of Marshall runs from the fold between the LAA and the left-sided PVs down to the coronary sinus, and has a close anatomic relationship with the mitral isthmus.",
+    "The ridge in front of the LIPV often makes it hard to stabilize the catheter, so in many cases the lesion line has to be placed deeper inside."
+   ],
+   "pitfalls": [
+    "Most inferior PVs lack the perivenous fat pad that would shield the space between the left atrium and the esophagus (Tzeis 2024, section 3.10).",
+    "The esophagus lay adjacent to the left-sided PVs in 56% of patients in the CT study (Lemola 2004); its position also changes during the procedure (see left atrial posterior wall).",
+    "Because of their closeness to the PVs, the ganglionated plexuses can be inadvertently affected during PVI (Tzeis 2024, section 3.7)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-10",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-10 (p. 119)."
+    },
+    {
+     "id": "atlas-4-12",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-12 (p. 121)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_rspv_antrum",
+   "name": "Right superior PV (RSPV)",
+   "title": "The right superior pulmonary vein abuts the SVC, and the right phrenic nerve runs just in front of it",
+   "anatomy": "The anterior part of the right superior pulmonary vein (RSPV) abuts the posteromedial surface of the superior vena cava (SVC) at the posterior interatrial groove (Atlas, Figures 4-1, 2-14). The right phrenic nerve descends from the lateral surface of the SVC, passes between the two atria along the anteroseptal part of the RSPV, then curves behind the right atrium and often crosses the crista terminalis (Tzeis 2024, section 3.9). In 19 cadavers, the nerve lay a minimum of 0.3 ± 0.5 mm from the SVC and a minimum of 2.1 ± 0.4 mm from the RSPV; the anterior wall of the RSPV was less than 2 mm from the nerve in 32% of specimens (Sánchez-Quintana 2005). The intercaval bundles are connections between the two atria and can make isolation of the right-sided PVs difficult unless the carina, the bifurcation between the two PVs of the same side, is treated (Atlas, Figure 2-14).",
+   "approach": "From the right atrium across the fossa ovalis; the superior limbus is the border between the SVC and the fossa ovalis (Atlas, Figures 2-9, 2-10; Tzeis 2024, section 3.3).",
+   "tips": [
+    "Far-field SVC potentials may be seen in the RSPV because the two structures are adjacent. Differential pacing helps confirm entrance block at the RSPV antrum.",
+    "An atrial tachycardia originating from the RSPV may show its earliest right-sided activation at the medial border of the SVC, so the left atrial side must be mapped to confirm."
+   ],
+   "pitfalls": [
+    "The right phrenic nerve lies close to the RSPV and SVC. Nerve injury is most frequent during RSPV isolation, especially with the cryoballoon (Tzeis 2024, section 3.9).",
+    "A large right PV diameter and a flat angle between the right PVs and the left atrial body have been reported as predictors of phrenic nerve injury; a dilated left atrium may be protective (Tzeis 2024, section 3.9).",
+    "The septal region above the fossa ovalis is a fold of atrial wall between the SVC and the right PVs, containing extracardiac fat; puncturing here by mistake can cause septal dissection, atrial wall hematoma or pericardial effusion (Tzeis 2024, section 3.3)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-1",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-1 (p. 110)."
+    },
+    {
+     "id": "atlas-2-14",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-14 (p. 47)."
+    },
+    {
+     "id": "atlas-2-9",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-9 (p. 42)."
+    },
+    {
+     "id": "atlas-2-10",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-10 (p. 43)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_ripv_antrum",
+   "name": "Right inferior PV (RIPV)",
+   "title": "The right inferior pulmonary vein lies low and posterior, near Waterston's groove and possibly the esophagus",
+   "anatomy": "The right inferior pulmonary vein (RIPV) enters the left atrium posteroinferior to the RSPV (Tzeis 2024, section 3.1). On the posterior aspect, the boundary between the two atria is the posterior interatrial groove (Waterston's groove), and the posterior right atrial ganglionated plexus lies in the epicardial fat of this groove (Atlas, Figure 2-13). The ganglionated plexus of the posteroinferior right–left atrial region is concentrated beside the interatrial groove (Tzeis 2024, section 3.7). The esophagus can run obliquely from the LSPV to the RIPV, found in 36% of patients in the CT study of Lemola (Lemola 2004). On the right side there may also be a middle PV, found in 13% of AF patients in the 428-patient CT series (Kaseno 2008). The myocardial sleeves of the right-sided PVs can connect to the right atrium or to the left atrial posterior wall through epicardial connections (Tzeis 2024, section 3.2).",
+   "approach": "From the right atrium across the fossa ovalis into the left atrium; the RIPV enters lower and more posteriorly than the RSPV (Tzeis 2024, section 3.1).",
+   "tips": [
+    "With wide antral PVI, the ganglionated plexuses near the PVs are inadvertently affected in about 20–50% of patients (a figure Tzeis cites from another article), so heart rate and heart rate variability may change after the procedure."
+   ],
+   "pitfalls": [
+    "Most inferior PVs lack the perivenous fat pad that would shield the space between the left atrium and the esophagus (Tzeis 2024, section 3.10).",
+    "Beside the posterior interatrial groove, epicardial connections between the right PVs and the right atrium or left atrial posterior wall can make right PV isolation incomplete (Tzeis 2024, section 3.2; Atlas, Figure 2-14)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-2-13",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-13 (p. 46)."
+    },
+    {
+     "id": "atlas-2-14",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-14 (p. 47)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_roof",
+   "name": "Left atrial roof",
+   "title": "The left atrial roof joins the superior PVs and is overlaid by the septopulmonary bundle, so lines may be non-transmural",
+   "anatomy": "The left atrial roof (dome) is the segment joining the upper parts of the two PV circumferences (Tzeis 2024, section 8.2.2). The wall here is thicker than the posterior wall and floor: on CT of 60 patients with persistent AF, the roof was significantly thicker than the posterior wall and floor, while overall left atrial wall thickness ranged from 0.5 to 3.5 mm (Beinart 2011). The septopulmonary bundle consists of epicardial fibers originating from the septum and passing over the left atrial roof to the vestibule (Atlas, Figure 4-17). This bundle overlaps the septoatrial bundle at the roof and posterior wall to form a two-layered structure, and the interposed fat can insulate it from the atrial wall beneath (Tzeis 2024, section 3.4). Epicardially, the pericardial sinuses limit where the catheter can be placed: the middle part of the roof cannot be reached epicardially (Tzeis 2024, section 3.8).",
+   "approach": "The roof line joins the upper parts of the two PV circumferences, running along the left atrial roof from the LSPV side to the RSPV side (Tzeis 2024, section 8.2.2).",
+   "tips": [
+    "A sign of an epicardial bridge through the septopulmonary bundle is focal activation in the middle of the area enclosed by the box. Direct epicardial mapping confirms epicardial activation and an endocardial breakthrough point inside the box.",
+    "The septopulmonary bundle, Bachmann's bundle, the intercaval bundle and the pectinate muscles in the LAA are thicker regions of the left atrial wall, so endocardial lesions may not be transmural."
+   ],
+   "pitfalls": [
+    "A roof line that does not achieve block can become a substrate for left atrial tachycardia (Tzeis 2024, section 8.2.2).",
+    "The fat separating the septopulmonary bundle from the atrial wall can make a roof line or posterior wall isolation incomplete (Tzeis 2024, section 3.4)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-17",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-17 (p. 126)."
+    },
+    {
+     "id": "atlas-4-5",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-5 (p. 114)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_posterior_wall",
+   "name": "Left atrial posterior wall",
+   "title": "The left atrial posterior wall is about 2 mm thick and lies against the esophagus over a wide area",
+   "anatomy": "The posterior wall is the 'venous' part of the left atrial chamber, lying between the four PVs, bounded superiorly by the roof line and inferiorly by the floor (Tzeis 2024, sections 3.4, 8.2.5). The posterior wall is about 2 mm thick (Tzeis 2024, section 3.1); in cadavers, it is thickest next to the coronary sinus and thinnest in its upper part (Sánchez-Quintana 2005). The esophagus runs along the posterior surface of the left atrium with a variable course. On CT of 50 AF patients, the segment of esophagus in contact with the left atrium averaged 58 ± 14 mm in length and 13 ± 6 mm in width; the left atrial posterior wall was 2.2 ± 0.9 mm thick and the anterior esophageal wall 3.6 ± 1.7 mm thick (Lemola 2004). Fat was present between the two walls in 98% of patients but was often discontinuous (Lemola 2004); in cadavers, the esophageal wall lay less than 5 mm from the left atrial endocardium in 40% of specimens (Sánchez-Quintana 2005). The vagal nerve plexus on the anterior surface of the esophagus and esophageal arteries of about 0.4 mm outer diameter lie in the fatty–fibrous tissue behind the left atrium (Sánchez-Quintana 2005).",
+   "approach": "The posterior wall lies between the four PV circumferences. The posterior wall box comprises the PV circumferences, the roof line and the floor line (Tzeis 2024, section 8.2.5).",
+   "tips": [
+    "The esophagus is mobile: in 67% of patients (a figure Tzeis cites from another article), the esophagus shifted laterally by 2 cm or more during the procedure, so a previously measured position is only a rough guide.",
+    "The left atrial posterior wall shares an embryologic origin with the PVs, and parasympathetic nerve plexuses extend to the PV antrum."
+   ],
+   "pitfalls": [
+    "Atrioesophageal fistula is rare but highly lethal. It occurred in 0.025% of patients in the POTTER-AF registry (553,729 procedures), varying greatly between centers (Tzeis 2024, section 11.3.1).",
+    "When the posterior wall is tented toward an esophagus that is pinned from behind by the spine or the descending aorta, the whole effect is concentrated on the esophageal wall. Injury to the esophageal feeding vessels causes ulcers that heal poorly and may progress to perforation and fistulization into the pericardium or left atrium (Tzeis 2024, section 3.10).",
+    "An epicardial bridge through the septopulmonary bundle can prevent posterior wall isolation even after an endocardial box has been created (Atlas, Figure 4-17)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-17",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-17 (p. 126)."
+    },
+    {
+     "id": "atlas-4-5",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-5 (p. 114)."
+    },
+    {
+     "id": "atlas-2-13",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-13 (p. 46)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_floor",
+   "name": "Left atrial floor",
+   "title": "The left atrial floor joins the two inferior PVs and is thinner than the roof; the inferior PVs often lack a fat pad",
+   "anatomy": "The left atrial floor is the segment joining the lower parts of the two PV circumferences; together with the roof line, it closes the posterior wall box (Tzeis 2024, section 8.2.5). On CT in patients with persistent AF, the floor was thinner than the roof, the mitral isthmus and the ridge between the left PVs and the LAA (Beinart 2011). The inferior PVs enter the left atrium posteroinferiorly (Tzeis 2024, section 3.1), so the floor lies at the lowest part of the posterior surface, where most inferior PVs have no perivenous fat pad shielding them (Tzeis 2024, section 3.10). Posteroinferiorly, where the left and right atria meet beside the interatrial groove, there is a ganglionated plexus (Tzeis 2024, section 3.7; Atlas, Figure 2-14). From the posterior wall, left atrial muscle slips extend down onto the wall of the coronary sinus (Ho 1999), although the coronary sinus has its own muscle layer separated from the left atrium by fat and connected only sparsely through muscle bands (Tzeis 2024, section 3.5).",
+   "approach": "The floor line joins the lower borders of the two inferior PV circumferences, at the low part of the left atrial posterior surface (Tzeis 2024, section 8.2.5).",
+   "tips": [
+    "The roof, the mitral isthmus and the ridge between the left PVs and the LAA are thicker than the posterior wall and floor in most patients."
+   ],
+   "pitfalls": [
+    "Most inferior PVs have no shielding fat pad, so the floor region may lack the protective layer that can exist between the left atrium and the esophagus (Tzeis 2024, section 3.10); see also left atrial posterior wall."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-2-14",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-14 (p. 47)."
+    }
+   ]
+  },
+  {
+   "marker": "site_af_mitral_isthmus",
+   "name": "Mitral isthmus",
+   "title": "The mitral isthmus joins the LIPV to the annulus; the vein of Marshall, CS and circumflex artery lie close outside",
+   "anatomy": "The mitral isthmus lies in the left atrial vestibule, between the LIPV orifice and the attachment of the mitral annulus (Tzeis 2024, section 3.4; Atlas, Figure 4-10). On CT of 46 AF patients, the distance to the mitral annulus was 29 ± 11.2 mm from the LIPV, 39 ± 8.2 mm from the RIPV and 48 ± 8.2 mm from the RSPV; the circumflex artery (LCx) and coronary sinus lie closest on the LIPV–annulus line (Cismaru 2015). The left atrial lateral wall at the isthmus is thick, rarely exceeding 4 mm (Tzeis 2024, section 3.5), and on CT the isthmus is thicker than the posterior wall and floor (Beinart 2011). Below the LAA orifice, there are many small pouches on the isthmus (Atlas, Figure 4-4). Epicardially, the great cardiac vein runs in the AV groove; the distance from the vein to the valve varied from 17 to 51 mm in 20 hearts, so this vein is not an accurate landmark of the mitral valve level (Becker 2004). The vein of Marshall runs in the fold from the left atrial ridge down to the coronary sinus and has a close relationship to the isthmus (Atlas, Figure 4-12; Tzeis 2024, section 3.5).",
+   "approach": "The mitral isthmus line runs from the LIPV orifice to the mitral annulus along the left atrial lateral wall (the dashed yellow line in Atlas, Figure 4-10).",
+   "tips": [
+    "An epicardial bridge along the ridge via the vein of Marshall can prevent the mitral isthmus line from achieving block: a large activation gap lies right in the region of the previously ablated line.",
+    "ICE placed in the coronary sinus shows the circumflex artery, coronary sinus, esophagus and pericardium around the isthmus; how close they lie to each other varies greatly between patients."
+   ],
+   "pitfalls": [
+    "In 50 normal hearts, the circumflex artery lay directly on the outer surface of the isthmus in 12% and was interposed between the coronary sinus–great cardiac vein and the isthmus in 20% (Randhawa 2016).",
+    "On ICE from the coronary sinus in 30 patients, the circumflex artery was seen in 25 patients, a median of 3.3 mm (0.7–19.6 mm) from the left atrial wall (West 2008).",
+    "The esophagus was seen in 17 of 30 patients when viewed from the coronary sinus, a median of 4.0 mm (1.4–16.2 mm) from the coronary sinus (West 2008).",
+    "An isthmus line that does not achieve block can become a substrate for left atrial tachycardia (Tzeis 2024, section 8.2.2)."
+   ],
+   "refs": [
+    {
+     "id": "tzeis2024",
+     "citation": "Tzeis S, Gerstenfeld EP, Kalman J, et al. 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society expert consensus statement on catheter and surgical ablation of atrial fibrillation. Europace. 2024;26(4):euae043 (co-published: Heart Rhythm. 2024;21(9):e31-e149)."
+    },
+    {
+     "id": "atlas-4-4",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-4 (p. 113)."
+    },
+    {
+     "id": "atlas-4-10",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-10 (p. 119)."
+    },
+    {
+     "id": "atlas-4-11",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-11 (p. 120)."
+    },
+    {
+     "id": "atlas-4-12",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-12 (p. 121)."
+    }
+   ]
+  }
+ ]
+}

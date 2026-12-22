@@ -1,0 +1,170 @@
+{
+ "_note": "English overlay of content/structures.json (stream B). Translated from the approved Vietnamese text; status draft until reviewed by the project owner.",
+ "status": "draft",
+ "structures": {
+  "ra": {
+   "title": "The right atrium receives blood from both venae cavae and the coronary sinus, and holds the landmarks of the slow pathway and the CTI",
+   "text": "The right atrium (RA) receives blood from the superior vena cava, inferior vena cava and coronary sinus, and empties into the right ventricle through the tricuspid valve. The crista terminalis divides the chamber into a smooth-walled part posteriorly, where the veins enter, and a trabeculated part anteriorly, of which the right atrial appendage is the protruding portion. The triangle of Koch, the CTI and the fossa ovalis all lie in the low and septal parts of this chamber, which is why it is the chamber of AVNRT and typical atrial flutter (Saoudi 2001).",
+   "danger": "The AV node and His bundle lie in the right atrial septum, in and around the triangle of Koch. The RCA runs in the right AV groove, while the right phrenic nerve runs close to the outer surface of the SVC and right atrium (Tzeis 2024, section 3.9)."
+  },
+  "la": {
+   "title": "The left atrium lies at the back of the heart, receives the four pulmonary veins on its posterior surface, and has the left atrial appendage projecting anteriorly and to the left",
+   "text": "The left atrium (LA) receives the four pulmonary veins on its posterior surface and empties into the left ventricle through the mitral valve. Most of the chamber is the smooth posterior wall between the pulmonary veins, about 2 mm thin (Tzeis 2024, section 3.1). The left atrial appendage (LAA) is the trabeculated part projecting anteriorly and to the left; the LAA orifice lies at about 10–11 o'clock on the mitral annulus (Atlas, Figure 4-4). Toward the interatrial septum, the fossa ovalis is the route into the left atrium from the right atrium (Tzeis 2024, section 3.3).",
+   "danger": "The esophagus runs along the posterior surface of the left atrium with a variable course. The left phrenic nerve runs on the outer surface of the pericardium near the LAA, and the circumflex artery runs just below the LAA (Tzeis 2024, sections 3.9, 3.10; Atlas, Figure 1-21)."
+  },
+  "rv": {
+   "title": "The right ventricle is the most anterior chamber of the heart, and its outflow tract (RVOT) crosses the aortic root anteriorly and to the left",
+   "text": "The right ventricle (RV) receives blood from the right atrium through the tricuspid valve and ejects it into the pulmonary artery. The right ventricular outflow tract (RVOT) wraps upward, forward and to the left above the aortic root; in LAO, the RVOT and pulmonary trunk cross over the left ventricular outflow tract and ascending aorta (Atlas, Figure 1-24). The proximal RVOT abuts the right coronary cusp (RCC), separated only by a thin, loose layer of fibrous tissue (Atlas, Figure 3-15; Cheung 2019).",
+   "danger": "The mid free wall of the RVOT is thin and adjacent to the LAD (Atlas, Figures 3-19, 3-20). The RCA lies in the right AV groove, close to the tricuspid annulus."
+  },
+  "lv": {
+   "title": "The left ventricle has the thickest wall; its inflow and outflow lie side by side, joined by the AMC fibrous curtain",
+   "text": "The left ventricle (LV) receives blood from the left atrium through the mitral valve and ejects it into the aorta through the aortic valve. The two valves are joined by a fibrous curtain, so that when both valves are removed a single continuous opening is seen, the left ventricular ostium (Atlas, Figure 5-21). The highest point of the left ventricle is the LV summit, lying beneath the proximal part of the left coronary artery (Figure 5-2). The septal surface has no papillary muscle; the superolateral and inferomedial papillary muscles are free-wall structures (Figures 5-3, 5-4).",
+   "danger": "The left coronary arteries (left main, LAD, circumflex) lie in the epicardial fat close to the LV summit (Atlas, Figure 4-3; Yamada 2010). The left bundle branch runs on the endocardial surface of the septum (Atlas, Figure 5-7)."
+  },
+  "tv": {
+   "title": "The tricuspid annulus lies more apically than the mitral annulus, and is read as a clock face to define positions",
+   "text": "The tricuspid valve separates the right atrium from the right ventricle. In LAO, the annulus is described as a clock face: the His bundle at about 1–2 o'clock, the coronary sinus ostium at 4–5, the CTI at 6, and the free wall at about 8–10 (Atlas, Figures 2-3, 2-4). The tricuspid annulus lies more apically than the mitral annulus (Atlas, Figure 1-11), so near the septum the right atrium faces the left ventricle rather than the right ventricle.",
+   "danger": "The RCA runs in the right AV groove next to the annulus, within thick epicardial fat (Atlas, Figure 1-10). The AV node lies in the triangle of Koch in the septal region, and the His bundle at about 1–2 o'clock on the annulus (Atlas, Figure 2-3)."
+  },
+  "mv": {
+   "title": "The mitral annulus lies more basally than the tricuspid annulus, and the coronary sinus encircles it posteriorly and to the left",
+   "text": "The mitral valve separates the left atrium from the left ventricle. The annulus lies more basally than the tricuspid annulus (Atlas, Figure 1-11). The LAA orifice lies at about 10–11 o'clock, and the superolateral edge of the valve lies close to this orifice (Figure 4-4). The anterior mitral leaflet is continuous with the aortic valve through the AMC fibrous curtain (Figure 5-21). The coronary sinus lies in the left AV groove, encircling the left AV junction and therefore marking the plane of the annulus (Figures 1-11, 1-20).",
+   "danger": "The circumflex artery and great cardiac vein run in the left AV groove close to the annulus. In 50 normal hearts, the circumflex artery lay directly on the outer surface of the mitral isthmus in 12% and was interposed between the coronary sinus–great cardiac vein and the isthmus in 20% (Randhawa 2016)."
+  },
+  "av": {
+   "title": "The aortic valve has three sinuses of Valsalva: the left and right coronary cusps carry the two coronary arteries, and the non-coronary cusp adjoins both atria",
+   "text": "The aortic valve lies at the center of the heart, between the left ventricular outflow tract and the ascending aorta. The three leaflets rest on three sinuses of Valsalva: the left coronary cusp (LCC) and right coronary cusp (RCC) are where the two coronary arteries arise, while the non-coronary cusp (NCC) has no coronary artery. The NCC adjoins the anteromedial walls of both atria and is therefore considered an atria-adjacent structure (Atlas, Figures 4-18, 4-19). The RCC is the most anterior, close to the posterolateral wall of the RVOT (Figure 3-15).",
+   "danger": "The left main coronary artery lies directly above the LCC leaflet (Atlas, Figure 1-16). The His bundle runs along the inferior border of the membranous septum, just below the RCC and NCC (Atlas, Figure 2-28)."
+  },
+  "pv": {
+   "title": "The pulmonic valve lies anterosuperior and to the left of the aortic valve, and all three pulmonary sinuses of Valsalva are supported by muscle",
+   "text": "The pulmonic valve separates the RVOT from the pulmonary trunk. In LAO, the RVOT, pulmonary root and pulmonary trunk cross over the left ventricular outflow tract, aortic root and ascending aorta (Atlas, Figure 1-24). All three pulmonary sinuses of Valsalva are supported by the myocardial crescent of the subpulmonary infundibulum, so any of them can be a source of premature ventricular contractions (Figure 3-11).",
+   "danger": "The left adjacent pulmonary sinus of Valsalva lies close to the left main coronary artery and the LAD (Atlas, Figures 3-10, 3-18)."
+  },
+  "ao": {
+   "title": "The aortic root lies at the center of the heart, in contact with the RVOT anteriorly and with both atria posteriorly",
+   "text": "The aortic root contains the three sinuses of Valsalva and the leaflets, and continues into the ascending aorta and aortic arch. The RVOT lies in front of the root; the non-coronary cusp (NCC) adjoins the anteromedial walls of both atria (Atlas, Figures 1-24, 4-18). The two coronary arteries arise from the aortic root, at the left coronary and right coronary cusps.",
+   "danger": "The left main coronary artery lies directly above the LCC leaflet (Atlas, Figure 1-16). The His bundle runs just below the RCC and NCC (Atlas, Figure 2-28)."
+  },
+  "pa": {
+   "title": "The pulmonary trunk lies anterosuperior and to the left of the aortic root, and its left adjacent sinus faces the LV summit",
+   "text": "The pulmonary trunk continues from the RVOT through the pulmonic valve and then divides to supply the two lungs. It crosses the aortic root in LAO (Atlas, Figure 1-24). The left adjacent pulmonary sinus of Valsalva is the most posteroinferior of the three sinuses and is the access point for a source on the septal side of the LV summit (Atlas, Figures 3-10, 5-38).",
+   "danger": "The left main coronary artery emerges just behind the pulmonary root, and the proximal LAD hugs the left adjacent pulmonary sinus of Valsalva (Atlas, Figures 3-17, 3-18)."
+  },
+  "svc": {
+   "title": "The SVC drains into the upper right atrium, abutting the right superior pulmonary vein and the right phrenic nerve",
+   "text": "The superior vena cava (SVC) drains into the upper part of the right atrium. The posteromedial surface of the SVC abuts the anterior part of the right superior pulmonary vein (RSPV) at the posterior interatrial groove (Atlas, Figures 4-1, 2-14). The orifice of the SVC, together with the crista terminalis and the tricuspid annulus, forms the boundaries of the typical flutter circuit (Saoudi 2001).",
+   "danger": "The right phrenic nerve descends from the lateral surface of the SVC. In 19 cadavers, the nerve lay a minimum of 0.3 ± 0.5 mm from the SVC (Sánchez-Quintana 2005; Tzeis 2024, section 3.9)."
+  },
+  "ivc": {
+   "title": "The IVC drains into the low right atrium, and the anterior border of its orifice is one end of the CTI",
+   "text": "The inferior vena cava (IVC) drains into the lower part of the right atrium. The CTI is the low right atrial region between the tricuspid annulus and the IVC, the obligatory segment of the typical flutter circuit (Cosio 1993). The Eustachian ridge lies at the anterior border of the IVC orifice; a prominent, tall Eustachian valve makes the isthmus harder to reach. A Chiari network (a fenestrated Eustachian valve) is mobile and can resemble a thrombus on intracardiac echocardiography (Atlas, Figure 2-36).",
+   "danger": "The RCA lies close to the CTI (Atlas, Figure 2-18)."
+  },
+  "pvs": {
+   "title": "The four pulmonary veins enter the posterior left atrium, and AF is commonly triggered by ectopic foci within them",
+   "text": "The left superior (LSPV), left inferior (LIPV), right superior (RSPV) and right inferior (RIPV) pulmonary veins enter the posterior surface of the left atrium; the inferior veins enter posteroinferiorly relative to the superior veins (Tzeis 2024, section 3.1). The myocardial sleeve extends into the pulmonary veins about 2–3 cm from the junction with the left atrium, longest in the left superior vein. AF is commonly triggered by ectopic foci within the pulmonary veins (Tzeis 2024, sections 3.1, 8.1.1). Between the LAA and the left-sided pulmonary veins lies the left atrial ridge (warfarin ridge) (Atlas, Figure 4-4).",
+   "danger": "The esophagus is usually closer to the left-sided pulmonary veins than to the right-sided ones (Tzeis 2024, section 3.10). The right phrenic nerve runs close to the RSPV and SVC; the left phrenic nerve runs on the outer surface near the LAA (Tzeis 2024, section 3.9)."
+  },
+  "cs": {
+   "title": "The coronary sinus runs in the left AV groove and then drains into the right atrium, so it is a landmark for both annuli",
+   "text": "The coronary sinus (CS) lies in the left AV groove, encircling the left AV junction, and drains into the right atrium through the coronary sinus ostium (Atlas, Figures 1-11, 1-20). The CS has its own muscle layer, separated from the left atrium by fat and connected only sparsely to the left atrium through muscle bands (Tzeis 2024, section 3.5). The vein of Marshall runs in the fold from the left atrial ridge down to the CS (Atlas, Figure 4-12).",
+   "danger": "Ablating at or above the roof of the coronary sinus increases the risk of injuring fast pathway fibers (Atlas, Figure 2-20). When ablating from within the coronary sinus, the posterolateral branch of the RCA lies close to the ablation site (Atlas, Figure 4-6); the circumflex artery and CS lie closest on the LIPV–mitral annulus line (Cismaru 2015)."
+  },
+  "gcv": {
+   "title": "The great cardiac vein runs in the left AV groove and joins the coronary sinus, and divides the LV summit into two parts",
+   "text": "The great cardiac vein (GCV) runs in the left AV groove and then continues as the coronary sinus. The distance from the vein to the mitral valve varied from 17 to 51 mm in 20 hearts, so the GCV is not an accurate landmark of the mitral valve level (Becker 2004). At the LV summit, the GCV divides the region into an accessible inferior part and an inaccessible superior part (Yamada 2010).",
+   "danger": "The GCV runs together with the circumflex artery and LAD in the LV summit region; the triangle formed by the proximal LAD, the circumflex artery and the anterior interventricular vein is a region reachable only surgically or from the epicardium (Atlas, Figure 5-25)."
+  },
+  "left_main": {
+   "title": "The left main coronary artery arises from the left coronary cusp, passes behind the pulmonary root, and lies just above the LV summit",
+   "text": "The left main coronary artery arises from the left coronary sinus of Valsalva, passes behind the pulmonary root and just in front of the left atrial appendage orifice, and then divides into the LAD and circumflex artery (Atlas, Figures 1-16, 3-17). The LV summit lies just below the left main (Figure 5-29). The proximal LAD hugs the left adjacent pulmonary sinus of Valsalva (Figure 3-18).",
+   "danger": "The left main lies directly above the LCC leaflet, close to the left adjacent pulmonary sinus of Valsalva and the LV summit; the Atlas notes that coronary angiography is needed to define its course and that of the LAD before ablating within the pulmonary sinus of Valsalva (Atlas, Figures 3-10, 3-18)."
+  },
+  "lad": {
+   "title": "The LAD runs in the anterior interventricular groove, and its proximal part hugs the left adjacent pulmonary sinus and the RVOT free wall",
+   "text": "The LAD runs in the anterior interventricular groove. The proximal LAD hugs the left adjacent pulmonary sinus of Valsalva (Atlas, Figures 3-17, 3-18). The mid free wall of the RVOT, often wrongly called the 'anterior septum', is a thin wall adjoining the LAD (Figures 3-19, 3-20). Epicardially, the apex of the triangular LV summit lies at the bifurcation of the LAD and circumflex artery (Cheung 2019).",
+   "danger": "At the anteroseptal site of the RVOT, the LAD lies about 2–3 cm below the pulmonic valve on intracardiac echocardiography and 3D mapping (Benhayon 2017, a report of two cases). The mid free wall of the RVOT is thin and adjacent to the LAD (Atlas, Figure 3-20)."
+  },
+  "lcx": {
+   "title": "The circumflex artery runs in the left AV groove just below the left atrial appendage, close to both the mitral isthmus and the mitral edge of the LV summit",
+   "text": "The circumflex artery (LCx) runs in the left AV groove, just below the left atrial appendage (Atlas, Figure 1-21). At the LV summit, the circumflex artery lies near the mitral edge (Figure 5-37) and is part of the epicardial triangle of the LV summit: the apex of the triangle is at the bifurcation of the LAD and circumflex artery, and the base is the arc to the circumflex artery (Cheung 2019). At the mitral isthmus, the circumflex artery lies closest on the LIPV–mitral annulus line (Cismaru 2015).",
+   "danger": "In 50 normal hearts, the circumflex artery lay directly on the outer surface of the mitral isthmus in 12% and was interposed between the coronary sinus–great cardiac vein and the isthmus in 20% (Randhawa 2016). On intracardiac echocardiography from the coronary sinus in 30 patients, the circumflex artery was seen in 25 patients, a median of 3.3 mm (0.7–19.6 mm) from the left atrial wall (West 2008)."
+  },
+  "rca": {
+   "title": "The RCA runs in the right AV groove next to the tricuspid annulus and lies beside the CTI",
+   "text": "The RCA runs in the right AV groove, surrounded by thick epicardial fat that appears on fluoroscopy as a lucent band (Atlas, Figure 1-10). The plane of the tricuspid annulus, marked by the RCA, lies more apically than the mitral annulus (Figure 1-11). The CTI lies close to the RCA; the fat and blood flow in the lumen may limit the energy reaching the vessel wall, but this is only an incidental, unreliable barrier (Figure 2-18).",
+   "danger": "In a systematic review of 61 cases of coronary injury from ablation, the RCA was the injured vessel in more than two thirds of cases; these are reported cases, not a complication rate (Pothineni 2019). When ablating from within the coronary sinus, the posterolateral branch of the RCA lies close to the ablation site (Atlas, Figure 4-6)."
+  },
+  "av_node": {
+   "title": "The AV node lies on the right atrial side of the central fibrous body, inferior and posterior to the membranous septum, within the triangle of Koch",
+   "text": "The AV node lies on the central fibrous body, on the right atrial side, inferior and basal to the membranous septum (Atlas, Figures 1-13, 5-5). When the right atrial wall over the floor of the triangle of Koch is removed, the node and the AV nodal artery are exposed, so the Atlas regards both as epicardial structures. The AV nodal artery runs in the epicardial fat of the inferior pyramidal space, the fat region at the inferior crossing of the chambers (Figure 2-19).",
+   "danger": "The AV node is the structure to avoid most in this region. Segment 4 of the para-Hisian region, inferior and posterior to the His bundle, contains the AV node and is the most dangerous segment (Atlas, Figure 2-25); ablating at or above the roof of the coronary sinus increases the risk of injuring fast pathway fibers (Figure 2-20)."
+  },
+  "his": {
+   "title": "The His bundle penetrates the central fibrous body and runs along the inferior border of the membranous septum, just below the right coronary and non-coronary cusps",
+   "text": "The His bundle penetrates the central fibrous body, lies behind the septal attachment of the septal leaflet of the tricuspid valve, and then runs along the inferior border of the membranous septum, just below the RCC and NCC (Atlas, Figure 2-28). On the tricuspid annulus, the His bundle lies at about 1–2 o'clock (Figure 2-3). Arrhythmias arising posterior to the His are considered atrial, and those anterior to the His ventricular (Figure 2-24). The left bundle branch leaves the His bundle just below the membranous septum (Figures 2-24, 5-6).",
+   "danger": "The para-Hisian region is divided into six segments around the His potential: segment 4, inferior and posterior to the His, contains the AV node and is the most dangerous; segment 3 risks right bundle branch block (Atlas, Figures 2-25, 2-26)."
+  },
+  "lbb": {
+   "title": "The left bundle branch leaves the His bundle just below the membranous septum and then arborizes on the left ventricular endocardial surface of the septum",
+   "text": "The left bundle branch leaves the His bundle just below the membranous septum and then arborizes into fascicles: the 'anterior' fascicle heads superiorly, and the 'posterior' fascicle heads inferiorly (Atlas, Figures 5-6, 5-7). The septal surface of the left ventricle has no papillary muscle (Figure 5-3). The thickness, length and origin of the left bundle branch vary between individuals, so do not rely on a 'standard' position (Figure 1-14).",
+   "danger": "The AV node and His bundle lie close to the origin of the left bundle branch (Atlas, Figures 2-24, 5-6)."
+  },
+  "koch": {
+   "title": "The triangle of Koch is bounded by the coronary sinus ostium, the septal tricuspid leaflet and the tendon of Todaro, and contains the AV node",
+   "text": "The triangle of Koch has three borders: the coronary sinus ostium, the attachment of the septal leaflet of the tricuspid valve, and the tendon of Todaro, a subendocardial fibrous band running from the Eustachian valve to the central fibrous body. The triangle is not flat but curved. The slow pathway of AVNRT lies in the septal isthmus of the triangle, just anterior to the coronary sinus ostium. The floor of the triangle is not purely AV septum: between the right atrium and the left ventricle lies the epicardial fat of the inferior pyramidal space; the Atlas calls this region the AV 'sandwich' (Atlas, Figure 2-29).",
+   "danger": "The AV node lies inferior and posterior to the membranous septum, and the His bundle penetrates the central fibrous body (Atlas, Figure 5-5). The AV nodal artery runs in the fat of the inferior pyramidal space. Ablating at or above the roof of the coronary sinus increases the risk of injuring fast pathway fibers (Figure 2-20)."
+  },
+  "cti": {
+   "title": "The CTI is the low right atrial region between the tricuspid annulus and the inferior vena cava, with highly variable morphology",
+   "text": "The CTI lies between the tricuspid annulus and the inferior vena cava and is the obligatory segment of the typical flutter circuit (Cosio 1993). Its morphology varies widely: it may be relatively flat, or have a pouch, or have many trabeculations. The medial part, near the coronary sinus ostium, more often has a pouch; the lateral part more often has ridges and trabeculations. A prominent, tall Eustachian valve makes the isthmus harder to reach.",
+   "danger": "The RCA lies close to the isthmus; epicardial fat and blood flow may limit the energy reaching the vessel wall, but this is only an incidental barrier, and RCA injury has still been reported in the literature (Atlas, Figure 2-18)."
+  },
+  "eustachian": {
+   "title": "The Eustachian ridge lies at the anterior border of the IVC orifice, and the tendon of Todaro runs from it to the central fibrous body",
+   "text": "The Eustachian ridge is the remnant of the Eustachian valve at the anterior border of the IVC orifice. From the Eustachian valve, the tendon of Todaro, a subendocardial fibrous band, runs to the central fibrous body and forms one border of the triangle of Koch. The Eustachian valve can be thick and tall, making the CTI harder to reach; when the valve is fenestrated it is called a Chiari network, which is mobile and can resemble a thrombus on intracardiac echocardiography (Atlas, Figure 2-36)."
+  },
+  "crista": {
+   "title": "The crista terminalis is a muscular ridge that divides the right atrium into a smooth-walled part and a trabeculated part, and is one boundary of typical flutter",
+   "text": "The crista terminalis is a muscular ridge on the lateral wall of the right atrium, separating the smooth-walled part where the veins enter from the trabeculated part of the appendage. Typical atrial flutter is a macroreentrant circuit in the right atrium, bounded by the tricuspid annulus, the crista terminalis and the orifices of the venae cavae (Saoudi 2001).",
+   "danger": "The right phrenic nerve descends from the lateral surface of the SVC, curves behind the right atrium and often crosses the crista terminalis (Tzeis 2024, section 3.9)."
+  },
+  "fossa": {
+   "title": "The fossa ovalis is the thinnest part of the interatrial septum and so the route into the left atrium; the septal region above it contains extracardiac fat",
+   "text": "The fossa ovalis lies in the interatrial septum and is the thinnest part of the septum; the route into the left atrium passes through it (Tzeis 2024, section 3.3). The septal region above the fossa ovalis is a fold of atrial wall between the SVC and the right pulmonary veins, containing extracardiac fat.",
+   "danger": "Puncturing the region above the fossa ovalis by mistake can cause septal dissection, atrial wall hematoma or pericardial effusion (Tzeis 2024, section 3.3)."
+  },
+  "ias": {
+   "title": "The interatrial septum separates the two atria; the fossa ovalis is its thinnest part, and the region above it is a fat-containing fold of atrial wall",
+   "text": "The interatrial septum lies between the right and left atria. The fossa ovalis is the thinnest part of the septum and the route into the left atrium; the region above the fossa is a fold of atrial wall between the SVC and the right pulmonary veins, containing extracardiac fat (Tzeis 2024, section 3.3). On the posterior aspect, the boundary between the two atria is the posterior interatrial groove (Waterston's groove), and the intercaval bundles are muscular connections between the two atria (Atlas, Figures 2-13, 2-14).",
+   "danger": "The region above the fossa ovalis contains extracardiac fat; puncturing here by mistake can cause septal dissection, atrial wall hematoma or pericardial effusion (Tzeis 2024, section 3.3)."
+  },
+  "cs_ostium": {
+   "title": "The coronary sinus ostium lies at about 4–5 o'clock on the tricuspid annulus and forms one border of the triangle of Koch",
+   "text": "The coronary sinus ostium is where the coronary sinus drains into the right atrium, at about 4–5 o'clock on the clock face of the tricuspid annulus (Atlas, Figure 2-4). The ostium forms one border of the triangle of Koch; the slow pathway of AVNRT lies just anterior to it. On the left atrial side, the mitral vestibule beside the coronary sinus ostium is where the left posteroseptal accessory pathway and the left-sided slow pathway are found (Figures 4-6, 4-7).",
+   "danger": "Ablating at or above the roof of the coronary sinus increases the risk of injuring fast pathway fibers; when ablating from within the coronary sinus, the posterolateral branch of the RCA lies close (Atlas, Figures 2-20, 4-6)."
+  },
+  "amc": {
+   "title": "The AMC is the fibrous curtain joining the mitral and aortic valves and has no myocardium, so VAs attributed to it usually arise from adjacent muscle",
+   "text": "The mitral and aortic valves are not separated by ventricular muscle but joined by a fibrous curtain, the aortomitral continuity (AMC) (Atlas, Figure 5-21). The angle between the septal edge and the mitral edge of the LV summit is called the left ostial process; on the endocardial side, this position is the left fibrous trigone. This region was formerly called AMC, but true AMC is only the fibrous region at the base of the anterior mitral leaflet (Figure 5-39). The non-coronary leaflet forms the main part of this region (Cheung 2019).",
+   "danger": "The circumflex artery lies near the mitral edge of the LV summit (Atlas, Figure 5-37), and the great cardiac vein also runs through this region (Cheung 2019)."
+  },
+  "lv_summit": {
+   "title": "The LV summit is the highest point of the left ventricle, lying just below the left main coronary artery and bisected by the great cardiac vein",
+   "text": "The LV summit is the highest point of the left ventricle, beneath the proximal part of the left coronary artery (Atlas, Figure 5-2). Epicardially, it is a triangular region: the apex is at the bifurcation of the LAD and circumflex artery, and the base is the arc from the first septal branch of the LAD to the circumflex artery (Cheung 2019). The region has four edges: the septal edge; the aortic edge, facing the LCC and the LCC–RCC interleaflet triangle; the mitral edge, facing the annulus; and the lateral edge, which has no corresponding structure (Atlas, Figure 5-22). The great cardiac vein divides this region into an accessible inferior part and an inaccessible superior part (Yamada 2010).",
+   "danger": "Epicardial fat in the left coronary fossa is nearly as thick as the left ventricular wall (Atlas, Figure 4-3). The left main, LAD and circumflex artery lie close to the LV summit; the triangle formed by the proximal LAD, the circumflex artery and the anterior interventricular vein is a region reachable only surgically or from the epicardium (Atlas, Figure 5-25)."
+  },
+  "esophagus": {
+   "title": "The esophagus runs along the posterior left atrium with a variable course, separated from the left atrial endocardium by only a thin layer of tissue",
+   "text": "The esophagus runs along the posterior surface of the left atrium, and its course varies between individuals. On CT of 50 AF patients, the segment of esophagus in contact with the left atrium averaged 58 ± 14 mm in length and 13 ± 6 mm in width; the left atrial posterior wall was 2.2 ± 0.9 mm thick and the anterior esophageal wall 3.6 ± 1.7 mm thick (Lemola 2004). Fat was present between the two walls in 98% of patients but was often discontinuous (Lemola 2004). In cadavers, the esophageal wall lay less than 5 mm from the left atrial endocardium in 40% of specimens (Sánchez-Quintana 2005).",
+   "danger": "Atrioesophageal fistula is rare but highly lethal: 0.025% of patients in the POTTER-AF registry (553,729 procedures) (Tzeis 2024, section 11.3.1). The vagal nerve plexus on the anterior surface of the esophagus and the esophageal arteries lie in the fatty–fibrous tissue behind the left atrium (Sánchez-Quintana 2005)."
+  },
+  "phrenic": {
+   "title": "The right phrenic nerve runs close to the SVC and right superior pulmonary vein, while the left phrenic nerve runs on the outer surface beside the left atrial appendage",
+   "text": "The right phrenic nerve descends from the lateral surface of the SVC, passes between the two atria along the anteroseptal part of the RSPV, then curves behind the right atrium and often crosses the crista terminalis (Tzeis 2024, section 3.9). In 19 cadavers, the nerve lay a minimum of 0.3 ± 0.5 mm from the SVC and a minimum of 2.1 ± 0.4 mm from the RSPV; the anterior wall of the RSPV was less than 2 mm from the nerve in 32% of specimens (Sánchez-Quintana 2005). The left phrenic nerve runs on the outer surface of the pericardium near the LAA.",
+   "danger": "Phrenic nerve injury is most frequent during RSPV isolation, especially with the cryoballoon (Tzeis 2024, section 3.9). The distance from the endocardium near the left-sided pulmonary veins to the left nerve is usually more than 7–10 mm, so injury is uncommon when lesions are made from the endocardium (Tzeis 2024, section 3.9)."
+  }
+ }
+}

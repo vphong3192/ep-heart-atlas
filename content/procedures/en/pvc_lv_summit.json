@@ -1,0 +1,28 @@
+{
+ "id": "pvc_lv_summit",
+ "status": "draft",
+ "name": "LV summit PVCs – anatomy of the left ventricular summit and the great cardiac vein",
+ "overview": "The LV summit is the highest point of the left ventricle, lying beneath the proximal part of the left coronary artery (Atlas, Figure 5-2). The epicardial fat in the left coronary fossa is thick, and the coronary arteries (left main, LAD, circumflex) lie close to this region (Figure 4-3; Yamada 2010). The great cardiac vein divides the LV summit into an accessible inferior part and an inaccessible superior part (Yamada 2010).",
+ "sites": [
+  {
+   "marker": "site_ovt_lv_summit",
+   "title": "The LV summit lies just below the left main; only the part below the great cardiac vein is easily accessible",
+   "anatomy": "The LV summit is the highest point of the left ventricle, beneath the proximal part of the left coronary artery (Atlas, Figure 5-2). Epicardially, the LV summit is a triangular region: the apex is at the bifurcation of the LAD and circumflex, and the base is the arc from the first septal branch of the LAD to the circumflex (Cheung 2019). The great cardiac vein bisects this region into a basal part (medial), close to the left main coronary artery and containing epicardial fat, and an apical part (lateral); the relationship between the great cardiac vein and the coronary arteries varies widely (Cheung 2019). Communicating branches of the great cardiac vein run over the epicardium of this region, while perforating veins drain the intramural muscle below the LV summit (Cheung 2019). PVCs from here arise just below the left main (Figure 5-29). There are four edges: the septal edge is the superior attachment of the right ventricle, facing the posterior free wall of the infundibulum; the aortic edge faces the LCC and the LCC–RCC interleaflet triangle; the mitral edge faces the mitral annulus; the lateral edge has no corresponding structure (Figure 5-22). The left coronary fossa, containing thick epicardial fat, lies between the left atrial appendage and the LV summit, and contains the left coronary artery, the great cardiac vein and the anterior interventricular vein (Figures 5-26, 4-2). The arteriovenous triangle, formed by the proximal LAD, the circumflex and the anterior interventricular vein, is an 'inaccessible' region reachable only surgically or epicardially (Figure 5-25). In the six-segment model, segments 5–6 are the true LV summit, segments 1–2 lie just below the LCC, and segments 3–4 are intramural (Figure 5-36). The great cardiac vein divides this region into an accessible inferior part and an inaccessible superior part (Yamada 2010).",
+   "approach": "Four access sites: (1) from the LCC, where the myocardial crescent is seen; (2) below the leaflets; (3) endocardial, below the leaflets; (4) epicardial, via the coronary venous system (Atlas, Figures 5-33, 5-34). The septal edge is viewed from the superior attachment of the right ventricle, the posterior free wall of the right ventricle and the left adjacent pulmonary sinus of Valsalva (Figure 5-38).",
+   "tips": [
+    "The septal side of the LV summit, near V1–V2, can produce an LBBB pattern with an abrupt V3 transition; according to the Atlas, the mitral side usually produces R-wave concordance and a wider QRS.",
+    "A source beside the LCC often has a smaller R in II than in III, and a larger Q in aVL than in aVR."
+   ],
+   "pitfalls": [
+    "Epicardial fat in the left coronary fossa is nearly as thick as the left ventricular wall (Atlas, Figure 4-3).",
+    "The coronary arteries (left main, LAD, circumflex) lie close to the LV summit; the portion above the great cardiac vein is often inaccessible (Yamada 2010; Yamada 2016)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-42",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-42 (p. 175)."
+    }
+   ]
+  }
+ ]
+}

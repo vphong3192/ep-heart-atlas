@@ -1,0 +1,279 @@
+{
+ "id": "ap",
+ "status": "draft",
+ "name": "Accessory pathways (AP) – anatomy of the left free wall, posteroseptal region, right free wall and para-Hisian region (midseptal, anteroseptal)",
+ "overview": "An accessory pathway (AP) is an atrioventricular conduction pathway lying outside the AV node–His system; it crosses the AV groove and is therefore named by its location around the valve annulus. In a series of 804 patients ablated at two centers in Israel, the pathways were located at the left free wall (57.8%), posteroseptal (22.8%), right free wall (9.3%), right anteroseptal (7%) and other sites (3.1%) (Birati 2012). The two annuli are offset: the tricuspid annulus lies more apically than the mitral annulus, so in the paraseptal region the right atrium and the left ventricle face each other across epicardial fat. Understanding this offset, and the structures within the AV groove (coronary sinus, right coronary artery – RCA, circumflex artery – LCx, AV node, His bundle), is the foundation for understanding AP anatomy.",
+ "sites": [
+  {
+   "marker": "site_ap_left_free_wall",
+   "name": "Left free wall",
+   "title": "Left free wall pathways attach around the mitral annulus, with the CS catheter in the left AV groove as landmark",
+   "anatomy": "The mitral annulus is the atrioventricular boundary of the left free wall, and it lies more basally than the tricuspid annulus (Atlas, Figure 1-11). The coronary sinus (CS) catheter lies in the left AV groove, encircling the left AV junction, and therefore indicates the plane of the annulus: proximal electrodes lie on the left atrial side, whereas distal electrodes lie closer to the ventricular side and so record a lower A/V ratio (Figures 1-11, 1-20). The orifice of the left atrial appendage lies at about 10–11 o'clock on the mitral annulus; the mitral valve opens obliquely, with its superolateral edge close to the appendage orifice (Figure 4-4). The circumflex artery (LCx) runs immediately below the left atrial appendage (Figure 1-21).",
+   "approach": "There are two routes to the mitral annulus. The transseptal route passes through the fossa ovalis into the left atrium and reaches the annulus from the atrial side (supravalvular). The retrograde route passes through the aorta and aortic valve into the left ventricle and reaches the annulus from the ventricular side (subvalvular). A transseptal catheter can also be curved into a U-shape beneath the valve (Atlas, Figures 5-12, 5-37). The two routes complement each other: in a series of 106 patients, combining both routes gave a success rate of 96.2% (Lesh 1993).",
+   "tips": [
+    "Use the CS catheter to define the plane of the mitral annulus: distal electrodes lie closer to the ventricular side and record a lower A/V than proximal electrodes.",
+    "During transseptal puncture, place a pigtail catheter in the non-coronary sinus of Valsalva (NCC) as a landmark, because the fossa ovalis lies close to this sinus; this helps avoid inadvertent puncture into the aorta."
+   ],
+   "pitfalls": [
+    "The retrograde aortic route has its own complications: in the 106 patients of Lesh 1993, the most serious complication was left coronary artery dissection causing myocardial infarction, which occurred in one retrograde case. The overall complication rates were comparable between the two routes (6.7% vs. 6.1%)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-1-11",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-11 (p. 14)."
+    },
+    {
+     "id": "atlas-1-20",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-20 (p. 25)."
+    },
+    {
+     "id": "atlas-4-4",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-4 (p. 113)."
+    },
+    {
+     "id": "atlas-1-12",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-12 (p. 15)."
+    },
+    {
+     "id": "atlas-5-12",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-12 (p. 145)."
+    },
+    {
+     "id": "atlas-5-37",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-37 (p. 170)."
+    },
+    {
+     "id": "atlas-1-21",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-21 (p. 26)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ap_left_posteroseptal",
+   "name": "Left posteroseptal",
+   "title": "The left posteroseptal region lies in the mitral vestibule by the CS ostium; CS roof ablation risks the fast pathway",
+   "anatomy": "The inferior paraseptal region of the left atrium (often called posteroseptal), in the mitral vestibule beside the coronary sinus ostium, is an important target for accessory pathways. It is also the region for left-sided slow pathway ablation and overlaps the posteromedial left atrial ganglionated plexus (Atlas, Figures 4-6, 4-7). The mitral annulus lies more basally than the tricuspid annulus, so the basal part of the left ventricle in this region faces the floor of the triangle of Koch (Figure 4-7). Some posteroseptal and left posterior accessory pathways do not attach to the annulus but connect the myocardial coat of the coronary sinus (extending along the middle cardiac vein or posterior vein) to ventricular muscle: of 480 patients ablated for a posteroseptal or left posterior pathway, 171 (about 36%) were of this type (Sun 2002).",
+   "approach": "There are two ways to this region: from within the coronary sinus, or transseptally with a tightly curled catheter on the atrial side of the annulus (supravalvular) (Atlas, Figure 4-6).",
+   "tips": [
+    "An accessory pathway potential or earliest activation in the middle cardiac vein or posterior vein suggests a pathway running through the myocardial coat of the coronary sinus.",
+    "CS angiography was normal in 120/171 cases (70%) of this pathway type; a CS diverticulum was found in only 36 cases (21%), so a normal image does not exclude it."
+   ],
+   "pitfalls": [
+    "Ablation at the roof of the coronary sinus increases the risk of injuring the fast pathway. When ablating from within the coronary sinus, the posterolateral branch of the RCA lies close to the ablation site (Atlas, Figure 4-6).",
+    "In a systematic review of 61 cases of coronary injury from ablation (all procedure types), posteroseptal accessory pathway ablation accounted for 35.6%, the highest of any procedure, and the RCA was the injured vessel in more than two thirds of the 61 cases (Pothineni 2019). These are reported cases, not a complication rate."
+   ],
+   "refs": [
+    {
+     "id": "atlas-4-6",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-6 (p. 115)."
+    },
+    {
+     "id": "atlas-4-7",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-7 (p. 116)."
+    },
+    {
+     "id": "atlas-4-8",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-8 (p. 117)."
+    },
+    {
+     "id": "atlas-2-34",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-34 (p. 67)."
+    },
+    {
+     "id": "atlas-2-33",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-33 (p. 66)."
+    },
+    {
+     "id": "atlas-1-20",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-20 (p. 25)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ap_right_posteroseptal",
+   "name": "Right posteroseptal",
+   "title": "The right posteroseptal region faces the base of the left ventricle across epicardial fat, so it is not a true AV septum",
+   "anatomy": "The tricuspid annulus lies more apically than the mitral annulus. As a result, the basal part of the inferior left ventricular septum (the inferoseptal process) faces the medial, apical part of the right atrium, that is, the apical floor of the triangle of Koch. This region is not a true AV septum: between the right atrium and the left ventricle lies the epicardial fat of the inferior pyramidal space, the fat region at the inferior crossing of the chambers, which contains the AV nodal artery and wedges deep toward the central fibrous body. The Atlas calls this region the AV 'sandwich' (Atlas, Figures 2-29, 2-30). On four-chamber diagrams viewed from the diaphragmatic (inferior) surface of the heart, many simple drawings imply that the four chambers meet at a single point like a cross (the crux). In reality there is no such point of intersection: the left ventricle and mitral annulus lie in different planes, so a region of the left ventricle abuts the medial wall of the right atrium (Atlas, Figure 2-33; Shivkumar 2025). This shared region between the right atrium and left ventricle is key to understanding the triangle of Koch, the slow pathway and the inferior posteroseptal accessory pathway (Figures 2-33, 2-34), and it is the vantage point for arrhythmias arising from the inferoseptal process (Figures 2-29, 2-34). The coronary sinus ostium lies at about 4–5 o'clock on the tricuspid annulus (Figure 2-4).",
+   "approach": "From the right atrium, the target lies on the apical floor of the triangle of Koch, near the coronary sinus ostium (about 4–5 o'clock on the tricuspid annulus) (Atlas, Figures 2-4, 2-29).",
+   "tips": [
+    "The coronary sinus ostium lies at about 4–5 o'clock on the tricuspid annulus (LAO view), used as a landmark to describe the position of a right posteroseptal pathway.",
+    "The four-chamber section clearly shows the offset of the two annuli: the tricuspid annulus lies toward the apex and the mitral annulus toward the base, so the base of the left ventricle faces the right atrium."
+   ],
+   "pitfalls": [
+    "The fat of the inferior pyramidal space contains the AV nodal artery, and the floor of the triangle of Koch lies close to the AV node, so the ablation target must be clearly distinguished from the region of the node (Atlas, Figures 2-29, 2-30).",
+    "Ablation of posteroseptal accessory pathways accounted for 35.6% of the 61 reported cases of coronary injury from ablation (Pothineni 2019); these are case counts, not a complication rate."
+   ],
+   "extra_figures": [
+    {
+     "id": "crux_amara_yad",
+     "note": "Project explanation (not the original caption): the figure compares the 'implied' crux with the actual crux, with the heart viewed from the diaphragmatic surface. The left ventricle and mitral annulus lie in different planes, so a region of the left ventricle abuts the medial wall of the right atrium."
+    }
+   ],
+   "refs": [
+    {
+     "id": "atlas-2-29",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-29 (p. 62)."
+    },
+    {
+     "id": "atlas-2-30",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-30 (p. 63)."
+    },
+    {
+     "id": "atlas-2-34",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-34 (p. 67)."
+    },
+    {
+     "id": "atlas-2-33",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-33 (p. 66)."
+    },
+    {
+     "id": "atlas-2-4",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-4 (p. 37)."
+    },
+    {
+     "id": "atlas-2-19",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-19 (p. 52)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ap_right_free_wall",
+   "name": "Right free wall",
+   "title": "The right free wall lies at about 8–10 o'clock on the tricuspid annulus, next to the RCA in the right AV groove",
+   "anatomy": "In the LAO view, the tricuspid annulus is described as a clock face: the His bundle at about 1–2 o'clock, the coronary sinus at 4–5, the cavotricuspid isthmus (CTI) at 6, and the free wall at about 8–10 (Atlas, Figures 2-3, 2-4). The right AV junction is marked by the thick epicardial fat of the right AV groove surrounding the RCA, which appears on fluoroscopy as a lucent band (Figure 1-10). The plane of the tricuspid annulus, marked by the RCA, lies more apically than the mitral annulus (Figure 1-11). In the series of 804 patients at two centers, the right free wall accounted for 9.3% of accessory pathways, more often in women (13% vs 7.2% in men) (Birati 2012).",
+   "approach": "From the right atrium, around the tricuspid annulus at about 8–10 o'clock in LAO (Atlas, Figure 2-4).",
+   "tips": [
+    "The lucent band of right AV groove fat around the RCA on fluoroscopy helps estimate the position of the tricuspid annulus.",
+    "Read the position as a clock face in LAO: His 1–2 o'clock, coronary sinus 4–5, CTI 6, right free wall 8–10."
+   ],
+   "pitfalls": [
+    "The RCA lies in the right AV groove, close to the tricuspid annulus. In a systematic review of 61 cases of coronary injury from ablation, the RCA was the injured vessel in more than two thirds of cases (Pothineni 2019); these are reported cases, not a complication rate.",
+    "The right free wall, especially at 8–10 o'clock, is the most difficult region because the catheter must be rotated counterclockwise and kept stable, which often requires a reverse-C-shaped catheter (Atlas, Figure 2-4)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-2-4",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-4 (p. 37)."
+    },
+    {
+     "id": "atlas-2-3",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-3 (p. 36)."
+    },
+    {
+     "id": "atlas-1-10",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-10 (p. 13)."
+    },
+    {
+     "id": "atlas-1-11",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-11 (p. 14)."
+    },
+    {
+     "id": "atlas-3-6",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-6 (p. 79)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ap_midseptal",
+   "name": "Midseptal (para-Hisian)",
+   "title": "The para-Hisian region is divided into six segments around the His; the segment posteroinferior to it holds the AV node",
+   "anatomy": "The His bundle penetrates the central fibrous body, so arrhythmias arising posterior to the His are considered atrial, and those arising anterior to the His are considered ventricular (Atlas, Figure 2-24). The para-Hisian region is divided into six segments around the near-field His potential: segment 2 is the His site itself, segment 4 lies inferior and posterior to the His, where the AV node is located, and segments 5 and 6 lie below the atrioventricular bundle (Figures 2-25, 2-26). The His bundle typically lies at about 1–2 o'clock on the tricuspid annulus (Figure 2-3). The non-coronary sinus of Valsalva (NCC) is considered an atrial structure, adjoining the anteromedial walls of both atria, and so is a vantage point for the anteroseptal region, including the para-Hisian region above the membranous septum (Figures 4-18, 4-19).",
+   "approach": "From the right atrium, around the tricuspid annulus near the His. When ablation from the right atrium risks the AV node or His bundle, the NCC is an alternative vantage point (Atlas, Figures 2-26, 4-18).",
+   "tips": [
+    "Use the near-field His potential as the landmark for the six segments; segments 5 and 6, below the atrioventricular bundle, are the safer regions to ablate.",
+    "The position relative to the His helps determine the origin: arrhythmias arising posterior to the His are atrial, those anterior to the His are ventricular."
+   ],
+   "pitfalls": [
+    "Segment 4, inferior and posterior to the His, contains the AV node and is the most dangerous segment; ablation in segment 3 risks right bundle branch block (Atlas, Figure 2-25).",
+    "Segment 1 is relatively safe but can still injure the AV node if the catheter presses deep into the aortic sinus of Valsalva; the route through the NCC is a safer alternative (Atlas, Figure 2-26)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-2-25",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-25 (p. 58)."
+    },
+    {
+     "id": "atlas-2-26",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-26 (p. 59)."
+    },
+    {
+     "id": "atlas-2-23",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-23 (p. 56)."
+    },
+    {
+     "id": "atlas-2-24",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-24 (p. 57)."
+    },
+    {
+     "id": "atlas-4-18",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-18 (p. 127)."
+    },
+    {
+     "id": "atlas-4-19",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-19 (p. 128)."
+    },
+    {
+     "id": "atlas-2-3",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-3 (p. 36)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ap_anteroseptal",
+   "name": "Right anteroseptal",
+   "title": "The right anteroseptal region is the superior paraseptal area above the His, just below the right and non-coronary cusps",
+   "anatomy": "The Atlas classifies accessory pathways by the superior (often called 'anteroseptal'), middle and inferior (often called 'posteroseptal') regions of the septum (Atlas, Figure 2-21). On the right side, the superior paraseptal region is the para-Hisian region above the membranous septum (Figures 2-23, 4-18). The His bundle penetrates the central fibrous body, lies behind the septal attachment of the septal leaflet of the tricuspid valve, and then runs along the inferior border of the membranous septum, just below the right coronary and non-coronary sinuses of Valsalva (Figure 2-28). The septal tricuspid leaflet can overlie the interventricular part of the membranous septum (Figure 2-27). The non-coronary sinus (NCC) adjoins the anteromedial walls of both atria, so it is a vantage point for the anteroseptal region of both the right and left atrium (Figures 4-18, 4-19). In the series of 804 patients at two centers, right anteroseptal pathways accounted for 7%, more often in men (8.4% vs 4.4% in women) (Birati 2012).",
+   "approach": "From the right atrium, around the tricuspid annulus near the His bundle (about 1–2 o'clock in LAO) (Atlas, Figure 2-3). The NCC is an alternative vantage point for this region (Figures 4-18, 4-19).",
+   "tips": [
+    "The His bundle lies at about 1–2 o'clock on the tricuspid annulus (LAO view), used as the landmark for locating the anteroseptal region.",
+    "The NCC adjoins the anteromedial walls of both atria, so it is a vantage point for the anteroseptal region of both the right and left atrium."
+   ],
+   "pitfalls": [
+    "This region is close to the His bundle: the His bundle runs along the inferior border of the membranous septum, just below the right coronary and non-coronary sinuses of Valsalva (Atlas, Figure 2-28).",
+    "The AV node lies on the right atrial side of the central fibrous body, inferior and basal to the membranous septum (Atlas, Figures 1-13, 5-5), so the ablation target must be clearly distinguished from the region of the node."
+   ],
+   "refs": [
+    {
+     "id": "atlas-2-21",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-21 (p. 54)."
+    },
+    {
+     "id": "atlas-2-23",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-23 (p. 56)."
+    },
+    {
+     "id": "atlas-2-24",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-24 (p. 57)."
+    },
+    {
+     "id": "atlas-2-28",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-28 (p. 61)."
+    },
+    {
+     "id": "atlas-2-27",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-27 (p. 60)."
+    },
+    {
+     "id": "atlas-4-18",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-18 (p. 127)."
+    },
+    {
+     "id": "atlas-4-19",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 4-19 (p. 128)."
+    },
+    {
+     "id": "atlas-2-3",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 2-3 (p. 36)."
+    },
+    {
+     "id": "atlas-1-13",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 1-13 (p. 16)."
+    },
+    {
+     "id": "atlas-5-5",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-5 (p. 138)."
+    }
+   ]
+  }
+ ]
+}

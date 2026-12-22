@@ -1,0 +1,62 @@
+{
+ "id": "pvc_rvot",
+ "status": "draft",
+ "name": "PVCs from the right ventricular outflow tract – RVOT anatomy and the pulmonary sinuses of Valsalva",
+ "overview": "Premature ventricular contractions (PVCs) with an inferior axis (positive R in II, III, aVF) can arise from the right ventricular outflow tract (RVOT) or from the pulmonary sinuses of Valsalva. The RVOT lies anterior and to the left of the aortic root, so the two outflow tracts cross each other and the ECGs of PVCs from either side can look alike (Atlas, Figures 1-24, 3-27). The mid free wall of the RVOT is thin and adjacent to the LAD; the left adjacent pulmonary sinus lies close to the left main coronary artery and the LAD. All three pulmonary sinuses of Valsalva are supported by the myocardial crescent of the subpulmonary infundibulum, so any of them can be a source (Figure 3-11). This entry focuses on the anatomic relationships of the RVOT and the pulmonary sinuses of Valsalva; for sources at the aortic root, AMC, LV summit or left fascicles, see the entries on PVCs outside the RVOT.",
+ "sites": [
+  {
+   "marker": "site_ovt_rvot",
+   "title": "The 'anterior septal' RVOT is really a thin free wall beside the LAD; the RVOT lies anterior and left of the aortic root",
+   "anatomy": "In the LAO view, the RVOT, pulmonary root and pulmonary trunk cross over the LVOT, aortic root and ascending aorta: the RVOT lies anterosuperior and to the left of the aortic root (Atlas, Figure 1-24). The RVOT has six segments; the septal segment lies posteroinferiorly, while the subpulmonary part is surrounded by free wall (Figure 3-26). The posterolateral free wall is separated from the anterior side of the RCC by only a thin, loose layer of fibrous tissue (Figure 3-15). The mid free wall, often wrongly called the 'septum' or 'anterior septum', is a thin wall adjoining the LAD (Figures 3-19, 3-20). All three pulmonary sinuses of Valsalva are supported by the myocardial crescent of the subpulmonary infundibulum, so they can be sources of premature ventricular contractions (PVCs) (Figure 3-11). The RVOT wraps upward, forward and to the left above the aortic root; its proximal part abuts the RCC, and in some people the leftmost part of the RVOT is less than 10 mm from the anterior interventricular vein and the LV summit (Cheung 2019). Electrocardiogram (ECG): the V2 electrode lies directly anterior to the RVOT, so a vector directed posteriorly from the RVOT produces a dominant S wave in V1–V2, whereas a vector directed anteriorly from the LVOT produces a large R wave in V1–V2 (Figures 3-27, 3-28).",
+   "approach": "From the body of the RVOT up into the pulmonary sinuses of Valsalva; the posterolateral aspect can be seen from the RCC across the thin fibrous layer (Atlas, Figures 3-15, 3-16).",
+   "tips": [
+    "Use vector direction to estimate the source: PVCs from the LVOT give tall R waves in V1–V2, whereas those from the RVOT give S waves in V1–V2.",
+    "A V3 transition can occur with both right- and left-sided sources, because V3 lies right over the interventricular region.",
+    "When a PVC involves the RCC, the adjacent posterolateral free wall of the RVOT should also be considered: the two walls are separated by only a layer of loose tissue."
+   ],
+   "pitfalls": [
+    "The mid free wall of the RVOT, near the anterior attachment of the right ventricle, is thin and adjacent to the LAD: it is one of the common sites of right ventricular perforation and LAD injury (Atlas, Figure 3-20).",
+    "At the anteroseptal site of the RVOT, the LAD lies about 2–3 cm below the pulmonic valve on intracardiac echocardiography (ICE) and 3D mapping (Benhayon 2017, a report of two cases).",
+    "The left adjacent pulmonary sinus lies close to the left main coronary artery and the LAD (Atlas, Figures 3-10, 3-18)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-3-27",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-27 (p. 104)."
+    },
+    {
+     "id": "atlas-3-26",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-26 (p. 103)."
+    },
+    {
+     "id": "atlas-3-15",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-15 (p. 92)."
+    },
+    {
+     "id": "atlas-3-16",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 3-16 (p. 93)."
+    }
+   ]
+  },
+  {
+   "marker": "site_ovt_pulmonary_sinus",
+   "title": "The left adjacent pulmonary sinus gives access to the septal edge of the LV summit, but the left main and LAD hug it",
+   "anatomy": "The left adjacent pulmonary sinus is the most posteroinferior of the three pulmonary sinuses of Valsalva and is the access point for a source on the septal side of the LV summit (Atlas, Figures 3-10, 5-38). All three pulmonary sinuses are supported by the myocardial crescent of the subpulmonary infundibulum; the base of each sinus remains visible after the pulmonary root is cut (Figures 3-11, 3-14). The left main coronary artery arises at or just beyond the sinotubular junction, behind the pulmonary root and just anterior to the orifice of the left atrial appendage; the proximal LAD hugs the left adjacent pulmonary sinus (Figures 3-17, 3-18). The left and right pulmonary sinuses of Valsalva, together with the myocardium apposed behind them, lie close to the LCC and the LCC–RCC junction (Cheung 2019). This sinus faces the LV summit; the interleaflet triangle between the left adjacent and right adjacent pulmonary sinuses overlies the LCC–RCC interleaflet triangle (Figures 3-29, 5-30). The left adjacent pulmonary sinus forms the anterior wall of the left coronary fossa (Figure 4-2).",
+   "approach": "The interleaflet triangle of the left adjacent and right adjacent pulmonary sinuses lies close to the LCC–RCC interleaflet triangle of the aortic root (Atlas, Figure 5-30).",
+   "tips": [
+    "The left adjacent pulmonary sinus is an access point for a source at the septal edge of the LV summit, together with the superior attachment of the right ventricle and the posterior free wall of the right ventricle.",
+    "In 20 patients with supravalvular pulmonary artery sources (not only the left adjacent pulmonary sinus), the ECG could not be distinguished from that of a septal RVOT source; the origin lay on average 10.8 mm above the pulmonic valve (SD 15.1)."
+   ],
+   "pitfalls": [
+    "The left main coronary artery and the LAD hug the left adjacent pulmonary sinus; the Atlas notes that coronary angiography is needed to define their course before ablating within this sinus (Figures 3-10, 3-18).",
+    "A source in a pulmonary sinus of Valsalva is difficult to tell apart from a septal RVOT source on ECG, as is a supravalvular pulmonary artery source (Zhang 2016)."
+   ],
+   "refs": [
+    {
+     "id": "atlas-5-38",
+     "citation": "Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Figure 5-38 (p. 171)."
+    }
+   ]
+  }
+ ]
+}
