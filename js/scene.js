@@ -16,7 +16,9 @@ export function createStage(mount) {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setClearColor(THEME.scene.background, 1);
   renderer.localClippingEnabled = true;
-  renderer.domElement.setAttribute('aria-label', 'Mô hình tim 3D: kéo để xoay, cuộn hoặc chụm để phóng to');
+  const T = (vi) => (window.EPI18N ? window.EPI18N.t(vi) : vi);
+  const setAria = () => renderer.domElement.setAttribute('aria-label', T('Mô hình tim 3D: kéo để xoay, cuộn hoặc chụm để phóng to'));
+  setAria(); document.addEventListener('ep:lang', setAria);
   renderer.domElement.style.touchAction = 'none';
   renderer.domElement.style.display = 'block';
   mount.appendChild(renderer.domElement);

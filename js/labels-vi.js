@@ -1,5 +1,8 @@
 /* Tên tiếng Việt cho cấu trúc (danh sách lớp, nhãn 3D). [CẦN DUYỆT] theo content/glossary.md.
    Quy ước mục 12: lần đầu nêu tên tiếng Anh đầy đủ – tiếng Việt (viết tắt); ở đây dùng dạng ngắn: Việt (viết tắt). */
+/* Tên theo ngôn ngữ đang chọn: labelOf() trả tên tiếng Anh (js/labels-en.js) khi giao diện ở tiếng Anh và có bản dịch, còn lại tiếng Việt. */
+import { LABELS_EN, DANGER_LABELS_EN } from './labels-en.js';
+
 export const LABELS_VI = {
   right_atrium: 'Nhĩ phải (RA)', ra_free_wall: 'Thành tự do nhĩ phải', raa: 'Tiểu nhĩ phải (RAA)',
   left_atrium: 'Nhĩ trái (LA)', laa: 'Tiểu nhĩ trái (LAA)',
@@ -19,4 +22,8 @@ export const LABELS_VI = {
   esophagus: 'Thực quản', phrenic_nerve: 'Thần kinh hoành',
   left_main: 'Thân chung ĐM vành trái', lad: 'ĐM liên thất trước (LAD)', lcx: 'ĐM mũ (LCx)', rca: 'ĐM vành phải (RCA)'
 };
-export const labelOf = (n) => LABELS_VI[n] || n.replace(/_/g, ' ');
+const isEn = () => window.EPI18N && window.EPI18N.lang === 'en';
+/* Tên cấu trúc theo ngôn ngữ đang chọn (js/i18n.js); thiếu bản tiếng Anh thì dùng tên tiếng Việt, thiếu cả hai thì tên mesh */
+export const labelOf = (n) => (isEn() && LABELS_EN[n]) || LABELS_VI[n] || n.replace(/_/g, ' ');
+/* Nhãn 3D của cấu trúc nguy hiểm: dạng đầy đủ của theme (vi) hoặc DANGER_LABELS_EN; chưa có thì labelOf */
+export const dangerLabel = (n, themeLabels) => (isEn() ? DANGER_LABELS_EN[n] : themeLabels[n]) || labelOf(n);

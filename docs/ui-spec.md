@@ -200,3 +200,6 @@ Mặc định khi mở app và khi chưa chọn thủ thuật. `#app[data-mode="
 **EPUI mới**: `showOverview({kicker?, title?, text?})` · `renderStructures([{name, items:[{id, name}]}], activeId?)` · `showStructure({id, kicker, title, text, related:[{id /*mã thủ thuật*/, name, sub?}], danger?})` · `setStageLabels([{id, text, sub?, px, py, selected?, side?}])` (px, py: toạ độ CSS trong `#viewport`; gọi lại sau mỗi lần camera dừng; truyền `[]` để xoá) · `setCut(preset, offset?)` · `setDoor(open)` · `setPeel({step, steps?, label?})` · `setMode('overview'|'procedure')`. `showEmpty()` nay đồng nghĩa `showOverview()`. `selectProcedureItem(id)` tự chuyển sang chế độ thủ thuật.
 
 Xem thử: `?ui-demo=overview | structure | overview-cut | overview-door` (nội dung giữ chỗ, nhãn dùng toạ độ giả).
+
+## 12. Chuyển ngôn ngữ Việt / Anh (thêm bởi luồng D, 2026-12-22)
+Nút **VI | EN** (`.lang-toggle` > `#lang-vi`, `#lang-en`, `aria-pressed` cho ngôn ngữ đang dùng) nằm ở góc trên trái màn hình mở đầu, ngoài `.splash-inner`; kiểu nút `.btn.lang-btn` (≥ 44 px trên điện thoại); không có ở màn hình trong app. Chữ HTML tĩnh gắn `data-i18n` / `data-i18n-attr`; chữ do JS dựng dùng `EPI18N.t()`. Chi tiết và quy ước dịch: `docs/i18n.md`. Sự kiện `ep:lang {lang}` phát khi đổi ngôn ngữ. Khi thêm chữ mới vào khung HTML: gắn `data-i18n` và thêm bản Anh vào `js/i18n-en.js`.

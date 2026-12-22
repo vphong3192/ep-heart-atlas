@@ -9,6 +9,8 @@ import { STRUCTURE_GROUPS, PEEL_STEPS } from './structures.js';
 import { PROCEDURES, DANGER_BY_PROC } from './config.js';
 import { labelOf } from './labels-vi.js';
 
+const T = (vi, vars) => window.EPI18N.t(vi, vars);
+
 const DESKTOP = '(min-width: 900px)';
 const isOverview = () => document.getElementById('app').dataset.mode === 'overview';
 
@@ -20,6 +22,7 @@ export function createOverview(ctx) {
   const { stage, model, clipper } = ctx;
 
   /* Chỉ giữ cấu trúc có mesh trong mô hình đang nạp (tim tạm thiếu vài mesh) */
+  /* name (tiếng Việt) là khóa dịch: dùng T(name) khi hiển thị (js/i18n-en.js) */
   const groups = STRUCTURE_GROUPS.map((g) => ({
     name: g.name,
     items: g.items.map((it) => ({ ...it, group: g.name, meshes: it.meshes.filter((n) => model.meshes[n]) })).filter((it) => it.meshes.length)
@@ -94,7 +97,7 @@ export function createOverview(ctx) {
         const a = anchorFor(s, !selected, list); if (!a) return;
         const q = projectToViewport(a);
         if (q.behind || q.px < 0 || q.py < 0 || q.px > q.w || q.py > q.h) return;
-        out.push({ id: s.id, text: s.name, px: Math.round(q.px), py: Math.round(q.py), selected });
+        out.push({ id: s.id, text: T(s.name), px: Math.round(q.px), py: Math.round(q.py), selected });
       };
       add(sel, true);
       if (desktop) for (const id of sel.near || []) { const s = byId.get(id); if (s && s !== sel) add(s, false); }
@@ -120,7 +123,7 @@ export function createOverview(ctx) {
       const c = content.get(p.id); if (!c || !c.visible || !c.data) continue;
       const hl = (c.data.highlight || []).some((n) => mine.has(n));
       const dz = (Array.isArray(c.data.danger) ? c.data.danger : DANGER_BY_PROC[p.id] || []).some((n) => mine.has(n));
-      if (hl || dz) out.push({ id: p.id, name: p.name, sub: hl ? 'cấu trúc liên quan' : 'cấu trúc nguy hiểm lân cận' });
+      if (hl || dz) out.push({ id: p.id, name: T(p.name), sub: hl ? T('cấu trúc liên quan') : T('cấu trúc nguy hiểm lân cận') });
     }
     return out;
   }
@@ -136,9 +139,9 @@ export function createOverview(ctx) {
     ctx.setDanger(dz.length ? dz : null);
     const t = ctx.getTexts().get(id);
     EPUI.showStructure({
-      id, kicker: (t && t.kicker) || `Tổng quan · ${s.group}${t && t.draft ? ' · bản nháp' : ''}`,
-      title: (t && t.title) || s.name,
-      text: (t && t.text) || `Gồm: ${s.meshes.map(labelOf).join('; ')}. Chú giải chi tiết đang được soạn.`,
+      id, kicker: (t && t.kicker) || `${T('Tổng quan')} · ${T(s.group)}${t && t.draft ? ' · ' + T('bản nháp') : ''}`,
+      title: (t && t.title) || T(s.name),
+      text: (t && t.text) || T('Gồm: {list}. Chú giải chi tiết đang được soạn.', { list: s.meshes.map(labelOf).join('; ') }),
       related: relatedOf(s), danger: (t && t.danger) || ''
     });
     if (fly && !clipper.active) {
@@ -179,7 +182,7 @@ export function createOverview(ctx) {
   }
   function setPeel(step, { fly = true } = {}) {
     const prev = applyPeel(step);
-    EPUI.setPeel({ step: peelStep, steps: PEEL_STEPS.length, label: peelStep ? PEEL_STEPS[peelStep - 1].label : '' });
+    EPUI.setPeel({ step: peelStep, steps: PEEL_STEPS.length, label: peelStep ? T(PEEL_STEPS[peelStep - 1].label) : '' });
     EPUI.renderLayers(model.layers());
     clipper.refresh();
     if (sel) { if (sel.meshes.every((n) => !model.state[n].visible)) deselect(); else model.setHighlight(sel.meshes); }
@@ -194,7 +197,7 @@ export function createOverview(ctx) {
   return {
     groups, get selected() { return sel && sel.id; }, get peelStep() { return peelStep; }, peelSteps: PEEL_STEPS.length,
     structureIds: () => [...byId.keys()],
-    renderList() { EPUI.renderStructures(groups.map((g) => ({ name: g.name, items: g.items.map((it) => ({ id: it.id, name: it.name })) })), sel && sel.id); },
+    renderList() { EPUI.renderStructures(groups.map((g) => ({ name: T(g.name), items: g.items.map((it) => ({ id: it.id, name: T(it.name) })) })), sel && sel.id); },
     select, deselect, setPeel, refreshLabels, markMoving,
     /** Trả cảnh về nguyên vẹn (không đụng cửa, mặt cắt, camera: app.js lo) */
     reset() {

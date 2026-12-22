@@ -1,0 +1,13 @@
+{
+ "_note": "Bản phủ tiếng Anh thử cho chú giải cấu trúc",
+ "status": "approved",
+ "structures": {
+  "mv": {
+   "title": "[Test] The mitral valve lies between the left atrium and the left ventricle"
+  },
+  "av_node": {
+   "title": "[Test] AV node (draft)",
+   "status": "draft"
+  }
+ }
+}

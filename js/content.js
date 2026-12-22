@@ -5,6 +5,11 @@
    ========================================================================== */
 import { PROCEDURES, CONTENT_DIR, ATLAS_INDEX, STRUCTURES_URL } from './config.js';
 
+/* Ngôn ngữ đang chọn (js/i18n.js): 'vi' (mặc định, nội dung gốc) hoặc 'en' (bản phủ content/.../en/, xem docs/i18n.md) */
+const curLang = () => (window.EPI18N && window.EPI18N.lang) || 'vi';
+const T = (vi, vars) => (window.EPI18N ? window.EPI18N.t(vi, vars) : vi);
+const isStr = (x) => typeof x === 'string' && x.trim() !== '';
+
 async function getJSON(url) {
   const r = await fetch(url, { cache: 'no-cache' });
   if (!r.ok) throw new Error(r.status + ' ' + url);
@@ -12,22 +17,73 @@ async function getJSON(url) {
 }
 
 /** Nạp toàn bộ thủ thuật có file JSON. Trả về Map id -> {data, visible, error?} */
-export async function loadProcedures(dir = CONTENT_DIR, preview = false) {
+export async function loadProcedures(dir = CONTENT_DIR, preview = false, lang = curLang()) {
   const out = new Map();
-  /* manifest.json (luồng B, tùy chọn): {"procedures": ["avnrt", ...]} chỉ nạp các mã đã có file, tránh 404 trong console */
-  let listed = null;
-  try { const m = await getJSON(`${dir}/manifest.json`); if (Array.isArray(m.procedures)) listed = new Set(m.procedures); } catch (e) { /* không có manifest: thử từng mã */ }
+  /* manifest.json (luồng B, tùy chọn): {"procedures": ["avnrt", ...]} chỉ nạp các mã đã có file, tránh 404 trong console.
+     "en": {"procedures": [...], "structures": true}: các mã đã có bản tiếng Anh ở <thư mục>/en/<mã>.json (chỉ đọc khi lang = 'en') */
+  let listed = null, listedEn = new Set();
+  try {
+    const m = await getJSON(`${dir}/manifest.json`);
+    if (Array.isArray(m.procedures)) listed = new Set(m.procedures);
+    if (m.en && Array.isArray(m.en.procedures)) listedEn = new Set(m.en.procedures);
+  } catch (e) { /* không có manifest: thử từng mã */ }
   await Promise.all(PROCEDURES.map(async (p) => {
     if (listed && !listed.has(p.id)) { out.set(p.id, { data: null, draft: false, visible: false, error: 'chưa có file' }); return; }
     try {
-      const data = await getJSON(`${dir}/${p.id}.json`);
+      let data = await getJSON(`${dir}/${p.id}.json`);
       const draft = data.status !== 'approved';
+      if (lang === 'en' && listedEn.has(p.id)) {
+        /* Bản tiếng Anh chưa duyệt (status khác "approved") chỉ dùng khi ?preview=1; không nạp được thì giữ tiếng Việt */
+        try {
+          const ov = await getJSON(`${dir}/en/${p.id}.json`);
+          if (ov.status === 'approved' || preview) data = mergeProcedure(data, ov);
+        } catch (e) { console.warn('[EP] Không đọc được bản tiếng Anh của', p.id, e.message); }
+      }
       out.set(p.id, { data, draft, visible: !draft || preview });
     } catch (e) {
       out.set(p.id, { data: null, draft: false, visible: false, error: String(e.message || e) });
     }
   }));
   return out;
+}
+
+/* ---------- Bản tiếng Anh: phủ lên nội dung gốc (docs/i18n.md) ----------
+   Bản phủ chỉ chứa các trường đã dịch; thiếu trường/phần tử nào thì giữ tiếng Việt của bản gốc.
+   Vị trí ghép theo `marker`; tips/pitfalls ghép theo thứ tự và phải cùng số phần tử (lệch thì giữ tiếng Việt cả mảng, ghi cảnh báo);
+   refs ghép theo `id` (chỉ trường citation); extra_figures ghép theo `id` (trường `note`, `alt`). */
+function mergeTip(base, ov) {
+  const text = typeof ov === 'string' ? ov : (ov && ov.text);
+  if (!isStr(text)) return base;
+  return typeof base === 'string' ? text : { ...base, text };
+}
+function mergeArr(base, ov, what) {
+  if (!Array.isArray(ov)) return base;
+  if (!Array.isArray(base) || ov.length !== base.length) { console.warn(`[EP] Bản tiếng Anh: ${what} lệch số phần tử (${(ov || []).length} so với ${(base || []).length}), giữ tiếng Việt`); return base; }
+  return base.map((x, i) => mergeTip(x, ov[i]));
+}
+function mergeSite(s, o, procId) {
+  const r = { ...s };
+  for (const k of ['name', 'sub', 'label', 'title', 'anatomy', 'approach']) if (isStr(o[k])) r[k] = o[k];
+  if (o.tips) r.tips = mergeArr(s.tips, o.tips, `${procId}/${s.marker}/tips`);
+  if (o.pitfalls) r.pitfalls = mergeArr(s.pitfalls, o.pitfalls, `${procId}/${s.marker}/pitfalls`);
+  if (Array.isArray(o.refs) && Array.isArray(s.refs)) {
+    r.refs = s.refs.map((x) => { const e = x && typeof x === 'object' && x.id != null ? o.refs.find((y) => y && y.id === x.id) : null; return e && isStr(e.citation) ? { ...x, citation: e.citation } : x; });
+  }
+  if (Array.isArray(o.extra_figures) && Array.isArray(s.extra_figures)) {
+    r.extra_figures = s.extra_figures.map((x) => {
+      const e = x && x.id != null ? o.extra_figures.find((y) => y && y.id === x.id) : null; if (!e) return x;
+      return { ...x, ...(isStr(e.note) ? { note_display: e.note } : {}), ...(isStr(e.alt) ? { alt: e.alt } : {}) };
+    });
+  }
+  return r;
+}
+export function mergeProcedure(base, ov) {
+  const d = { ...base };
+  for (const k of ['name', 'title', 'overview']) if (ov[k] != null && isStr(asText(ov[k]))) d[k] = ov[k];
+  if (Array.isArray(base.sites) && Array.isArray(ov.sites)) {
+    d.sites = base.sites.map((s) => { const o = ov.sites.find((x) => x && x.marker === s.marker); return o ? mergeSite(s, o, base.id) : s; });
+  }
+  return d;
 }
 
 let atlasPromise = null;
@@ -43,19 +99,20 @@ export function loadAtlas() {
  *  Chú thích là bản dịch rút gọn của dự án (`caption_vi`, luồng B) khi atlas-index.json có meta.caption_vi_status = "approved"
  *  (hoặc ở chế độ xem trước ?preview=1): lúc đó CHỈ hiện bản tiếng Việt, không kèm chú thích gốc tiếng Anh và không gắn nhãn
  *  (chủ dự án 2026-12-21; việc chú thích là bản dịch rút gọn được ghi trong hộp Giới thiệu). Chưa duyệt: hiện chú thích gốc nguyên văn. */
-export async function figuresFor(ids, { preview = false } = {}) {
+export async function figuresFor(ids, { preview = false, lang = curLang() } = {}) {
   if (!ids || !ids.length) return [];
   const atlas = await loadAtlas();
-  const useVi = (!!atlas.meta && atlas.meta.caption_vi_status === 'approved') || preview;
+  /* Tiếng Anh: chú thích gốc nguyên văn của sách (caption_full), không cần chờ duyệt bản dịch */
+  const useVi = lang !== 'en' && ((!!atlas.meta && atlas.meta.caption_vi_status === 'approved') || preview);
   const figs = [];
   for (const id of ids) {
     const f = atlas.byId.get(id);
     if (!f) { console.warn('[EP] Không có hình Atlas', id); continue; }
-    const page = f.pages && f.pages.printed != null ? `, tr. ${f.pages.printed}` : '';
+    const page = f.pages && f.pages.printed != null ? `, ${T('tr.')} ${f.pages.printed}` : '';
     const vi = asText(f.caption_vi).trim();
     figs.push({
-      src: f.image && f.image.file, alt: f.caption_title || ('Hình ' + f.figure),
-      caption: (useVi && vi) || f.caption_full || f.caption_title || '', source: `Hình ${f.figure}${page}`
+      src: f.image && f.image.file, alt: f.caption_title || (T('Hình') + ' ' + f.figure),
+      caption: (useVi && vi) || f.caption_full || f.caption_title || '', source: `${T('Hình')} ${f.figure}${page}`
     });
   }
   return figs;
@@ -78,7 +135,7 @@ export function extraFiguresFor(list) {
     /* Chú thích gốc (nguyên văn của nguồn) hiển thị như chú thích Atlas; note_vi là giải thích của dự án, tách riêng */
     const orig = [asText(f.title_original || ''), asText(f.caption_original || f.caption || '')].filter(Boolean).join(' ');
     out.push({ src: file, alt: asText(f.alt || f.title_original || String(f.caption || f.id || '').split(':')[0]), caption: orig,
-      note: asText(f.note_vi || ''), source: credit, link, linkText: link });
+      note: asText(f.note_display || f.note_vi || ''), source: credit, link, linkText: link });
   }
   return out;
 }
@@ -94,7 +151,7 @@ export function tipLine(t) {
   if (typeof t === 'string') return t;
   const base = asText(t);
   const src = t && t.source ? String(t.source) : '';
-  if (/kinh nghi/i.test(src)) return `${base} (kinh nghiệm)`;
+  if (/kinh nghi/i.test(src)) return `${base} (${T('kinh nghiệm')})`;
   const cite = t && (t.cite || t.citation || t.ref);
   return cite ? `${base} (${cite})` : base;
 }
@@ -118,12 +175,15 @@ export function cutSpec(c) {
  * Chỉ nạp khi manifest.json có "structures": true (hoặc có ?structures=<đường dẫn>) để không sinh 404 khi chưa có file.
  * Trả về Map mã -> {title, text, danger, draft}; mục draft chỉ hiện với ?preview=1.
  */
-export async function loadStructureTexts(dir = CONTENT_DIR, preview = false, override = null) {
+export async function loadStructureTexts(dir = CONTENT_DIR, preview = false, override = null, lang = curLang()) {
   const out = new Map();
-  let url = override;
-  if (!url) {
-    try { const m = await getJSON(`${dir}/manifest.json`); if (m.structures) url = STRUCTURES_URL; } catch (e) { /* không có manifest */ }
-  }
+  let url = override, enUrl = null;
+  try {
+    const m = await getJSON(`${dir}/manifest.json`);
+    if (!url && m.structures) url = STRUCTURES_URL;
+    /* Bản tiếng Anh: <thư mục của file gốc>/en/<tên file>, chỉ đọc khi manifest có "en": {"structures": true} */
+    if (m.en && m.en.structures && url) enUrl = url.replace(/([^/]+)$/, 'en/$1');
+  } catch (e) { /* không có manifest */ }
   if (!url) return out;
   try {
     const j = await getJSON(url);
@@ -133,5 +193,16 @@ export async function loadStructureTexts(dir = CONTENT_DIR, preview = false, ove
       out.set(id, { title: asText(v.title), text: asText(v.text), danger: asText(v.danger), kicker: asText(v.kicker), draft });
     }
   } catch (e) { console.warn('[EP] Không đọc được chú giải cấu trúc:', e.message); }
+  /* Phủ bản tiếng Anh theo từng mã và từng trường; thiếu thì giữ tiếng Việt. Bản chưa duyệt chỉ dùng khi ?preview=1 */
+  if (lang === 'en' && enUrl) {
+    try {
+      const j = await getJSON(enUrl);
+      for (const [id, v] of Object.entries(j.structures || {})) {
+        const cur = out.get(id); if (!cur) continue;
+        if ((v.status || j.status) !== 'approved' && !preview) continue;
+        for (const k of ['title', 'text', 'danger', 'kicker']) if (isStr(asText(v[k]))) cur[k] = asText(v[k]);
+      }
+    } catch (e) { console.warn('[EP] Không đọc được bản tiếng Anh của chú giải cấu trúc:', e.message); }
+  }
   return out;
 }

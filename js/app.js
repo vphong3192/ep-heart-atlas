@@ -13,29 +13,30 @@ import { createOverview } from './overview.js';
 import { labelOf } from './labels-vi.js';
 
 const $ = (s, r) => (r || document).querySelector(s);
+const T = (vi, vars) => window.EPI18N.t(vi, vars);       /* js/i18n.js: tiếng Việt là khóa, bản tiếng Anh ở js/i18n-en.js */
 const params = new URLSearchParams(location.search);
 const PREVIEW = params.get('preview') === '1';
 const DIR = params.get('content') || CONTENT_DIR;
 const DEG = Math.PI / 180;
 
 const state = { procId: null, siteId: null, view: null, content: new Map(), door: false, texts: new Map() };
-let stage, model, clipper, overview, lastFly = null;
+let stage, model, clipper, overview, lastFly = null, booted = false, langToken = 0;
 
 /* Mọi lệnh bay camera đi qua đây để có thể bay lại khi bảng nội dung đổi nấc (khung nhìn khả dụng thay đổi) */
 function flyCam(optsFn, instant = false) { lastFly = optsFn; stage.flyTo(optsFn(), instant); if (overview && !instant) overview.markMoving(1100); }
 
 function fail(msg) {
   const p = $('#viewport-placeholder');
-  if (p) { p.hidden = false; p.textContent = msg; }
+  if (p) { p.hidden = false; p.textContent = T(msg); }
   console.error('[EP]', msg);
 }
 
 async function boot() {
-  const mount = $('#canvas-mount');
+  const mount = $('#canvas-mount'), bootLang = window.EPI18N.lang;
   try { stage = createStage(mount); }
   catch (e) { fail('Trình duyệt này không bật được WebGL nên chưa hiện được mô hình 3D.'); return; }
 
-  EPUI.renderProcedureList(PROCEDURES.map((p) => ({ id: p.id, name: p.name, sub: p.sub, number: p.number })), null);
+  EPUI.renderProcedureList(PROCEDURES.map((p) => ({ id: p.id, name: T(p.name), sub: T(p.sub), number: p.number })), null);
   model = await loadModel(stage, { tryGlb: params.get('model') === 'glb' || (USE_GLB && params.get('model') !== 'proc') });
   clipper = createClipper(stage, model);
   model.onChange(() => { if (clipper.active) clipper.refresh(); });
@@ -56,10 +57,7 @@ async function boot() {
 
   state.content = await loadProcedures(DIR, PREVIEW);
   /* Danh sách thủ thuật: chỉ gắn nhãn "Bản nháp" ở chế độ xem trước */
-  EPUI.renderProcedureList(PROCEDURES.map((p) => {
-    const c = state.content.get(p.id);
-    return { id: p.id, name: p.name, sub: p.sub, number: p.number, draft: !!(PREVIEW && c && c.data && c.draft) };
-  }), state.procId);
+  renderProcedureList();
   state.texts = await loadStructureTexts(DIR, PREVIEW, params.get('structures'));
   const first = params.get('procedure');
   if (first) selectProcedure(first, params.get('site'));
@@ -68,6 +66,32 @@ async function boot() {
     overview.select(params.get('structure'), { fly: false });
   } else if (params.get('peel')) overview.setPeel(Number(params.get('peel')));
   document.documentElement.dataset.sceneReady = 'true';
+  booted = true;
+  if (window.EPI18N.lang !== bootLang) applyLanguage();       /* đổi ngôn ngữ trong lúc đang nạp */
+}
+
+/* Danh sách thủ thuật (thanh trái / menu): tên theo ngôn ngữ; chỉ gắn nhãn "Bản nháp" ở chế độ xem trước */
+function renderProcedureList() {
+  EPUI.renderProcedureList(PROCEDURES.map((p) => {
+    const c = state.content.get(p.id);
+    return { id: p.id, name: T(p.name), sub: T(p.sub), number: p.number, draft: !!(PREVIEW && c && c.data && c.draft) };
+  }), state.procId);
+}
+
+/* Đổi ngôn ngữ (nút VI | EN ở màn hình chính): nạp lại nội dung theo ngôn ngữ mới, vẽ lại mọi chữ do JS dựng, rồi về Tổng quan
+   (nút chỉ có ở màn hình chính nên không mất chỗ đang xem). Chuỗi chưa có bản tiếng Anh thì hiện tiếng Việt. */
+async function applyLanguage() {
+  const mine = ++langToken;
+  const [content, texts] = await Promise.all([loadProcedures(DIR, PREVIEW), loadStructureTexts(DIR, PREVIEW, params.get('structures'))]);
+  if (mine !== langToken) return;                       /* đã đổi tiếp trong lúc nạp */
+  state.content = content; state.texts = texts;
+  model.relabel();
+  EPUI.renderLayers(model.layers());
+  overview.renderList();
+  state.procId = null; state.siteId = null;
+  EPUI.showOverview();
+  enterOverview();
+  renderProcedureList();
 }
 
 /* ---------- Camera ---------- */
@@ -162,8 +186,8 @@ function selectProcedure(id, siteId) {
   setDanger(dz || null);
   if (!c || !c.visible || !c.data) {
     EPUI.showProcedure({
-      kicker: `Thủ thuật ${meta.number}`, title: meta.name,
-      overview: c && c.data ? 'Nội dung thủ thuật này đang chờ chủ dự án duyệt nên chưa hiển thị.' : 'Nội dung thủ thuật này đang được soạn.',
+      kicker: T('Thủ thuật {n}', { n: meta.number }), title: T(meta.name),
+      overview: c && c.data ? T('Nội dung thủ thuật này đang chờ chủ dự án duyệt nên chưa hiển thị.') : T('Nội dung thủ thuật này đang được soạn.'),
       sites: []
     });
     placeDefault(false);
@@ -177,8 +201,8 @@ function selectProcedure(id, siteId) {
   const sites = (d.sites || []).filter((s) => { if (!model.hasSite(s.marker)) { console.warn('[EP] marker không có trong mô hình:', s.marker); return false; } return true; });
   model.setSites(sites.map((s) => s.marker), null);
   EPUI.showProcedure({
-    kicker: `Thủ thuật ${meta.number}${c.draft ? ' · bản nháp' : ''}`,
-    title: d.title || d.name || meta.name, overview: asText(d.overview),
+    kicker: T('Thủ thuật {n}', { n: meta.number }) + (c.draft ? ' · ' + T('bản nháp') : ''),
+    title: d.title || d.name || T(meta.name), overview: asText(d.overview),
     sites: sites.map((s, i) => ({ id: s.marker, number: i + 1, name: s.name || s.label || asText(s.title), sub: s.sub || '' }))
   });
   applyCamera(d.camera);
@@ -196,7 +220,7 @@ async function selectSite(markerId) {
   const figures = [...await figuresFor(s.atlas, { preview: PREVIEW }), ...extraFiguresFor(s.extra_figures)];
   if (state.siteId !== markerId) return;                 /* người dùng đã chọn vị trí khác */
   EPUI.showSite({
-    kicker: `${proc.name} · ${s.name || labelOf(markerId.replace(/^site_/, ''))}`,
+    kicker: `${T(proc.name)} · ${s.name || labelOf(markerId.replace(/^site_/, ''))}`,
     title: asText(s.title), figures,
     anatomy: asText(s.anatomy), approach: asText(s.approach),
     tips: (s.tips || []).map(tipLine), pitfalls: (s.pitfalls || []).map(tipLine),
@@ -266,6 +290,7 @@ function wire() {
   const inOverview = () => $('#app').dataset.mode === 'overview';
   const on = (n, f) => document.addEventListener('ep:' + n, (e) => f(e.detail));
   on('select-procedure', ({ id }) => selectProcedure(id));
+  on('lang', () => { if (booted) applyLanguage(); });
   on('overview', enterOverview);
   on('select-structure', ({ id }) => overview.select(id));
   on('back-to-overview', () => overview.deselect({ ui: false }));
@@ -310,4 +335,4 @@ function wire() {
 }
 
 if (!window.EPUI) console.error('[EP] Thiếu window.EPUI: khối SHELL của index.html chưa chạy.');
-boot().catch((e) => { fail('Không khởi tạo được cảnh 3D: ' + e.message); });
+boot().catch((e) => { fail(T('Không khởi tạo được cảnh 3D:') + ' ' + e.message); });

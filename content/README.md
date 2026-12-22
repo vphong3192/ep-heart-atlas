@@ -20,3 +20,6 @@ Tên lấy từ `docs/mesh-names.md` của luồng D (nhánh `claude/project-thr
 python3 -I content/tools/validate_content.py [atlas/atlas-index.json] [danh-sách-mesh.txt]
 ```
 Kiểm cấu trúc, `title` ≤ 120 ký tự, `cite` khớp `refs`, mã hình có trong atlas-index, marker/highlight có trong danh sách mesh nếu cung cấp.
+
+## Bản tiếng Anh (luồng D dựng cơ chế, luồng B dịch)
+Bản gốc tiếng Việt ở các file trên không đổi. Bản tiếng Anh là file phủ `content/procedures/en/<id>.json` và `content/en/structures.json`, khai báo trong `manifest.json` (`"en": {"procedures": [...], "structures": true}`). Chỗ chưa dịch app hiện tiếng Việt. Quy ước trường, cách ghép, kiểm tra (`python3 -I content/tools/validate_en.py`): `docs/i18n.md`.

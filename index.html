@@ -15,8 +15,11 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="EP Heart Atlas">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <link rel="stylesheet" href="css/tokens.css?v=20261221b">
-  <link rel="stylesheet" href="css/app.css?v=20261221b">
+  <link rel="stylesheet" href="css/tokens.css?v=20261222a">
+  <link rel="stylesheet" href="css/app.css?v=20261222a">
+  <!-- Chuyển ngôn ngữ (luồng D): script thường, nạp trước khối SHELL và js/app.js -->
+  <script src="js/i18n.js"></script>
+  <script src="js/i18n-en.js"></script>
   <!-- Luồng D: Three.js đóng gói sẵn trong js/vendor (không bước build, chạy offline) -->
   <script type="importmap">
   { "imports": { "three": "./js/vendor/three/three.module.js", "three/addons/": "./js/vendor/three/addons/" } }
@@ -32,37 +35,42 @@
 
 <!-- ============ Màn hình mở đầu (logo chỉ xuất hiện ở đây và ở hộp "Giới thiệu") ============ -->
 <section id="splash" class="splash" aria-labelledby="splash-title">
+  <!-- Chuyển ngôn ngữ Việt / Anh: góc trên trái màn hình chính, mặc định tiếng Việt (js/i18n.js, docs/i18n.md) -->
+  <div class="lang-toggle" role="group" aria-label="Ngôn ngữ / Language">
+    <button id="lang-vi" class="btn lang-btn" type="button" lang="vi" aria-pressed="true" data-lang="vi" title="Tiếng Việt">VI</button>
+    <button id="lang-en" class="btn lang-btn" type="button" lang="en" aria-pressed="false" data-lang="en" title="English">EN</button>
+  </div>
   <div class="splash-inner">
     <img class="splash-logo" src="assets/brand/logo_app.png" width="720" height="720"
-         alt="Logo EP Heart Atlas 3D: quả tim, điện tâm đồ và ống thông">
-    <h1 id="splash-title" class="splash-title">EP HEART ATLAS 3D</h1>
+         alt="Logo EP Heart Atlas 3D: quả tim, điện tâm đồ và ống thông" data-i18n-attr="alt">
+    <h1 id="splash-title" class="splash-title" data-i18n>EP HEART ATLAS 3D</h1>
     <span class="brand-mark" aria-hidden="true"></span>
-    <p class="splash-sub">Giải phẫu tim ứng dụng cho thủ thuật triệt đốt, dành cho fellow điện sinh lý</p>
-    <nav class="home-menu" aria-label="Menu chính">
+    <p class="splash-sub" data-i18n>Giải phẫu tim ứng dụng cho thủ thuật triệt đốt, dành cho fellow điện sinh lý</p>
+    <nav class="home-menu" aria-label="Menu chính" data-i18n-attr="aria-label">
       <button id="btn-home-menu" class="btn btn-primary btn-lg home-menu-btn" type="button"
               aria-expanded="false" aria-controls="home-list" aria-haspopup="true">
-        <span class="burger" aria-hidden="true"></span><span>Menu</span>
+        <span class="burger" aria-hidden="true"></span><span data-i18n>Menu</span>
       </button>
       <ul id="home-list" class="home-list" role="menu" hidden>
         <li role="none"><button id="home-overview" class="home-item" type="button" role="menuitem">
           <span class="home-num" aria-hidden="true">1</span>
-          <span class="home-text"><span class="home-name">Mô hình tim chung</span>
-          <span class="home-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
+          <span class="home-text"><span class="home-name" data-i18n>Mô hình tim chung</span>
+          <span class="home-sub" data-i18n>Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
         <li role="none"><button id="home-procedures" class="home-item" type="button" role="menuitem">
           <span class="home-num" aria-hidden="true">2</span>
-          <span class="home-text"><span class="home-name">Thủ thuật triệt đốt</span>
-          <span class="home-sub">AVNRT, cuồng nhĩ CTI, rung nhĩ, đường phụ, PVC</span></span></button></li>
+          <span class="home-text"><span class="home-name" data-i18n>Thủ thuật triệt đốt</span>
+          <span class="home-sub" data-i18n>AVNRT, cuồng nhĩ CTI, rung nhĩ, đường phụ, PVC</span></span></button></li>
         <li role="none"><button id="home-refs" class="home-item" type="button" role="menuitem">
           <span class="home-num" aria-hidden="true">3</span>
-          <span class="home-text"><span class="home-name">Tài liệu tham khảo</span>
-          <span class="home-sub">Danh sách bài báo và sách dùng trong nội dung</span></span></button></li>
+          <span class="home-text"><span class="home-name" data-i18n>Tài liệu tham khảo</span>
+          <span class="home-sub" data-i18n>Danh sách bài báo và sách dùng trong nội dung</span></span></button></li>
         <li role="none"><button id="home-about" class="home-item" type="button" role="menuitem">
           <span class="home-num" aria-hidden="true">4</span>
-          <span class="home-text"><span class="home-name">Thông tin app</span>
-          <span class="home-sub">Tác giả, nguồn hình Atlas, lưu ý sử dụng</span></span></button></li>
+          <span class="home-text"><span class="home-name" data-i18n>Thông tin app</span>
+          <span class="home-sub" data-i18n>Tác giả, nguồn hình Atlas, lưu ý sử dụng</span></span></button></li>
       </ul>
     </nav>
-    <p class="splash-note">Mô hình tim là minh họa giản lược, đúng quan hệ không gian giữa các cấu trúc, không thay thế hướng dẫn lâm sàng.</p>
+    <p class="splash-note" data-i18n>Mô hình tim là minh họa giản lược, đúng quan hệ không gian giữa các cấu trúc, không thay thế hướng dẫn lâm sàng.</p>
   </div>
   <div class="brand-rule" aria-hidden="true"><i></i><i></i></div>
 </section>
@@ -73,12 +81,12 @@
   <header id="topbar" class="topbar">
     <div class="topbar-row">
       <div class="topbar-brand">
-        <button id="btn-home" class="btn btn-home" type="button" aria-label="Về trang chính"><span aria-hidden="true">‹</span> Trang chính</button>
-        <p class="app-name">EP Heart Atlas 3D</p>
+        <button id="btn-home" class="btn btn-home" type="button" aria-label="Về trang chính" data-i18n-attr="aria-label"><span aria-hidden="true">‹</span> <span data-i18n>Trang chính</span></button>
+        <p class="app-name" data-i18n>EP Heart Atlas 3D</p>
       </div>
       <button id="btn-menu" class="btn btn-menu" type="button"
               aria-expanded="false" aria-controls="procedure-nav">
-        <span class="btn-menu-label">Thủ thuật</span>
+        <span class="btn-menu-label" data-i18n>Thủ thuật</span>
         <span id="menu-current" class="btn-menu-current">Tổng quan</span>
       </button>
     </div>
@@ -86,15 +94,15 @@
   </header>
 
   <!-- Thanh chọn thủ thuật: cột trái (máy tính) / menu thả xuống (điện thoại). Dạng mục lục sách, căn trái. -->
-  <nav id="procedure-nav" class="procedure-nav" aria-label="Danh sách thủ thuật">
-    <h2 class="nav-label">Tổng quan</h2>
+  <nav id="procedure-nav" class="procedure-nav" aria-label="Danh sách thủ thuật" data-i18n-attr="aria-label">
+    <h2 class="nav-label" data-i18n>Tổng quan</h2>
     <ol id="overview-list" class="toc toc-overview">
       <li><button id="btn-overview" class="toc-item" type="button" aria-current="true">
         <span class="toc-num" aria-hidden="true"></span>
-        <span class="toc-text"><span class="toc-name">Giải phẫu tim</span>
-        <span class="toc-sub">Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
+        <span class="toc-text"><span class="toc-name" data-i18n>Giải phẫu tim</span>
+        <span class="toc-sub" data-i18n>Cắt, mở, bóc lớp và gọi tên cấu trúc bên trong</span></span></button></li>
     </ol>
-    <h2 class="nav-label">Thủ thuật</h2>
+    <h2 class="nav-label" data-i18n>Thủ thuật</h2>
     <ol id="procedure-list" class="toc">
       <li><button class="toc-item" type="button" data-procedure="avnrt">
         <span class="toc-num" aria-hidden="true">1</span>
@@ -134,9 +142,9 @@
         <span class="toc-sub">Bó nhánh trái và các phân nhánh, phân biệt với cơ nhú</span></span></button></li>
     </ol>
     <div class="nav-foot">
-      <button id="btn-refs" class="link-btn" type="button">Tài liệu tham khảo</button>
-      <button id="btn-about" class="link-btn" type="button">Thông tin app</button>
-      <p id="preview-flag" class="nav-preview" hidden>Chế độ xem trước: đang hiện cả nội dung bản nháp.</p>
+      <button id="btn-refs" class="link-btn" type="button" data-i18n>Tài liệu tham khảo</button>
+      <button id="btn-about" class="link-btn" type="button" data-i18n>Thông tin app</button>
+      <p id="preview-flag" class="nav-preview" hidden data-i18n>Chế độ xem trước: đang hiện cả nội dung bản nháp.</p>
     </div>
   </nav>
 
@@ -152,130 +160,130 @@
       <div id="label-layer" class="label-layer" aria-hidden="true"><svg id="label-lines" class="label-lines"></svg></div>
 
       <!-- Thanh công cụ nổi trên khung 3D -->
-      <div id="toolbar" class="toolbar" role="toolbar" aria-label="Công cụ khung 3D">
-        <div id="toolbar-views" class="tool-group" role="group" aria-label="Góc chiếu">
-          <button class="btn btn-tool" type="button" data-view="rao30" aria-pressed="false">RAO 30°</button>
-          <button class="btn btn-tool" type="button" data-view="lao45" aria-pressed="false">LAO 45°</button>
-          <button class="btn btn-tool" type="button" data-view="ap" aria-pressed="false">AP</button>
+      <div id="toolbar" class="toolbar" role="toolbar" aria-label="Công cụ khung 3D" data-i18n-attr="aria-label">
+        <div id="toolbar-views" class="tool-group" role="group" aria-label="Góc chiếu" data-i18n-attr="aria-label">
+          <button class="btn btn-tool" type="button" data-view="rao30" aria-pressed="false" data-i18n>RAO 30°</button>
+          <button class="btn btn-tool" type="button" data-view="lao45" aria-pressed="false" data-i18n>LAO 45°</button>
+          <button class="btn btn-tool" type="button" data-view="ap" aria-pressed="false" data-i18n>AP</button>
         </div>
-        <div id="toolbar-actions" class="tool-group" role="group" aria-label="Điều khiển camera">
-          <button id="btn-autorotate" class="btn btn-tool" type="button" aria-pressed="false">Tự xoay</button>
-          <button id="btn-reset-view" class="btn btn-tool" type="button" aria-label="Về góc mặc định của thủ thuật" title="Về góc mặc định của thủ thuật">Đặt lại</button>
+        <div id="toolbar-actions" class="tool-group" role="group" aria-label="Điều khiển camera" data-i18n-attr="aria-label">
+          <button id="btn-autorotate" class="btn btn-tool" type="button" aria-pressed="false" data-i18n>Tự xoay</button>
+          <button id="btn-reset-view" class="btn btn-tool" type="button" aria-label="Về góc mặc định của thủ thuật" title="Về góc mặc định của thủ thuật" data-i18n data-i18n-attr="aria-label title">Đặt lại</button>
         </div>
-        <div id="toolbar-tools" class="tool-group" role="group" aria-label="Mặt cắt, lớp, chú giải">
-          <button id="btn-cut" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-cut">Mặt cắt</button>
-          <button id="btn-layers" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-layers">Lớp</button>
-          <button id="btn-legend" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
+        <div id="toolbar-tools" class="tool-group" role="group" aria-label="Mặt cắt, lớp, chú giải" data-i18n-attr="aria-label">
+          <button id="btn-cut" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-cut" data-i18n>Mặt cắt</button>
+          <button id="btn-layers" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="popover-layers" data-i18n>Lớp</button>
+          <button id="btn-legend" class="btn btn-tool" type="button" aria-expanded="false" aria-controls="legend" data-i18n>Chú giải</button>
         </div>
       </div>
 
       <!-- Chế độ Tổng quan: mặt cắt dựng sẵn, mở nhĩ phải, bóc lớp. Nằm cuối khung 3D (điện thoại: ngay trên bảng trượt). -->
-      <div id="toolbar-overview" class="tool-overview" role="group" aria-label="Công cụ tổng quan" data-cut="none">
+      <div id="toolbar-overview" class="tool-overview" role="group" aria-label="Công cụ tổng quan" data-cut="none" data-i18n-attr="aria-label">
         <div class="ov-row ov-row-cut">
-          <span class="ov-lab">Mặt cắt</span>
-          <div class="ov-chips" role="group" aria-label="Mặt cắt dựng sẵn">
-            <button class="btn btn-tool" type="button" data-ov-cut="four-chamber" aria-pressed="false">Bốn buồng</button>
-            <button class="btn btn-tool" type="button" data-ov-cut="short-axis" aria-pressed="false">Trục ngắn</button>
-            <button class="btn btn-tool" type="button" data-ov-cut="transseptal" aria-pressed="false">Qua vách liên nhĩ</button>
-            <button class="btn btn-tool" type="button" data-ov-cut="cti" aria-pressed="false">Dọc qua CTI</button>
-            <button class="btn btn-tool" type="button" data-ov-cut="aortic-root" aria-pressed="false">Gốc ĐM chủ</button>
+          <span class="ov-lab" data-i18n>Mặt cắt</span>
+          <div class="ov-chips" role="group" aria-label="Mặt cắt dựng sẵn" data-i18n-attr="aria-label">
+            <button class="btn btn-tool" type="button" data-ov-cut="four-chamber" aria-pressed="false" data-i18n>Bốn buồng</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="short-axis" aria-pressed="false" data-i18n>Trục ngắn</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="transseptal" aria-pressed="false" data-i18n>Qua vách liên nhĩ</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="cti" aria-pressed="false" data-i18n>Dọc qua CTI</button>
+            <button class="btn btn-tool" type="button" data-ov-cut="aortic-root" aria-pressed="false" data-i18n>Gốc ĐM chủ</button>
           </div>
         </div>
         <div class="ov-row ov-row-open">
-          <span class="ov-lab">Mở và bóc</span>
-          <button id="btn-ov-door" class="btn btn-tool" type="button" aria-pressed="false" disabled>Mở nhĩ phải</button>
-          <span class="ov-peel" role="group" aria-label="Bóc lớp">
-            <button id="btn-peel-back" class="btn btn-tool" type="button" aria-label="Trả lại một lớp" disabled>‹</button>
+          <span class="ov-lab" data-i18n>Mở và bóc</span>
+          <button id="btn-ov-door" class="btn btn-tool" type="button" aria-pressed="false" disabled data-i18n>Mở nhĩ phải</button>
+          <span class="ov-peel" role="group" aria-label="Bóc lớp" data-i18n-attr="aria-label">
+            <button id="btn-peel-back" class="btn btn-tool" type="button" aria-label="Trả lại một lớp" disabled data-i18n-attr="aria-label">‹</button>
             <span id="peel-steps" class="peel-steps" role="img" aria-label="Chưa bóc lớp"></span>
-            <button id="btn-peel-next" class="btn btn-tool" type="button" disabled>Bóc lớp ›</button>
+            <button id="btn-peel-next" class="btn btn-tool" type="button" disabled data-i18n>Bóc lớp ›</button>
           </span>
-          <label class="ov-slider-wrap only-desktop"><span class="visually-hidden">Vị trí mặt cắt</span>
+          <label class="ov-slider-wrap only-desktop"><span class="visually-hidden" data-i18n>Vị trí mặt cắt</span>
             <input id="ov-cut-slider" class="ov-slider" type="range" min="0" max="100" value="50" disabled></label>
-          <button id="btn-layers-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="popover-layers">Lớp</button>
-          <button id="btn-legend-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="legend">Chú giải</button>
+          <button id="btn-layers-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="popover-layers" data-i18n>Lớp</button>
+          <button id="btn-legend-ov" class="btn btn-tool only-desktop" type="button" aria-expanded="false" aria-controls="legend" data-i18n>Chú giải</button>
         </div>
       </div>
 
       <!-- Mặt cắt: mặt cắt dựng sẵn + thanh trượt; kéo xoay tự do chỉ trên máy tính -->
-      <section id="popover-cut" class="popover popover-cut" hidden aria-label="Mặt cắt">
-        <h3 class="pop-title">Mặt cắt</h3>
+      <section id="popover-cut" class="popover popover-cut" hidden aria-label="Mặt cắt" data-i18n-attr="aria-label">
+        <h3 class="pop-title" data-i18n>Mặt cắt</h3>
         <fieldset class="radio-list">
-          <legend class="visually-hidden">Mặt cắt dựng sẵn</legend>
-          <label class="check"><input type="radio" name="cut" value="none" checked><span>Không cắt</span></label>
-          <label class="check"><input type="radio" name="cut" value="four-chamber"><span>Bốn buồng</span></label>
-          <label class="check"><input type="radio" name="cut" value="short-axis"><span>Trục ngắn</span></label>
-          <label class="check"><input type="radio" name="cut" value="transseptal"><span>Qua vách liên nhĩ</span></label>
-          <label class="check"><input type="radio" name="cut" value="cti"><span>Dọc qua CTI</span></label>
-          <label class="check"><input type="radio" name="cut" value="aortic-root"><span>Ngang gốc ĐM chủ</span></label>
+          <legend class="visually-hidden" data-i18n>Mặt cắt dựng sẵn</legend>
+          <label class="check"><input type="radio" name="cut" value="none" checked><span data-i18n>Không cắt</span></label>
+          <label class="check"><input type="radio" name="cut" value="four-chamber"><span data-i18n>Bốn buồng</span></label>
+          <label class="check"><input type="radio" name="cut" value="short-axis"><span data-i18n>Trục ngắn</span></label>
+          <label class="check"><input type="radio" name="cut" value="transseptal"><span data-i18n>Qua vách liên nhĩ</span></label>
+          <label class="check"><input type="radio" name="cut" value="cti"><span data-i18n>Dọc qua CTI</span></label>
+          <label class="check"><input type="radio" name="cut" value="aortic-root"><span data-i18n>Ngang gốc ĐM chủ</span></label>
         </fieldset>
         <label class="slider" for="cut-slider">
-          <span class="slider-label">Vị trí mặt cắt</span>
+          <span class="slider-label" data-i18n>Vị trí mặt cắt</span>
           <input id="cut-slider" type="range" min="0" max="100" value="50" disabled>
         </label>
-        <label class="check only-desktop"><input id="cut-free" type="checkbox" disabled><span>Kéo xoay mặt cắt tự do (chuột)</span></label>
+        <label class="check only-desktop"><input id="cut-free" type="checkbox" disabled><span data-i18n>Kéo xoay mặt cắt tự do (chuột)</span></label>
       </section>
 
       <!-- Lớp: ẩn/hiện, độ trong suốt từng cấu trúc; D điền #layer-list theo danh sách mesh -->
-      <section id="popover-layers" class="popover popover-layers" hidden aria-label="Lớp cấu trúc">
-        <h3 class="pop-title">Lớp cấu trúc</h3>
+      <section id="popover-layers" class="popover popover-layers" hidden aria-label="Lớp cấu trúc" data-i18n-attr="aria-label">
+        <h3 class="pop-title" data-i18n>Lớp cấu trúc</h3>
         <ul id="layer-list" class="layer-list">
-          <li class="layer-empty">Danh sách cấu trúc sẽ hiện khi mô hình 3D được nạp.</li>
+          <li class="layer-empty" data-i18n>Danh sách cấu trúc sẽ hiện khi mô hình 3D được nạp.</li>
         </ul>
-        <label class="check"><input id="ra-door" type="checkbox" disabled><span>Mở thành tự do nhĩ phải (dạng cánh cửa)</span></label>
+        <label class="check"><input id="ra-door" type="checkbox" disabled><span data-i18n>Mở thành tự do nhĩ phải (dạng cánh cửa)</span></label>
       </section>
 
       <!-- Chú giải: thu gọn sẵn trên cả máy tính và điện thoại, mở bằng nút "Chú giải" -->
-      <section id="legend" class="legend" aria-label="Chú giải">
-        <h3 class="legend-title">Chú giải</h3>
+      <section id="legend" class="legend" aria-label="Chú giải" data-i18n-attr="aria-label">
+        <h3 class="legend-title" data-i18n>Chú giải</h3>
         <ul class="legend-list">
-          <li><span class="key key-ventricle" aria-hidden="true"></span>Cơ tâm thất</li>
-          <li><span class="key key-atrium" aria-hidden="true"></span>Thành nhĩ</li>
-          <li><span class="key key-artery" aria-hidden="true"></span>Động mạch chủ, tĩnh mạch phổi, động mạch vành</li>
-          <li><span class="key key-vein" aria-hidden="true"></span>Tĩnh mạch chủ, động mạch phổi, xoang vành</li>
-          <li><span class="key key-leaflet" aria-hidden="true"></span>Van và lá van</li>
-          <li><span class="key key-conduction" aria-hidden="true"></span>Nút nhĩ thất, bó His, bó nhánh trái</li>
-          <li><span class="key key-structure" aria-hidden="true"></span>Cấu trúc liên quan thủ thuật (navy)</li>
-          <li><span class="key key-site" aria-hidden="true"></span>Vị trí triệt đốt đang chọn</li>
-          <li><span class="key key-danger" aria-hidden="true"></span>Cấu trúc nguy hiểm (viền đứt nét + nhãn): nút nhĩ thất/His, thực quản, động mạch vành, thần kinh hoành</li>
+          <li><span class="key key-ventricle" aria-hidden="true"></span><span data-i18n>Cơ tâm thất</span></li>
+          <li><span class="key key-atrium" aria-hidden="true"></span><span data-i18n>Thành nhĩ</span></li>
+          <li><span class="key key-artery" aria-hidden="true"></span><span data-i18n>Động mạch chủ, tĩnh mạch phổi, động mạch vành</span></li>
+          <li><span class="key key-vein" aria-hidden="true"></span><span data-i18n>Tĩnh mạch chủ, động mạch phổi, xoang vành</span></li>
+          <li><span class="key key-leaflet" aria-hidden="true"></span><span data-i18n>Van và lá van</span></li>
+          <li><span class="key key-conduction" aria-hidden="true"></span><span data-i18n>Nút nhĩ thất, bó His, bó nhánh trái</span></li>
+          <li><span class="key key-structure" aria-hidden="true"></span><span data-i18n>Cấu trúc liên quan thủ thuật (navy)</span></li>
+          <li><span class="key key-site" aria-hidden="true"></span><span data-i18n>Vị trí triệt đốt đang chọn</span></li>
+          <li><span class="key key-danger" aria-hidden="true"></span><span data-i18n>Cấu trúc nguy hiểm (viền đứt nét + nhãn): nút nhĩ thất/His, thực quản, động mạch vành, thần kinh hoành</span></li>
         </ul>
       </section>
     </div>
   </main>
 
   <!-- Panel nội dung: cột phải (máy tính) / bảng trượt từ dưới lên, 3 nấc (điện thoại) -->
-  <aside id="panel" class="panel" data-sheet="collapsed" aria-label="Nội dung giải phẫu">
+  <aside id="panel" class="panel" data-sheet="collapsed" aria-label="Nội dung giải phẫu" data-i18n-attr="aria-label">
     <button id="panel-handle" class="sheet-handle" type="button"
-            aria-label="Kéo hoặc bấm để đổi kích thước bảng nội dung" aria-controls="panel-body">
+            aria-label="Kéo hoặc bấm để đổi kích thước bảng nội dung" aria-controls="panel-body" data-i18n-attr="aria-label">
       <span class="sheet-grip" aria-hidden="true"></span>
     </button>
     <div id="panel-body" class="panel-body" tabindex="-1">
 
       <!-- Trạng thái 0: chưa chọn thủ thuật -->
       <section id="panel-empty" class="panel-state" hidden>
-        <h2 class="panel-title">Chọn một thủ thuật để xem vị trí triệt đốt trên mô hình tim</h2>
-        <p class="panel-text">Camera sẽ xoay về góc chiếu phù hợp, cấu trúc liên quan được làm nổi bật và các vị trí triệt đốt thường gặp hiện lên mô hình.</p>
+        <h2 class="panel-title" data-i18n>Chọn một thủ thuật để xem vị trí triệt đốt trên mô hình tim</h2>
+        <p class="panel-text" data-i18n>Camera sẽ xoay về góc chiếu phù hợp, cấu trúc liên quan được làm nổi bật và các vị trí triệt đốt thường gặp hiện lên mô hình.</p>
       </section>
 
       <!-- Trạng thái Tổng quan (mặc định): chọn cấu trúc, mặt cắt/bóc lớp ở khung 3D (render bằng EPUI.showOverview, renderStructures) -->
       <section id="panel-overview" class="panel-state">
-        <p class="panel-kicker" id="ov-kicker">Tổng quan · Tim nguyên vẹn</p>
-        <h2 class="panel-title" id="ov-title" tabindex="-1">Chọn một cấu trúc trên mô hình hoặc trong danh sách để xem tên, vị trí và liên quan thủ thuật</h2>
-        <p class="panel-text" id="ov-text">Dùng mặt cắt dựng sẵn, bóc lớp hoặc mở thành tự do nhĩ phải để nhìn vào bên trong tim.</p>
-        <label class="slider only-mobile" id="ov-cut-slider-m-wrap"><span class="slider-label">Vị trí mặt cắt</span>
+        <p class="panel-kicker" id="ov-kicker" data-i18n>Tổng quan · Tim nguyên vẹn</p>
+        <h2 class="panel-title" id="ov-title" tabindex="-1" data-i18n>Chọn một cấu trúc trên mô hình hoặc trong danh sách để xem tên, vị trí và liên quan thủ thuật</h2>
+        <p class="panel-text" id="ov-text" data-i18n>Dùng mặt cắt dựng sẵn, bóc lớp hoặc mở thành tự do nhĩ phải để nhìn vào bên trong tim.</p>
+        <label class="slider only-mobile" id="ov-cut-slider-m-wrap"><span class="slider-label" data-i18n>Vị trí mặt cắt</span>
           <input id="ov-cut-slider-m" type="range" min="0" max="100" value="50" disabled></label>
-        <h3 class="panel-label">Chọn cấu trúc</h3>
+        <h3 class="panel-label" data-i18n>Chọn cấu trúc</h3>
         <div id="ov-groups" class="struct-groups"></div>
       </section>
 
       <!-- Trạng thái cấu trúc: chú giải của cấu trúc đã chọn (EPUI.showStructure) -->
       <section id="panel-structure" class="panel-state" hidden>
-        <button id="btn-back-overview" class="link-btn back-btn" type="button">‹ Quay lại tổng quan</button>
+        <button id="btn-back-overview" class="link-btn back-btn" type="button" data-i18n>‹ Quay lại tổng quan</button>
         <p class="panel-kicker" id="st-kicker"></p>
         <h2 class="panel-title" id="st-title" tabindex="-1"></h2>
         <p class="panel-text" id="st-text"></p>
-        <div id="st-related-wrap"><h3 class="panel-label">Liên quan thủ thuật</h3>
+        <div id="st-related-wrap"><h3 class="panel-label" data-i18n>Liên quan thủ thuật</h3>
           <ul id="st-related" class="rel-list"></ul></div>
-        <div id="st-danger-wrap"><h3 class="panel-label">Cấu trúc nguy hiểm lân cận</h3>
+        <div id="st-danger-wrap"><h3 class="panel-label" data-i18n>Cấu trúc nguy hiểm lân cận</h3>
           <p class="panel-text" id="st-danger"></p></div>
       </section>
 
@@ -284,25 +292,25 @@
         <p class="panel-kicker" id="proc-kicker"></p>
         <h2 class="panel-title" id="proc-title" tabindex="-1"></h2>
         <p class="panel-text" id="proc-overview"></p>
-        <h3 class="panel-label">Vị trí triệt đốt</h3>
+        <h3 class="panel-label" data-i18n>Vị trí triệt đốt</h3>
         <ol id="site-list" class="toc toc-sites"></ol>
       </section>
 
       <!-- Trạng thái 2: một vị trí triệt đốt (render bằng EPUI.showSite) -->
       <section id="panel-site" class="panel-state" hidden>
-        <button id="btn-back" class="link-btn back-btn" type="button">‹ Quay lại thủ thuật</button>
+        <button id="btn-back" class="link-btn back-btn" type="button" data-i18n>‹ Quay lại thủ thuật</button>
         <p class="panel-kicker" id="site-kicker"></p>
         <h2 class="panel-title" id="site-title" tabindex="-1"></h2>
         <div id="site-figures" class="figures"></div>
-        <h3 class="panel-label">Giải phẫu liên quan</h3>
+        <h3 class="panel-label" data-i18n>Giải phẫu liên quan</h3>
         <p class="panel-text" id="site-anatomy"></p>
-        <h3 class="panel-label">Cách tiếp cận</h3>
+        <h3 class="panel-label" data-i18n>Cách tiếp cận</h3>
         <p class="panel-text" id="site-approach"></p>
-        <h3 class="panel-label">Tip &amp; trick</h3>
+        <h3 class="panel-label" data-i18n>Tip &amp; trick</h3>
         <ul id="site-tips" class="bullets"></ul>
-        <h3 class="panel-label">Cạm bẫy</h3>
+        <h3 class="panel-label" data-i18n>Cạm bẫy</h3>
         <ul id="site-pitfalls" class="bullets"></ul>
-        <h3 class="panel-label">Tài liệu</h3>
+        <h3 class="panel-label" data-i18n>Tài liệu</h3>
         <ol id="site-refs" class="refs"></ol>
       </section>
     </div>
@@ -313,29 +321,29 @@
 <dialog id="about" class="about" aria-labelledby="about-title">
   <form method="dialog" class="about-inner">
     <div class="about-head">
-      <img class="about-logo" src="assets/brand/logo_app.png" width="720" height="720" alt="Logo EP Heart Atlas 3D">
+      <img class="about-logo" src="assets/brand/logo_app.png" width="720" height="720" alt="Logo EP Heart Atlas 3D" data-i18n-attr="alt">
       <div>
-        <h2 id="about-title" class="panel-title">EP Heart Atlas 3D là công cụ học giải phẫu cho thủ thuật triệt đốt</h2>
-        <p class="panel-text">Tác giả và người duyệt nội dung chuyên môn: BS Đặng Việt Phong, Khoa Rối loạn nhịp và Điện sinh lý tim, Bệnh viện Đại học Y Hà Nội.</p>
+        <h2 id="about-title" class="panel-title" data-i18n>EP Heart Atlas 3D là công cụ học giải phẫu cho thủ thuật triệt đốt</h2>
+        <p class="panel-text" data-i18n>Tác giả và người duyệt nội dung chuyên môn: BS Đặng Việt Phong, Khoa Rối loạn nhịp và Điện sinh lý tim, Bệnh viện Đại học Y Hà Nội.</p>
       </div>
     </div>
-    <h3 class="panel-label">Mô hình 3D</h3>
-    <p class="panel-text">Mô hình minh họa giản lược: đúng quan hệ không gian giữa các cấu trúc, không chính xác từng milimét. Nguồn và giấy phép mô hình: <code>models/CREDITS.md</code>.</p>
-    <h3 class="panel-label">Hình giải phẫu thật</h3>
-    <p class="panel-text">Hình và chú thích giải phẫu thật được trích từ Tung R, Mori S, Shivkumar K. <em>Atlas of Interventional Electrophysiology</em>. Cardiotext Publishing; 2024, dùng với sự cho phép cho mục đích giáo dục. Hình được hiển thị nguyên vẹn, không cắt và không vẽ thêm lên ảnh. Chú thích dưới mỗi hình là bản dịch rút gọn của dự án (đã được tác giả cho phép), không phải bản dịch nguyên văn; chú thích gốc tiếng Anh có trong sách.</p>
-    <h3 class="panel-label">Lưu ý sử dụng</h3>
-    <p class="panel-text">Nội dung dùng cho đào tạo, không thay thế guideline hay đánh giá lâm sàng từng người bệnh. Nội dung chưa được duyệt hiển thị ở chế độ bản nháp chỉ khi bật xem trước.</p>
-    <div class="about-actions"><button class="btn btn-primary" value="close">Đóng</button></div>
+    <h3 class="panel-label" data-i18n>Mô hình 3D</h3>
+    <p class="panel-text"><span data-i18n>Mô hình minh họa giản lược: đúng quan hệ không gian giữa các cấu trúc, không chính xác từng milimét. Nguồn và giấy phép mô hình:</span> <code>models/CREDITS.md</code>.</p>
+    <h3 class="panel-label" data-i18n>Hình giải phẫu thật</h3>
+    <p class="panel-text"><span data-i18n>Hình và chú thích giải phẫu thật được trích từ Tung R, Mori S, Shivkumar K.</span> <em>Atlas of Interventional Electrophysiology</em>. <span data-i18n>Cardiotext Publishing; 2024, dùng với sự cho phép cho mục đích giáo dục. Hình được hiển thị nguyên vẹn, không cắt và không vẽ thêm lên ảnh. Chú thích dưới mỗi hình là bản dịch rút gọn của dự án (đã được tác giả cho phép), không phải bản dịch nguyên văn; chú thích gốc tiếng Anh có trong sách.</span></p>
+    <h3 class="panel-label" data-i18n>Lưu ý sử dụng</h3>
+    <p class="panel-text" data-i18n>Nội dung dùng cho đào tạo, không thay thế guideline hay đánh giá lâm sàng từng người bệnh. Nội dung chưa được duyệt hiển thị ở chế độ bản nháp chỉ khi bật xem trước.</p>
+    <div class="about-actions"><button class="btn btn-primary" value="close" data-i18n>Đóng</button></div>
   </form>
 </dialog>
 
 <!-- ============ Tài liệu tham khảo (gộp từ trường refs của mọi thủ thuật) ============ -->
 <dialog id="refs-dialog" class="about refs-dialog" aria-labelledby="refs-title">
   <form method="dialog" class="about-inner">
-    <h2 id="refs-title" class="panel-title">Tài liệu tham khảo của các thủ thuật</h2>
+    <h2 id="refs-title" class="panel-title" data-i18n>Tài liệu tham khảo của các thủ thuật</h2>
     <p id="refs-intro" class="panel-text">Đang tải danh sách…</p>
     <ol id="refs-all" class="refs refs-all"></ol>
-    <div class="about-actions"><button class="btn btn-primary" value="close">Đóng</button></div>
+    <div class="about-actions"><button class="btn btn-primary" value="close" data-i18n>Đóng</button></div>
   </form>
 </dialog>
 
@@ -354,6 +362,12 @@
   var emit = function (name, detail) { document.dispatchEvent(new CustomEvent('ep:' + name, { detail: detail || {} })); };
   var params = new URLSearchParams(location.search);
   var mqDesktop = window.matchMedia('(min-width: 900px)');
+  var I18N = window.EPI18N, t = I18N.t;      /* chuyển ngôn ngữ Việt/Anh: js/i18n.js, docs/i18n.md */
+
+  /* ---------- Ngôn ngữ: nút VI | EN ở góc trên trái màn hình chính ---------- */
+  function syncLangButtons() { $$('.lang-btn').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === I18N.lang)); }); }
+  $$('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { I18N.setLang(b.dataset.lang); }); });
+  I18N.apply(document); syncLangButtons();
 
   /* ---------- Màn hình mở đầu / Giới thiệu ---------- */
   var splash = $('#splash'), app = $('#app'), about = $('#about');
@@ -371,6 +385,7 @@
   var refsDlg = $('#refs-dialog'), refsLoaded = false;
   function loadRefs() {
     if (refsLoaded) return; refsLoaded = true;
+    $('#refs-intro').textContent = t('Đang tải danh sách…');
     var base = (params.get('content') || 'content/procedures').replace(/\/+$/, '') + '/';
     var preview = params.get('preview') === '1';
     fetch(base + 'manifest.json').then(function (r) { return r.json(); }).then(function (m) {
@@ -389,7 +404,7 @@
       var list = $('#refs-all'); clear(list);
       var keys = Object.keys(map).sort(function (a, b) { return a.localeCompare(b, 'en'); });
       if (nAtlas) {
-        var li = el('li', null, 'Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Dùng ' + nAtlas + ' hình, ghi số hình và trang ở từng vị trí.');
+        var li = el('li', null, t('Tung R, Mori S, Shivkumar K. Atlas of Interventional Electrophysiology. Cardiotext Publishing; 2024. Dùng {n} hình, ghi số hình và trang ở từng vị trí.', { n: nAtlas }));
         list.appendChild(li);
       }
       keys.forEach(function (k) {
@@ -401,11 +416,15 @@
         list.appendChild(li);
       });
       $('#refs-intro').textContent = list.children.length
-        ? list.children.length + ' tài liệu, sắp theo tên tác giả. Mỗi vị trí đốt có danh sách riêng ở cuối panel.'
-        : 'Chưa có tài liệu để hiển thị.';
-    }).catch(function () { $('#refs-intro').textContent = 'Không tải được danh sách tài liệu.'; });
+        ? t('{n} tài liệu, sắp theo tên tác giả. Mỗi vị trí đốt có danh sách riêng ở cuối panel.', { n: list.children.length })
+        : t('Chưa có tài liệu để hiển thị.');
+    }).catch(function () { $('#refs-intro').textContent = t('Không tải được danh sách tài liệu.'); });
   }
   function openRefs() { loadRefs(); openDialog(refsDlg); }
+  document.addEventListener('ep:lang', function () {
+    syncLangButtons(); drawPeel();
+    refsLoaded = false; if (refsDlg.open) loadRefs();
+  });
   $('#btn-about').addEventListener('click', openAbout);
   $('#btn-refs').addEventListener('click', openRefs);
 
@@ -550,7 +569,7 @@
   function drawPeel() {
     var box = $('#peel-steps'); clear(box);
     for (var i = 0; i < peel.steps; i++) box.appendChild(el('i', i < peel.step ? 'on' : ''));
-    box.setAttribute('aria-label', peel.step ? 'Đã bóc ' + peel.step + ' trên ' + peel.steps + ' lớp' + (peel.label ? ': ' + peel.label : '') : 'Chưa bóc lớp');
+    box.setAttribute('aria-label', peel.step ? t('Đã bóc {a} trên {b} lớp', { a: peel.step, b: peel.steps }) + (peel.label ? ': ' + peel.label : '') : t('Chưa bóc lớp'));
     var ready = $('#viewport').dataset.ready === 'true';
     $('#btn-peel-back').disabled = !ready || peel.step <= 0;
     $('#btn-peel-next').disabled = !ready || peel.step >= peel.steps;
@@ -580,7 +599,7 @@
     if (m === 'overview') {
       btnOverview.setAttribute('aria-current', 'true');
       $$('[data-procedure]', procList).forEach(function (b) { b.removeAttribute('aria-current'); });
-      $('#menu-current').textContent = 'Tổng quan';
+      $('#menu-current').textContent = t('Tổng quan');
     } else btnOverview.removeAttribute('aria-current');
     setStageLabels([]);
   }
@@ -655,7 +674,7 @@
       var txt = el('span', 'toc-text');
       txt.appendChild(el('span', 'toc-name', it.name));
       if (it.sub) txt.appendChild(el('span', 'toc-sub', it.sub));
-      if (it.draft) txt.appendChild(el('span', 'toc-draft', 'Bản nháp'));
+      if (it.draft) txt.appendChild(el('span', 'toc-draft', t('Bản nháp')));
       b.appendChild(el('span', 'toc-num', String(it.number || i + 1)));
       b.appendChild(txt); li.appendChild(b); ol.appendChild(li);
     });
@@ -665,7 +684,7 @@
     /* Hình Atlas: hiển thị NGUYÊN VẸN; nguồn ghi một lần ở hộp Giới thiệu, dòng nguồn từng hình là tùy chọn. Không lớp phủ/chú thích đè lên ảnh. */
     var fig = el('figure', 'atlas-figure');
     if (f.src) { var img = el('img'); img.src = f.src; img.alt = f.alt || ''; img.loading = 'lazy'; fig.appendChild(img); }
-    else fig.appendChild(el('div', 'atlas-placeholder', f.placeholder || '[Hình Atlas giữ chỗ]'));
+    else fig.appendChild(el('div', 'atlas-placeholder', f.placeholder || t('[Hình Atlas giữ chỗ]')));
     var cap = el('figcaption', 'atlas-caption');
     if (f.caption) cap.appendChild(el('p', 'atlas-orig', f.caption));
     /* Hình ngoài Atlas: giải thích của dự án (note), tách khỏi chú thích gốc; kiểu riêng: .atlas-note (css/app.css) */
@@ -763,7 +782,7 @@
     setActiveView: function (v) {
       $$('[data-view]', $('#toolbar-views')).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.view === v)); });
       var label = { rao30: 'RAO 30°', lao45: 'LAO 45°', ap: 'AP' }[v] || '—';
-      $('#view-state').textContent = 'Góc chiếu: ' + label;
+      $('#view-state').textContent = t('Góc chiếu: {v}', { v: label });
     },
     /* layers: [{id, name, visible, opacity(0..1), danger?}] */
     renderLayers: function (layers) {
@@ -773,7 +792,7 @@
         var lab = el('label', 'check'), cb = el('input'); cb.type = 'checkbox'; cb.checked = l.visible !== false; cb.dataset.layer = l.id;
         lab.appendChild(cb); lab.appendChild(el('span', null, l.name)); li.appendChild(lab);
         var r = el('input', 'layer-opacity'); r.type = 'range'; r.min = 0; r.max = 100; r.value = Math.round((l.opacity == null ? 1 : l.opacity) * 100);
-        r.dataset.layer = l.id; r.setAttribute('aria-label', 'Độ trong suốt: ' + l.name); li.appendChild(r); ul.appendChild(li);
+        r.dataset.layer = l.id; r.setAttribute('aria-label', t('Độ trong suốt: {name}', { name: l.name })); li.appendChild(r); ul.appendChild(li);
       });
     },
     /* bật/tắt điều khiển khi mô hình sẵn sàng */
