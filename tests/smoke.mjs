@@ -308,7 +308,8 @@ for (const dev of ['PC', 'ĐT']) {
     const ctx = await browser.newContext(mobile ? { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, isMobile: true } : { viewport: { width: 1440, height: 900 } });
     const page = await ctx.newPage(); const errs = [];
     page.on('console', (m) => { const t = m.text(); if ((m.type() === 'error' || m.type() === 'warning') && !/GL Driver|GPU stall/.test(t)) errs.push(t); });
-    if (approve) await page.route('**/atlas/atlas-index.json', async (r) => { const j = await (await r.fetch()).json(); j.meta.caption_vi_status = 'approved'; await r.fulfill({ json: j }); });
+    /* Ép trạng thái cả hai chiều: atlas-index thật đã 'approved' (2026-12-21) nên bài thử 'chưa duyệt' phải tự đặt 'draft' */
+    await page.route('**/atlas/atlas-index.json', async (r) => { const j = await (await r.fetch()).json(); j.meta.caption_vi_status = approve ? 'approved' : 'draft'; await r.fulfill({ json: j }); });
     await page.goto(url, { waitUntil: 'load' });
     await page.waitForFunction(() => document.documentElement.dataset.sceneReady === 'true', null, { timeout: 30000 });
     await page.waitForSelector('#site-figures figure', { timeout: 15000 }).catch(() => {});
