@@ -223,3 +223,10 @@ Xử lý yêu cầu D/F ở mục "Luồng B – dịch rút gọn chú thích A
 
 ## Luồng F – ghi chú bản dịch rút gọn trong hộp Thông tin app (2026-12-21, nhánh xếp chồng PR #38)
 Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`". Hộp Thông tin app, mục "Hình giải phẫu thật", thêm ngay sau câu "Hình được hiển thị nguyên vẹn…": "Chú thích dưới mỗi hình là bản dịch rút gọn của dự án (đã được tác giả cho phép), không phải bản dịch nguyên văn; chú thích gốc tiếng Anh có trong sách." [CẦN DUYỆT câu chữ]. Cụm "đã được tác giả cho phép" của câu mẫu đã được giữ: anh P xác nhận (2026-12-21) đã xin phép cả việc dịch, với yêu cầu dịch rút gọn cho dễ hiểu với fellow mới. Khi B chuyển `caption_vi_status` sang `approved`, câu này đã sẵn sàng.
+
+## Luồng D – đếm lượt truy cập bằng GoatCounter (2026-12-22, chờ chủ dự án duyệt)
+- Trang thống kê: https://thitavipho.goatcounter.com/ (mã `thitavipho`). Mã nằm ở `js/analytics.js` (hằng `ENDPOINT`); nạp tách rời từ `js/app.js` bằng `import()` nên bị chặn/mất mạng thì app vẫn chạy, không lỗi.
+- Lượt xem trang: đếm tự động khi nạp (đường dẫn không kèm chuỗi truy vấn). Sự kiện (mỗi mục một lần cho mỗi lượt mở trang): `tong-quan`, `thu-thuat/<id>`, `vi-tri/<marker>`, `cau-truc/<id>`. Trong GoatCounter cần tick "Events" ở các dòng này nếu hiện lẫn với trang (nhóm Event nằm ở mục riêng của bảng thống kê).
+- Không đếm: trình duyệt tự động (`navigator.webdriver`: Playwright, mọi `tests/*.mjs`), `?preview`, `?content`, `?ui-demo`, `?model`, `?counter=0`, `file://`, localhost (GoatCounter tự bỏ qua).
+- Kiểm thử: `node tests/analytics.mjs http://localhost:8765` (chặn mọi yêu cầu tới GoatCounter, dùng bản giả; không gửi gì lên trang thật).
+- Luồng F: thêm mục "Thống kê truy cập" vào hộp Thông tin app (`#about` trong `index.html`), cần F xác nhận câu chữ.
