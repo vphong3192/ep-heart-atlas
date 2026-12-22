@@ -1,6 +1,6 @@
 {
  "id": "cti_flutter",
- "status": "draft",
+ "status": "approved",
  "name": "CTI-dependent flutter – cavotricuspid isthmus ablation",
  "overview": "Typical atrial flutter is a macroreentrant circuit in the right atrium, bounded by the tricuspid annulus, the crista terminalis and the orifices of the venae cavae (Saoudi 2001); the common form rotates counterclockwise (Atlas, Figure 2-15). The cavotricuspid isthmus (CTI) is an obligatory part of the circuit, so creating conduction block across the isthmus terminates the flutter (Cosio 1993). The CTI has highly variable morphology and lies close to the right coronary artery.",
  "sites": [

@@ -1,6 +1,6 @@
 {
  "id": "af",
- "status": "draft",
+ "status": "approved",
  "name": "Atrial fibrillation – left atrial anatomy for pulmonary vein isolation, roof line, posterior wall and mitral isthmus",
  "overview": "Atrial fibrillation (AF) is commonly triggered by ectopic foci within the pulmonary veins (PVs), so pulmonary vein isolation (PVI) is the mandatory component of every AF ablation procedure (Tzeis 2024, sections 3.1 and 8.1.1). The roof line, left atrial posterior wall and mitral isthmus are additional lines whose value in AF ablation has not been firmly established (Tzeis 2024, sections 8.2.2 and 8.2.5). Most target regions lie on the posterior aspect of the left atrium, so the model defaults to a view from behind; the access route to the left atrium crosses the fossa ovalis, the thinnest part of the interatrial septum (Tzeis 2024, section 3.3). Left atrial wall thickness varies from about 2 mm at the posterior wall to 8 mm at the ridge between the left superior pulmonary vein and the left atrial appendage (measured anatomically; on CT measuring only the muscle layer, left atrial thickness ranges from about 0.5 to 3.5 mm, Beinart 2011). The esophagus and phrenic nerve lie close to the ablation lines, so the content focuses on these anatomic relationships (Tzeis 2024, sections 3.1, 3.9, 3.10).",
  "sites": [
