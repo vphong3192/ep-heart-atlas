@@ -30,7 +30,7 @@ export function createOverview(ctx) {
   const byId = new Map(), ofMesh = new Map();
   for (const g of groups) for (const it of g.items) { byId.set(it.id, it); for (const n of it.meshes) ofMesh.set(n, it.id); }
 
-  let sel = null, peelStep = 0, peelHidden = new Set(), moving = false, moveTimer = 0, hoverAt = 0, hoverHit = false;
+  let sel = null, tip = null, peelStep = 0, peelHidden = new Set(), moving = false, moveTimer = 0, hoverAt = 0, hoverHit = false;
 
   /* ---------- Tia (bấm chọn, nhãn): bỏ qua phần bị cắt, coi mọi mesh là hai mặt để chọn được mặt cắt tô đặc ---------- */
   const rc = new THREE.Raycaster();
@@ -89,7 +89,8 @@ export function createOverview(ctx) {
     return { px: (v.x + 1) / 2 * cr.width + cr.left - vp.left, py: (1 - v.y) / 2 * cr.height + cr.top - vp.top, w: vp.width, h: vp.height, behind: v.z >= 1 };
   }
   function labelList() {
-    if (!sel) return [];
+    const focus = sel || tip;
+    if (!focus) return [];
     const desktop = window.matchMedia(DESKTOP).matches;
     return withRaycast((list) => {
       const out = [];
@@ -99,13 +100,13 @@ export function createOverview(ctx) {
         if (q.behind || q.px < 0 || q.py < 0 || q.px > q.w || q.py > q.h) return;
         out.push({ id: s.id, text: T(s.name), px: Math.round(q.px), py: Math.round(q.py), selected });
       };
-      add(sel, true);
-      if (desktop) for (const id of sel.near || []) { const s = byId.get(id); if (s && s !== sel) add(s, false); }
+      add(focus, true);
+      if (sel && desktop) for (const id of sel.near || []) { const s = byId.get(id); if (s && s !== sel) add(s, false); }
       return out;
     });
   }
   function refreshLabels() {
-    EPUI.setStageLabels(isOverview() && sel && !moving ? labelList() : []);
+    EPUI.setStageLabels(((isOverview() && sel) || tip) && !moving ? labelList() : []);
   }
   /* Camera đang đổi (kéo, bay, tự xoay): ẩn nhãn, hiện lại khi camera dừng (onSettle) hoặc sau ms (phòng khi camera không đổi) */
   function markMoving(ms) {
@@ -167,6 +168,25 @@ export function createOverview(ctx) {
     if (ui) EPUI.showOverview();
   }
 
+  /* ---------- Chạm cấu trúc khi đang xem thủ thuật: chú giải nhanh, không đổi thủ thuật, vị trí, camera hay mặt cắt ---------- */
+  function showTip(id) {
+    const s = byId.get(id); if (!s) return;
+    tip = s;
+    const t = ctx.getTexts().get(id);
+    EPUI.showStructureTip({
+      kicker: `${T(s.group)}${t && t.draft ? ' · ' + T('bản nháp') : ''}`, name: T(s.name),
+      title: (t && t.title) || T(s.name),
+      text: (t && t.text) || T('Gồm: {list}. Chú giải chi tiết đang được soạn.', { list: s.meshes.map(labelOf).join('; ') }),
+      danger: (t && t.danger) || ''
+    });
+    markMoving(60);
+  }
+  function clearTip() {
+    if (!tip) return;
+    tip = null; EPUI.hideStructureTip();
+    if (!sel) EPUI.setStageLabels([]);
+  }
+
   /* ---------- Bóc lớp ---------- */
   function peelHiddenAt(step) {
     const set = new Set();
@@ -198,10 +218,13 @@ export function createOverview(ctx) {
     groups, get selected() { return sel && sel.id; }, get peelStep() { return peelStep; }, peelSteps: PEEL_STEPS.length,
     structureIds: () => [...byId.keys()],
     renderList() { EPUI.renderStructures(groups.map((g) => ({ name: T(g.name), items: g.items.map((it) => ({ id: it.id, name: T(it.name) })) })), sel && sel.id); },
-    select, deselect, setPeel, refreshLabels, markMoving,
+    select, deselect, setPeel, refreshLabels, markMoving, clearTip,
+    get tipped() { return tip && tip.id; },
+    /** Bấm trên khung 3D khi đang xem thủ thuật (không trúng vị trí triệt đốt): hiện chú giải cấu trúc dưới con trỏ; bấm ra ngoài thì đóng */
+    pickTip(ndc) { const id = structureAt(ndc); if (!id) clearTip(); else if (!tip || tip.id !== id) showTip(id); },
     /** Trả cảnh về nguyên vẹn (không đụng cửa, mặt cắt, camera: app.js lo) */
     reset() {
-      sel = null; applyPeel(0);
+      sel = null; clearTip(); applyPeel(0);
       EPUI.setPeel({ step: 0, steps: PEEL_STEPS.length }); EPUI.setStageLabels([]);
     },
     /** Bấm trên khung 3D ở chế độ Tổng quan: chọn cấu trúc dưới con trỏ, bấm ra ngoài thì bỏ chọn */

@@ -91,6 +91,33 @@ const nonBlank = async (page) => {
   await page.mouse.click(pt.x, pt.y); await settle(page, 1500);
   ok('PC: bấm vào marker trên 3D → mở vị trí', await page.evaluate(() => window.EP.state.siteId) === 'site_avnrt_slow');
 
+  /* Chạm một cấu trúc (không phải marker) khi đang xem thủ thuật → chú giải nhanh ở đầu panel + nhãn nối trên 3D, không đổi vị trí/camera */
+  await page.click('#btn-back'); await settle(page, 1500);
+  const tipPt = await page.evaluate(() => { const E = window.EP, rc = new E.THREE.Raycaster(), v = new E.THREE.Vector3(), r = E.stage.domElement.getBoundingClientRect();
+    const all = Object.values(E.model.meshes).filter((m) => m.visible);
+    for (const name of ['left_ventricle', 'right_ventricle', 'left_atrium', 'aorta']) {
+      const m = E.model.meshes[name]; if (!m || !m.visible) continue; const pos = m.geometry.attributes.position; m.updateWorldMatrix(true, false);
+      for (let i = 0; i < pos.count; i += Math.max(1, Math.floor(pos.count / 300))) {
+        v.fromBufferAttribute(pos, i).applyMatrix4(m.matrixWorld); const p = v.clone().project(E.stage.camera); if (Math.abs(p.x) > 0.9 || Math.abs(p.y) > 0.9) continue;
+        rc.setFromCamera(new E.THREE.Vector2(p.x, p.y), E.stage.camera); const h = rc.intersectObjects(all, false)[0];
+        if (h && h.object === m) return { name, x: r.left + (p.x + 1) / 2 * r.width, y: r.top + (1 - p.y) / 2 * r.height };
+      } }
+    return null; });
+  await page.mouse.click(tipPt.x, tipPt.y); await settle(page, 1200);
+  const tip = await page.evaluate(() => ({ shown: !document.getElementById('panel-tip').hidden, title: document.getElementById('tip-title').textContent, labels: document.querySelectorAll('#label-layer .stage-label').length,
+    site: window.EP.state.siteId, proc: window.EP.state.procId, mode: document.getElementById('app').dataset.mode, panelProc: !document.getElementById('panel-procedure').hidden }));
+  ok('PC: chạm cấu trúc khi xem thủ thuật → chú giải nhanh + nhãn nối, vẫn ở thủ thuật', tip.shown && tip.title.length > 0 && tip.labels === 1 && tip.mode === 'procedure' && tip.panelProc && !tip.site, `${tipPt.name}: ${tip.title.slice(0, 50)}`);
+  await page.screenshot({ path: `${shots}/d-pc-chu-giai-cham.png` });
+  await page.click('#btn-tip-close'); await settle(page, 300);
+  ok('PC: nút Đóng chú giải → ẩn chú giải và nhãn', await page.evaluate(() => document.getElementById('panel-tip').hidden && !document.querySelectorAll('#label-layer .stage-label').length));
+  await page.mouse.click(tipPt.x, tipPt.y); await settle(page, 800);
+  await page.mouse.click(tipPt.x, 70); await settle(page, 600);   /* chạm ra ngoài khung tim */
+  ok('PC: chạm ra ngoài tim → đóng chú giải', await page.evaluate(() => document.getElementById('panel-tip').hidden));
+  await page.mouse.click(tipPt.x, tipPt.y); await settle(page, 800);
+  await page.evaluate(() => document.querySelector('#site-list [data-site]').click()); await settle(page, 1200);
+  ok('PC: chọn vị trí triệt đốt → chú giải nhanh tự đóng', await page.evaluate(() => document.getElementById('panel-tip').hidden && !!window.EP.state.siteId));
+  await page.click('#btn-back'); await settle(page, 1200);
+
   /* Góc chiếu */
   for (const [v, exp] of [['rao30', [-0.5, 0, 0.866]], ['lao45', [0.707, 0, 0.707]], ['ap', [0, 0, 1]]]) {
     await page.click(`[data-view="${v}"]`); await settle(page);
