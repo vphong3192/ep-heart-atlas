@@ -6,7 +6,7 @@ Sinh tự động bằng `node tests/gen-mesh-names.mjs` từ `models/heart.glb`
 - **Cửa**: `ra_free_wall` có `extras.door`; gốc xoay (origin) của mesh tại bản lề đứng ở mép sau của cửa sổ thành tự do.
 - Vai trò màu lấy từ `js/theme.js` theo tên (cột "Vai trò").
 
-Tổng 46 mesh, 206122 tam giác (GLB); tim tạm 44 mesh, 75356 tam giác.
+Tổng 46 mesh, 206684 tam giác (GLB); tim tạm 44 mesh, 75356 tam giác.
 
 ## Mesh
 
@@ -16,22 +16,22 @@ Tổng 46 mesh, 206122 tam giác (GLB); tim tạm 44 mesh, 75356 tam giác.
 | `ra_free_wall` | Thành tự do nhĩ phải | atrium | có (cửa) | 7998 | có |
 | `left_atrium` | Nhĩ trái (LA) | atrium | có | 18000 | có |
 | `right_ventricle` | Thất phải (RV) | myocardium | có | 22000 | có |
-| `left_ventricle` | Thất trái (LV) | myocardium | có | 30000 | có |
-| `laa` | Tiểu nhĩ trái (LAA) | atrium | có | 5998 | có |
+| `left_ventricle` | Thất trái (LV) | myocardium | có | 29998 | có |
+| `laa` | Tiểu nhĩ trái (LAA) | atrium | có | 6000 | có |
 | `raa` | Tiểu nhĩ phải (RAA) | atrium | có | 6000 | có |
 | `svc` | Tĩnh mạch chủ trên (SVC) | vessel | có | 5000 | có |
 | `ivc` | Tĩnh mạch chủ dưới (IVC) | vessel | có | 5000 | có |
 | `aortic_root` | Gốc động mạch chủ | vessel | có | 9000 | có |
 | `aorta` | Động mạch chủ lên và quai | vessel | có | 12000 | có |
 | `rvot` | Đường ra thất phải (RVOT) | myocardium | có | 7998 | có |
-| `pulmonary_artery` | Động mạch phổi | vessel | có | 11998 | có |
+| `pulmonary_artery` | Động mạch phổi | vessel | có | 12000 | có |
 | `lspv` | TM phổi trái trên (LSPV) | vessel | có | 3000 | có |
 | `lipv` | TM phổi trái dưới (LIPV) | vessel | có | 3000 | có |
 | `rspv` | TM phổi phải trên (RSPV) | vessel | có | 3000 | có |
 | `ripv` | TM phổi phải dưới (RIPV) | vessel | có | 3000 | có |
-| `interatrial_septum` | Vách liên nhĩ | septum | không | 1190 | có |
+| `interatrial_septum` | Vách liên nhĩ | septum | không | 1183 | có |
 | `fossa_ovalis` | Hố bầu dục | septum | không | 335 | có |
-| `koch_triangle` | Tam giác Koch | landmark | không | 139 | có |
+| `koch_triangle` | Tam giác Koch | landmark | không | 141 | có |
 | `cti` | Eo tĩnh mạch chủ dưới–van ba lá (CTI) | landmark | không | 527 | có |
 | `eustachian_ridge` | Gờ Eustachian | landmark | không | 438 | có |
 | `crista_terminalis` | Mào tận (crista terminalis) | landmark | không | 1014 | có |
@@ -43,8 +43,8 @@ Tổng 46 mesh, 206122 tam giác (GLB); tim tạm 44 mesh, 75356 tam giác.
 | `aortic_cusp_right` | Xoang vành phải (RCC) | valve | không | 256 | có |
 | `aortic_cusp_left` | Xoang vành trái (LCC) | valve | không | 256 | có |
 | `aortic_cusp_non` | Xoang không vành (NCC) | valve | không | 256 | có |
-| `aortomitral_continuity` | Vùng liên tục ĐM chủ–van hai lá (AMC) | landmark | không | 246 | có |
-| `lv_summit` | LV summit | landmark | không | 441 | có |
+| `aortomitral_continuity` | Vùng liên tục ĐM chủ–van hai lá (AMC) | landmark | không | 245 | có |
+| `lv_summit` | LV summit | landmark | không | 447 | có |
 | `av_node` | Nút nhĩ thất | danger | không | 360 | có |
 | `his_bundle` | Bó His | danger | không | 384 | có |
 | `left_bundle_branch` | Bó nhánh trái | landmark | không | 1152 | có |
@@ -53,7 +53,7 @@ Tổng 46 mesh, 206122 tam giác (GLB); tim tạm 44 mesh, 75356 tam giác.
 | `lcx` | ĐM mũ (LCx) | danger | không | 2200 | có |
 | `rca` | ĐM vành phải (RCA) | danger | không | 2200 | có |
 | `cs` | Xoang vành (CS) | vessel | có | 4000 | có |
-| `great_cardiac_vein` | Tĩnh mạch tim lớn | vessel | có | 1600 | có |
+| `great_cardiac_vein` | Tĩnh mạch tim lớn | vessel | có | 2160 | có |
 | `esophagus` | Thực quản | danger | có | 1600 | có |
 | `phrenic_nerve` | Thần kinh hoành | danger | không | 2240 | có |
 | `mitral_leaflet` | Lá van hai lá | valve | không | 2160 | không |

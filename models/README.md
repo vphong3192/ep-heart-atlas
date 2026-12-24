@@ -23,6 +23,8 @@ Ghi đè `models/heart.glb` và `models/src/build-meta.json` (số tam giác t�
 - Mốc trong nhĩ phải (tam giác Koch, CTI, gờ Eustachian, mào tận, vách liên nhĩ, hố bầu dục), AMC, LV summit: mảnh hở bám bề mặt.
 - Van (vòng van, lá van, dây chằng, lá van ĐM chủ), hệ dẫn truyền, mạch vành, thực quản, thần kinh hoành: dựng tham số.
   Mạch vành và xoang vành đi theo rãnh nhĩ–thất (vòng quanh van ba lá/hai lá) và rãnh liên thất.
+  ĐM mũ và TM tim lớn tìm trong khe giữa mặt ngoài thất trái và nhĩ trái (`av_groove`), trên khối **chưa có** tiểu nhĩ trái (`S0`);
+  sau đó mặt dưới tiểu nhĩ được làm lõm để phủ lên mạch. Không chiếu hai mạch này lên khối đã hợp tiểu nhĩ (`S`): mạch sẽ vắt lên mặt tiểu nhĩ.
 
 ## Quy ước trong GLB
 - Hệ trục cm, trùng glTF: x+ trái bệnh nhân, y+ trên, z+ trước (`scenes[0].extras.units = "cm"`).

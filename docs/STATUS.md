@@ -253,3 +253,8 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 - Chạm tay không kéo (dưới 6 px) mới tính là chạm; kéo xoay không hiện chú giải. Trỏ chuột lên cấu trúc đổi con trỏ thành bàn tay.
 - **Nhờ F rà**: khối `#panel-tip` + `.panel-tip`/`.tip-title` trong `css/app.css`, quy tắc `.label-layer` không còn ẩn ở chế độ thủ thuật (xem `docs/ui-spec.md` mục 11b). D đã thêm tối thiểu để tính năng chạy; F có thể đổi kiểu, giữ nguyên id.
 - Kiểm thử: 4 mục mới trong `tests/smoke.mjs` (chạm → chú giải + nhãn, nút đóng, chạm ra ngoài, chọn vị trí tự đóng).
+
+## Luồng E – sửa đường đi ĐM mũ và TM tim lớn (2026-12-24, chờ chủ dự án duyệt)
+- Lỗi (anh P phát hiện): `lcx` và `great_cardiac_vein` vắt lên trên tiểu nhĩ trái. Nguyên nhân: `build_heart.py` chiếu hai mạch lên mặt khối đã hợp cả tiểu nhĩ.
+- Sửa: hai mạch nằm trong rãnh nhĩ thất trái, dưới tiểu nhĩ trái (Atlas, Hình 1-21). Nửa xa của `cs` cũng được đưa về rãnh để nối liền với TM tim lớn. Tên mesh và marker không đổi; marker dời ≤ 0,11 mm.
+- Ảnh trước/sau: `docs/screenshots/e-lcx-truoc-sau.png`.
