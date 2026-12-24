@@ -39,13 +39,13 @@ VESSELS = {
     'ivc':  dict(pts=[(-3.55, -0.6, -1.75), (-3.6, -3.4, -2.0), (-3.6, -5.9, -2.15)], ro=1.08, ri=0.84),
     'aortic_root': dict(pts=[(0.1, 0.15, 0.15), (-0.05, 1.4, 0.5), (-0.25, 2.6, 0.8)], ro=1.42, ri=1.12, start_open=False),
     'aorta': dict(pts=[(-0.25, 2.5, 0.8), (-0.6, 4.6, 1.0), (-0.75, 6.4, 1.0), (-0.2, 8.1, 0.2), (1.4, 8.95, -1.2),
-                       (3.0, 8.35, -2.6), (3.35, 6.5, -4.2), (3.3, 4.7, -4.85)], ro=1.15, ri=0.92, start_open=False),
+                       (3.0, 8.3, -2.9), (3.35, 6.8, -4.9), (3.2, 5.0, -5.75)], ro=1.15, ri=0.92, start_open=False),
     'pulmonary_artery': dict(pts=[(1.25, 2.3, 2.65), (1.85, 3.9, 1.55), (2.1, 5.0, 0.0)], ro=1.3, ri=1.02, start_open=False),
     'lpa': dict(pts=[(2.1, 5.0, 0.0), (3.7, 5.25, -1.2), (5.0, 4.7, -2.6)], ro=0.9, ri=0.68, start_open=False, mesh='pulmonary_artery'),
     'rpa': dict(pts=[(2.1, 5.0, 0.0), (0.4, 5.45, -1.55), (-1.4, 5.55, -2.25), (-2.2, 5.55, -2.4)], ro=0.88, ri=0.66, start_open=False, mesh='pulmonary_artery'),
-    'lspv': dict(pts=[(1.9, 2.65, -4.0), (3.6, 3.25, -4.95), (4.6, 3.5, -5.5)], ro=0.64, ri=0.4),
+    'lspv': dict(pts=[(1.9, 2.65, -3.4), (3.4, 3.25, -3.5), (4.6, 3.65, -3.85)], ro=0.64, ri=0.4),
     'lipv': dict(pts=[(1.9, 1.2, -4.15), (3.5, 0.75, -5.1), (4.4, 0.5, -5.6)], ro=0.62, ri=0.38),
-    'rspv': dict(pts=[(-0.9, 2.6, -4.0), (-2.5, 3.15, -4.75), (-3.6, 3.4, -5.2)], ro=0.64, ri=0.4),
+    'rspv': dict(pts=[(-0.9, 2.65, -3.4), (-2.5, 3.3, -2.85), (-4.3, 3.7, -2.55)], ro=0.64, ri=0.4),
     'ripv': dict(pts=[(-0.9, 1.2, -4.15), (-2.4, 0.75, -4.95), (-3.4, 0.45, -5.3)], ro=0.62, ri=0.38),
 }
 RVOT_PTS = [(-0.5, -1.0, 3.15), (0.45, 0.9, 3.3), (1.25, 2.3, 2.65)]
@@ -87,7 +87,7 @@ def flat_tube(P, C, radii, squash):
     return polyline_dist(Q, C, radii=radii)[0]
 cav['raa'] = G.field(RAA_PTS.min(0) - 2, RAA_PTS.max(0) + 2, lambda P: flat_tube(P, RAA_PTS, [0.95, 0.85, 0.55, 0.3], (0.45, 0.2, -0.85)))
 cav['left_atrium'] = G.field(*BB(LA_C, LA_R), lambda P: ellipsoid(P, LA_C, LA_R))
-LAA_PTS = resample(catmull([(2.6, 2.45, -2.1), (3.55, 2.85, -1.45), (4.05, 2.7, -0.45), (3.75, 2.2, 0.45), (3.2, 1.85, 0.9)], 50), 36)
+LAA_PTS = resample(catmull([(2.6, 2.45, -2.25), (3.55, 2.85, -1.65), (4.05, 2.7, -0.45), (3.75, 2.2, 0.45), (3.2, 1.85, 0.9)], 50), 36)
 cav['laa'] = G.field(LAA_PTS.min(0) - 2, LAA_PTS.max(0) + 2, lambda P: flat_tube(P, LAA_PTS, [0.78, 0.72, 0.62, 0.45, 0.28], (0.75, 0.0, 0.65)))
 for k in ('right_atrium', 'raa', 'left_atrium', 'laa'):
     out[k] = cav[k] - WALL[k]
@@ -126,7 +126,8 @@ for k, a in CUSP_ANG.items():
     vout['aortic_root'] = smin(vout['aortic_root'], bul - 0.28, 0.35)
 
 # ---------- xoang vành: đi trong rãnh nhĩ thất sau, đổ vào nhĩ phải
-CS_RAW = [(-2.55, -0.95, -1.95), (-1.0, -0.55, -3.35), (0.9, -0.25, -4.05), (2.8, 0.05, -3.65), (4.0, 0.45, -2.45)]
+# đoạn gần: từ lòng nhĩ phải, qua lỗ xoang vành (thấp, sau–dưới tam giác Koch), qua khoang tháp dưới
+CS_RAW = [(-2.75, -1.05, -1.1), (-2.15, -1.55, -1.55), (-1.25, -1.2, -2.45), (-0.3, -0.5, -3.1)]
 
 # ---------- lỗ van (nối khoang)
 def mid_boundary(a_field, b_field, p0, p1, n=200):
@@ -147,6 +148,8 @@ orif = {
     'mv': G.field(np.minimum(MV_P0, MV_P1) - 2, np.maximum(MV_P0, MV_P1) + 2, lambda P: capsule(P, MV_P0, MV_P1, 1.3)),
     'lvot': G.field(np.minimum(LVOT_P0, LVOT_P1) - 2, np.maximum(LVOT_P0, LVOT_P1) + 2, lambda P: capsule(P, LVOT_P0, LVOT_P1, 1.0)),
 }
+
+orif['tv'] = np.maximum(orif['tv'], -vout['aortic_root'])      # giữ nguyên thành gốc ĐM chủ cạnh lỗ van ba lá
 
 # ---------- cơ nhú (cột cơ trong thất trái, phải): trừ khỏi khoang
 def local_lv(p):
@@ -181,7 +184,9 @@ def ra_pt(phi, th, inner=True, off=0.0):
     n = nrm(d / np.array(RA_R))
     return p + n * off
 CRISTA = np.array([ra_pt(4.25, t) for t in np.linspace(0.55, 2.5, 14)])
-EUST = np.array([ra_pt(p, 2.6) for p in np.linspace(0.35, 2.3, 12)])
+_ivc = VC['ivc'][0]                                       # bờ trước lỗ TM chủ dưới, từ phía vách (gần lỗ xoang vành) ra thành bên
+EUST = np.array([_ivc + np.array([np.cos(a) * 0.94, -1.0, np.sin(a) * 0.94]) for a in np.linspace(0.1, 2.9, 14)])
+EUST = project(cav['right_atrium'], G, EUST, off=0.0)
 ridge = np.minimum(
     G.field(CRISTA.min(0) - 1, CRISTA.max(0) + 1, lambda P: polyline_dist(P, CRISTA, radii=[0.18, 0.32, 0.32, 0.22])[0]),
     G.field(EUST.min(0) - 1, EUST.max(0) + 1, lambda P: polyline_dist(P, EUST, radii=[0.12, 0.22, 0.22, 0.16])[0]))
@@ -202,6 +207,7 @@ def fuse(skip=()):
     for k in CHAMBERS[3:]:
         if k not in skip:
             s = smin(s, out[k], K)
+    s = smin(s, orif['tv'] - 0.42, 0.35)           # thành quanh lỗ van ba lá: vòng van và lá van không lộ ra mặt dưới tim
     for k, kk in VK.items():
         s = smin(s, vout[k], kk)
     return s
@@ -267,17 +273,11 @@ def smooth_path(C, n, it=6):
     return C
 
 # ---------- xoang vành: rãnh nhĩ thất sau (theo vòng van hai lá phía sau), đổ vào nhĩ phải
-CS_OS0 = np.array(CS_RAW[0])
-cs_arc = ring_arc(MV_C, MV_N, MV_R + 1.15, CS_OS0, MV_C + np.array([4.0, 0.3, -1.5]), MV_C + np.array([0, -0.5, -4]), 40, lift=-0.35)
-csC = groove(cs_arc, S0, 0.18, 50)
-csC = np.vstack([CS_OS0[None], CS_OS0[None] + (csC[3] - CS_OS0) * 0.5, csC[3:]])
-csC = resample(catmull(csC[::2], 120), 60)
-# nửa xa: ép dần về rãnh nhĩ thất, để nối tiếp với TM tim lớn thay vì leo lên thành bên nhĩ trái
-_w = np.clip((np.linspace(0, 1, 60) - 0.35) / 0.5, 0, 1); _w = (_w * _w * (3 - 2 * _w))[:, None]
 CS_END = 262.0
-_deg = np.linspace(mv_ang(csC[21]), CS_END, 39)
-_gr = np.vstack([csC[:21], av_groove(_deg, 0.75, 0.2)])
-csC = smooth_path(csC * (1 - _w) + _gr * _w, 60)
+_raw = resample(catmull(CS_RAW, 40), 16)
+_raw[5:] = project(S0, G, _raw[5:], off=0.15)
+_deg = np.linspace(mv_ang(_raw[-1]) + 6, CS_END, 40)
+csC = smooth_path(np.vstack([_raw, av_groove(_deg, np.linspace(0.45, 0.75, 40), 0.2)]), 60, it=12)
 cs_out = G.field(csC.min(0) - 1.5, csC.max(0) + 1.5,
                  lambda P: np.maximum(polyline_dist(P, csC, radii=[0.58, 0.52, 0.38])[0], plane(P, csC[-1], csC[-1] - csC[-3])))
 cs_lum = G.field(csC.min(0) - 1.5, csC.max(0) + 1.5,
@@ -291,11 +291,18 @@ LCC_P = SIN_C + cusp_dir(CUSP_ANG['left']) * 1.5 + Tao * 0.1
 RCC_P = SIN_C + cusp_dir(CUSP_ANG['right']) * 1.5 + Tao * 0.1
 LM_BIF = project(S, G, np.array([[2.0, 1.15, 0.65]]), off=0.1)[0]
 CRUX = project(S, G, (TV_C * 0.45 + MV_C * 0.55 + np.array([0.0, -1.3, -2.0]))[None], off=0.0)[0]
-rca_ring = ring_arc(TV_C, TV_N, TV_R + 1.2, RCC_P, CRUX, TV_C + np.array([-4, 0, 0.5]), 50, lift=-0.25)
+# RCA: rãnh nhĩ thất phải, sát vòng van ba lá, dưới tiểu nhĩ phải (tìm trên khối chưa có hai tiểu nhĩ)
+S_RCA = smin(fuse(skip=('laa', 'raa')), cs_out, 0.25)
+_t1, _t2 = basis(TV_N)
+_a = np.radians(np.linspace(-12, 200, 60))
+_h = np.interp(np.degrees(_a), [-12, 60, 100, 150, 200], [-0.3, -0.45, -0.35, -0.1, -0.1])
+rca_ring = TV_C + TV_N * _h[:, None] + 1.9 * (np.cos(_a)[:, None] * _t1 + np.sin(_a)[:, None] * _t2)
 pda = [CRUX, CRUX + np.array([0.6, -1.4, 0.6]), CRUX + np.array([1.3, -2.8, 1.3])]
 lad_pts = [LM_BIF, (2.25, 0.2, 3.05), (2.15, -1.7, 4.15), (3.05, -3.8, 4.05), (4.15, -5.6, 2.9), (4.8, -6.35, 1.7)]
 COR = {}
-COR['rca'] = np.vstack([RCC_P[None], groove(np.vstack([RCC_P + (rca_ring[0] - RCC_P) * 0.5, rca_ring, pda[1:]]), S, 0.0, 90)])
+_rc = resample(catmull(np.vstack([RCC_P[None], rca_ring[::6], rca_ring[-1:], pda]), 200), 90)
+_rc[2:] = project(S_RCA, G, _rc[2:], off=0.05)
+COR['rca'] = smooth_path(_rc, 90, it=25)
 COR['lad'] = np.vstack([LM_BIF[None], groove(resample(catmull(lad_pts, 120), 80)[2:], S, 0.0, 70)])
 # ĐM mũ: từ chỗ chia đi trên mặt thất trái, dưới tiểu nhĩ trái, vào rãnh nhĩ thất rồi vòng ra sau, phía thất so với xoang vành
 _a = np.linspace(308, 222, 30)
@@ -313,6 +320,9 @@ for _C, _r in ((COR['lcx'], 0.2), (GCV, 0.3)):
     _d = G.field(_C.min(0) - 2, _C.max(0) + 2, lambda P, C=_C: polyline_dist(P, C)[0])
     cav['laa'] = smax(cav['laa'], _r + 0.04 + WALL['laa'] - _d, 0.15)
 out['laa'] = cav['laa'] - WALL['laa']
+_d = G.field(COR['rca'].min(0) - 2, COR['rca'].max(0) + 2, lambda P: polyline_dist(P, COR['rca'])[0])
+cav['raa'] = smax(cav['raa'], 0.19 + 0.04 + WALL['raa'] - _d, 0.15)
+out['raa'] = cav['raa'] - WALL['raa']
 S = smin(fuse(), cs_out, 0.25)
 carve = np.full(G.shape, 20, np.float32)
 for name, C in COR.items():
@@ -352,6 +362,12 @@ core = {
     'left_ventricle': cav['left_ventricle'] - 0.5, 'right_ventricle': cav['right_ventricle'], 'rvot': cav['rvot'] + 0.15,
     'right_atrium': cav['right_atrium'], 'raa': cav['raa'] + 0.1, 'left_atrium': cav['left_atrium'], 'laa': cav['laa'] + 0.1,
 }
+# viền lỗ van ba lá thuộc nhĩ phải (phía nhĩ) và thất phải (phía thất), không thuộc gốc ĐM chủ kề bên
+_side = 0.5 * np.clip(G.field(G.lo, G.hi, lambda P: plane(P, TV_C, TV_N)), -0.4, 0.4)
+_rim = np.maximum(orif['tv'], 5 * orif['tv'])          # dốc đứng ở ngoài lỗ van: chỉ giành phần viền, không lấn gốc ĐM chủ
+core['right_atrium'] = np.minimum(core['right_atrium'], _rim + _side)
+core['right_ventricle'] = np.minimum(core['right_ventricle'], _rim - _side)
+del _side, _rim
 VMESH = {'lpa': 'pulmonary_artery', 'rpa': 'pulmonary_artery'}
 for k in vlum:
     core.setdefault(VMESH.get(k, k), None)
@@ -417,7 +433,7 @@ TV_POSTSEPT = ring_pt(TV_C, TV_N, TV_R, CS_OS)             # vòng ba lá: góc 
 TV_ANTSEPT = ring_pt(TV_C, TV_N, TV_R, AV)                 # vòng ba lá: góc trước vách (gần gốc ĐM chủ)
 TV_SEPT = ring_pt(TV_C, TV_N, TV_R, (TV_POSTSEPT + TV_ANTSEPT) / 2)
 TV_INF = ring_pt(TV_C, TV_N, TV_R, TV_C + np.array([-0.6, -2.0, -0.8]))
-AVN = project(RAcav, G, (TV_ANTSEPT * 0.55 + TV_POSTSEPT * 0.45 - TV_N * 0.55)[None], off=0.0)[0]
+AVN = project(L, G, (TV_ANTSEPT * 0.72 + TV_POSTSEPT * 0.28 - TV_N * 0.65)[None], off=0.0)[0]
 IVC_RIM = project(RAcav, G, (VC['ivc'][0] + nrm(TV_INF - VC['ivc'][0]) * 1.0)[None], off=0.0)[0]
 log('khoảng cách lỗ xoang vành – nút nhĩ thất', round(float(np.linalg.norm(CS_OS - AVN)), 2), 'cm; CTI', round(float(np.linalg.norm(TV_INF - IVC_RIM)), 2), 'cm')
 
@@ -446,7 +462,7 @@ LMK = {}
 LMK['koch_triangle'] = decal(RAw, both(tri_mask(CS_OS + nrm(AVN - CS_OS) * 0.35, TV_POSTSEPT - TV_N * 0.15, AVN)), -0.035)
 CTI_C = resample(np.array([TV_INF, IVC_RIM]), 10)
 LMK['cti'] = decal(RAw, both(band_mask(CTI_C, 0.62)), -0.035)
-LMK['eustachian_ridge'] = decal(RAw, both(band_mask(resample(catmull(project(L, G, EUST, 0.0), 40), 30), 0.3)), -0.04)
+LMK['eustachian_ridge'] = decal(RAw, both(band_mask(EUST, 0.34)), -0.04)          # EUST là trục của gờ, nằm sâu ~0,15 cm dưới mặt
 LMK['crista_terminalis'] = decal(RAw, both(band_mask(resample(catmull(project(L, G, CRISTA, 0.0), 40), 30), 0.38)), -0.04)
 septal = lambda c: (sample(core['left_atrium'], G, c) < 1.15) & inner(c)
 LMK['interatrial_septum'] = decal(RAw, septal, -0.02)
@@ -525,7 +541,7 @@ for key, a in CUSP_ANG.items():
 log('dẫn truyền, mạch vành')
 TUBE = {}
 TUBE['av_node'] = None
-avn_c = AVN + nrm(grad(RAcav, G, AVN[None])[0]) * 0.1
+avn_c = AVN + nrm(grad(L, G, AVN[None])[0]) * 0.1
 def blob(c, r, ax):
     e1, e2 = basis(ax)
     def fn(u, v):
@@ -535,14 +551,16 @@ def blob(c, r, ax):
 AVN_AX = nrm(AVN - CS_OS)
 TUBE['av_node'] = blob(avn_c, (0.2, 0.14, 0.3), AVN_AX)
 # bó His: xuyên thể xơ trung tâm, chạy dưới vách màng tới mào vách liên thất
-LV_SEPT_TOP = project(L, G, (local_lv((-1.35, 1.3, 0.55)))[None], off=-0.1)[0]
-_into = nrm(grad(RAcav, G, AVN[None])[0])
-his = resample(catmull([avn_c, avn_c + _into * 0.35 + AVN_AX * 0.25, LV_SEPT_TOP], 30), 24)
+# chỗ His ló ra phía thất trái: ngay dưới vách màng, giữa lá vành phải và lá không vành
+_rn = (CUSP_ANG['right'] + CUSP_ANG['non']) / 2
+LV_SEPT_TOP = project(L, G, (AV + cusp_dir(_rn) * 1.0 - Tao * 0.6)[None], off=-0.1)[0]
+_into = nrm(grad(L, G, AVN[None])[0])
+his = resample(catmull([avn_c, avn_c + _into * 0.3 + AVN_AX * 0.08, LV_SEPT_TOP], 30), 24)
 TUBE['his_bundle'] = tube(his, 0.11, nR=8)
 # bó nhánh trái: các sợi tỏa trên mặt vách thất trái
 fans = []
 for loc in [(-1.75, -0.6, 0.9), (-1.4, -2.2, 0.5), (-1.7, -1.3, -0.4), (-1.1, -2.6, -0.6)]:
-    C = resample(np.array([LV_SEPT_TOP, local_lv((np.array(loc) + np.array([-1.35, 1.3, 0.55])) / 2), local_lv(loc)]), 20)
+    C = resample(np.array([LV_SEPT_TOP, local_lv((-1.35, 1.3, 0.55)), local_lv((np.array(loc) + np.array([-1.35, 1.3, 0.55])) / 2), local_lv(loc)]), 26)
     C = project(L, G, C, off=-0.07)
     fans.append(tube(resample(catmull(C, 30), 24), 0.06, nR=6))
 TUBE['left_bundle_branch'] = M.merge(fans)
@@ -550,7 +568,7 @@ TUBE['left_bundle_branch'] = M.merge(fans)
 # mạch vành: trên mặt ngoài (trong rãnh)
 for name, C in COR.items():
     C2 = C.copy()
-    if name != 'lcx':                        # ĐM mũ đã nằm đúng trong rãnh, không chiếu lại lên khối có tiểu nhĩ
+    if name == 'lad':                        # ĐM mũ, RCA đã nằm đúng trong rãnh, không chiếu lại lên khối có tiểu nhĩ
         C2[1:] = groove(C[1:], S, 0.1, len(C) - 1, it=2)
     r = 0.2 if name != 'rca' else 0.19
     TUBE[name] = tube(resample(catmull(C2[::2], 140), 110), [r, r, r * 0.85, r * 0.6], nR=10)
@@ -561,7 +579,8 @@ TUBE['great_cardiac_vein'] = tube(resample(catmull(GCV[::2], 120), 90), [0.26, 0
 # thực quản: sau nhĩ trái
 TUBE['esophagus'] = tube(resample(catmull([(0.55, 8.0, -6.9), (0.35, 2.4, -6.55), (0.8, -3.6, -5.9)], 60), 40), 0.78, nR=20)
 # thần kinh hoành: phải dọc TM chủ trên + nhĩ phải; trái trên thành bên thất trái (cách màng ngoài tim)
-rphr = groove(catmull([(-4.35, 7.6, -0.2), (-5.2, 3.0, -0.4), (-5.6, 0.5, -0.6), (-5.1, -2.5, -0.9), (-4.3, -5.6, -1.3)], 80), S, 0.55, 70)
+# phải: mặt bên TM chủ trên -> ngay trước TM phổi trên phải -> mặt sau–bên nhĩ phải -> mặt bên TM chủ dưới
+rphr = groove(catmull([(-4.4, 7.6, -0.5), (-4.55, 5.4, -1.0), (-4.5, 4.2, -1.6), (-4.6, 3.1, -1.95), (-5.3, 1.2, -1.9), (-5.1, -1.2, -2.2), (-4.75, -3.4, -2.3), (-4.75, -5.6, -2.5)], 100), S, 0.2, 80)
 lphr = groove(catmull([(3.6, 7.6, 0.6), (5.3, 3.4, 0.2), (5.7, 0.3, -0.2), (5.9, -2.8, 0.7), (5.2, -5.8, 2.2)], 80), S, 0.55, 70)
 TUBE['phrenic_nerve'] = M.merge([tube(resample(catmull(rphr, 100), 70), 0.1, nR=8), tube(resample(catmull(lphr, 100), 70), 0.1, nR=8)])
 
@@ -594,7 +613,9 @@ SITES['site_ap_right_free_wall'] = ring_pt(TV_C, TV_N, TV_R, TV_C + np.array([-5
 SITES['site_ap_right_posteroseptal'] = ring_pt(TV_C, TV_N, TV_R, CS_OS)
 SITES['site_ap_midseptal'] = TV_SEPT.copy()
 SITES['site_ap_anteroseptal'] = ring_pt(TV_C, TV_N, TV_R, TV_ANTSEPT + (TV_ANTSEPT - TV_POSTSEPT) * 0.3)
-SITES['site_ovt_rvot'] = on_inner(rC[30] + np.array([0, 0, 1.2]), -0.08)
+# thành tự do giữa (hay gọi nhầm 'vách trước'), kề LAD
+_lad = COR['lad'][np.argmin(np.linalg.norm(COR['lad'] - rC[30], axis=1))]
+SITES['site_ovt_rvot'] = on_inner(rC[30] + nrm(_lad - rC[30]) * 1.2, -0.08)
 SITES['site_ovt_lcc'] = SIN_C + cusp_dir(CUSP_ANG['left']) * 0.95
 SITES['site_ovt_rcc'] = SIN_C + cusp_dir(CUSP_ANG['right']) * 0.95
 SITES['site_ovt_lcc_rcc_commissure'] = SIN_C + cusp_dir((CUSP_ANG['left'] + CUSP_ANG['right']) / 2) * 1.0 + Tao * 0.35
