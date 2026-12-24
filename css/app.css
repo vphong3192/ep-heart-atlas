@@ -297,8 +297,7 @@ fieldset { border: 0; min-width: 0; }
    nhãn nối thẳng vào cấu trúc, panel hiện chú giải. #app[data-mode="overview"|"procedure"].
    ========================================================================== */
 .toc-overview { margin-bottom: var(--sp-5); }
-.app[data-mode="procedure"] .tool-overview,
-.app[data-mode="procedure"] .label-layer { display: none; }
+.app[data-mode="procedure"] .tool-overview { display: none; }
 .app[data-mode="overview"] #toolbar-tools { display: none; }
 
 .label-layer { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
@@ -314,6 +313,11 @@ fieldset { border: 0; min-width: 0; }
 .stage-label small { display: block; font-size: var(--fs-small); font-weight: 400; }
 .stage-label.is-selected { color: var(--navy); font-size: var(--fs-caption); font-weight: 700; }
 .stage-label.is-selected small { color: var(--ink); }
+
+/* Chú giải nhanh khi chạm một cấu trúc lúc đang xem thủ thuật: đầu bảng nội dung, một đường kẻ mảnh phía dưới, không khung, không màu nền */
+.panel-tip { margin-bottom: var(--sp-4); padding-bottom: var(--sp-3); border-bottom: 1px solid var(--light); }
+.tip-title { margin: 0 0 var(--sp-2); color: var(--navy); font-size: 18px; line-height: 1.3; font-weight: 700; }
+.panel-tip .panel-label { margin-top: var(--sp-3); }
 
 .tool-overview {
   position: absolute; z-index: 4; left: var(--sp-3); right: var(--sp-3); bottom: var(--sp-3);
@@ -428,6 +432,7 @@ fieldset { border: 0; min-width: 0; }
   .panel-body { padding: 0 var(--sp-4) var(--sp-5); -webkit-overflow-scrolling: touch; }
   .panel[data-sheet="collapsed"] .panel-body { overflow: hidden; padding-bottom: 0; }
   .panel[data-sheet="collapsed"] .panel-state > *:not(.panel-title) { display: none; }
+  .panel[data-sheet="collapsed"] .panel-tip { display: none; }
   .panel[data-sheet="collapsed"] .panel-title { margin: 0; font-size: 16px; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .panel[data-sheet="collapsed"] .panel-title::before { display: none; }
   .panel-title::before { margin-bottom: var(--sp-2); }
