@@ -254,7 +254,25 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 - **Nhờ F rà**: khối `#panel-tip` + `.panel-tip`/`.tip-title` trong `css/app.css`, quy tắc `.label-layer` không còn ẩn ở chế độ thủ thuật (xem `docs/ui-spec.md` mục 11b). D đã thêm tối thiểu để tính năng chạy; F có thể đổi kiểu, giữ nguyên id.
 - Kiểm thử: 4 mục mới trong `tests/smoke.mjs` (chạm → chú giải + nhãn, nút đóng, chạm ra ngoài, chọn vị trí tự đóng).
 
-## Luồng E – sửa đường đi ĐM mũ và TM tim lớn (2026-12-24, chờ chủ dự án duyệt)
+## Luồng E – sửa đường đi ĐM mũ và TM tim lớn (2026-12-24, đã merge, PR #45)
 - Lỗi (anh P phát hiện): `lcx` và `great_cardiac_vein` vắt lên trên tiểu nhĩ trái. Nguyên nhân: `build_heart.py` chiếu hai mạch lên mặt khối đã hợp cả tiểu nhĩ.
 - Sửa: hai mạch nằm trong rãnh nhĩ thất trái, dưới tiểu nhĩ trái (Atlas, Hình 1-21). Nửa xa của `cs` cũng được đưa về rãnh để nối liền với TM tim lớn. Tên mesh và marker không đổi; marker dời ≤ 0,11 mm.
 - Ảnh trước/sau: `docs/screenshots/e-lcx-truoc-sau.png`.
+
+## Luồng E – sửa 8 chỗ sai giải phẫu trên mô hình tim (2026-12-24, chờ chủ dự án duyệt)
+Soát cả mô hình bằng số đo và hình Atlas, chủ dự án chọn sửa cả 8 mục. Ảnh trước/sau: `docs/screenshots/e-giai-phau-truoc-sau-1-4.png`, `docs/screenshots/e-giai-phau-truoc-sau-5-8.png`.
+
+| # | Sửa | Trước → sau |
+|---|---|---|
+| 1 | `rspv` áp vào `svc`; `phrenic_nerve` bên phải đi sát trước RSPV | RSPV–SVC 2,5 → 0,1 cm; thần kinh–RSPV 4,4 → 0,3 cm |
+| 2 | `eustachian_ridge` về bờ trước lỗ IVC | 12% chiều dài CTI tính từ vòng van → đầu IVC |
+| 3 | Vòng van và lá van ba lá nằm trong thành tim | nhô ra ngoài 2,4 mm → 0 |
+| 4 | `cs_ostium` hạ thấp; `av_node`, `his_bundle` đi ngang phía trên | LAO: lỗ xoang vành 3,0 → 3,8 giờ; His 3,2 → 2,4 giờ |
+| 5 | `lspv` kề `laa` | 1,6 → 0,2 cm |
+| 6 | `site_ovt_rvot` sang thành tự do, kề LAD | cách LAD 2,0 → 0,4 cm |
+| 7 | `rca` đi mềm trong rãnh nhĩ thất, dưới tiểu nhĩ phải | hết gập góc |
+| 8 | Đoạn xuống của `aorta` tách khỏi `lspv` | 0,02 → 1,0 cm |
+
+- Marker dời theo (cm): `site_ovt_rvot` 1,8; `site_ovt_left_bundle` 1,4 (vẫn ở gốc bó nhánh trái, gốc này dời theo bó His); `site_af_rspv_antrum` 1,2; `site_af_lspv_antrum` 1,0; `site_avnrt_slow` 0,5; `site_ap_right_posteroseptal` 0,4; ba marker CTI và `site_ap_midseptal` 0,1–0,2. Các marker còn lại không đổi (≤ 0,04).
+- Tên mesh và marker không đổi. Kiểm thử trên main đã có PR #45, #46: smoke 111/111, e2e 212/212, console sạch.
+- Còn lại: mảnh đánh dấu `crista_terminalis` bị đứt thành vài mảnh (có từ trước, chưa sửa).

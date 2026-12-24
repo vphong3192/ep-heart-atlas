@@ -25,6 +25,9 @@ Ghi đè `models/heart.glb` và `models/src/build-meta.json` (số tam giác t�
   Mạch vành và xoang vành đi theo rãnh nhĩ–thất (vòng quanh van ba lá/hai lá) và rãnh liên thất.
   ĐM mũ và TM tim lớn tìm trong khe giữa mặt ngoài thất trái và nhĩ trái (`av_groove`), trên khối **chưa có** tiểu nhĩ trái (`S0`);
   sau đó mặt dưới tiểu nhĩ được làm lõm để phủ lên mạch. Không chiếu hai mạch này lên khối đã hợp tiểu nhĩ (`S`): mạch sẽ vắt lên mặt tiểu nhĩ.
+  RCA cũng tìm rãnh trên khối chưa có tiểu nhĩ phải (`S_RCA`), rồi làm lõm mặt dưới tiểu nhĩ phải để phủ lên mạch.
+- Quan hệ cần giữ khi sửa hình: RSPV áp SVC, LSPV kề tiểu nhĩ trái, gờ Eustachian ở bờ trước lỗ IVC, lỗ xoang vành thấp hơn nút nhĩ thất
+  (LAO: His khoảng 2 giờ rưỡi, lỗ xoang vành khoảng 4 giờ), vòng van ba lá nằm hẳn trong thành tim.
 
 ## Quy ước trong GLB
 - Hệ trục cm, trùng glTF: x+ trái bệnh nhân, y+ trên, z+ trước (`scenes[0].extras.units = "cm"`).
