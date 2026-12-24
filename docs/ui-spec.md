@@ -201,5 +201,11 @@ Mặc định khi mở app và khi chưa chọn thủ thuật. `#app[data-mode="
 
 Xem thử: `?ui-demo=overview | structure | overview-cut | overview-door` (nội dung giữ chỗ, nhãn dùng toạ độ giả).
 
+## 11b. Chú giải nhanh khi chạm cấu trúc lúc xem thủ thuật (thêm bởi luồng D, 2026-12-24) [F cần rà kiểu]
+Đang xem một thủ thuật hay một vị trí, chạm (điện thoại) hoặc bấm (máy tính) vào cấu trúc bất kỳ trên tim 3D (không phải marker) thì hiện chú giải của cấu trúc đó, nhãn mặc định của thủ thuật vẫn giữ. Dùng lại nội dung `content/structures.json` (và bản `en/`) của chế độ Tổng quan; chạm ra ngoài tim, bấm "✕ Đóng chú giải", chọn vị trí hoặc thủ thuật khác thì đóng.
+- DOM: `#panel-tip.panel-tip` (đầu `#panel-body`, trên các trạng thái panel): `#btn-tip-close`, `#tip-kicker` (nhóm · tên), `#tip-title` (câu khẳng định, `.tip-title`, không có vạch đỏ để màn hình chỉ có một điểm nhấn đỏ), `#tip-text`, `#tip-danger-wrap` > `#tip-danger`. Điện thoại: tự nâng bảng lên nấc nửa màn hình; nấc thu gọn ẩn khối này.
+- Nhãn nối vào cấu trúc trên 3D: dùng lại `EPUI.setStageLabels` (một nhãn `selected`); `.label-layer` nay cũng hiện ở chế độ thủ thuật.
+- EPUI mới: `showStructureTip({kicker, name, title, text, danger})` · `hideStructureTip()`; sự kiện `ep:close-tip`.
+
 ## 12. Chuyển ngôn ngữ Việt / Anh (thêm bởi luồng D, 2026-12-22)
 Nút **VI | EN** (`.lang-toggle` > `#lang-vi`, `#lang-en`, `aria-pressed` cho ngôn ngữ đang dùng) nằm ở góc trên trái màn hình mở đầu, ngoài `.splash-inner`; kiểu nút `.btn.lang-btn` (≥ 44 px trên điện thoại); không có ở màn hình trong app. Chữ HTML tĩnh gắn `data-i18n` / `data-i18n-attr`; chữ do JS dựng dùng `EPI18N.t()`. Chi tiết và quy ước dịch: `docs/i18n.md`. Sự kiện `ep:lang {lang}` phát khi đổi ngôn ngữ. Khi thêm chữ mới vào khung HTML: gắn `data-i18n` và thêm bản Anh vào `js/i18n-en.js`.

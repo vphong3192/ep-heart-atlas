@@ -214,6 +214,7 @@ async function selectSite(markerId) {
   const d = c && c.data; if (!d) return;
   const s = (d.sites || []).find((x) => x.marker === markerId); if (!s) return;
   state.siteId = markerId;
+  overview.clearTip();
   model.selectSite(markerId);
   model.setLabels('danger');
   const proc = PROCEDURES.find((p) => p.id === state.procId);
@@ -294,6 +295,7 @@ function wire() {
   on('overview', enterOverview);
   on('select-structure', ({ id }) => overview.select(id));
   on('back-to-overview', () => overview.deselect({ ui: false }));
+  on('close-tip', () => overview.clearTip());
   on('peel', ({ step }) => overview.setPeel(step));
   on('select-site', ({ id }) => selectSite(id));
   on('back-to-procedure', backToProcedure);
@@ -330,8 +332,8 @@ function wire() {
     if (n && state.procId) {
       const li = document.querySelector(`#site-list [data-site="${n}"]`);
       if (li) li.click(); else selectSite(n);
-    }
-  }, (ndc) => { stage.domElement.style.cursor = (inOverview() ? overview.hover(ndc) : model.pickSite(ndc)) ? 'pointer' : ''; });
+    } else if (state.procId) overview.pickTip(ndc);        /* chạm cấu trúc khác: chú giải nhanh ở đầu bảng nội dung */
+  }, (ndc) => { stage.domElement.style.cursor = (inOverview() ? overview.hover(ndc) : (model.pickSite(ndc) || overview.hover(ndc))) ? 'pointer' : ''; });
 }
 
 /* Đếm lượt truy cập (GoatCounter, js/analytics.js). Nạp tách rời: lỗi hay bị chặn thì app vẫn chạy bình thường. */

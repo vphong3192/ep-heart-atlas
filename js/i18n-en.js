@@ -97,6 +97,7 @@ EPI18N.add('en', {
     'Use a preset cut, peel layers or open the right atrial free wall to look inside the heart.',
   'Chọn cấu trúc': 'Select a structure',
   '‹ Quay lại tổng quan': '‹ Back to overview',
+  '✕ Đóng chú giải': '✕ Close note',
   'Liên quan thủ thuật': 'Relevance to procedures',
   'Cấu trúc nguy hiểm lân cận': 'Dangerous neighboring structures',
   'Vị trí triệt đốt': 'Ablation sites',

@@ -258,6 +258,16 @@
     </button>
     <div id="panel-body" class="panel-body" tabindex="-1">
 
+      <!-- Chú giải nhanh của cấu trúc vừa chạm trên mô hình khi đang xem một thủ thuật (EPUI.showStructureTip); nằm trên cùng, không đổi trạng thái bên dưới -->
+      <section id="panel-tip" class="panel-tip" hidden aria-live="polite">
+        <button id="btn-tip-close" class="link-btn back-btn" type="button" data-i18n>✕ Đóng chú giải</button>
+        <p class="panel-kicker" id="tip-kicker"></p>
+        <h3 class="tip-title" id="tip-title"></h3>
+        <p class="panel-text" id="tip-text"></p>
+        <div id="tip-danger-wrap"><h4 class="panel-label" data-i18n>Cấu trúc nguy hiểm lân cận</h4>
+          <p class="panel-text" id="tip-danger"></p></div>
+      </section>
+
       <!-- Trạng thái 0: chưa chọn thủ thuật -->
       <section id="panel-empty" class="panel-state" hidden>
         <h2 class="panel-title" data-i18n>Chọn một thủ thuật để xem vị trí triệt đốt trên mô hình tim</h2>
@@ -587,6 +597,7 @@
     var b = e.target.closest('[data-structure]'); if (!b) return;
     emit('select-structure', { id: b.dataset.structure });
   });
+  $('#btn-tip-close').addEventListener('click', function () { emit('close-tip'); });
   $('#btn-back-overview').addEventListener('click', function () { showState('panel-overview'); setStructureActive(null); emit('back-to-overview'); });
   $('#st-related').addEventListener('click', function (e) {
     var b = e.target.closest('[data-goto-procedure]'); if (!b) return;
@@ -747,6 +758,18 @@
       showState('panel-structure');
       if (panel.dataset.sheet === 'collapsed' && !mqDesktop.matches) { /* nấc thu gọn đã hiện tiêu đề 2 dòng: giữ nguyên để tim còn lớn */ }
     },
+    /* Chạm một cấu trúc khi đang xem thủ thuật: chú giải nằm trên cùng bảng nội dung (điện thoại: nâng bảng lên nấc nửa màn hình).
+       t: {kicker, name, title, text, danger}; hideStructureTip() đóng lại. */
+    showStructureTip: function (t) {
+      $('#tip-kicker').textContent = [t.kicker, t.name].filter(Boolean).join(' · ');
+      $('#tip-title').textContent = t.title || t.name || '';
+      $('#tip-text').textContent = t.text || '';
+      $('#tip-danger').textContent = t.danger || ''; $('#tip-danger-wrap').hidden = !t.danger;
+      $('#panel-tip').hidden = false;
+      $('#panel-body').scrollTop = 0;
+      if (panel.dataset.sheet === 'collapsed' && !mqDesktop.matches) setSheet('half');
+    },
+    hideStructureTip: function () { $('#panel-tip').hidden = true; },
     /* Nhãn nối vào cấu trúc trên khung 3D: [{id, text, sub?, px, py, selected?, side?}], px/py = điểm chiếu (px CSS, gốc ở góc trên trái #viewport) */
     setStageLabels: setStageLabels,
     /* Đồng bộ chip mặt cắt, thanh trượt, nút mở nhĩ phải, bước bóc lớp khi D (hoặc luồng khác) đổi cảnh */

@@ -247,3 +247,9 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 - Không đếm: trình duyệt tự động (`navigator.webdriver`: Playwright, mọi `tests/*.mjs`), `?preview`, `?content`, `?ui-demo`, `?model`, `?counter=0`, `file://`, localhost (GoatCounter tự bỏ qua).
 - Kiểm thử: `node tests/analytics.mjs http://localhost:8765` (chặn mọi yêu cầu tới GoatCounter, dùng bản giả; không gửi gì lên trang thật).
 - Luồng F: thêm mục "Thống kê truy cập" vào hộp Thông tin app (`#about` trong `index.html`), cần F xác nhận câu chữ.
+
+## Luồng D – chạm cấu trúc để hiện chú giải khi xem thủ thuật (2026-12-24)
+- `overview.pickTip(ndc)` (js/overview.js) dùng lại `structureAt` của Tổng quan; `app.js` gọi khi bấm không trúng marker. Chú giải ở đầu panel (`#panel-tip`) + một nhãn nối trên 3D; camera, thủ thuật, vị trí, mặt cắt không đổi.
+- Chạm tay không kéo (dưới 6 px) mới tính là chạm; kéo xoay không hiện chú giải. Trỏ chuột lên cấu trúc đổi con trỏ thành bàn tay.
+- **Nhờ F rà**: khối `#panel-tip` + `.panel-tip`/`.tip-title` trong `css/app.css`, quy tắc `.label-layer` không còn ẩn ở chế độ thủ thuật (xem `docs/ui-spec.md` mục 11b). D đã thêm tối thiểu để tính năng chạy; F có thể đổi kiểu, giữ nguyên id.
+- Kiểm thử: 4 mục mới trong `tests/smoke.mjs` (chạm → chú giải + nhãn, nút đóng, chạm ra ngoài, chọn vị trí tự đóng).
