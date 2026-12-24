@@ -247,3 +247,8 @@ Xử lý yêu cầu của D ở mục "Luồng D – hiển thị `caption_vi`".
 - Không đếm: trình duyệt tự động (`navigator.webdriver`: Playwright, mọi `tests/*.mjs`), `?preview`, `?content`, `?ui-demo`, `?model`, `?counter=0`, `file://`, localhost (GoatCounter tự bỏ qua).
 - Kiểm thử: `node tests/analytics.mjs http://localhost:8765` (chặn mọi yêu cầu tới GoatCounter, dùng bản giả; không gửi gì lên trang thật).
 - Luồng F: thêm mục "Thống kê truy cập" vào hộp Thông tin app (`#about` trong `index.html`), cần F xác nhận câu chữ.
+
+## Luồng E – sửa đường đi ĐM mũ và TM tim lớn (2026-12-24, chờ chủ dự án duyệt)
+- Lỗi (anh P phát hiện): `lcx` và `great_cardiac_vein` vắt lên trên tiểu nhĩ trái. Nguyên nhân: `build_heart.py` chiếu hai mạch lên mặt khối đã hợp cả tiểu nhĩ.
+- Sửa: hai mạch nằm trong rãnh nhĩ thất trái, dưới tiểu nhĩ trái (Atlas, Hình 1-21). Nửa xa của `cs` cũng được đưa về rãnh để nối liền với TM tim lớn. Tên mesh và marker không đổi; marker dời ≤ 0,11 mm.
+- Ảnh trước/sau: `docs/screenshots/e-lcx-truoc-sau.png`.

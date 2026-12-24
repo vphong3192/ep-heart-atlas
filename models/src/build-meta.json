@@ -1,26 +1,26 @@
 {
- "triangles": 206122,
+ "triangles": 206684,
  "meshes": {
   "right_atrium": 20000,
   "ra_free_wall": 7998,
   "left_atrium": 18000,
   "right_ventricle": 22000,
-  "left_ventricle": 30000,
-  "laa": 5998,
+  "left_ventricle": 29998,
+  "laa": 6000,
   "raa": 6000,
   "svc": 5000,
   "ivc": 5000,
   "aortic_root": 9000,
   "aorta": 12000,
   "rvot": 7998,
-  "pulmonary_artery": 11998,
+  "pulmonary_artery": 12000,
   "lspv": 3000,
   "lipv": 3000,
   "rspv": 3000,
   "ripv": 3000,
-  "interatrial_septum": 1190,
+  "interatrial_septum": 1183,
   "fossa_ovalis": 335,
-  "koch_triangle": 139,
+  "koch_triangle": 141,
   "cti": 527,
   "eustachian_ridge": 438,
   "crista_terminalis": 1014,
@@ -32,8 +32,8 @@
   "aortic_cusp_right": 256,
   "aortic_cusp_left": 256,
   "aortic_cusp_non": 256,
-  "aortomitral_continuity": 246,
-  "lv_summit": 441,
+  "aortomitral_continuity": 245,
+  "lv_summit": 447,
   "av_node": 360,
   "his_bundle": 384,
   "left_bundle_branch": 1152,
@@ -42,7 +42,7 @@
   "lcx": 2200,
   "rca": 2200,
   "cs": 4000,
-  "great_cardiac_vein": 1600,
+  "great_cardiac_vein": 2160,
   "esophagus": 1600,
   "phrenic_nerve": 2240,
   "mitral_leaflet": 2160,
@@ -50,14 +50,14 @@
  },
  "sites": {
   "site_avnrt_slow": [
-   -1.981,
-   -0.961,
-   -1.087
+   -1.985,
+   -0.969,
+   -1.086
   ],
   "site_avnrt_left_slow": [
    -0.103,
-   0.665,
-   -2.397
+   0.666,
+   -2.396
   ],
   "site_flutter_cti": [
    -2.84,
@@ -110,9 +110,9 @@
    -4.364
   ],
   "site_af_mitral_isthmus": [
-   2.631,
-   0.87,
-   -3.033
+   2.639,
+   0.872,
+   -3.04
   ],
   "site_ap_left_free_wall": [
    2.675,
@@ -120,9 +120,9 @@
    -2.505
   ],
   "site_ap_left_posteroseptal": [
-   -0.006,
+   -0.007,
    0.371,
-   -2.104
+   -2.103
   ],
   "site_ap_right_free_wall": [
    -3.405,
@@ -130,14 +130,14 @@
    1.315
   ],
   "site_ap_right_posteroseptal": [
-   -1.478,
-   -1.357,
+   -1.483,
+   -1.363,
    -0.235
   ],
   "site_ap_midseptal": [
-   -1.119,
-   -0.719,
-   -0.098
+   -1.12,
+   -0.722,
+   -0.1
   ],
   "site_ap_anteroseptal": [
    -1.142,
@@ -172,7 +172,7 @@
   "site_ovt_lv_summit": [
    2.199,
    1.169,
-   0.965
+   0.964
   ],
   "site_ovt_left_bundle": [
    0.292,
@@ -227,14 +227,14 @@
    2.65
   ],
   "CS_OS": [
-   -2.2219770359725364,
-   -0.7427516142217775,
-   -2.0713164127286237
+   -2.233586614202199,
+   -0.7483243644004468,
+   -2.0661116256065037
   ],
   "AVN": [
-   -1.6651147814555796,
-   -0.3652776499997996,
-   -0.35928972542565246
+   -1.6661861358457837,
+   -0.3683734366282402,
+   -0.35901260383425804
   ],
   "hinge": [
    -4.876805513539333,

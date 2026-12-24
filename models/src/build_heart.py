@@ -195,13 +195,20 @@ FO_C = project(cav['right_atrium'], G, (RA_C + nrm(LA_C - RA_C) * 2.2 + np.array
 log('hợp khối')
 K = 0.55
 CHAMBERS = ['left_ventricle', 'right_ventricle', 'rvot', 'right_atrium', 'raa', 'left_atrium', 'laa']
-S = smin(smin(out['left_ventricle'], out['right_ventricle'], 1.1), out['rvot'], 1.0)
-for k in CHAMBERS[3:]:
-    S = smin(S, out[k], K)
 VK = {'svc': 0.6, 'ivc': 0.6, 'aortic_root': 0.45, 'aorta': 0.3, 'pulmonary_artery': 0.45, 'lpa': 0.2, 'rpa': 0.25,
       'lspv': 0.45, 'lipv': 0.45, 'rspv': 0.45, 'ripv': 0.45}
-for k, kk in VK.items():
-    S = smin(S, vout[k], kk)
+def fuse(skip=()):
+    s = smin(smin(out['left_ventricle'], out['right_ventricle'], 1.1), out['rvot'], 1.0)
+    for k in CHAMBERS[3:]:
+        if k not in skip:
+            s = smin(s, out[k], K)
+    for k, kk in VK.items():
+        s = smin(s, vout[k], kk)
+    return s
+# Khối chưa có tiểu nhĩ trái: ĐM mũ và TM tim lớn đi DƯỚI tiểu nhĩ, nên phải tìm rãnh trên khối này.
+# Chiếu lên khối đã hợp tiểu nhĩ sẽ đẩy mạch vắt lên mặt tiểu nhĩ.
+S0 = fuse(skip=('laa',))
+S = fuse()
 
 # ---------- tâm và trục các lỗ van nhĩ–thất (ranh giới Voronoi giữa khoang nhĩ và thất)
 TV_C = mid_boundary(cav['right_atrium'], cav['right_ventricle'], TV_P0, TV_P1); TV_N = nrm(TV_P1 - TV_P0)
@@ -235,16 +242,47 @@ def groove(pts, field, off, n=60, it=4):
         C = Cs
     return project(field, G, C, off=off)
 
+# ---------- rãnh nhĩ thất trái: khe giữa mặt ngoài thất trái và mặt ngoài nhĩ trái
+OUT_V = smin(out['left_ventricle'], out['right_ventricle'], 1.1)
+_e1, _e2 = basis(MV_N)
+def mv_ang(p):
+    q = np.asarray(p, float) - MV_C
+    return np.degrees(np.arctan2(q @ _e2, q @ _e1)) % 360
+
+def av_groove(degs, dv, da):
+    """Điểm trong rãnh ở từng góc quanh trục van hai lá, cách mặt thất dv và mặt nhĩ da (cm).
+    Góc: ~210 sau–dưới, ~270 bên trái, ~300 dưới tiểu nhĩ trái, ~340 trước."""
+    degs = np.asarray(degs, float); dv = np.broadcast_to(dv, degs.shape); da = np.broadcast_to(da, degs.shape)
+    rr, hh = np.meshgrid(np.linspace(0.8, 4.2, 171), np.linspace(-2.5, 2.5, 251))
+    C = []
+    for a, v, w in zip(np.radians(degs), dv, da):
+        P = (MV_C + rr[..., None] * (np.cos(a) * _e1 + np.sin(a) * _e2) + hh[..., None] * MV_N).reshape(-1, 3)
+        C.append(P[((sample(OUT_V, G, P) - v) ** 2 + (sample(out['left_atrium'], G, P) - w) ** 2).argmin()])
+    return np.array(C)
+
+def smooth_path(C, n, it=6):
+    C = resample(np.asarray(C, float), n)
+    for _ in range(it):
+        C[1:-1] = (C[:-2] + 2 * C[1:-1] + C[2:]) / 4
+    return C
+
 # ---------- xoang vành: rãnh nhĩ thất sau (theo vòng van hai lá phía sau), đổ vào nhĩ phải
 CS_OS0 = np.array(CS_RAW[0])
 cs_arc = ring_arc(MV_C, MV_N, MV_R + 1.15, CS_OS0, MV_C + np.array([4.0, 0.3, -1.5]), MV_C + np.array([0, -0.5, -4]), 40, lift=-0.35)
-csC = groove(cs_arc, S, 0.18, 50)
+csC = groove(cs_arc, S0, 0.18, 50)
 csC = np.vstack([CS_OS0[None], CS_OS0[None] + (csC[3] - CS_OS0) * 0.5, csC[3:]])
 csC = resample(catmull(csC[::2], 120), 60)
+# nửa xa: ép dần về rãnh nhĩ thất, để nối tiếp với TM tim lớn thay vì leo lên thành bên nhĩ trái
+_w = np.clip((np.linspace(0, 1, 60) - 0.35) / 0.5, 0, 1); _w = (_w * _w * (3 - 2 * _w))[:, None]
+CS_END = 262.0
+_deg = np.linspace(mv_ang(csC[21]), CS_END, 39)
+_gr = np.vstack([csC[:21], av_groove(_deg, 0.75, 0.2)])
+csC = smooth_path(csC * (1 - _w) + _gr * _w, 60)
 cs_out = G.field(csC.min(0) - 1.5, csC.max(0) + 1.5,
-                 lambda P: np.maximum(polyline_dist(P, csC, radii=[0.58, 0.52, 0.45])[0], plane(P, csC[-1], csC[-1] - csC[-3])))
+                 lambda P: np.maximum(polyline_dist(P, csC, radii=[0.58, 0.52, 0.38])[0], plane(P, csC[-1], csC[-1] - csC[-3])))
 cs_lum = G.field(csC.min(0) - 1.5, csC.max(0) + 1.5,
-                 lambda P: np.maximum(polyline_dist(P, csC, radii=[0.42, 0.34, 0.27])[0], plane(P, csC[-1] + nrm(csC[-1] - csC[-3]) * 0.4, csC[-1] - csC[-3])))
+                 lambda P: np.maximum(polyline_dist(P, csC, radii=[0.42, 0.34, 0.21])[0], plane(P, csC[-1] + nrm(csC[-1] - csC[-3]) * 0.4, csC[-1] - csC[-3])))
+S0 = smin(S0, cs_out, 0.25)
 S = smin(S, cs_out, 0.25)
 vout['cs'] = cs_out; vlum['cs'] = cs_lum; VC['cs'] = csC
 
@@ -255,12 +293,27 @@ LM_BIF = project(S, G, np.array([[2.0, 1.15, 0.65]]), off=0.1)[0]
 CRUX = project(S, G, (TV_C * 0.45 + MV_C * 0.55 + np.array([0.0, -1.3, -2.0]))[None], off=0.0)[0]
 rca_ring = ring_arc(TV_C, TV_N, TV_R + 1.2, RCC_P, CRUX, TV_C + np.array([-4, 0, 0.5]), 50, lift=-0.25)
 pda = [CRUX, CRUX + np.array([0.6, -1.4, 0.6]), CRUX + np.array([1.3, -2.8, 1.3])]
-lcx_ring = ring_arc(MV_C, MV_N, MV_R + 1.2, LM_BIF, MV_C + np.array([1.5, -0.6, -3.5]), MV_C + np.array([4, 0, 0]), 40, lift=-0.3)
 lad_pts = [LM_BIF, (2.25, 0.2, 3.05), (2.15, -1.7, 4.15), (3.05, -3.8, 4.05), (4.15, -5.6, 2.9), (4.8, -6.35, 1.7)]
 COR = {}
 COR['rca'] = np.vstack([RCC_P[None], groove(np.vstack([RCC_P + (rca_ring[0] - RCC_P) * 0.5, rca_ring, pda[1:]]), S, 0.0, 90)])
 COR['lad'] = np.vstack([LM_BIF[None], groove(resample(catmull(lad_pts, 120), 80)[2:], S, 0.0, 70)])
-COR['lcx'] = np.vstack([LM_BIF[None], groove(lcx_ring[2:], S, 0.0, 50)])
+# ĐM mũ: từ chỗ chia đi trên mặt thất trái, dưới tiểu nhĩ trái, vào rãnh nhĩ thất rồi vòng ra sau, phía thất so với xoang vành
+_a = np.linspace(308, 222, 30)
+_ring = av_groove(_a, np.r_[np.full(24, 0.12), np.linspace(0.08, -0.3, 6)], 0.4)       # đoạn tận chìm dần vào cơ thất
+_lead = project(OUT_V, G, resample(np.vstack([LM_BIF, _ring[0]]), 14)[1:-1], off=0.12)
+COR['lcx'] = smooth_path(np.vstack([LM_BIF[None], _lead, _ring]), 60, it=12)
+# TM tim lớn: nối đầu xa xoang vành, phía nhĩ so với ĐM mũ; bắt chéo nông hơn ĐM mũ rồi xuống rãnh liên thất trước, bên trái LAD
+_a = np.linspace(CS_END + 4, 296, 12)
+_ring = av_groove(_a, 0.65, 0.22)
+_lead = project(S0, G, resample(catmull([_ring[-1], (3.05, 1.35, -0.5), (3.0, 0.95, 1.0), (2.75, 0.1, 3.3), (2.6, -1.4, 4.1), (2.85, -2.9, 4.3)], 80), 50)[1:],
+                off=np.r_[np.linspace(0.62, 0.62, 8), np.linspace(0.62, 0.12, 12), np.full(29, 0.12)])
+GCV = smooth_path(np.vstack([csC[44:], _ring[1:], _lead[3:]]), 90, it=40)   # gối lên đoạn cuối xoang vành cho liền mạch
+# tiểu nhĩ trái phủ lên hai mạch: mặt dưới tiểu nhĩ lõm vừa đủ, mạch không chui vào thành hay lòng tiểu nhĩ
+for _C, _r in ((COR['lcx'], 0.2), (GCV, 0.3)):
+    _d = G.field(_C.min(0) - 2, _C.max(0) + 2, lambda P, C=_C: polyline_dist(P, C)[0])
+    cav['laa'] = smax(cav['laa'], _r + 0.04 + WALL['laa'] - _d, 0.15)
+out['laa'] = cav['laa'] - WALL['laa']
+S = smin(fuse(), cs_out, 0.25)
 carve = np.full(G.shape, 20, np.float32)
 for name, C in COR.items():
     carve = np.minimum(carve, G.field(C.min(0) - 1, C.max(0) + 1, lambda P, C=C: polyline_dist(P, C)[0] - 0.3))
@@ -496,17 +549,15 @@ TUBE['left_bundle_branch'] = M.merge(fans)
 
 # mạch vành: trên mặt ngoài (trong rãnh)
 for name, C in COR.items():
-    C2 = C.copy(); C2[1:] = groove(C[1:], S, 0.1, len(C) - 1, it=2)
+    C2 = C.copy()
+    if name != 'lcx':                        # ĐM mũ đã nằm đúng trong rãnh, không chiếu lại lên khối có tiểu nhĩ
+        C2[1:] = groove(C[1:], S, 0.1, len(C) - 1, it=2)
     r = 0.2 if name != 'rca' else 0.19
     TUBE[name] = tube(resample(catmull(C2[::2], 140), 110), [r, r, r * 0.85, r * 0.6], nR=10)
 lm = resample(np.array([LCC_P, (LCC_P + LM_BIF) / 2 + np.array([0, 0.15, 0.1]), LM_BIF]), 12)
 lm[1:-1] = project(S, G, lm[1:-1], off=0.1)
 TUBE['left_main'] = tube(resample(catmull(lm, 30), 20), 0.24, nR=10)
-# tĩnh mạch tim lớn: tiếp nối xoang vành, đi rãnh nhĩ thất trái rồi rãnh liên thất trước
-gcv_ring = ring_arc(MV_C, MV_N, MV_R + 1.2, csC[-1], LM_BIF, MV_C + np.array([4, 0.5, 0]), 30, lift=-0.1)
-gcv = groove(np.vstack([gcv_ring, [(2.75, 0.1, 3.3), (2.6, -1.4, 4.1), (2.85, -2.9, 4.3)]]), S, 0.12, 60)
-gcv = np.vstack([csC[-1][None], gcv[1:]])
-TUBE['great_cardiac_vein'] = tube(resample(catmull(gcv[::3], 120), 80), [0.32, 0.27, 0.2, 0.14], nR=10)
+TUBE['great_cardiac_vein'] = tube(resample(catmull(GCV[::2], 120), 90), [0.26, 0.41, 0.37, 0.32, 0.28, 0.25, 0.22, 0.2, 0.17, 0.14], nR=12)
 # thực quản: sau nhĩ trái
 TUBE['esophagus'] = tube(resample(catmull([(0.55, 8.0, -6.9), (0.35, 2.4, -6.55), (0.8, -3.6, -5.9)], 60), 40), 0.78, nR=20)
 # thần kinh hoành: phải dọc TM chủ trên + nhĩ phải; trái trên thành bên thất trái (cách màng ngoài tim)
